@@ -123,7 +123,7 @@ import { readFeed } from "./parse.ts";
 // The Statuspage adapter, against a saved real answer (OpenAI's incidents, two Cloudflare maintenance windows).
 import { readFileSync } from "node:fs";
 import { statuspageItems } from "./adapters.ts";
-import { rowFrom } from "./reader.ts";
+import { named, rowFrom } from "./reader.ts";
 {
   const items = statuspageItems(readFileSync(new URL("./samples/statuspage-summary.json", import.meta.url), "utf8"));
   const by = (t: string) => items.find((i) => i.title.startsWith(t))!;
@@ -204,6 +204,9 @@ import { googleItems, herokuItems, ohdearItems, posthogItems, slackItems } from 
   assert.equal(odOpen.state, "incident"); // the last word is a warning
   const odDown = rowFrom("forge", ohdearItems(edit("ohdear.json", (j) => { j.monitors.ungrouped[0].status = "down"; j.summarizedStatus = "down"; })));
   assert.deepEqual([odDown.state, odDown.open[0].title], ["incident", "laravel.com is down"]); // nothing posted, but a monitor is down
+  // "Down" has no id of its own: history keys it by page and day, so a later outage is a new row, not the old one overwritten.
+  const down = named(ohdearItems(edit("ohdear.json", (j) => { j.monitors.ungrouped[0].status = "down"; j.summarizedStatus = "down"; }), "https://status.laravel.com")).find((i) => i.phase === "Down")!;
+  assert.equal(down.id, `https://status.laravel.com#${new Date().toISOString().slice(0, 10)}T00:00:00.000Z`);
   notJson(ohdearItems);
 
   // Google's format (Firebase): finished incidents; one with its end removed is open.

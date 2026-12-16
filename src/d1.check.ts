@@ -64,7 +64,8 @@ await store.record("b", []);
 assert.deepEqual(all("b"), [{ id: "1", state: "ok", phase: "No longer listed", started_at: 4_000, ended_at: 50_000 }, { id: "2", state: "ok", phase: "Resolved", started_at: 2_000, ended_at: 3_000 }]);
 await store.record("b", [item({})]); // and if it comes back, it is open again
 assert.deepEqual(all("b")[0], { id: "1", state: "incident", phase: "Investigating", started_at: 4_000, ended_at: null });
-assert.deepEqual(all("a").map((r) => r.state), ["ok", "ok"]); // closing is per vendor
+await store.record("c", []); // closing is per vendor: another vendor listing nothing leaves b's incident open
+assert.equal(all("b")[0].ended_at, null);
 
 // The same through the real code path: a Statuspage summary lists an incident, then stops listing it.
 const summary = readFileSync(new URL("../lib/samples/statuspage-summary.json", import.meta.url), "utf8");

@@ -17,6 +17,7 @@ export type Row = {
   last?: Event; // most recent finished incident; `at` is when it ended
   etag?: string;
   modified?: string;
+  owed?: true; // this read's incident history was not written; read in full again next pass
 };
 
 // The interfaces. Mail is the fourth; the reader sends none, so it arrives with alerts.
@@ -46,7 +47,7 @@ const quiet = (r?: Row) => calm(r) && !r!.planned.length; // and nothing announc
 // just failed comes up every minute. A vendor that keeps failing drops back to the calm pace.
 export function due(v: Vendor, row: Row | undefined, minute: number): boolean {
   if (!row) return true;
-  if (!calm(row) && (row.fails ?? 0) < 2) return true;
+  if (row.owed || (!calm(row) && (row.fails ?? 0) < 2)) return true;
   return minute % QUIET === hash(v.id) % QUIET;
 }
 
@@ -135,15 +136,21 @@ export async function cycle(env: Env, vendors: Vendor[], max = 250) {
           if (next.items) await env.db.record(v.id, next.items);
           changed.push(next.row);
         } catch (e) {
-          // One vendor's history failing must not cost the rest of the pass. Its row is left unsaved, so the
-          // next pass sees the same change and tries again; the snapshot below still carries what was read.
+          // One vendor's history failing must not cost the rest of the pass. The row is saved as read, so every
+          // later snapshot agrees with this one, but marked as owing history and without its caching headers:
+          // the next pass reads it in full and writes the history again.
+          // ponytail: retried every minute for as long as it fails; back off if one vendor's history ever sticks.
+          const owed: Row = { ...next.row, etag: undefined, modified: undefined, owed: true };
+          rows.set(v.id, owed);
+          changed.push(owed);
           console.error(`history for ${v.id} was not written: ${e instanceof Error ? e.message : e}`);
         }
       }
     }),
   );
-  // Publish before saving. If publishing fails, nothing was saved, so the next pass finds the same changes
-  // and publishes them; saving first would leave a stale snapshot that no later pass knew to replace.
+  // Publish before saving. If publishing fails, nothing was saved, so each change is found and published
+  // again the next time its vendor is read (within QUIET minutes); saving first would leave a stale snapshot
+  // that no later pass knew to replace.
   published ||= minute % BEAT === 0;
   if (published) await env.files.put(SNAPSHOT, JSON.stringify(snapshot(vendors, rows, now)));
   if (changed.length) await env.db.save(changed);

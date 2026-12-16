@@ -186,7 +186,8 @@ export function ohdearItems(body: string, page = ""): Item[] {
   if ((down.length || j.summarizedStatus !== "up") && !items.some((i) => i.state === "incident")) {
     const today = new Date(new Date(now).toISOString().slice(0, 10)); // the file says "down", not since when; the day keeps this steady between reads
     const text = down.length ? `Down: ${down.join(", ")}` : `The page reports "${j.summarizedStatus}"`;
-    items.push({ id: "down", title: down.length ? `${down[0]} is down` : "Service trouble", link: page, date: today, summary: text, update: text, phase: "Down", state: "incident", kind: "incident", upcoming: false, start: today, steps: [] });
+    // No id of its own: named() gives it the page and the day, so each day's outage is its own row in history.
+    items.push({ id: "", title: down.length ? `${down[0]} is down` : "Service trouble", link: page, date: today, summary: text, update: text, phase: "Down", state: "incident", kind: "incident", upcoming: false, start: today, steps: [] });
   }
   return newest(items);
 }

@@ -34,7 +34,6 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | --- | --- |
 | `/v1/current.json` | Every vendor's state right now, in one small file |
 | `/v1/vendors.json` | The catalogue: name, category and status page of every vendor covered |
-| `/v1/feeds/<vendor>.atom` | One vendor's incident history as a standard Atom feed |
 
 No key and no sign-up. Files are cached for 30 seconds, so please read them as often as you like.
 
@@ -56,7 +55,7 @@ flowchart LR
 ```
 
 - **The reader** asks each vendor only for what changed since last time. Vendors with an open incident are read every minute; quiet ones every few minutes.
-- **A quiet cycle writes nothing.** Only real changes reach the database and the published files.
+- **A quiet cycle writes nothing.** Only real changes reach the database and the published files. A few vendors change their caching headers on every read; their row is saved each time, and nothing else is.
 - **A failed read is never shown as "all clear".** If an adapter breaks, that vendor is marked "could not read" in the same cycle.
 - **The nightly check** runs every adapter against the live page and opens an issue when one stops making sense.
 
