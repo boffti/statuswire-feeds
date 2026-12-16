@@ -18,6 +18,7 @@ export type Row = {
   etag?: string;
   modified?: string;
   owed?: true; // this read's incident history was not written; read in full again next pass
+  blind?: true; // never read successfully: `state` is a placeholder, not something a page said
 };
 
 // The interfaces. Mail is the fourth; the reader sends none, so it arrives with alerts.
@@ -102,7 +103,7 @@ async function check(env: Env, v: Vendor, row?: Row): Promise<{ row: Row; items?
     const unread = e instanceof Error && e.name === "TimeoutError" ? "The status page did not answer in time" : e instanceof Error ? e.message : String(e);
     const fails = Math.min((row?.fails ?? 0) + 1, 2);
     if (row?.unread === unread && row.fails === fails) return;
-    return { row: { ...(row ?? { id: v.id, state: "ok", open: [], planned: [] }), unread, fails } };
+    return { row: { ...(row ?? { id: v.id, state: "ok", open: [], planned: [], blind: true }), unread, fails } };
   }
 }
 
@@ -112,6 +113,47 @@ const view = ({ state, unread, open, planned, last }: Row) => ({ state, ...(unre
 export function snapshot(vendors: Vendor[], rows: Map<string, Row>, now: number) {
   // A vendor with no row has never been read; leaving it out says "unknown", which is the truth.
   return { v: 1, at: new Date(now).toISOString(), vendors: Object.fromEntries(vendors.flatMap((v) => (rows.has(v.id) ? [[v.id, view(rows.get(v.id)!)]] : []))) };
+}
+
+// One incident as history keeps it. Times are ms since 1970; `at` is its latest update as last stored. `updates`
+// are the steps seen across every read, in any order: `n` orders steps stamped the same instant, `body` is known
+// only for steps that were newest when read, and `stamped` is false where the source gave no time of its own.
+export type Past = {
+  id: string; title: string; link: string; kind: Kind; state: State; phase: string;
+  start: number; end?: number; at: number; upcoming: boolean;
+  updates: { at: number; n: number; phase: string; body: string; stamped: boolean }[];
+};
+// What a storage supplies to serve one vendor's detail: its row (if ever read) and its incidents since `since`.
+export type History = (vendor: string, since: number) => Promise<{ row?: Row; incidents: Past[] }>;
+export const DETAIL_DAYS = 30;
+
+// One vendor's detail: its state and about a month of incidents, each with every update, oldest first.
+// Close to the dashboard's Feed: an incident is an Item with `date` = `at`, `update` = the last update's text
+// and `steps` = `updates`. ponytail: no `parts`; no adapter passes a vendor's components through yet.
+export function detail(id: string, row: Row | undefined, past: Past[], now: number) {
+  const iso = (ms: number) => new Date(ms).toISOString();
+  const incidents = past.map((p) => {
+    const updates = p.updates.toSorted((a, b) => a.at - b.at || a.n - b.n);
+    // A source with no stamps of its own gives its item's date as the start, which moves on with every update;
+    // the first update the reader saw is earlier. A stamped start (a planned window, say) is left alone.
+    const start = Math.min(p.start, ...updates.filter((u) => !u.stamped).map((u) => u.at));
+    const at = Math.max(p.at, ...updates.map((u) => u.at)); // never older than its newest update
+    const upcoming = p.upcoming && !(p.end != null && p.end <= now); // an end in the past is not "announced, not begun"
+    return {
+      id: p.id, title: p.title, link: p.link, kind: p.kind, state: p.state, phase: p.phase,
+      start: iso(start), ...(p.end != null && { end: iso(p.end) }), ...(upcoming && { upcoming: true }), at: iso(at),
+      updates: updates.map((u) => ({ at: iso(u.at), phase: u.phase, ...(u.body && { text: u.body }), ...(!u.stamped && { unstamped: true }) })),
+    };
+  });
+  return {
+    v: 1,
+    at: iso(now),
+    id,
+    // Never read successfully: no state at all, rather than a guessed "ok". A failed last read says why.
+    ...(row && !row.blind && { state: row.state }),
+    ...(row?.unread || !row ? { unread: row?.unread ?? "The reader has not read this vendor yet" } : {}),
+    incidents: incidents.toSorted((a, b) => b.at.localeCompare(a.at)),
+  };
 }
 
 // One pass. Reads who is due, stores only rows that changed, and publishes the snapshot only when what
