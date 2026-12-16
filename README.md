@@ -30,10 +30,60 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | --- | --- |
 | `/v1/current.json` | Every vendor's state right now, in one small file |
 | `/v1/vendors.json` | The catalogue: name, category and status page of every vendor covered |
+| `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
 
 No key and no sign-up. Files are cached for 30 seconds, so please read them as often as you like.
 
 The `v1` in the path is a promise: the shape of these files will not change under you.
+
+### The shapes
+
+Times are ISO 8601, UTC. A field that is not set is left out rather than sent empty.
+
+```ts
+// An event, as /v1/current.json gives it. `at` is when it started, or for `last`, when it ended.
+type Event = { title: string; link: string; kind: "incident" | "maintenance" | "notice"; phase: string; at: string };
+
+// /v1/current.json. A vendor that has never been read is left out.
+type Current = {
+  v: 1;
+  at: string; // when this was published; written at least every 5 minutes, so an old `at` means the reader has stopped
+  vendors: Record<string, {
+    state: "ok" | "incident" | "maintenance";
+    unread?: string; // the last read failed, and why. `state` and the rest are then the last good read: do not show it as fine
+    open?: Event[]; // happening now, newest first
+    planned?: Event[]; // announced, soonest first
+    last?: Event; // the most recent finished incident
+  }>;
+};
+
+// /v1/vendors.json
+type Vendors = { v: 1; vendors: { id: string; name: string; category: string; page: string; domain?: string }[] };
+
+// /v1/vendors/<id>.json, for any id in /v1/vendors.json. Built from the reader's history on request.
+type Detail = {
+  v: 1;
+  at: string; // when this answer was built, not when the vendor was last read (for that, see /v1/current.json's `at`)
+  id: string;
+  state?: "ok" | "incident" | "maintenance"; // absent until the reader has read this vendor successfully
+  unread?: string; // as above; also set when the vendor has never been read
+  incidents: { // newest `at` first: anything open or planned, and whatever finished in the last 30 days
+    id: string; // the source's own id, stable across reads
+    title: string;
+    link: string;
+    kind: "incident" | "maintenance" | "notice";
+    state: "ok" | "incident" | "maintenance"; // "ok" once finished
+    phase: string; // the newest status word, as the vendor wrote it
+    start: string; // for a source that stamps no times, the first update the reader saw
+    end?: string; // when it finished; absent while open
+    upcoming?: true; // announced and not begun
+    at: string; // its latest update, never older than the newest in `updates` (for planned maintenance, when the window starts)
+    updates: { at: string; phase: string; text?: string; unstamped?: true }[]; // oldest first
+  }[];
+};
+```
+
+In a detail, `updates` is every step the reader has seen. Vendors give the text of the newest update only, so `text` is there for the steps that were newest when read; history kept from before updates were stored has none. An update marked `unstamped` was not given a time by the vendor: `at` is the incident's date when the reader saw it, so treat it as "by then", not as the moment it happened. The vendor's components ("parts") are not published yet.
 
 ## How it works
 
@@ -59,6 +109,26 @@ flowchart LR
 | Publishes its own JSON | A small adapter | Salesforce, Microsoft 365, Adobe, Apple |
 
 Vendors that block automated readers and offer no official data are left out. statuswire does not work around a site's protections.
+
+### Microsoft
+
+Microsoft publishes three public sources, each read as one vendor. Checked in December 2026.
+
+| Vendor | Source | What it holds |
+| --- | --- | --- |
+| Microsoft 365 | `status.cloud.microsoft/api/posts/m365Consumer` | Ten consumer services, each "Operational" or carrying a post |
+| Azure | `azure.status.microsoft/en-us/status/feed/` | An RSS feed of widespread Azure incidents in progress; empty when there are none |
+| Azure DevOps | `status.dev.azure.com/_apis/status/health` | Seven services in eight geographies, each healthy, advisory, degraded or unhealthy, with one message for all |
+
+What the public Microsoft 365 data covers, and what it does not:
+
+- **Consumer services only.** The file lists Microsoft 365 (Consumer), Microsoft Copilot, Microsoft Lists, Microsoft Teams Free, Microsoft To-Do, Microsoft Whiteboard, Office for the web (Consumer), OneDrive, Outlook.com and Phone Link.
+- **No work or school services.** Exchange Online, Teams, SharePoint Online and OneDrive for Business health is per tenant. It sits in the Microsoft 365 admin center and behind Microsoft Graph, which needs a tenant sign-in. That is out of scope here.
+- **The enterprise card is not an incident feed.** The same page loads `/api/posts/mac`, which only says whether admins can reach Service health in the admin center. statuswire does not read it.
+- **Words.** The page's own code knows "Operational", "Service degradation" and "Service restored". Any other word makes the vendor "could not read", never "all clear".
+- **Separate parts.** Teams Free, Outlook.com and OneDrive each have their own row with their own status, so they could be shown as separate parts. Work Teams, Outlook (Exchange Online), SharePoint and OneDrive for Business cannot: there is no public data for them. Today the common shape has no parts, so a problem shows as one Microsoft 365 entry titled with the service's name.
+
+Azure DevOps reports "advisory" for maintenance as well as for warnings. It is read as maintenance when the message says maintenance, and as an incident otherwise.
 
 ## Write an adapter
 
@@ -108,6 +178,7 @@ pnpm migrate:local
 pnpm dev
 curl "http://localhost:8787/cdn-cgi/local/scheduled?cron=*+*+*+*+*"   # one pass, as the timer would
 curl http://localhost:8787/v1/current.json
+curl http://localhost:8787/v1/vendors/github.json
 ```
 
 Where things are:
@@ -120,6 +191,10 @@ Where things are:
 | `lib/samples/` | Saved real answers the checks run against |
 | `src/worker.ts`, `src/d1.ts` | The Cloudflare side: timer, D1, R2 and the public addresses |
 | `migrations/` | The database schema |
+
+## Describe a wall in a file
+
+A firm's whole wall (services, custom feeds, pinned parts, order, alert destinations) can live in one `statuswire.yaml` in its own repository. `pnpm wall:check path/to/statuswire.yaml` checks it against the catalogue, offline, and refuses any secret written into it. See [docs/statuswire-yaml.md](docs/statuswire-yaml.md) and [examples/statuswire.yaml](examples/statuswire.yaml). Agents setting one up for a project: read [AGENTS.md](AGENTS.md).
 
 ## Good manners
 

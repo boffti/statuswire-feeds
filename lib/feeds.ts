@@ -18,6 +18,10 @@ const HAND: Source[] = [
   { id: "supabase", name: "Supabase", category: "Hosting", url: "https://status.supabase.com/history.rss", page: "https://status.supabase.com" },
   { id: "cloudflare", name: "Cloudflare", category: "Cloud", url: "https://www.cloudflarestatus.com/history.rss", page: "https://www.cloudflarestatus.com" },
   { id: "aws", name: "AWS", category: "Cloud", url: "https://status.aws.amazon.com/rss/all.rss", page: "https://health.aws.amazon.com/health/status" },
+  // Microsoft: three public sources, each its own format. See the README for what the Microsoft 365 one covers.
+  { id: "m365", name: "Microsoft 365", category: "Productivity", domain: "microsoft.com", url: "https://status.cloud.microsoft/api/posts/m365Consumer", page: "https://status.cloud.microsoft", via: "m365" },
+  { id: "azure", name: "Azure", category: "Cloud", domain: "azure.microsoft.com", url: "https://azure.status.microsoft/en-us/status/feed/", page: "https://azure.status.microsoft/en-us/status/", via: "azure" },
+  { id: "azuredevops", name: "Azure DevOps", category: "Dev tools", domain: "dev.azure.com", url: "https://status.dev.azure.com/_apis/status/health?api-version=7.1-preview.1", page: "https://status.dev.azure.com", via: "azuredevops" },
   { id: "gcp", name: "Google Cloud", category: "Cloud", url: "https://status.cloud.google.com/en/feed.atom", page: "https://status.cloud.google.com" },
   { id: "openai", name: "OpenAI", category: "AI", url: "https://status.openai.com/history.rss", page: "https://status.openai.com" },
   { id: "anthropic", name: "Claude", category: "AI", url: "https://status.claude.com/history.rss", page: "https://status.claude.com" },

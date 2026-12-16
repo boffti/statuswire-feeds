@@ -18,6 +18,7 @@ The rules both repos follow are written once, in the dashboard repo: [statuswire
 | --- | --- | --- |
 | Database, table `vendors` | One row per vendor: its current state, its open and planned events, the last finished incident, the page's cache headers, and the last error if the page could not be read | Replaced on each change |
 | Database, table `incidents` | Every incident and maintenance window seen: vendor, link, title, kind, state, start and end | Kept with no limit. The code never deletes a row. |
+| Database, table `incident_updates` | Each update a vendor posted on an incident: its time, its status word, and its text | Kept with no limit. The code never deletes a row. |
 | File bucket, `v1/current.json` | The published snapshot of every vendor's state | Overwritten. Only the latest is kept. |
 | A local folder `.reader/`, only with `pnpm read` | The same, as files, on your machine | Until you delete it |
 

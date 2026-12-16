@@ -51,7 +51,7 @@ console.log("steps + googleSpan: all checks passed");
 
 // The reader: who is due, the failed-read case, and that a quiet cycle writes nothing.
 import { cycle, due, dueList, type Env, type Row } from "./reader.ts";
-import { readFeed } from "./parse.ts";
+import { readFeed, currentState } from "./parse.ts";
 {
   const ok: Row = { id: "a", state: "ok", open: [], planned: [] };
   const busy: Row = { ...ok, id: "b", state: "incident" };
@@ -89,6 +89,13 @@ import { readFeed } from "./parse.ts";
   };
   const v = [{ id: "a", url: "https://x.test/feed" }];
   const seen = () => JSON.parse(puts.at(-1)!).vendors.a;
+
+  // A first read that fails leaves a row marked as never read well; the next good read replaces it.
+  answer = () => new Response("nope", { status: 503 });
+  await cycle(env, v);
+  assert.deepEqual([rows.get("a")!.blind, rows.get("a")!.unread], [true, "The status page answered 503"]);
+  answer = () => new Response(feed("Resolved"), { headers: { etag: "1" } });
+  rows.clear(), puts.length = 0, sent.length = 0, saves = 0;
 
   assert.deepEqual(await cycle(env, v), { read: 1, changed: 1, published: true }); // first read
   assert.equal(seen().state, "ok");
@@ -248,4 +255,108 @@ import { googleItems, herokuItems, ohdearItems, posthogItems, slackItems } from 
   const fin = statuspageItems(sample("incidentio-incidents.json"));
   assert.deepEqual([fin[0].title, fin[0].state, fin[0].link.startsWith("https://www.finstatus.com/incidents/")], ["WhatsApp Conversations Failing", "ok", true]);
   console.log("survey adapters: all checks passed");
+}
+
+// A vendor's detail never shows it as fine when it could not be read: a failed last read says why and keeps the
+// last known state; a vendor never read has no state at all.
+import { detail } from "./reader.ts";
+{
+  const blind = detail("x", { id: "x", state: "ok", unread: "The status page answered 503", fails: 2, open: [], planned: [], etag: "e" }, [], 0);
+  assert.deepEqual(blind, { v: 1, at: "1970-01-01T00:00:00.000Z", id: "x", state: "ok", unread: "The status page answered 503", incidents: [] }); // and no counters or caching headers
+  const never = detail("y", undefined, [], 0);
+  assert.ok(!("state" in never) && never.unread);
+  // A vendor whose very first read failed has a row, but its "ok" is a placeholder: no state either.
+  const first = detail("z", { id: "z", state: "ok", unread: "The status page answered 503", fails: 1, open: [], planned: [], blind: true }, [], 0);
+  assert.ok(!("state" in first) && first.unread === "The status page answered 503");
+  console.log("vendor detail: all checks passed");
+}
+
+// Microsoft's three public sources, each against a saved real answer (December 2026), then edited to
+// show what a quiet day can't: an open problem, and wording never seen before, which must not read as fine.
+import { azureDevopsItems, azureItems, m365Items } from "./adapters.ts";
+{
+  const sample = (name: string) => readFileSync(new URL(`./samples/${name}`, import.meta.url), "utf8");
+  const edit = (name: string, change: (j: any) => void) => { const j = JSON.parse(sample(name)); change(j); return JSON.stringify(j); }; // eslint-disable-line @typescript-eslint/no-explicit-any
+
+  // Microsoft 365: ten consumer services, all "Operational".
+  assert.deepEqual(m365Items(sample("m365-consumer.json")), []);
+  const msOpen = m365Items(edit("m365-consumer.json", (j) => Object.assign(j.find((s: any) => s.ServiceWorkloadName === "Outlook.com"), { Id: "EX123", Status: "Service degradation", Title: "Can't send mail", Message: "<div>We're investigating.</div>", AuthoredDateTime: "2026-12-16T18:00:00+00:00" }))); // eslint-disable-line @typescript-eslint/no-explicit-any
+  assert.deepEqual(msOpen.map((i) => [i.id, i.title, i.state, i.update, i.start.toISOString()]), [["EX123", "Outlook.com: Can't send mail", "incident", "We're investigating.", "2026-12-16T18:00:00.000Z"]]);
+  assert.equal(rowFrom("m365", msOpen).state, "incident");
+  const msDone = m365Items(edit("m365-consumer.json", (j) => Object.assign(j[0], { Status: "Service restored", AuthoredDateTime: "2026-12-16T18:00:00+00:00" })));
+  assert.deepEqual([msDone[0].state, rowFrom("m365", msDone).state], ["ok", "ok"]);
+  assert.throws(() => m365Items(edit("m365-consumer.json", (j) => (j[3].Status = "Something new"))), /Something new/);
+  assert.throws(() => m365Items("<html>Access denied</html>"));
+  assert.throws(() => m365Items('{"error":"nope"}'));
+
+  // Azure: today's feed is empty, so all clear; an entry in it is open unless it says it is over.
+  assert.deepEqual(azureItems(sample("azure-feed.xml")), []);
+  const entry = (title: string) => sample("azure-feed.xml").replace("</channel>", `<item><title>${title}</title><link>https://azure.status.microsoft/en-us/status/</link><pubDate>${new Date().toUTCString()}</pubDate><description>Starting at 18:00 UTC customers may see errors.</description></item></channel>`);
+  assert.deepEqual(azureItems(entry("Azure Front Door - Connectivity issues")).map((i) => [i.state, i.kind, i.end]), [["incident", "incident", undefined]]);
+  assert.deepEqual(azureItems(entry("Mitigated - Azure Front Door - Connectivity issues")).map((i) => i.state), ["ok"]);
+  assert.throws(() => azureItems("<html>Access denied</html>"));
+
+  // Azure DevOps: maintenance "in effect" for Pipelines in India on the day the sample was saved.
+  const ado = azureDevopsItems(sample("azuredevops-health.json"), "https://status.dev.azure.com");
+  assert.deepEqual(ado.map((i) => [i.title, i.kind, i.state, i.phase, i.update]), [["Pipelines in India", "maintenance", "maintenance", "Advisory", "Service maintenance is in effect"]]);
+  assert.equal(rowFrom("azuredevops", ado).state, "maintenance");
+  const adoDown = azureDevopsItems(edit("azuredevops-health.json", (j) => { j.status = { health: "unhealthy", message: "Users may see failures" }; j.services[2].geographies[3].health = "unhealthy"; }));
+  assert.deepEqual([rowFrom("azuredevops", adoDown).state, adoDown.map((i) => i.title)], ["incident", ["Repos in Europe", "Pipelines in India"]]);
+  const adoGreen = edit("azuredevops-health.json", (j) => { for (const s of j.services) for (const g of s.geographies) g.health = "healthy"; });
+  assert.equal(rowFrom("azuredevops", azureDevopsItems(adoGreen)).state, "maintenance"); // the headline still says advisory: not shown as green
+  assert.throws(() => azureDevopsItems(edit("azuredevops-health.json", (j) => (j.services[0].geographies[0].health = "wobbly"))), /wobbly/);
+  assert.throws(() => azureDevopsItems('{"error":"nope"}'));
+  console.log("microsoft adapters: all checks passed");
+
+}
+
+// Fastly (StatusCast): plain sentences, one feed entry per update, no status word in front. HIG-362.
+{
+  assert.equal(classify("Rome (FCO) Maintenance", "The scheduled maintenance has been completed."), "ok"); // "scheduled" inside a finished notice
+  assert.equal(classify("Rescheduled: Upcoming change", "Our vendor has delayed the update we announced earlier."), "incident"); // classify alone still says so; the kind decides below
+  const real = Date.now;
+  Date.now = () => Date.parse("2026-12-16T19:00:00Z"); // the sample is a December 2026 read
+  try {
+    const items = readFeed(readFileSync(new URL("./samples/fastly-statuscast.xml", import.meta.url), "utf8")).items;
+    const row = rowFrom("fastly", items);
+    assert.equal(row.state, "ok"); // was "incident": the only open entry is a rescheduled maintenance notice
+    assert.deepEqual(row.open, []);
+    assert.deepEqual(row.planned, []); // was five finished maintenance windows, dated Nov 17 to Dec 2
+  } finally {
+    Date.now = real;
+  }
+  console.log("fastly maintenance: all checks passed");
+}
+
+// Maintenance wording must never hide a real outage.
+{
+  const rss = (items: [string, string, string, string][]) =>
+    `<rss version="2.0"><channel><title>t</title>${items.map(([t, d, l, p]) => `<item><title>${t}</title><description>${d}</description><link>${l}</link><guid>${l}#${p}</guid><pubDate>${p}</pubDate></item>`).join("")}</channel></rss>`;
+  const real = Date.now;
+  Date.now = () => Date.parse("2026-12-16T19:00:00Z");
+  try {
+    const at = "Wed, 16 Dec 2026 18:00:00 +0000";
+    const read = (items: [string, string, string, string][]) => readFeed(rss(items));
+    // (a)
+    assert.equal(currentState(read([["Outage following scheduled maintenance", "Investigating - We are investigating elevated error rates", "https://x/1", at]])), "incident");
+    // (b)
+    assert.equal(currentState(read([["API errors after database maintenance", "Identified - The cause was found", "https://x/2", at]])), "incident");
+    // (c)
+    const fx = readFeed(readFileSync(new URL("./samples/fastly-statuscast.xml", import.meta.url), "utf8"));
+    const fr = rowFrom("fastly", fx.items);
+    assert.deepEqual([fr.state, fr.open, fr.planned], ["ok", [], []]);
+    // (d)
+    assert.equal(classify("Errors", "We are investigating. An earlier incident has been resolved."), "incident");
+    assert.equal(classify("Errors", "We are investigating, an earlier incident has been resolved"), "incident");
+    // a newer open incident under the same link keeps the group an incident, and the older update is not also listed
+    const grp = read([
+      ["Network trouble", "We are investigating elevated errors", "https://x/3", at],
+      ["Network trouble", "Fastly will be performing scheduled maintenance on the network", "https://x/3", "Wed, 16 Dec 2026 12:00:00 +0000"],
+    ]);
+    assert.equal(currentState(grp), "incident");
+    assert.deepEqual(rowFrom("g", grp.items).open.map((o) => o.kind), ["incident"]);
+  } finally {
+    Date.now = real;
+  }
+  console.log("maintenance never hides an outage: all checks passed");
 }
