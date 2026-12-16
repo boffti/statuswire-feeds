@@ -20,7 +20,7 @@ The data service behind [statuswire](https://github.com/boffti/statuswire). It r
 <br />
 
 > [!NOTE]
-> The reader, its adapters and the Cloudflare worker exist and run locally. It is not deployed yet, so there is no public address. `/v1/current.json` and `/v1/vendors.json` work today; the per-vendor Atom feeds and alerts are still to be built.
+> The reader, its adapters and the Cloudflare worker exist and run locally. It is not deployed yet, so there is no public address. `/v1/current.json`, `/v1/vendors.json` and `/v1/vendors/<id>.json` work today; the per-vendor Atom feeds and alerts are still to be built.
 
 ## Why
 
@@ -34,10 +34,60 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | --- | --- |
 | `/v1/current.json` | Every vendor's state right now, in one small file |
 | `/v1/vendors.json` | The catalogue: name, category and status page of every vendor covered |
+| `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
 
 No key and no sign-up. Files are cached for 30 seconds, so please read them as often as you like.
 
 The `v1` in the path is a promise: the shape of these files will not change under you.
+
+### The shapes
+
+Times are ISO 8601, UTC. A field that is not set is left out rather than sent empty.
+
+```ts
+// An event, as /v1/current.json gives it. `at` is when it started, or for `last`, when it ended.
+type Event = { title: string; link: string; kind: "incident" | "maintenance" | "notice"; phase: string; at: string };
+
+// /v1/current.json. A vendor that has never been read is left out.
+type Current = {
+  v: 1;
+  at: string; // when this was published; written at least every 5 minutes, so an old `at` means the reader has stopped
+  vendors: Record<string, {
+    state: "ok" | "incident" | "maintenance";
+    unread?: string; // the last read failed, and why. `state` and the rest are then the last good read: do not show it as fine
+    open?: Event[]; // happening now, newest first
+    planned?: Event[]; // announced, soonest first
+    last?: Event; // the most recent finished incident
+  }>;
+};
+
+// /v1/vendors.json
+type Vendors = { v: 1; vendors: { id: string; name: string; category: string; page: string; domain?: string }[] };
+
+// /v1/vendors/<id>.json, for any id in /v1/vendors.json. Built from the reader's history on request.
+type Detail = {
+  v: 1;
+  at: string; // when this answer was built, not when the vendor was last read (for that, see /v1/current.json's `at`)
+  id: string;
+  state?: "ok" | "incident" | "maintenance"; // absent until the reader has read this vendor successfully
+  unread?: string; // as above; also set when the vendor has never been read
+  incidents: { // newest `at` first: anything open or planned, and whatever finished in the last 30 days
+    id: string; // the source's own id, stable across reads
+    title: string;
+    link: string;
+    kind: "incident" | "maintenance" | "notice";
+    state: "ok" | "incident" | "maintenance"; // "ok" once finished
+    phase: string; // the newest status word, as the vendor wrote it
+    start: string; // for a source that stamps no times, the first update the reader saw
+    end?: string; // when it finished; absent while open
+    upcoming?: true; // announced and not begun
+    at: string; // its latest update, never older than the newest in `updates` (for planned maintenance, when the window starts)
+    updates: { at: string; phase: string; text?: string; unstamped?: true }[]; // oldest first
+  }[];
+};
+```
+
+In a detail, `updates` is every step the reader has seen. Vendors give the text of the newest update only, so `text` is there for the steps that were newest when read; history kept from before updates were stored has none. An update marked `unstamped` was not given a time by the vendor: `at` is the incident's date when the reader saw it, so treat it as "by then", not as the moment it happened. The vendor's components ("parts") are not published yet.
 
 ## How it works
 
@@ -148,6 +198,7 @@ pnpm migrate:local
 pnpm dev
 curl "http://localhost:8787/cdn-cgi/local/scheduled?cron=*+*+*+*+*"   # one pass, as the timer would
 curl http://localhost:8787/v1/current.json
+curl http://localhost:8787/v1/vendors/github.json
 ```
 
 Where things are:
