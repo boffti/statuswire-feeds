@@ -3,7 +3,7 @@
 // in a browser and in a check against a saved sample.
 import { type Feed, type Item, parseFeed, plain, readFeed, type State } from "./parse.ts";
 
-export type Via = "feed" | "statuspage" | "betterstack" | "posthog" | "ohdear" | "google" | "slack" | "heroku";
+export type Via = "feed" | "statuspage" | "betterstack" | "posthog" | "ohdear" | "google" | "slack" | "heroku" | "m365" | "azure" | "azuredevops";
 // `page` is the vendor's public status page, for formats that give no link of their own.
 export type Adapter = { accept: string; read(body: string, page?: string): Item[] };
 
@@ -286,6 +286,81 @@ export function herokuItems(body: string, page = ""): Item[] {
   }));
 }
 
+// Microsoft 365's public status (status.cloud.microsoft/api/posts/m365Consumer): one row per consumer
+// service, each "Operational" or carrying a post. The page's own code knows three words: "Operational",
+// "Service degradation" (shown as down) and "Service restored". Anything else is not read as fine.
+type Ms = { ServiceDisplayName?: string; ServiceWorkloadName?: string; Id?: string | null; AuthoredDateTime?: string; InternalDateTime?: string; Title?: string | null; Message?: string | null; Status?: string };
+const real = (s?: string) => (s && !s.startsWith("0001-") ? s : undefined); // "0001-01-01" means "no date"
+export function m365Items(body: string, page = ""): Item[] {
+  const j = JSON.parse(body) as Ms[];
+  if (!Array.isArray(j) || (j.length > 0 && !("ServiceWorkloadName" in j[0] && "Status" in j[0]))) throw new Error("Not a Microsoft 365 status file");
+  return newest(j.flatMap((s): Item[] => {
+    if (s.Status === "Operational" || s.Status === "Available") return [];
+    if (s.Status !== "Service degradation" && s.Status !== "Service restored") throw new Error(`Microsoft 365 says "${s.Status}" for ${s.ServiceDisplayName}`);
+    const done = s.Status === "Service restored";
+    const text = cut(plain(s.Message ?? ""));
+    // ponytail: LastUpdatedTime is the time of the read, so it is never used. Which date marks the restore is a
+    // guess until a restored post has been seen live.
+    const start = when(real(s.AuthoredDateTime), real(s.InternalDateTime));
+    const date = when(real(s.InternalDateTime), real(s.AuthoredDateTime));
+    return [{
+      id: s.Id || `${s.ServiceWorkloadName}#${start.toISOString()}`,
+      title: [s.ServiceDisplayName, s.Title?.trim()].filter(Boolean).join(": ") || "Microsoft 365",
+      link: page,
+      date,
+      summary: text,
+      update: text,
+      phase: done ? "Service restored" : "Service degradation",
+      state: done ? "ok" : "incident",
+      kind: "incident",
+      upcoming: false,
+      start,
+      ...(done && { end: date }),
+      steps: [],
+    }];
+  }));
+}
+
+// Azure's feed lists only what its status page shows now, and that page "is only used for widespread
+// incidents". So an entry is an open incident unless its title says it is over.
+// ponytail: no live incident seen yet; check the wording the first time one appears.
+export function azureItems(body: string): Item[] {
+  return readFeed(body).items.map((i) => {
+    const done = /^\s*\[?(resolved|mitigated)\b/i.test(i.title);
+    return { ...i, kind: "incident", upcoming: false, state: done ? "ok" : "incident", phase: done ? "Mitigated" : i.phase || "Active", ...(done ? { end: i.end ?? i.date } : { end: undefined }) };
+  });
+}
+
+// Azure DevOps' health file: every service in every geography, "healthy" or not, with one message for all.
+// One entry per service that is not healthy, naming where. "advisory" with a maintenance message is
+// maintenance; other known words are an incident; a word not seen before is not read as fine.
+type Ado = { lastUpdated?: string; status?: { health?: string; message?: string }; services?: { id?: string; geographies?: { name?: string; health?: string }[] }[] };
+const ADO_WORDS = new Set(["healthy", "advisory", "degraded", "unhealthy"]);
+export function azureDevopsItems(body: string, page = ""): Item[] {
+  const j = JSON.parse(body) as Ado;
+  if (!j || !j.status || !Array.isArray(j.services)) throw new Error("Not an Azure DevOps health file");
+  const all = [j.status.health, ...j.services.flatMap((s) => arr<{ health?: string }>(s.geographies).map((g) => g.health))];
+  const odd = all.find((h) => !ADO_WORDS.has(h ?? ""));
+  if (odd !== undefined) throw new Error(`Azure DevOps says "${odd}"`);
+  const message = (j.status.message ?? "").trim();
+  const start = when(j.lastUpdated);
+  const item = (name: string, health: string): Item => {
+    const kind = health === "advisory" && /maintenance/i.test(message) ? "maintenance" : "incident";
+    // ponytail: the file says when it last changed, not when each service did; that time keys the history.
+    return { id: `${name}#${start.toISOString()}`, title: name, link: page, date: start, summary: message, update: message, phase: words(health), state: kind, kind, upcoming: false, start, steps: [] };
+  };
+  const rank = (h = "") => ["healthy", "advisory", "degraded", "unhealthy"].indexOf(h);
+  const items = j.services.flatMap((s) => {
+    const bad = arr<{ name?: string; health?: string }>(s.geographies).filter((g) => g.health !== "healthy");
+    if (!bad.length) return [];
+    const worst = bad.reduce((w, g) => (rank(g.health) > rank(w) ? g.health! : w), "advisory");
+    return [item(`${s.id ?? "Azure DevOps"} in ${bad.map((g) => g.name).join(", ")}`, worst)];
+  });
+  // The headline can be unhealthy with every service green. Say so, instead of showing green.
+  if (!items.length && j.status.health !== "healthy") items.push(item("Azure DevOps", j.status.health!));
+  return newest(items);
+}
+
 const JSON_ONLY = "application/json, */*;q=0.1";
 export const ADAPTERS: Record<Via, Adapter> = {
   feed: { accept: "application/atom+xml, application/rss+xml, application/xml, text/xml, */*;q=0.1", read: (body) => readFeed(body).items },
@@ -296,6 +371,9 @@ export const ADAPTERS: Record<Via, Adapter> = {
   google: { accept: JSON_ONLY, read: googleItems },
   slack: { accept: JSON_ONLY, read: slackItems },
   heroku: { accept: JSON_ONLY, read: herokuItems },
+  m365: { accept: JSON_ONLY, read: m365Items },
+  azure: { accept: "application/rss+xml, application/xml, text/xml, */*;q=0.1", read: azureItems },
+  azuredevops: { accept: JSON_ONLY, read: azureDevopsItems },
 };
 
 // For the dashboard, which reads in a browser and wants a Feed.
