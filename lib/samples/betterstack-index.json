@@ -1,0 +1,450 @@
+{
+ "data": {
+  "id": "156980",
+  "type": "status_page",
+  "attributes": {
+   "company_name": "Modal Labs",
+   "company_url": "https://modal.com",
+   "contact_url": "mailto:erik@modal.com",
+   "logo_url": null,
+   "timezone": "Eastern Time (US & Canada)",
+   "subdomain": "modal-labs",
+   "custom_domain": "status.modal.com",
+   "announcement": null,
+   "logo_remote_url": null,
+   "created_at": "2023-02-20T22:20:46.374Z",
+   "updated_at": "2026-12-04T11:17:37.324Z",
+   "aggregate_state": "operational"
+  },
+  "relationships": {
+   "sections": {
+    "data": [
+     {
+      "id": "175625",
+      "type": "status_page_section"
+     },
+     {
+      "id": "175641",
+      "type": "status_page_section"
+     },
+     {
+      "id": "191391",
+      "type": "status_page_section"
+     },
+     {
+      "id": "342666",
+      "type": "status_page_section"
+     }
+    ]
+   },
+   "resources": {
+    "data": [
+     {
+      "id": "9001190",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "1207137",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9001191",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "6584624",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9001192",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "6584622",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "8328021",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9001193",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9001194",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9001195",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9001196",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "8982826",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9023571",
+      "type": "status_page_resource"
+     }
+    ]
+   },
+   "status_reports": {
+    "data": [
+     {
+      "id": "1150795",
+      "type": "status_report"
+     },
+     {
+      "id": "1150460",
+      "type": "status_report"
+     },
+     {
+      "id": "1137815",
+      "type": "status_report"
+     },
+     {
+      "id": "1124839",
+      "type": "status_report"
+     },
+     {
+      "id": "1124671",
+      "type": "status_report"
+     },
+     {
+      "id": "1131793",
+      "type": "status_report"
+     },
+     {
+      "id": "1129564",
+      "type": "status_report"
+     },
+     {
+      "id": "1124652",
+      "type": "status_report"
+     },
+     {
+      "id": "1121321",
+      "type": "status_report"
+     },
+     {
+      "id": "1145345",
+      "type": "status_report"
+     },
+     {
+      "id": "1103759",
+      "type": "status_report"
+     },
+     {
+      "id": "1096037",
+      "type": "status_report"
+     },
+     {
+      "id": "1090505",
+      "type": "status_report"
+     },
+     {
+      "id": "1089996",
+      "type": "status_report"
+     },
+     {
+      "id": "1145344",
+      "type": "status_report"
+     },
+     {
+      "id": "1082502",
+      "type": "status_report"
+     },
+     {
+      "id": "1145343",
+      "type": "status_report"
+     }
+    ]
+   }
+  }
+ },
+ "included": [
+  {
+   "id": "9001190",
+   "type": "status_page_resource",
+   "attributes": {
+    "status_page_section_id": 175625,
+    "resource_id": 62811,
+    "chart_id": null,
+    "resource_type": "ManuallyTrackedItem",
+    "public_name": "Deployment",
+    "explanation": "",
+    "position": 0,
+    "availability": 1,
+    "status": "operational",
+    "status_not_updated_since": null,
+    "status_history": [
+     {
+      "day": "2026-12-14",
+      "status": "operational",
+      "downtime_duration": 0,
+      "maintenance_duration": 0
+     },
+     {
+      "day": "2026-12-15",
+      "status": "operational",
+      "downtime_duration": 0,
+      "maintenance_duration": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "1207137",
+   "type": "status_page_resource",
+   "attributes": {
+    "status_page_section_id": 175625,
+    "resource_id": 69902,
+    "chart_id": null,
+    "resource_type": "ManuallyTrackedItem",
+    "public_name": "Functions",
+    "explanation": "modal.Function: execute functions",
+    "position": 1,
+    "availability": 1,
+    "status": "operational",
+    "status_not_updated_since": null,
+    "status_history": [
+     {
+      "day": "2026-12-14",
+      "status": "operational",
+      "downtime_duration": 0,
+      "maintenance_duration": 0
+     },
+     {
+      "day": "2026-12-15",
+      "status": "operational",
+      "downtime_duration": 0,
+      "maintenance_duration": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "1150795",
+   "type": "status_report",
+   "attributes": {
+    "title": "Control plane maintenance",
+    "report_type": "maintenance",
+    "starts_at": "2026-12-13T15:00:00.000Z",
+    "ends_at": "2026-12-13T15:50:55.428Z",
+    "affected_resources": [
+     {
+      "status_page_resource_id": "1207137",
+      "status": "maintenance"
+     },
+     {
+      "status_page_resource_id": "6584624",
+      "status": "maintenance"
+     },
+     {
+      "status_page_resource_id": "9001191",
+      "status": "maintenance"
+     },
+     {
+      "status_page_resource_id": "9001192",
+      "status": "maintenance"
+     }
+    ],
+    "aggregate_state": "resolved"
+   },
+   "relationships": {
+    "status_updates": {
+     "data": [
+      {
+       "id": "6227279",
+       "type": "status_update"
+      },
+      {
+       "id": "6249976",
+       "type": "status_update"
+      },
+      {
+       "id": "6249975",
+       "type": "status_update"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "1150460",
+   "type": "status_report",
+   "attributes": {
+    "title": "Image pulls from Dockerhub rate limited",
+    "report_type": "manual",
+    "starts_at": "2026-12-09T10:34:37.578Z",
+    "ends_at": null,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9001190",
+      "status": "resolved"
+     }
+    ],
+    "aggregate_state": "resolved"
+   },
+   "relationships": {
+    "status_updates": {
+     "data": [
+      {
+       "id": "6225324",
+       "type": "status_update"
+      },
+      {
+       "id": "6225402",
+       "type": "status_update"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "1137815",
+   "type": "status_report",
+   "attributes": {
+    "title": "Volume V1 and Deployment Degradation",
+    "report_type": "manual",
+    "starts_at": "2026-11-27T14:52:00.000Z",
+    "ends_at": null,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "8328021",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9001190",
+      "status": "resolved"
+     }
+    ],
+    "aggregate_state": "resolved"
+   },
+   "relationships": {
+    "status_updates": {
+     "data": [
+      {
+       "id": "6158034",
+       "type": "status_update"
+      },
+      {
+       "id": "6158040",
+       "type": "status_update"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "6227279",
+   "type": "status_update",
+   "attributes": {
+    "message": "We will be conducting an update of a shared database resource in our control plane. For a few minutes during the update, there may be elevated scheduling latency for Functions, Web Functions, Servers, and V1 Sandboxes.",
+    "published_at": "2026-12-13T15:00:00.000Z",
+    "published_at_timezone": null,
+    "notify_subscribers": true,
+    "affected_resources": []
+   }
+  },
+  {
+   "id": "6249976",
+   "type": "status_update",
+   "attributes": {
+    "message": "Maintenance ended",
+    "published_at": "2026-12-13T15:50:55.428Z",
+    "published_at_timezone": null,
+    "notify_subscribers": true,
+    "affected_resources": []
+   }
+  },
+  {
+   "id": "6249975",
+   "type": "status_update",
+   "attributes": {
+    "message": "The update has completed.",
+    "published_at": "2026-12-13T15:50:55.428Z",
+    "published_at_timezone": null,
+    "notify_subscribers": true,
+    "affected_resources": []
+   }
+  },
+  {
+   "id": "6225324",
+   "type": "status_update",
+   "attributes": {
+    "message": "At 5:20 UTC today image pulling from Dockerhub (docker.io) became significantly rate limited, causing image pulls from that registry to fail. \n\nWe are investigating and working to restore pull throughput. ",
+    "published_at": "2026-12-09T10:34:37.578Z",
+    "published_at_timezone": "Eastern Time (US & Canada)",
+    "notify_subscribers": true,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9001190",
+      "status": "degraded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6225402",
+   "type": "status_update",
+   "attributes": {
+    "message": "As of around 10:41 UTC we have addressed the Dockerhub rate limiting by switching our authenticated user. The status quo user had exhausted quota. \n\nWe are monitoring the recovery for persistence. ",
+    "published_at": "2026-12-09T10:53:53.061Z",
+    "published_at_timezone": "Eastern Time (US & Canada)",
+    "notify_subscribers": true,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9001190",
+      "status": "resolved"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6158034",
+   "type": "status_update",
+   "attributes": {
+    "message": "We're seeing a latency degradation in volume v1 operations and deployments",
+    "published_at": "2026-11-27T14:52:00.000Z",
+    "published_at_timezone": "Eastern Time (US & Canada)",
+    "notify_subscribers": false,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "8328021",
+      "status": "degraded"
+     },
+     {
+      "status_page_resource_id": "9001190",
+      "status": "degraded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6158040",
+   "type": "status_update",
+   "attributes": {
+    "message": "Latencies are back to normal",
+    "published_at": "2026-11-27T15:09:00.000Z",
+    "published_at_timezone": "Eastern Time (US & Canada)",
+    "notify_subscribers": false,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "8328021",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9001190",
+      "status": "resolved"
+     }
+    ]
+   }
+  }
+ ]
+}

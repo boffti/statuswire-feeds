@@ -1,0 +1,210 @@
+{
+ "incidents": [],
+ "components": [
+  {
+   "commercial": true,
+   "components": [
+    "950b94d02ab711eeb9af59a866740b45",
+    "5aa5377041f911e98ec43b19f72383ab",
+    "322d6750c28711e89d57a3ee9cb4ab11",
+    "15e0aee0c28711e8b87a2b7de57ea3ca",
+    "03f45d80c28711e8b87a2b7de57ea3ca",
+    "9a468da06f9511efbcb755048f0f38fb",
+    "26a5e560c28711e8b87a2b7de57ea3ca",
+    "0c7ca930c28711e89c9187904dec2bc6",
+    "fc5ed640c28611e89f7a893fb1236b0a"
+   ],
+   "link": null,
+   "created_at": "2018-09-27T18:55:50.320Z",
+   "description": null,
+   "externalId": null,
+   "fedRAMP": false,
+   "helpLink": "https://help.webex.com/en-us/article/xcwws1/What-s-New-for-the-Latest-Channel-of-Webex-Meetings",
+   "updated_at": "2026-05-08T10:53:18.698Z",
+   "group_id": null,
+   "unavailableRegions": [],
+   "name": "Webex Meetings",
+   "regionStatusMap": null,
+   "id": "f39a9300c28611e8b87a2b7de57ea3ca",
+   "position": 15,
+   "isGroup": "Y",
+   "product_group": "WebexMeeting",
+   "serviceId": "891",
+   "status": "operational"
+  },
+  {
+   "commercial": true,
+   "components": [
+    "ee6549a046ae11e9bf1a5374f1f8abd3",
+    "09e6269046af11e98e97197dc746beeb",
+    "ccb48160db1211eea5d48b588b555552",
+    "10e7f95046af11e9bf1a5374f1f8abd3",
+    "2a0777d0dfe811e991edf56657835efa",
+    "2b097cf0455a11efa9526f3d40359ca6",
+    "31829940dfe811e9b0a9056e036f912e",
+    "fcd25f5046ae11e98e97197dc746beeb",
+    "8e2e9a105c3b11f0b425773b98a513f6"
+   ],
+   "link": null,
+   "created_at": "2019-03-14T23:14:21.303Z",
+   "description": null,
+   "externalId": null,
+   "fedRAMP": false,
+   "helpLink": "https://help.webex.com/en-US/article/8dmbcr/Webex-%7C-What",
+   "updated_at": "2026-03-12T23:45:39.092Z",
+   "group_id": null,
+   "unavailableRegions": [],
+   "name": "Webex Teams",
+   "regionStatusMap": null,
+   "id": "e644c07046ae11e98e97197dc746beeb",
+   "position": 14,
+   "isGroup": "Y",
+   "product_group": "WebexTeams",
+   "serviceId": "891",
+   "status": "operational"
+  }
+ ],
+ "scheduled_maintenances": [
+  {
+   "sourceId": null,
+   "end_at": "2026-12-17T18:00:00.000Z",
+   "commercial": true,
+   "components": [
+    {
+     "commercial": true,
+     "link": null,
+     "created_at": "2019-03-14T23:13:23.737Z",
+     "description": null,
+     "externalId": null,
+     "fedRAMP": false,
+     "helpLink": "https://help.webex.com/en-us/landing/ld-nzid8xi-WebexCalling/Webex-Calling",
+     "updated_at": "2026-05-08T10:45:37.963Z",
+     "group_id": null,
+     "unavailableRegions": [],
+     "name": "Webex Calling",
+     "regionStatusMap": null,
+     "id": "c3f4e09046ae11e9bf1a5374f1f8abd3",
+     "position": 10,
+     "isGroup": "Y",
+     "product_group": "WebexMeeting",
+     "serviceId": "891",
+     "status": "under_maintenance"
+    }
+   ],
+   "autoStatusSetting": true,
+   "regions": [
+    "ANZ"
+   ],
+   "incidentType": "MAINTENANCE",
+   "created_at": "2026-12-15T16:40:46.626Z",
+   "changeId": "CHG0849947",
+   "start_at": "2026-12-17T12:00:00.000Z",
+   "degradedComponents": [],
+   "majorComponents": [],
+   "updated_at": "2026-12-15T16:40:46.666Z",
+   "id": "4718c020f8a611f196c2d32180bfd21b",
+   "serviceId": "891",
+   "autoStatusSettingFlag": null,
+   "impact": "maintenance",
+   "forceRestoreComponentsFlag": null,
+   "externalId": null,
+   "forceRestoreComponents": false,
+   "fedRAMP": false,
+   "commercialFlag": null,
+   "maintenanceComponents": [
+    "c3f4e09046ae11e9bf1a5374f1f8abd3",
+    "47010040f0dd11ed8062a736961d8fe2"
+   ],
+   "fedRAMPFlag": null,
+   "resolved_at": null,
+   "name": "Webex Calling Service Maintenance: December 17, 2026",
+   "incident_updates": [
+    {
+     "incident_id": "4718c020f8a611f196c2d32180bfd21b",
+     "updated_at": "2026-12-15T16:40:46.661Z",
+     "created_at": "2026-12-15T16:40:46.661Z",
+     "externalId": null,
+     "message_id": "471e1750f8a611f196c2d32180bfd21b",
+     "body": "Webex Engineering has planned a maintenance window to support ongoing service maintenance and system upgrades. \n\n<strong>-- Affected Data Center --</strong>\nAustralia\n\n<strong>-- Scheduled Maintenance Window --</strong>\nStart: Thursday, December 17, 2026, 12:00 UTC\nComplete: Thursday, December 17, 2026, 18:00 UTC\n\n<strong>-- Affected Services --</strong>\nWebex Calling / Cisco BroadCloud \n\n<strong>-- User Experience --</strong>\nRialto portals (Service Provider Portal, Customer Admin Portal, Customer User Portal) and programmatic Provisioning interfaces (Rialto API) will be temporarily unavailable for the duration of the maintenance window.\n\nThe User Settings Portal will also be impacted.\n\nCall processing is expected to remain unaffected.\n\nPlans for this maintenance are subject to change. This notice will be updated at https://status.webex.com during the maintenance period.\n\nFor help and support, visit our website at https://help.webex.com.\n\nThank you for your patience as we continue to improve the Webex services.",
+     "status": "scheduled"
+    }
+   ],
+   "locations": null,
+   "publicationId": null,
+   "incidentNumber": null,
+   "status": "scheduled"
+  },
+  {
+   "sourceId": null,
+   "end_at": "2026-12-19T00:00:00.000Z",
+   "commercial": true,
+   "components": [
+    {
+     "commercial": true,
+     "link": null,
+     "created_at": "2019-03-14T23:13:23.737Z",
+     "description": null,
+     "externalId": null,
+     "fedRAMP": false,
+     "helpLink": "https://help.webex.com/en-us/landing/ld-nzid8xi-WebexCalling/Webex-Calling",
+     "updated_at": "2026-05-08T10:45:37.963Z",
+     "group_id": null,
+     "unavailableRegions": [],
+     "name": "Webex Calling",
+     "regionStatusMap": null,
+     "id": "c3f4e09046ae11e9bf1a5374f1f8abd3",
+     "position": 10,
+     "isGroup": "Y",
+     "product_group": "WebexMeeting",
+     "serviceId": "891",
+     "status": "under_maintenance"
+    }
+   ],
+   "autoStatusSetting": true,
+   "regions": [
+    "EMEA"
+   ],
+   "incidentType": "MAINTENANCE",
+   "created_at": "2026-12-09T21:22:15.027Z",
+   "changeId": "CHG0849128, CHG0849129",
+   "start_at": "2026-12-18T19:00:00.000Z",
+   "degradedComponents": [],
+   "majorComponents": [],
+   "updated_at": "2026-12-09T21:22:15.076Z",
+   "id": "9ae3bc30f41611f1b6414bed4009d514",
+   "serviceId": "891",
+   "autoStatusSettingFlag": null,
+   "impact": "maintenance",
+   "forceRestoreComponentsFlag": null,
+   "externalId": null,
+   "forceRestoreComponents": false,
+   "fedRAMP": false,
+   "commercialFlag": null,
+   "maintenanceComponents": [
+    "c3f4e09046ae11e9bf1a5374f1f8abd3",
+    "47010040f0dd11ed8062a736961d8fe2"
+   ],
+   "fedRAMPFlag": null,
+   "resolved_at": null,
+   "name": "Webex Calling Service Maintenance: December 18, 2026",
+   "incident_updates": [
+    {
+     "incident_id": "9ae3bc30f41611f1b6414bed4009d514",
+     "updated_at": "2026-12-09T21:22:15.069Z",
+     "created_at": "2026-12-09T21:22:15.069Z",
+     "externalId": null,
+     "message_id": "9aea24d0f41611f1b6414bed4009d514",
+     "body": "Webex Engineering has planned a maintenance window to support ongoing service maintenance and system upgrades. \n\n<strong>-- Affected Data Center --</strong>\nSaudi Arabia\n\n<strong>-- Scheduled Maintenance Window --</strong>\nStart: Friday, December 18, 2026, 19:00 UTC\nComplete: Saturday, December 19, 2026, 00:00 UTC\n\n<strong>-- Affected Services --</strong>\nWebex Calling / Cisco BroadCloud \n\n<strong>-- User Experience --</strong>\nRialto portals (Service Provider Portal, Customer Admin Portal, Customer User Portal) and programmatic Provisioning interfaces (Rialto API) will be temporarily unavailable for the duration of the maintenance window.\n\nThe User Settings Portal will also be impacted.\n\nCall processing is expected to remain unaffected.\n\nPlans for this maintenance are subject to change. This notice will be updated at https://status.webex.com during the maintenance period.\n\nFor help and support, visit our website at https://help.webex.com.\n\nThank you for your patience as we continue to improve the Webex services.",
+     "status": "scheduled"
+    }
+   ],
+   "locations": null,
+   "publicationId": null,
+   "incidentNumber": null,
+   "status": "scheduled"
+  }
+ ],
+ "status": {
+  "indicator": "yellow"
+ }
+}

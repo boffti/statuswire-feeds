@@ -1,0 +1,79 @@
+{
+ "page": {
+  "id": "01J0K0GDABNZ5YHF7DWB9QV4PC",
+  "name": "Fin",
+  "url": "https://www.finstatus.com/",
+  "updated_at": "2026-12-14T13:40:52Z"
+ },
+ "incidents": [
+  {
+   "id": "01M9SK8FNAMBJ7DWGPPH7KCP2N",
+   "name": "WhatsApp Conversations Failing",
+   "status": "resolved",
+   "created_at": "2026-12-14T06:18:53Z",
+   "updated_at": "2026-12-14T13:40:52Z",
+   "resolved_at": "2026-12-14T13:40:52Z",
+   "impact": "major",
+   "page_id": "01J0K0GDABNZ5YHF7DWB9QV4PC",
+   "incident_updates": [
+    {
+     "id": "01M9TCGA8T66E00KXB3X421XEY",
+     "body": "This issue should now be resolved and all services are restored to normal functionality.\n\nPlease don’t hesitate to reach out to [team@fin.](mailto:team@fin.ai)ai if you have any further questions or if you’re still seeing any unexpected behaviour.",
+     "created_at": "2026-12-14T13:40:04Z",
+     "display_at": "2026-12-14T13:40:52Z",
+     "incident_id": "01M9SK8FNAMBJ7DWGPPH7KCP2N",
+     "status": "resolved",
+     "updated_at": "2026-12-14T13:40:52Z"
+    },
+    {
+     "id": "01M9SNBWMQYQWQJ97BF17XSSMG",
+     "body": "We are now seeing messages successfully sent and received from WhatsApp. Conversations over WhatsApp can be reattempted now. WhatsApp status still indicates they are experiencing disruptions. We are monitoring the situation over the next few hours and will report back as we know more.",
+     "created_at": "2026-12-14T06:55:42Z",
+     "display_at": "2026-12-14T06:59:04Z",
+     "incident_id": "01M9SK8FNAMBJ7DWGPPH7KCP2N",
+     "status": "monitoring",
+     "updated_at": "2026-12-14T06:59:04Z"
+    },
+    {
+     "id": "01M9SK8G725W8B80D3J4NTSJTP",
+     "body": "We're seeing issues with WhatsApp Conversations in Fin since 03:16 UTC. WhatsApp messages are not being received or delivered. WhatsApp service is currently experiencing an outage. Our team is aware and tracking the issue. We’ll update you here as soon as we have more specific information.",
+     "created_at": "2026-12-14T06:18:54Z",
+     "display_at": "2026-12-14T06:27:17Z",
+     "incident_id": "01M9SK8FNAMBJ7DWGPPH7KCP2N",
+     "status": "monitoring",
+     "updated_at": "2026-12-14T06:27:17Z"
+    }
+   ]
+  },
+  {
+   "id": "01M7QQQJYQD2FWTYB4VZN78SSH",
+   "name": "Fin Voice Degraded Performance",
+   "status": "resolved",
+   "created_at": "2026-11-18T16:27:10Z",
+   "updated_at": "2026-11-18T18:02:04Z",
+   "resolved_at": "2026-11-18T18:02:04Z",
+   "impact": "minor",
+   "page_id": "01J0K0GDABNZ5YHF7DWB9QV4PC",
+   "incident_updates": [
+    {
+     "id": "01M7QX4B5PER72B59VWG669KM3",
+     "body": "This issue should now be resolved and all services are restored to normal functionality.\n\nPlease don’t hesitate to reach out to [team@fin.](mailto:team@fin.ai)ai if you have any further questions or if you’re still seeing any unexpected behaviour",
+     "created_at": "2026-11-18T18:01:31Z",
+     "display_at": "2026-11-18T18:02:04Z",
+     "incident_id": "01M7QQQJYQD2FWTYB4VZN78SSH",
+     "status": "resolved",
+     "updated_at": "2026-11-18T18:02:04Z"
+    },
+    {
+     "id": "01M7QQH9NE4VVCETSNNH2VVPH5",
+     "body": "A third party LLM provider is having an incident impacting Fin Voice's ability to respond correctly. Customers may experience issues when on Fin Voice calls. Other components are not impacted. We'll keep you updated as we learn more.",
+     "created_at": "2026-11-18T16:23:44Z",
+     "display_at": "2026-11-18T16:27:10Z",
+     "incident_id": "01M7QQQJYQD2FWTYB4VZN78SSH",
+     "status": "monitoring",
+     "updated_at": "2026-11-18T16:27:10Z"
+    }
+   ]
+  }
+ ]
+}

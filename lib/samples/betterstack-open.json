@@ -1,0 +1,424 @@
+{
+ "data": {
+  "id": "151063",
+  "type": "status_page",
+  "attributes": {
+   "company_name": "Apollo",
+   "company_url": "https://www.apollo.io",
+   "contact_url": null,
+   "logo_url": null,
+   "timezone": "Pacific Time (US & Canada)",
+   "subdomain": "apollo",
+   "custom_domain": "status.apollo.io",
+   "announcement": null,
+   "logo_remote_url": null,
+   "created_at": "2022-11-16T20:03:10.950Z",
+   "updated_at": "2026-12-12T06:19:50.675Z",
+   "aggregate_state": "degraded"
+  },
+  "relationships": {
+   "sections": {
+    "data": [
+     {
+      "id": "140687",
+      "type": "status_page_section"
+     }
+    ]
+   },
+   "resources": {
+    "data": [
+     {
+      "id": "301679",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "301733",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9055457",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9053452",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9055734",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "8568347",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "304488",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "304489",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "304490",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "304491",
+      "type": "status_page_resource"
+     },
+     {
+      "id": "9083229",
+      "type": "status_page_resource"
+     }
+    ]
+   },
+   "status_reports": {
+    "data": [
+     {
+      "id": "1145613",
+      "type": "status_report"
+     },
+     {
+      "id": "1148070",
+      "type": "status_report"
+     },
+     {
+      "id": "1144374",
+      "type": "status_report"
+     },
+     {
+      "id": "1123741",
+      "type": "status_report"
+     },
+     {
+      "id": "1115610",
+      "type": "status_report"
+     },
+     {
+      "id": "1112056",
+      "type": "status_report"
+     },
+     {
+      "id": "1111274",
+      "type": "status_report"
+     },
+     {
+      "id": "1098982",
+      "type": "status_report"
+     },
+     {
+      "id": "1098800",
+      "type": "status_report"
+     },
+     {
+      "id": "1098636",
+      "type": "status_report"
+     },
+     {
+      "id": "1094771",
+      "type": "status_report"
+     },
+     {
+      "id": "1091951",
+      "type": "status_report"
+     },
+     {
+      "id": "1084312",
+      "type": "status_report"
+     }
+    ]
+   }
+  }
+ },
+ "included": [
+  {
+   "id": "9083229",
+   "type": "status_page_resource",
+   "attributes": {
+    "status_page_section_id": 140687,
+    "resource_id": 73155,
+    "chart_id": null,
+    "resource_type": "ManuallyTrackedItem",
+    "public_name": "Third-party integrations",
+    "explanation": "Workflow and AI Sheets actions and data imports that connect to third-party apps through our integrations provider. Native Apollo, Salesforce and HubSpot integrations are listed under app.apollo.io.",
+    "position": 10,
+    "availability": 1,
+    "status": "degraded",
+    "status_not_updated_since": null,
+    "status_history": [
+     {
+      "day": "2026-12-14",
+      "status": "degraded",
+      "downtime_duration": 86400,
+      "maintenance_duration": 0
+     },
+     {
+      "day": "2026-12-15",
+      "status": "degraded",
+      "downtime_duration": 72591.146696977,
+      "maintenance_duration": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "1145613",
+   "type": "status_report",
+   "attributes": {
+    "title": "Upstream Integrations Provider Outage",
+    "report_type": "manual",
+    "starts_at": "2026-12-04T18:13:49.376Z",
+    "ends_at": null,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9053452",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9083229",
+      "status": "degraded"
+     }
+    ],
+    "aggregate_state": "degraded"
+   },
+   "relationships": {
+    "status_updates": {
+     "data": [
+      {
+       "id": "6205938",
+       "type": "status_update"
+      },
+      {
+       "id": "6223999",
+       "type": "status_update"
+      },
+      {
+       "id": "6199292",
+       "type": "status_update"
+      },
+      {
+       "id": "6205977",
+       "type": "status_update"
+      },
+      {
+       "id": "6236008",
+       "type": "status_update"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "1148070",
+   "type": "status_report",
+   "attributes": {
+    "title": "AI features experiencing intermittent issues",
+    "report_type": "manual",
+    "starts_at": "2026-12-07T12:22:25.810Z",
+    "ends_at": null,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "301679",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9053452",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "resolved"
+     }
+    ],
+    "aggregate_state": "resolved"
+   },
+   "relationships": {
+    "status_updates": {
+     "data": [
+      {
+       "id": "6212776",
+       "type": "status_update"
+      },
+      {
+       "id": "6212849",
+       "type": "status_update"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "6205938",
+   "type": "status_update",
+   "attributes": {
+    "message": "Our upstream integrations provider remains unavailable. The rest of the Apollo web app, including native Apollo, Salesforce and HubSpot actions, is operating normally.\n\nUntil our integrations provider's service is restored:\n\n* Workflow and AI Sheets actions that use third-party integrations, such as Google Sheets, will not run.\n* Snowflake and Intercom imports will not sync.\n* New connections to certain integrations cannot be made.",
+    "published_at": "2026-12-06T04:59:08.238Z",
+    "published_at_timezone": null,
+    "notify_subscribers": false,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9053452",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9083229",
+      "status": "degraded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6223999",
+   "type": "status_update",
+   "attributes": {
+    "message": "Our upstream integrations provider now expects to restore service by 5:00 p.m. PST on Friday, December 11. Until then, affected Workflow and AI Sheets actions remain unavailable, Snowflake and Intercom imports remain paused, and customers are unable to create new connections to the affected integrations.\n\nThe rest of the Apollo web app, including native Apollo, Salesforce, and HubSpot actions, continues to operate normally. The Public API and MCP Server are also operating normally.",
+    "published_at": "2026-12-09T05:27:03.394Z",
+    "published_at_timezone": "Central Time (US & Canada)",
+    "notify_subscribers": false,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9053452",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9083229",
+      "status": "degraded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6199292",
+   "type": "status_update",
+   "attributes": {
+    "message": "Our upstream integrations provider is experiencing downtime. While this lasts, you will not be able to:\n\n* Run workflow actions that connect through those integrations (e.g. GoogleSheets). Apollo, Salesforce and HubSpot actions are not impacted.\n* Use Sheets actions/enrichments that connect through those integrations. Apollo, Salesforce and HubSpot actions are not impacted.\n* You will not be able to connect to any of these integrations",
+    "published_at": "2026-12-04T18:13:49.376Z",
+    "published_at_timezone": "Central Time (US & Canada)",
+    "notify_subscribers": true,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9053452",
+      "status": "degraded"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "degraded"
+     },
+     {
+      "status_page_resource_id": "9083229",
+      "status": "degraded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6205977",
+   "type": "status_update",
+   "attributes": {
+    "message": "The Public API and MCP Server are operating normally. We are still working on issues with third-party integrations.",
+    "published_at": "2026-12-04T21:03:00.000Z",
+    "published_at_timezone": null,
+    "notify_subscribers": false,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9053452",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9083229",
+      "status": "degraded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6236008",
+   "type": "status_update",
+   "attributes": {
+    "message": "Our upstream integrations provider has partially restored service, and most apps should now be operational. Workflow and AI Sheets actions that use third-party integrations are resuming, and you should be able to create new connections for most apps. Existing connections should keep working without being reconnected.\n\nA handful of apps are not yet fully functional, including: Snowflake, Databricks, Microsoft Dynamics 365 Sales, and Zoho.\n\nApollo's built-in actions, our Salesforce and HubSpot integrations, the Public API, and the MCP Server were not affected and continue to operate normally. We'll post another update as the remaining apps come back.",
+    "published_at": "2026-12-11T01:52:47.129Z",
+    "published_at_timezone": "Central Time (US & Canada)",
+    "notify_subscribers": false,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "9053452",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9083229",
+      "status": "degraded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6212776",
+   "type": "status_update",
+   "attributes": {
+    "message": "Investigating — Some AI features may be temporarily unavailable. We’re investigating and will share an update as soon as we know more.",
+    "published_at": "2026-12-07T12:22:25.810Z",
+    "published_at_timezone": "Central Time (US & Canada)",
+    "notify_subscribers": true,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "301679",
+      "status": "degraded"
+     },
+     {
+      "status_page_resource_id": "9053452",
+      "status": "degraded"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "degraded"
+     }
+    ]
+   }
+  },
+  {
+   "id": "6212849",
+   "type": "status_update",
+   "attributes": {
+    "message": "Resolved — AI features are back online and operating normally. An internal service disruption caused the temporary interruption. Thank you for your patience.",
+    "published_at": "2026-12-07T12:35:29.547Z",
+    "published_at_timezone": "Central Time (US & Canada)",
+    "notify_subscribers": true,
+    "affected_resources": [
+     {
+      "status_page_resource_id": "301679",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9053452",
+      "status": "resolved"
+     },
+     {
+      "status_page_resource_id": "9055457",
+      "status": "resolved"
+     }
+    ]
+   }
+  }
+ ]
+}

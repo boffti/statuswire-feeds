@@ -1,0 +1,81 @@
+[
+ {
+  "id": "QQmQonpc4qppYhymd5rT",
+  "number": "13158856499547911227",
+  "begin": "2026-11-26T14:57:00+00:00",
+  "created": "2026-11-26T16:56:23+00:00",
+  "end": "2026-11-26T17:31:00+00:00",
+  "modified": "2026-11-26T17:49:38+00:00",
+  "external_desc": "Safari users in North America could be experiencing errors and latency increases on WebPush notification deliveries.",
+  "updates": [
+   {
+    "created": "2026-11-26T17:49:06+00:00",
+    "modified": "2026-11-26T17:49:38+00:00",
+    "when": "2026-11-26T17:49:06+00:00",
+    "text": "**Summary**\nSafari users in North America could have experienced errors and latency increases on WebPush notification deliveries.\n**Description**\nThe issue with Firebase Cloud Messaging has been resolved for all affected users as of Thursday, 2026-11-26 09:31 PST.\nWe thank you for your patience while we worked on resolving the issue.\n**Diagnosis / Customer Symptoms**\nSafari users in North America could have experienced errors and latency increases on WebPush notification deliveries.\n**Workaround**\nThe issue is mitigated.",
+    "status": "AVAILABLE"
+   },
+   {
+    "created": "2026-11-26T16:56:23+00:00",
+    "modified": "2026-11-26T17:49:06+00:00",
+    "when": "2026-11-26T16:56:23+00:00",
+    "text": "**Summary**\nSafari users in North America could be experiencing errors and latency increases on WebPush notification deliveries.\n**Description**\nWe are experiencing an issue with Firebase Cloud Messaging (WebPush) beginning on Thursday, 2026-11-26 06:57 PST.\nOur engineering team continues to investigate the issue.\nWe will provide more information by Thursday, 2026-11-26 17:00 PST with details.\nWe apologize to all who are affected by the disruption.\n**Diagnosis / Customer Symptoms**\nSafari users in North America could be experiencing errors and latency increases on WebPush notification deliveries.\n**Workaround**\nNone at this time.",
+    "status": "SERVICE_INFORMATION"
+   }
+  ],
+  "most_recent_update": {
+   "created": "2026-11-26T17:49:06+00:00",
+   "modified": "2026-11-26T17:49:38+00:00",
+   "when": "2026-11-26T17:49:06+00:00",
+   "text": "**Summary**\nSafari users in North America could have experienced errors and latency increases on WebPush notification deliveries.\n**Description**\nThe issue with Firebase Cloud Messaging has been resolved for all affected users as of Thursday, 2026-11-26 09:31 PST.\nWe thank you for your patience while we worked on resolving the issue.\n**Diagnosis / Customer Symptoms**\nSafari users in North America could have experienced errors and latency increases on WebPush notification deliveries.\n**Workaround**\nThe issue is mitigated.",
+   "status": "AVAILABLE"
+  },
+  "status_impact": "SERVICE_INFORMATION",
+  "severity": "low",
+  "service_key": "K2T198LhzrR5kLU8hmkk",
+  "service_name": "Cloud Messaging",
+  "affected_products": [
+   {
+    "title": "Cloud Messaging",
+    "id": "K2T198LhzrR5kLU8hmkk"
+   }
+  ],
+  "uri": "incidents/QQmQonpc4qppYhymd5rT"
+ },
+ {
+  "id": "uezk4rTzcNKjWtEkFj7k",
+  "number": "3794254006056466186",
+  "begin": "2026-11-11T19:25:00+00:00",
+  "created": "2026-11-12T16:43:18+00:00",
+  "end": "2026-11-12T18:06:00+00:00",
+  "modified": "2026-11-12T18:46:54+00:00",
+  "external_desc": "Firebase Hosting is experiencing slightly elevated 502 errors on requests for dynamic content",
+  "updates": [
+   {
+    "created": "2026-11-12T16:43:18+00:00",
+    "modified": "2026-11-12T18:46:54+00:00",
+    "when": "2026-11-12T16:43:18+00:00",
+    "text": "Requests for dynamic content from Firebase Hosting (rewrites to Cloud Run & Functions, POST requests to Firebase Auth) are experiencing slightly elevated rates of 502 errors.",
+    "status": "AVAILABLE"
+   }
+  ],
+  "most_recent_update": {
+   "created": "2026-11-12T16:43:18+00:00",
+   "modified": "2026-11-12T18:46:54+00:00",
+   "when": "2026-11-12T16:43:18+00:00",
+   "text": "Requests for dynamic content from Firebase Hosting (rewrites to Cloud Run & Functions, POST requests to Firebase Auth) are experiencing slightly elevated rates of 502 errors.",
+   "status": "AVAILABLE"
+  },
+  "status_impact": "SERVICE_DISRUPTION",
+  "severity": "medium",
+  "service_key": "hhAxKbKdeaqncSsxMwEx",
+  "service_name": "Hosting",
+  "affected_products": [
+   {
+    "title": "Hosting",
+    "id": "hhAxKbKdeaqncSsxMwEx"
+   }
+  ],
+  "uri": "incidents/uezk4rTzcNKjWtEkFj7k"
+ }
+]

@@ -9,7 +9,7 @@
 The data service behind [statuswire](https://github.com/boffti/statuswire). It reads each vendor once, turns the answer into one common shape, and publishes it as plain files anyone can use.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-34c77b?style=flat-square)](LICENSE)
-![Status: design stage](https://img.shields.io/badge/status-design%20stage-e0a030?style=flat-square)
+![Status: runs locally](https://img.shields.io/badge/status-runs%20locally-e0a030?style=flat-square)
 ![Self-hostable](https://img.shields.io/badge/self--hostable-yes-34c77b?style=flat-square)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-171717?style=flat-square)
 
@@ -20,7 +20,7 @@ The data service behind [statuswire](https://github.com/boffti/statuswire). It r
 <br />
 
 > [!NOTE]
-> This repo is at the design stage. The vendor list and the feed finder exist today inside the dashboard repo. Everything else on this page describes what is being built.
+> The reader, its adapters and the Cloudflare worker exist and run locally. It is not deployed yet, so there is no public address. `/v1/current.json` and `/v1/vendors.json` work today; the per-vendor Atom feeds and alerts are still to be built.
 
 ## Why
 
@@ -109,6 +109,36 @@ Every part has a self-hosted equivalent. A firm can run the whole service on its
 | Chat alerts | Addresses users paste in | Your own Slack, Teams or Discord |
 
 The reader logic contains no Cloudflare-specific calls. It talks to four small interfaces (database, file store, mail, timer), and each environment supplies its own.
+
+## Run it on your machine
+
+You need Node 24 and pnpm.
+
+```bash
+pnpm install
+pnpm check            # every adapter against its saved sample, the storage SQL, and types
+pnpm read             # one reader pass, using a .reader/ folder as database and file store
+```
+
+To run the Cloudflare worker locally, with a local D1 database and R2 bucket:
+
+```bash
+pnpm migrate:local
+pnpm dev
+curl "http://localhost:8787/cdn-cgi/local/scheduled?cron=*+*+*+*+*"   # one pass, as the timer would
+curl http://localhost:8787/v1/current.json
+```
+
+Where things are:
+
+| Path | What it holds |
+| --- | --- |
+| `lib/reader.ts` | The reader: who is due, what changed, when to publish. No platform calls |
+| `lib/adapters.ts` | One pure function per publishing format |
+| `lib/feeds.ts`, `lib/catalog.json` | The vendor catalogue |
+| `lib/samples/` | Saved real answers the checks run against |
+| `src/worker.ts`, `src/d1.ts` | The Cloudflare side: timer, D1, R2 and the public addresses |
+| `migrations/` | The database schema |
 
 ## Good manners
 
