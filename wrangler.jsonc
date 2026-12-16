@@ -9,12 +9,12 @@
     {
       "binding": "DB",
       "database_name": "statuswire",
-      // Local development ignores this. Before deploying, run `wrangler d1 create statuswire` and paste its id here.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      // The hosted database. Self-hosting: run `wrangler d1 create statuswire` and put your own id here.
+      "database_id": "b39c9f8d-b5c6-4132-b920-bc07ffb26073",
       "migrations_dir": "migrations"
     }
   ],
-  // Before deploying: `wrangler r2 bucket create statuswire-feeds`.
+  // Self-hosting: `wrangler r2 bucket create statuswire-feeds` first.
   "r2_buckets": [{ "binding": "FILES", "bucket_name": "statuswire-feeds" }],
   "observability": { "enabled": true }
 }
