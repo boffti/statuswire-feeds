@@ -5,9 +5,11 @@ CREATE TABLE incident_updates (
   vendor TEXT NOT NULL,
   incident TEXT NOT NULL, -- incidents.id
   at INTEGER NOT NULL,
+  n INTEGER NOT NULL DEFAULT 0, -- order among updates stamped the same instant (many pages stamp to the minute), from 0
   phase TEXT NOT NULL,
   body TEXT NOT NULL DEFAULT '',
-  PRIMARY KEY (vendor, incident, at)
+  stamped INTEGER NOT NULL DEFAULT 1, -- 0: the source gave no time; `at` is the incident's date as the reader saw it
+  PRIMARY KEY (vendor, incident, at, n)
 );
 
 -- Announced but not begun (planned maintenance). 1 or 0.

@@ -69,7 +69,7 @@ type Detail = {
   v: 1;
   at: string; // when this answer was built, not when the vendor was last read (for that, see /v1/current.json's `at`)
   id: string;
-  state?: "ok" | "incident" | "maintenance"; // absent when the reader has never read this vendor
+  state?: "ok" | "incident" | "maintenance"; // absent until the reader has read this vendor successfully
   unread?: string; // as above; also set when the vendor has never been read
   incidents: { // newest `at` first: anything open or planned, and whatever finished in the last 30 days
     id: string; // the source's own id, stable across reads
@@ -78,16 +78,16 @@ type Detail = {
     kind: "incident" | "maintenance" | "notice";
     state: "ok" | "incident" | "maintenance"; // "ok" once finished
     phase: string; // the newest status word, as the vendor wrote it
-    start: string;
+    start: string; // for a source that stamps no times, the first update the reader saw
     end?: string; // when it finished; absent while open
     upcoming?: true; // announced and not begun
-    at: string; // its latest update (for planned maintenance, when the window starts)
-    updates: { at: string; phase: string; text?: string }[]; // oldest first
+    at: string; // its latest update, never older than the newest in `updates` (for planned maintenance, when the window starts)
+    updates: { at: string; phase: string; text?: string; unstamped?: true }[]; // oldest first
   }[];
 };
 ```
 
-In a detail, `updates` is every step the reader has seen. Vendors give the text of the newest update only, so `text` is there for the steps that were newest when read; history kept from before updates were stored has none. The vendor's components ("parts") are not published yet.
+In a detail, `updates` is every step the reader has seen. Vendors give the text of the newest update only, so `text` is there for the steps that were newest when read; history kept from before updates were stored has none. An update marked `unstamped` was not given a time by the vendor: `at` is the incident's date when the reader saw it, so treat it as "by then", not as the moment it happened. The vendor's components ("parts") are not published yet.
 
 ## How it works
 

@@ -90,6 +90,13 @@ import { readFeed } from "./parse.ts";
   const v = [{ id: "a", url: "https://x.test/feed" }];
   const seen = () => JSON.parse(puts.at(-1)!).vendors.a;
 
+  // A first read that fails leaves a row marked as never read well; the next good read replaces it.
+  answer = () => new Response("nope", { status: 503 });
+  await cycle(env, v);
+  assert.deepEqual([rows.get("a")!.blind, rows.get("a")!.unread], [true, "The status page answered 503"]);
+  answer = () => new Response(feed("Resolved"), { headers: { etag: "1" } });
+  rows.clear(), puts.length = 0, sent.length = 0, saves = 0;
+
   assert.deepEqual(await cycle(env, v), { read: 1, changed: 1, published: true }); // first read
   assert.equal(seen().state, "ok");
   assert.equal(seen().last.title, "API errors");
@@ -258,5 +265,8 @@ import { detail } from "./reader.ts";
   assert.deepEqual(blind, { v: 1, at: "1970-01-01T00:00:00.000Z", id: "x", state: "ok", unread: "The status page answered 503", incidents: [] }); // and no counters or caching headers
   const never = detail("y", undefined, [], 0);
   assert.ok(!("state" in never) && never.unread);
+  // A vendor whose very first read failed has a row, but its "ok" is a placeholder: no state either.
+  const first = detail("z", { id: "z", state: "ok", unread: "The status page answered 503", fails: 1, open: [], planned: [], blind: true }, [], 0);
+  assert.ok(!("state" in first) && first.unread === "The status page answered 503");
   console.log("vendor detail: all checks passed");
 }

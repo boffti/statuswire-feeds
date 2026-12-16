@@ -8,6 +8,7 @@ import worker from "./worker.ts";
 
 const bucket = (body?: string) => ({ get: async () => (body === undefined ? null : { text: async () => body }) });
 const ask = (path: string, files: unknown, method = "GET", DB?: unknown) => worker.fetch(new Request(`https://feeds.example${path}`, { method }) as never, { FILES: files, DB } as never);
+const quietly = async <T,>(f: () => Promise<T>) => { const say = console.error; console.error = () => {}; try { return await f(); } finally { console.error = say; } };
 
 const empty = await ask("/v1/current.json", bucket());
 assert.deepEqual([empty.status, empty.headers.get("retry-after")], [503, "60"]); // nothing published yet is not "all fine"
@@ -28,7 +29,7 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
         all: async () => {
           asked.push(v);
           if (q.includes("FROM vendors")) return { results: [{ row: JSON.stringify({ id: "github", state: "incident", unread: "The status page did not answer in time", open: [], planned: [] }) }] };
-          return { results: [{ id: "1", link: "https://x/1", title: "API errors", kind: "incident", state: "incident", phase: "Identified", started_at: 1_000, ended_at: null, updated_at: 3_000, upcoming: 0, updates: "[[3000,\"Identified\",\"Found it\"],[1000,\"Investigating\",\"\"]]" }] };
+          return { results: [{ id: "1", link: "https://x/1", title: "API errors", kind: "incident", state: "incident", phase: "Identified", started_at: 1_000, ended_at: null, updated_at: 3_000, upcoming: 0, updates: "[[3000,0,\"Identified\",\"Found it\",1],[1000,0,\"Investigating\",\"\",1]]" }] };
         },
       }),
     }),
@@ -39,6 +40,10 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   assert.deepEqual([body.id, body.state, body.unread, body.incidents[0].end, body.incidents[0].updates], ["github", "incident", "The status page did not answer in time", undefined, [{ at: "1970-01-01T00:00:01.000Z", phase: "Investigating" }, { at: "1970-01-01T00:00:03.000Z", phase: "Identified", text: "Found it" }]]);
   assert.ok(asked.every((v) => v[0] === "github") && (asked[1][1] as number) < Date.now() - 29 * 86_400_000); // about a month back
   assert.deepEqual([(await ask("/v1/vendors/nope.json", bucket(), "GET", DB)).status, (await ask("/v1/vendors/.json", bucket(), "GET", DB)).status, asked.length], [404, 404, 2]);
+  // The database failing is a 503 the browser can read, not the platform's error page.
+  const down = { prepare: () => ({ bind: () => ({ all: async () => { throw new Error("D1_ERROR: overloaded"); } }) }) };
+  const busy = await quietly(() => ask("/v1/vendors/github.json", bucket(), "GET", down));
+  assert.deepEqual([busy.status, busy.headers.get("retry-after"), busy.headers.get("access-control-allow-origin"), busy.headers.get("cache-control")], [503, "60", "*", "public, max-age=30"]);
 }
 
 // A pass, with storage that can be told to fail.
@@ -64,7 +69,6 @@ function world() {
   };
   return { w, env, run: () => cycle(env, vendors) };
 }
-const quietly = async <T,>(f: () => Promise<T>) => { const say = console.error; console.error = () => {}; try { return await f(); } finally { console.error = say; } };
 
 // One vendor's history failing costs only that vendor. Its state is saved, so later snapshots cannot go back to
 // the old one, and its history is written on the next pass.

@@ -38,8 +38,13 @@ export default {
     const one = /^v1\/vendors\/(.+)\.json$/.exec(path)?.[1];
     if (one && KNOWN.has(one)) {
       const now = Date.now();
-      const { row, incidents } = await d1(env.DB, () => now).history(one, now - DETAIL_DAYS * 86_400_000);
-      return json(JSON.stringify(detail(one, row, incidents, now)));
+      try {
+        const { row, incidents } = await d1(env.DB, () => now).history(one, now - DETAIL_DAYS * 86_400_000);
+        return json(JSON.stringify(detail(one, row, incidents, now)));
+      } catch (e) {
+        console.error(`detail for ${one} could not be read: ${e instanceof Error ? e.message : e}`);
+        return new Response("The history could not be read just now", { status: 503, headers: { "retry-after": "60", ...PUBLIC } });
+      }
     }
     return new Response("Not found. Try /v1/current.json, /v1/vendors.json or /v1/vendors/<id>.json", { status: 404, headers: PUBLIC });
   },
