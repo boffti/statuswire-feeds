@@ -141,6 +141,10 @@ Where things are:
 | `src/worker.ts`, `src/d1.ts` | The Cloudflare side: timer, D1, R2 and the public addresses |
 | `migrations/` | The database schema |
 
+## Describe a wall in a file
+
+A firm's whole wall (services, custom feeds, pinned parts, order, alert destinations) can live in one `statuswire.yaml` in its own repository. `pnpm wall:check path/to/statuswire.yaml` checks it against the catalogue, offline, and refuses any secret written into it. See [docs/statuswire-yaml.md](docs/statuswire-yaml.md) and [examples/statuswire.yaml](examples/statuswire.yaml). Agents setting one up for a project: read [AGENTS.md](AGENTS.md).
+
 ## Good manners
 
 - The reader identifies itself as statuswire in every request.

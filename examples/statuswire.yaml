@@ -1,0 +1,39 @@
+# The outside services this firm depends on, and who hears about it when one has trouble.
+# Check it with: pnpm wall:check examples/statuswire.yaml
+version: 1
+
+# Catalogue ids, from /v1/vendors.json.
+services:
+  - github
+  - stripe
+  - aws
+  - cloudflare
+  - openai
+  - twilio
+
+# Status feeds the catalogue does not cover.
+custom:
+  - name: Payroll provider
+    url: https://status.example-payroll.com/history.rss
+
+# Only these parts of a service count on the wall. "Group / Part" picks one part of a group.
+pins:
+  github: [Actions, Webhooks]
+  aws: ["North America / Amazon Elastic Compute Cloud (N. Virginia)"]
+
+# The wall's order. Anything left out follows, in its usual place.
+order: [stripe, aws, github, Payroll provider]
+
+# Where alerts go. secret_env names the environment variable holding the webhook address; the file never holds it.
+alerts:
+  - type: slack
+    secret_env: STATUSWIRE_SLACK_WEBHOOK
+    services: [stripe, aws]
+    maintenance: true
+  - type: email
+    to: [oncall@example.com]
+    services: all
+
+# The firm's own systems that will post to the wall. Named now, connected later.
+inbound:
+  - name: payments-api
