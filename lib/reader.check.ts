@@ -249,3 +249,41 @@ import { googleItems, herokuItems, ohdearItems, posthogItems, slackItems } from 
   assert.deepEqual([fin[0].title, fin[0].state, fin[0].link.startsWith("https://www.finstatus.com/incidents/")], ["WhatsApp Conversations Failing", "ok", true]);
   console.log("survey adapters: all checks passed");
 }
+
+// Microsoft's three public sources, each against a saved real answer (December 2026), then edited to
+// show what a quiet day can't: an open problem, and wording never seen before, which must not read as fine.
+import { azureDevopsItems, azureItems, m365Items } from "./adapters.ts";
+{
+  const sample = (name: string) => readFileSync(new URL(`./samples/${name}`, import.meta.url), "utf8");
+  const edit = (name: string, change: (j: any) => void) => { const j = JSON.parse(sample(name)); change(j); return JSON.stringify(j); }; // eslint-disable-line @typescript-eslint/no-explicit-any
+
+  // Microsoft 365: ten consumer services, all "Operational".
+  assert.deepEqual(m365Items(sample("m365-consumer.json")), []);
+  const msOpen = m365Items(edit("m365-consumer.json", (j) => Object.assign(j.find((s: any) => s.ServiceWorkloadName === "Outlook.com"), { Id: "EX123", Status: "Service degradation", Title: "Can't send mail", Message: "<div>We're investigating.</div>", AuthoredDateTime: "2026-12-16T18:00:00+00:00" }))); // eslint-disable-line @typescript-eslint/no-explicit-any
+  assert.deepEqual(msOpen.map((i) => [i.id, i.title, i.state, i.update, i.start.toISOString()]), [["EX123", "Outlook.com: Can't send mail", "incident", "We're investigating.", "2026-12-16T18:00:00.000Z"]]);
+  assert.equal(rowFrom("m365", msOpen).state, "incident");
+  const msDone = m365Items(edit("m365-consumer.json", (j) => Object.assign(j[0], { Status: "Service restored", AuthoredDateTime: "2026-12-16T18:00:00+00:00" })));
+  assert.deepEqual([msDone[0].state, rowFrom("m365", msDone).state], ["ok", "ok"]);
+  assert.throws(() => m365Items(edit("m365-consumer.json", (j) => (j[3].Status = "Something new"))), /Something new/);
+  assert.throws(() => m365Items("<html>Access denied</html>"));
+  assert.throws(() => m365Items('{"error":"nope"}'));
+
+  // Azure: today's feed is empty, so all clear; an entry in it is open unless it says it is over.
+  assert.deepEqual(azureItems(sample("azure-feed.xml")), []);
+  const entry = (title: string) => sample("azure-feed.xml").replace("</channel>", `<item><title>${title}</title><link>https://azure.status.microsoft/en-us/status/</link><pubDate>${new Date().toUTCString()}</pubDate><description>Starting at 18:00 UTC customers may see errors.</description></item></channel>`);
+  assert.deepEqual(azureItems(entry("Azure Front Door - Connectivity issues")).map((i) => [i.state, i.kind, i.end]), [["incident", "incident", undefined]]);
+  assert.deepEqual(azureItems(entry("Mitigated - Azure Front Door - Connectivity issues")).map((i) => i.state), ["ok"]);
+  assert.throws(() => azureItems("<html>Access denied</html>"));
+
+  // Azure DevOps: maintenance "in effect" for Pipelines in India on the day the sample was saved.
+  const ado = azureDevopsItems(sample("azuredevops-health.json"), "https://status.dev.azure.com");
+  assert.deepEqual(ado.map((i) => [i.title, i.kind, i.state, i.phase, i.update]), [["Pipelines in India", "maintenance", "maintenance", "Advisory", "Service maintenance is in effect"]]);
+  assert.equal(rowFrom("azuredevops", ado).state, "maintenance");
+  const adoDown = azureDevopsItems(edit("azuredevops-health.json", (j) => { j.status = { health: "unhealthy", message: "Users may see failures" }; j.services[2].geographies[3].health = "unhealthy"; }));
+  assert.deepEqual([rowFrom("azuredevops", adoDown).state, adoDown.map((i) => i.title)], ["incident", ["Repos in Europe", "Pipelines in India"]]);
+  const adoGreen = edit("azuredevops-health.json", (j) => { for (const s of j.services) for (const g of s.geographies) g.health = "healthy"; });
+  assert.equal(rowFrom("azuredevops", azureDevopsItems(adoGreen)).state, "maintenance"); // the headline still says advisory: not shown as green
+  assert.throws(() => azureDevopsItems(edit("azuredevops-health.json", (j) => (j.services[0].geographies[0].health = "wobbly"))), /wobbly/);
+  assert.throws(() => azureDevopsItems('{"error":"nope"}'));
+  console.log("microsoft adapters: all checks passed");
+}
