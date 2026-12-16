@@ -9,18 +9,14 @@
 The data service behind [statuswire](https://github.com/boffti/statuswire). It reads each vendor once, turns the answer into one common shape, and publishes it as plain files anyone can use.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-34c77b?style=flat-square)](LICENSE)
-![Status: runs locally](https://img.shields.io/badge/status-runs%20locally-e0a030?style=flat-square)
 ![Self-hostable](https://img.shields.io/badge/self--hostable-yes-34c77b?style=flat-square)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-171717?style=flat-square)
 
-[What it publishes](#what-it-publishes) · [How it works](#how-it-works) · [Write an adapter](#write-an-adapter) · [Run your own](#run-your-own)
+[What it publishes](#what-it-publishes) · [How it works](#how-it-works) · [Write an adapter](#write-an-adapter) · [Run your own](#run-your-own) · [Trust](TRUST.md)
 
 </div>
 
 <br />
-
-> [!NOTE]
-> The reader, its adapters and the Cloudflare worker exist and run locally. It is not deployed yet, so there is no public address. `/v1/current.json` and `/v1/vendors.json` work today; the per-vendor Atom feeds and alerts are still to be built.
 
 ## Why
 
@@ -45,19 +41,14 @@ The `v1` in the path is a promise: the shape of these files will not change unde
 flowchart LR
     V[Vendor status pages] -->|every 1 to 5 min| R[Reader]
     R -->|changes only| H[(History database)]
-    R -->|snapshot and feeds| F[(Published files)]
+    R -->|snapshot| F[(Published files)]
     F --> C[Cache]
     C --> D[Dashboards and your tools]
-    H --> A[Alerts]
-    A --> E[Email]
-    A --> W[Chat webhooks]
-    V -.->|once a night| N[Adapter check]
 ```
 
 - **The reader** asks each vendor only for what changed since last time. Vendors with an open incident are read every minute; quiet ones every few minutes.
 - **A quiet cycle writes nothing.** Only real changes reach the database and the published files. A few vendors change their caching headers on every read; their row is saved each time, and nothing else is.
 - **A failed read is never shown as "all clear".** If an adapter breaks, that vendor is marked "could not read" in the same cycle.
-- **The nightly check** runs every adapter against the live page and opens an issue when one stops making sense.
 
 ## Three kinds of vendor
 
@@ -96,18 +87,7 @@ Each adapter ships with a saved sample of the vendor's real answer and a test ag
 
 ## Run your own
 
-Every part has a self-hosted equivalent. A firm can run the whole service on its own machines.
-
-| Part | Hosted version | Your own install |
-| --- | --- | --- |
-| Reader and alerts | Cloudflare Workers | The same code in a container |
-| Timer | Cloudflare cron trigger | Built-in scheduler |
-| History database | Cloudflare D1 | SQLite file, or Postgres |
-| Published files | Cloudflare R2 | Local folder, or any S3-style store |
-| Email | Amazon SES | Your own SMTP server |
-| Chat alerts | Addresses users paste in | Your own Slack, Teams or Discord |
-
-The reader logic contains no Cloudflare-specific calls. It talks to four small interfaces (database, file store, mail, timer), and each environment supplies its own.
+The reader logic contains no Cloudflare-specific calls. It talks to three small interfaces (database, file store, clock), and each environment supplies its own. `pnpm read` runs it on your machine with plain files.
 
 ## Run it on your machine
 
