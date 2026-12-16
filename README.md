@@ -119,6 +119,26 @@ flowchart LR
 
 Vendors that block automated readers and offer no official data are left out. statuswire does not work around a site's protections.
 
+### Microsoft
+
+Microsoft publishes three public sources, each read as one vendor. Checked in December 2026.
+
+| Vendor | Source | What it holds |
+| --- | --- | --- |
+| Microsoft 365 | `status.cloud.microsoft/api/posts/m365Consumer` | Ten consumer services, each "Operational" or carrying a post |
+| Azure | `azure.status.microsoft/en-us/status/feed/` | An RSS feed of widespread Azure incidents in progress; empty when there are none |
+| Azure DevOps | `status.dev.azure.com/_apis/status/health` | Seven services in eight geographies, each healthy, advisory, degraded or unhealthy, with one message for all |
+
+What the public Microsoft 365 data covers, and what it does not:
+
+- **Consumer services only.** The file lists Microsoft 365 (Consumer), Microsoft Copilot, Microsoft Lists, Microsoft Teams Free, Microsoft To-Do, Microsoft Whiteboard, Office for the web (Consumer), OneDrive, Outlook.com and Phone Link.
+- **No work or school services.** Exchange Online, Teams, SharePoint Online and OneDrive for Business health is per tenant. It sits in the Microsoft 365 admin center and behind Microsoft Graph, which needs a tenant sign-in. That is out of scope here.
+- **The enterprise card is not an incident feed.** The same page loads `/api/posts/mac`, which only says whether admins can reach Service health in the admin center. statuswire does not read it.
+- **Words.** The page's own code knows "Operational", "Service degradation" and "Service restored". Any other word makes the vendor "could not read", never "all clear".
+- **Separate parts.** Teams Free, Outlook.com and OneDrive each have their own row with their own status, so they could be shown as separate parts. Work Teams, Outlook (Exchange Online), SharePoint and OneDrive for Business cannot: there is no public data for them. Today the common shape has no parts, so a problem shows as one Microsoft 365 entry titled with the service's name.
+
+Azure DevOps reports "advisory" for maintenance as well as for warnings. It is read as maintenance when the message says maintenance, and as an incident otherwise.
+
 ## Write an adapter
 
 An adapter is one function: fetch the vendor's data, return incidents in the common shape. This sketch shows the intended form; the final interface may differ.
