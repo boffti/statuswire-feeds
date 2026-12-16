@@ -1,7 +1,7 @@
 // The reader's database and file store on Cloudflare: D1 and R2. Only this file and worker.ts know
 // which platform they run on; a container build swaps these two for Postgres and a folder.
 import type { Item } from "../lib/parse.ts";
-import type { Db, Files, Row } from "../lib/reader.ts";
+import type { Db, Files, History, Past, Row } from "../lib/reader.ts";
 
 // The slice of D1 this file uses, so a check can stand in for it without the platform.
 export type Sql = {
@@ -13,7 +13,7 @@ export type Stmt = { bind(...values: unknown[]): Stmt; all<T>(): Promise<{ resul
 const UPSERT_ROW = "INSERT INTO vendors (id, row) VALUES (?, ?) ON CONFLICT (id) DO UPDATE SET row = excluded.row";
 // The WHERE keeps an unchanged incident from being written again: a vendor's whole list is passed in
 // whenever any one entry changes.
-const COLUMNS = ["link", "title", "kind", "state", "phase", "started_at", "ended_at"];
+const COLUMNS = ["link", "title", "kind", "state", "phase", "started_at", "ended_at", "upcoming"];
 const UPSERT_INCIDENT = `INSERT INTO incidents (vendor, id, ${COLUMNS.join(", ")}, updated_at) VALUES (?, ?, ${COLUMNS.map(() => "?").join(", ")}, ?)
 ON CONFLICT (vendor, id) DO UPDATE SET ${[...COLUMNS, "updated_at"].map((c) => `${c} = excluded.${c}`).join(", ")}
 WHERE ${COLUMNS.map((c) => `${c} IS NOT excluded.${c}`).join(" OR ")}`;
@@ -23,27 +23,65 @@ WHERE ${COLUMNS.map((c) => `${c} IS NOT excluded.${c}`).join(" OR ")}`;
 // reopens them. Require two reads in a row before closing if that ever shows up in the history.
 const CLOSE_UNLISTED = `UPDATE incidents SET state = 'ok', phase = 'No longer listed', ended_at = ?, updated_at = ?
 WHERE vendor = ? AND state != 'ok' AND id NOT IN (SELECT value FROM json_each(?))`;
+// Every step of every listed incident, as one JSON value: [incident, at, phase, body]. A step seen again keeps
+// the text it had when it was newest; sources carry only the newest update's text.
+// ponytail: keyed by time, so two updates stamped in the same minute are one row.
+const UPSERT_UPDATES = `INSERT INTO incident_updates (vendor, incident, at, phase, body)
+SELECT ?, json_extract(value, '$[0]'), json_extract(value, '$[1]'), json_extract(value, '$[2]'), json_extract(value, '$[3]') FROM json_each(?) WHERE true
+ON CONFLICT (vendor, incident, at) DO UPDATE SET phase = excluded.phase, body = CASE WHEN excluded.body != '' THEN excluded.body ELSE body END
+WHERE phase IS NOT excluded.phase OR (excluded.body != '' AND body IS NOT excluded.body)`;
+// A vendor's recent history: anything still open or planned, and whatever finished since the cutoff.
+// ponytail: capped at 200 incidents; page it if a vendor ever has more in a month.
+const HISTORY = `SELECT id, link, title, kind, state, phase, started_at, ended_at, updated_at, upcoming,
+  (SELECT json_group_array(json_array(at, phase, body)) FROM incident_updates u WHERE u.vendor = i.vendor AND u.incident = i.id) AS updates
+FROM incidents i WHERE vendor = ? AND (state != 'ok' OR upcoming = 1 OR COALESCE(ended_at, updated_at) >= ?)
+ORDER BY updated_at DESC LIMIT 200`;
 const CHUNK = 50; // statements per batch; a batch is one transaction and counts as one query
 
 const ms = (d?: Date) => (d && !Number.isNaN(d.getTime()) ? d.getTime() : null);
-// Vendor text, kept to a sane size. ponytail: history keeps the newest state only, not each update's text;
-// add an incident_updates table when the Atom feeds or the dashboard need the full story.
+// Vendor text, kept to a sane size.
 const text = (s: unknown, max: number) => String(s ?? "").slice(0, max);
 
-export function d1(sql: Sql, now: () => number): Db {
+// The steps to keep for one item. The newest carries the item's update text. A source that stamps no steps
+// gives one per read, at the item's date, so its story still builds up as it is read.
+// ponytail: Oh Dear's newest step is the recovery but its text is the warning's; fix there if it matters.
+function story(i: Item): [string, number, string, string][] {
+  const id = text(i.id, 300);
+  const list = i.steps.length ? i.steps.map((s) => [ms(s.at), text(s.phase, 100)] as const) : [[ms(i.date), text(i.phase, 100)] as const];
+  return list.flatMap(([at, phase], n) => (at && at > 0 ? [[id, at, phase, n === list.length - 1 ? text(i.update, 2000) : ""]] : []));
+}
+
+type Stored = { id: string; link: string; title: string; kind: Past["kind"]; state: Past["state"]; phase: string; started_at: number; ended_at: number | null; updated_at: number; upcoming: number; updates: string };
+
+export function d1(sql: Sql, now: () => number): Db & { history: History } {
   const batches = async (statements: Stmt[]) => {
     for (let i = 0; i < statements.length; i += CHUNK) await sql.batch(statements.slice(i, i + CHUNK));
   };
   return {
     rows: async () => (await sql.prepare("SELECT row FROM vendors").all<{ row: string }>()).results.map((r) => JSON.parse(r.row) as Row),
     save: (rows) => batches(rows.map((r) => sql.prepare(UPSERT_ROW).bind(r.id, JSON.stringify(r)))),
-    record: (vendor, items: Item[]) =>
-      batches([
-        ...items
-          .filter((i) => ms(i.start) !== null) // no start time, no place in a history
-          .map((i) => sql.prepare(UPSERT_INCIDENT).bind(vendor, text(i.id, 300), text(i.link, 500), text(i.title, 500), i.kind, i.state, text(i.phase, 100), ms(i.start), ms(i.end), ms(i.date) ?? now())),
+    record: (vendor, items: Item[]) => {
+      const kept = items.filter((i) => ms(i.start) !== null); // no start time, no place in a history
+      return batches([
+        ...kept.map((i) => sql.prepare(UPSERT_INCIDENT).bind(vendor, text(i.id, 300), text(i.link, 500), text(i.title, 500), i.kind, i.state, text(i.phase, 100), ms(i.start), ms(i.end), i.upcoming ? 1 : 0, ms(i.date) ?? now())),
+        sql.prepare(UPSERT_UPDATES).bind(vendor, JSON.stringify(kept.flatMap(story))),
         sql.prepare(CLOSE_UNLISTED).bind(now(), now(), vendor, JSON.stringify(items.map((i) => text(i.id, 300)))),
-      ]),
+      ]);
+    },
+    history: async (vendor, since) => {
+      const [rows, found] = await Promise.all([
+        sql.prepare("SELECT row FROM vendors WHERE id = ?").bind(vendor).all<{ row: string }>(),
+        sql.prepare(HISTORY).bind(vendor, since).all<Stored>(),
+      ]);
+      return {
+        ...(rows.results[0] && { row: JSON.parse(rows.results[0].row) as Row }),
+        incidents: found.results.map((r) => ({
+          id: r.id, title: r.title, link: r.link, kind: r.kind, state: r.state, phase: r.phase,
+          start: r.started_at, ...(r.ended_at != null && { end: r.ended_at }), at: r.updated_at, upcoming: r.upcoming === 1,
+          updates: (JSON.parse(r.updates) as [number, string, string][]).map(([at, phase, body]) => ({ at, phase, body })),
+        })),
+      };
+    },
   };
 }
 

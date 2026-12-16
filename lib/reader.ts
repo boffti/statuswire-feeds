@@ -114,6 +114,38 @@ export function snapshot(vendors: Vendor[], rows: Map<string, Row>, now: number)
   return { v: 1, at: new Date(now).toISOString(), vendors: Object.fromEntries(vendors.flatMap((v) => (rows.has(v.id) ? [[v.id, view(rows.get(v.id)!)]] : []))) };
 }
 
+// One incident as history keeps it. Times are ms since 1970; `at` is its latest update. `updates` are the
+// steps seen across every read, in any order; `body` is known only for steps that were newest when read.
+export type Past = {
+  id: string; title: string; link: string; kind: Kind; state: State; phase: string;
+  start: number; end?: number; at: number; upcoming: boolean;
+  updates: { at: number; phase: string; body: string }[];
+};
+// What a storage supplies to serve one vendor's detail: its row (if ever read) and its incidents since `since`.
+export type History = (vendor: string, since: number) => Promise<{ row?: Row; incidents: Past[] }>;
+export const DETAIL_DAYS = 30;
+
+// One vendor's detail: its state and about a month of incidents, each with every update, oldest first.
+// Close to the dashboard's Feed: an incident is an Item with `date` = `at`, `update` = the last update's text
+// and `steps` = `updates`. ponytail: no `parts`; no adapter passes a vendor's components through yet.
+export function detail(id: string, row: Row | undefined, past: Past[], now: number) {
+  const iso = (ms: number) => new Date(ms).toISOString();
+  return {
+    v: 1,
+    at: iso(now),
+    id,
+    // Never read, or the last read failed: say so. With no row there is no state at all, rather than a guessed "ok".
+    ...(row ? { state: row.state, ...(row.unread && { unread: row.unread }) } : { unread: "The reader has not read this vendor yet" }),
+    incidents: past
+      .toSorted((a, b) => b.at - a.at)
+      .map((p) => ({
+        id: p.id, title: p.title, link: p.link, kind: p.kind, state: p.state, phase: p.phase,
+        start: iso(p.start), ...(p.end != null && { end: iso(p.end) }), ...(p.upcoming && { upcoming: true }), at: iso(p.at),
+        updates: p.updates.toSorted((a, b) => a.at - b.at).map((u) => ({ at: iso(u.at), phase: u.phase, ...(u.body && { text: u.body }) })),
+      })),
+  };
+}
+
 // One pass. Reads who is due, stores only rows that changed, and publishes the snapshot only when what
 // the world sees changed (or on the BEAT). A quiet cycle writes nothing.
 export async function cycle(env: Env, vendors: Vendor[], max = 250) {

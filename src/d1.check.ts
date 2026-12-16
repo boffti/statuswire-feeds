@@ -1,15 +1,16 @@
 // Run: node --experimental-strip-types src/d1.check.ts
 // The real schema and the real statements, against SQLite in memory standing in for D1.
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { statuspageItems } from "../lib/adapters.ts";
 import { type Item, readFeed } from "../lib/parse.ts";
-import { named } from "../lib/reader.ts";
+import { detail, named } from "../lib/reader.ts";
 import { d1, type Sql, type Stmt } from "./d1.ts";
 
 const db = new DatabaseSync(":memory:");
-db.exec(readFileSync(new URL("../migrations/0001_init.sql", import.meta.url), "utf8"));
+const migrations = new URL("../migrations/", import.meta.url);
+for (const f of readdirSync(migrations).filter((f) => f.endsWith(".sql")).sort()) db.exec(readFileSync(new URL(f, migrations), "utf8")); // in order, as wrangler applies them
 let written = 0;
 const stmt = (query: string, values: unknown[] = []): Stmt & { run(): void } => ({
   bind: (...v) => {
@@ -92,4 +93,48 @@ await store.record("c", [item({ id: "x", start: new Date(Number.NaN) }), item({ 
 assert.deepEqual(all("c").map((r) => r.id), ["y"]);
 await store.record("d", Array.from({ length: 120 }, (_, n) => item({ id: `n${n}` })));
 assert.equal(all("d").length, 120);
+
+// Updates: one incident read three times as it moves along. Each read lists every step so far but carries only
+// the newest one's text; history keeps them all, each with the text it had when it was newest.
+const at = (n: number) => new Date(n * 60_000);
+const reads: [string, Item["state"], string][] = [["Investigating", "incident", "Looking into it"], ["Identified", "incident", "Found the cause"], ["Resolved", "ok", "Fixed"]];
+for (let n = 1; n <= reads.length; n++) {
+  const [phase, state, update] = reads[n - 1];
+  const steps = reads.slice(0, n).map(([p], k) => ({ at: at(10 + k), phase: p }));
+  await store.record("u", [item({ id: "inc", phase, state, update, start: at(10), date: at(9 + n), steps, ...(state === "ok" && { end: at(9 + n) }) })]);
+}
+written = 0;
+await store.record("u", [item({ id: "inc", phase: "Resolved", state: "ok", update: "Fixed", start: at(10), date: at(12), end: at(12), steps: reads.map(([p], k) => ({ at: at(10 + k), phase: p })) })]); // the same again changes nothing
+assert.equal(written, 0);
+const u = await store.history("u", 0);
+assert.deepEqual(u.incidents.map((i) => i.updates.toSorted((a, b) => a.at - b.at)), [[{ at: 600_000, phase: "Investigating", body: "Looking into it" }, { at: 660_000, phase: "Identified", body: "Found the cause" }, { at: 720_000, phase: "Resolved", body: "Fixed" }]]);
+
+// A source that stamps no steps: each read whose date moved adds one, so the story still builds up.
+for (const [n, phase] of [[3, "Investigating"], [1, "Monitoring"], [2, "Identified"]] as const) await store.record("nostep", [item({ id: "x", phase, update: phase.toLowerCase(), date: at(n) })]);
+assert.deepEqual((await store.history("nostep", 0)).incidents[0].updates.map((s) => s.phase).sort(), ["Identified", "Investigating", "Monitoring"]);
+
+// The detail built from that history: newest incident first, updates oldest first whatever order they were stored in.
+await store.save([{ id: "u", state: "ok", open: [], planned: [] }]);
+const d = detail("u", (await store.history("u", 0)).row, (await store.history("u", 0)).incidents, 1_000_000);
+assert.deepEqual(d, {
+  v: 1, at: "1970-01-01T00:16:40.000Z", id: "u", state: "ok",
+  incidents: [{
+    id: "inc", title: "API errors", link: "https://status.example.com/i/1", kind: "incident", state: "ok", phase: "Resolved",
+    start: "1970-01-01T00:10:00.000Z", end: "1970-01-01T00:12:00.000Z", at: "1970-01-01T00:12:00.000Z",
+    updates: [{ at: "1970-01-01T00:10:00.000Z", phase: "Investigating", text: "Looking into it" }, { at: "1970-01-01T00:11:00.000Z", phase: "Identified", text: "Found the cause" }, { at: "1970-01-01T00:12:00.000Z", phase: "Resolved", text: "Fixed" }],
+  }],
+});
+const nostep = detail("nostep", undefined, (await store.history("nostep", 0)).incidents, 0);
+assert.deepEqual(nostep.incidents[0].updates.map((s) => s.phase), ["Monitoring", "Identified", "Investigating"]);
+
+// The window: what finished before the cutoff is left out; what is still open or planned is kept however old.
+const DAY = 86_400_000;
+await store.record("w", [
+  item({ id: "old", state: "ok", start: new Date(DAY), end: new Date(2 * DAY), date: new Date(2 * DAY) }),
+  item({ id: "open", start: new Date(DAY), date: new Date(DAY) }),
+  item({ id: "planned", kind: "maintenance", state: "maintenance", upcoming: true, start: new Date(90 * DAY), date: new Date(DAY) }),
+  item({ id: "recent", state: "ok", start: new Date(50 * DAY), end: new Date(51 * DAY), date: new Date(51 * DAY) }),
+]);
+const w = await store.history("w", 40 * DAY);
+assert.deepEqual([w.row, w.incidents.map((i) => i.id).sort(), w.incidents.find((i) => i.id === "planned")!.upcoming], [undefined, ["open", "planned", "recent"], true]);
 console.log("d1 storage: all checks passed");

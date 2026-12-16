@@ -249,3 +249,14 @@ import { googleItems, herokuItems, ohdearItems, posthogItems, slackItems } from 
   assert.deepEqual([fin[0].title, fin[0].state, fin[0].link.startsWith("https://www.finstatus.com/incidents/")], ["WhatsApp Conversations Failing", "ok", true]);
   console.log("survey adapters: all checks passed");
 }
+
+// A vendor's detail never shows it as fine when it could not be read: a failed last read says why and keeps the
+// last known state; a vendor never read has no state at all.
+import { detail } from "./reader.ts";
+{
+  const blind = detail("x", { id: "x", state: "ok", unread: "The status page answered 503", fails: 2, open: [], planned: [], etag: "e" }, [], 0);
+  assert.deepEqual(blind, { v: 1, at: "1970-01-01T00:00:00.000Z", id: "x", state: "ok", unread: "The status page answered 503", incidents: [] }); // and no counters or caching headers
+  const never = detail("y", undefined, [], 0);
+  assert.ok(!("state" in never) && never.unread);
+  console.log("vendor detail: all checks passed");
+}

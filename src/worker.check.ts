@@ -7,7 +7,7 @@ import { cycle, type Db, type Row } from "../lib/reader.ts";
 import worker from "./worker.ts";
 
 const bucket = (body?: string) => ({ get: async () => (body === undefined ? null : { text: async () => body }) });
-const ask = (path: string, files: unknown, method = "GET") => worker.fetch(new Request(`https://feeds.example${path}`, { method }) as never, { FILES: files } as never);
+const ask = (path: string, files: unknown, method = "GET", DB?: unknown) => worker.fetch(new Request(`https://feeds.example${path}`, { method }) as never, { FILES: files, DB } as never);
 
 const empty = await ask("/v1/current.json", bucket());
 assert.deepEqual([empty.status, empty.headers.get("retry-after")], [503, "60"]); // nothing published yet is not "all fine"
@@ -17,6 +17,29 @@ const list = (await (await ask("/v1/vendors.json", bucket())).json()) as { v: nu
 assert.ok(list.v === 1 && list.vendors.length > 300);
 assert.deepEqual([...new Set(list.vendors.flatMap(Object.keys))].sort(), ["category", "domain", "id", "name", "page"]); // where to look, not how we read it
 assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (await ask("/nope", bucket())).status], [405, 404]);
+
+// One vendor's detail: read from the database (the queries themselves are checked in d1.check.ts), same headers
+// as the snapshot. Only vendors in the catalogue have one.
+{
+  const asked: unknown[][] = [];
+  const DB = {
+    prepare: (q: string) => ({
+      bind: (...v: unknown[]) => ({
+        all: async () => {
+          asked.push(v);
+          if (q.includes("FROM vendors")) return { results: [{ row: JSON.stringify({ id: "github", state: "incident", unread: "The status page did not answer in time", open: [], planned: [] }) }] };
+          return { results: [{ id: "1", link: "https://x/1", title: "API errors", kind: "incident", state: "incident", phase: "Identified", started_at: 1_000, ended_at: null, updated_at: 3_000, upcoming: 0, updates: "[[3000,\"Identified\",\"Found it\"],[1000,\"Investigating\",\"\"]]" }] };
+        },
+      }),
+    }),
+  };
+  const res = await ask("/v1/vendors/github.json", bucket(), "GET", DB);
+  assert.deepEqual([res.status, res.headers.get("content-type"), res.headers.get("access-control-allow-origin"), res.headers.get("cache-control")], [200, "application/json; charset=utf-8", "*", "public, max-age=30"]);
+  const body = (await res.json()) as { id: string; state: string; unread?: string; incidents: { end?: string; updates: { phase: string; text?: string }[] }[] };
+  assert.deepEqual([body.id, body.state, body.unread, body.incidents[0].end, body.incidents[0].updates], ["github", "incident", "The status page did not answer in time", undefined, [{ at: "1970-01-01T00:00:01.000Z", phase: "Investigating" }, { at: "1970-01-01T00:00:03.000Z", phase: "Identified", text: "Found it" }]]);
+  assert.ok(asked.every((v) => v[0] === "github") && (asked[1][1] as number) < Date.now() - 29 * 86_400_000); // about a month back
+  assert.deepEqual([(await ask("/v1/vendors/nope.json", bucket(), "GET", DB)).status, (await ask("/v1/vendors/.json", bucket(), "GET", DB)).status, asked.length], [404, 404, 2]);
+}
 
 // A pass, with storage that can be told to fail.
 const stamp = new Date().toISOString(); // one fixed time, so a second read finds nothing new

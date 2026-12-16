@@ -1,7 +1,7 @@
 // statuswire-feeds on Cloudflare. A cron trigger runs one reader pass a minute; the fetch handler serves
 // what the reader published. All the logic lives in lib/, which knows nothing about Cloudflare.
 import { POPULAR } from "../lib/feeds.ts";
-import { cycle, SNAPSHOT } from "../lib/reader.ts";
+import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
 import { d1, r2 } from "./d1.ts";
 
 type Bindings = { DB: D1Database; FILES: R2Bucket };
@@ -11,6 +11,7 @@ const PUBLIC = { "access-control-allow-origin": "*", "cache-control": "public, m
 const json = (body: string) => new Response(body, { headers: { "content-type": "application/json; charset=utf-8", ...PUBLIC } });
 
 // The catalogue, as the world sees it: who is covered and where their status page is. Not how we read them.
+const KNOWN = new Set(POPULAR.map((v) => v.id));
 const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, name, category, page, ...(domain && { domain }) })) });
 
 export default {
@@ -31,6 +32,15 @@ export default {
       const file = await env.FILES.get(SNAPSHOT);
       return file ? json(await file.text()) : new Response("The reader has not published yet", { status: 503, headers: { "retry-after": "60", ...PUBLIC } });
     }
-    return new Response("Not found. Try /v1/current.json or /v1/vendors.json", { status: 404, headers: PUBLIC });
+    // One vendor's state and recent history, built from the database on each request.
+    // ponytail: two D1 reads per request. Turn on Workers Caching (`cache.enabled` in wrangler.jsonc) so the
+    // max-age above is honoured at the edge before traffic makes that matter.
+    const one = /^v1\/vendors\/(.+)\.json$/.exec(path)?.[1];
+    if (one && KNOWN.has(one)) {
+      const now = Date.now();
+      const { row, incidents } = await d1(env.DB, () => now).history(one, now - DETAIL_DAYS * 86_400_000);
+      return json(JSON.stringify(detail(one, row, incidents, now)));
+    }
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json or /v1/vendors/<id>.json", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;
