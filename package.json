@@ -5,7 +5,7 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "check": "node --experimental-strip-types --no-warnings lib/reader.check.ts && node --experimental-strip-types --no-warnings lib/wall-file.check.ts && node --experimental-strip-types --no-warnings src/d1.check.ts && node --experimental-strip-types --no-warnings src/worker.check.ts && tsc --noEmit",
+    "check": "node --experimental-strip-types --no-warnings lib/reader.check.ts && node --experimental-strip-types --no-warnings lib/wall-file.check.ts && node --experimental-strip-types --no-warnings src/d1.check.ts && node --experimental-strip-types --no-warnings src/worker.check.ts && node --experimental-strip-types --no-warnings scripts/outbound.check.ts && tsc --noEmit",
     "read": "node --experimental-strip-types --no-warnings scripts/read.ts",
     "wall:check": "node --experimental-strip-types --no-warnings scripts/wall-check.ts",
     "dev": "wrangler dev --test-scheduled",

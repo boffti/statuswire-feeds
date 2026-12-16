@@ -1,0 +1,8 @@
+# Keeps the pinned action hashes in .github/workflows current: it opens a pull request when a new version ships.
+# Format: https://docs.github.com/en/code-security/dependabot/working-with-dependabot/dependabot-options-reference
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
