@@ -51,7 +51,7 @@ console.log("steps + googleSpan: all checks passed");
 
 // The reader: who is due, the failed-read case, and that a quiet cycle writes nothing.
 import { cycle, due, dueList, type Env, type Row } from "./reader.ts";
-import { readFeed } from "./parse.ts";
+import { readFeed, currentState } from "./parse.ts";
 {
   const ok: Row = { id: "a", state: "ok", open: [], planned: [] };
   const busy: Row = { ...ok, id: "b", state: "incident" };
@@ -286,4 +286,56 @@ import { azureDevopsItems, azureItems, m365Items } from "./adapters.ts";
   assert.throws(() => azureDevopsItems(edit("azuredevops-health.json", (j) => (j.services[0].geographies[0].health = "wobbly"))), /wobbly/);
   assert.throws(() => azureDevopsItems('{"error":"nope"}'));
   console.log("microsoft adapters: all checks passed");
+
+}
+
+// Fastly (StatusCast): plain sentences, one feed entry per update, no status word in front. HIG-362.
+{
+  assert.equal(classify("Rome (FCO) Maintenance", "The scheduled maintenance has been completed."), "ok"); // "scheduled" inside a finished notice
+  assert.equal(classify("Rescheduled: Upcoming change", "Our vendor has delayed the update we announced earlier."), "incident"); // classify alone still says so; the kind decides below
+  const real = Date.now;
+  Date.now = () => Date.parse("2026-12-16T19:00:00Z"); // the sample is a December 2026 read
+  try {
+    const items = readFeed(readFileSync(new URL("./samples/fastly-statuscast.xml", import.meta.url), "utf8")).items;
+    const row = rowFrom("fastly", items);
+    assert.equal(row.state, "ok"); // was "incident": the only open entry is a rescheduled maintenance notice
+    assert.deepEqual(row.open, []);
+    assert.deepEqual(row.planned, []); // was five finished maintenance windows, dated Nov 17 to Dec 2
+  } finally {
+    Date.now = real;
+  }
+  console.log("fastly maintenance: all checks passed");
+}
+
+// Maintenance wording must never hide a real outage.
+{
+  const rss = (items: [string, string, string, string][]) =>
+    `<rss version="2.0"><channel><title>t</title>${items.map(([t, d, l, p]) => `<item><title>${t}</title><description>${d}</description><link>${l}</link><guid>${l}#${p}</guid><pubDate>${p}</pubDate></item>`).join("")}</channel></rss>`;
+  const real = Date.now;
+  Date.now = () => Date.parse("2026-12-16T19:00:00Z");
+  try {
+    const at = "Wed, 16 Dec 2026 18:00:00 +0000";
+    const read = (items: [string, string, string, string][]) => readFeed(rss(items));
+    // (a)
+    assert.equal(currentState(read([["Outage following scheduled maintenance", "Investigating - We are investigating elevated error rates", "https://x/1", at]])), "incident");
+    // (b)
+    assert.equal(currentState(read([["API errors after database maintenance", "Identified - The cause was found", "https://x/2", at]])), "incident");
+    // (c)
+    const fx = readFeed(readFileSync(new URL("./samples/fastly-statuscast.xml", import.meta.url), "utf8"));
+    const fr = rowFrom("fastly", fx.items);
+    assert.deepEqual([fr.state, fr.open, fr.planned], ["ok", [], []]);
+    // (d)
+    assert.equal(classify("Errors", "We are investigating. An earlier incident has been resolved."), "incident");
+    assert.equal(classify("Errors", "We are investigating, an earlier incident has been resolved"), "incident");
+    // a newer open incident under the same link keeps the group an incident, and the older update is not also listed
+    const grp = read([
+      ["Network trouble", "We are investigating elevated errors", "https://x/3", at],
+      ["Network trouble", "Fastly will be performing scheduled maintenance on the network", "https://x/3", "Wed, 16 Dec 2026 12:00:00 +0000"],
+    ]);
+    assert.equal(currentState(grp), "incident");
+    assert.deepEqual(rowFrom("g", grp.items).open.map((o) => o.kind), ["incident"]);
+  } finally {
+    Date.now = real;
+  }
+  console.log("maintenance never hides an outage: all checks passed");
 }
