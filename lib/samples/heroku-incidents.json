@@ -1,0 +1,389 @@
+[
+ {
+  "id": 2968,
+  "title": "Heroku Platform Maintenance",
+  "state": "resolved",
+  "created_at": "2026-12-03T18:00:12.146Z",
+  "updated_at": "2026-12-04T15:58:11.073Z",
+  "resolved": false,
+  "href": "https://status.heroku.com/api/v4/incidents/2968",
+  "full_url": "https://status.heroku.com/incidents/2968",
+  "duration": 0,
+  "resolved_at": null,
+  "review": false,
+  "systems": [
+   {
+    "name": "Apps",
+    "status": "green",
+    "services": [
+     "Apps"
+    ]
+   },
+   {
+    "name": "Data",
+    "status": "green",
+    "services": [
+     "Data"
+    ]
+   },
+   {
+    "name": "Tools",
+    "status": "green",
+    "services": [
+     "Tools"
+    ]
+   }
+  ],
+  "tags": [
+   "APAC",
+   "NA",
+   "EMEA"
+  ],
+  "updates": [
+   {
+    "id": 8702,
+    "created_at": "2026-12-03T22:09:00.000Z",
+    "updated_at": "2026-12-03T22:09:00.000Z",
+    "incident_id": 2968,
+    "contents": "The maintenance is now complete. All functionality has now returned to normal.",
+    "title": "Resolved",
+    "update_type": "resolved",
+    "systems": []
+   },
+   {
+    "id": 8701,
+    "created_at": "2026-12-03T18:00:19.805Z",
+    "updated_at": "2026-12-03T18:00:19.810Z",
+    "incident_id": 2968,
+    "contents": "Maintenance has commenced.",
+    "title": "Heroku Maintenance Update",
+    "update_type": "scheduled",
+    "systems": [
+     {
+      "name": "Apps",
+      "status": "green",
+      "services": [
+       "Apps"
+      ]
+     },
+     {
+      "name": "Data",
+      "status": "green",
+      "services": [
+       "Data"
+      ]
+     },
+     {
+      "name": "Tools",
+      "status": "green",
+      "services": [
+       "Tools"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8700,
+    "created_at": "2026-12-03T18:00:12.146Z",
+    "updated_at": "2026-12-03T18:00:12.146Z",
+    "incident_id": 2968,
+    "contents": "On December 03, 2026, starting at 18:00 UTC (13:00 EST) and continuing until 23:00 UTC (18:00 EST) (5 hours), Heroku will be performing scheduled maintenance.",
+    "title": "Heroku Platform Maintenance",
+    "update_type": "scheduled",
+    "systems": [
+     {
+      "name": "Apps",
+      "status": "green",
+      "services": [
+       "Apps"
+      ]
+     },
+     {
+      "name": "Data",
+      "status": "green",
+      "services": [
+       "Data"
+      ]
+     },
+     {
+      "name": "Tools",
+      "status": "green",
+      "services": [
+       "Tools"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8699,
+    "created_at": "2026-11-19T23:30:00.444Z",
+    "updated_at": "2026-11-19T23:30:00.449Z",
+    "incident_id": 2968,
+    "contents": "Heroku will perform maintenance on December 3rd between 18:00 and 23:00 UTC (10am–3pm PT). During this time, we will be upgrading infrastructure dependencies across several services. \n\nRunning dynos and request routing are not affected.\n\nDuring the window, you may see brief impact to the following features:\n* Failed or delayed dyno operations (scaling, restarts, one-off dynos)\n* Inability to create or delete Private Spaces\n* Brief login failures for the CLI and Dashboard\n* Intermittent failures in GitHub integrations (incl. automatic app releases, CI + review app triggering, /apps-setups), Pipeline promotions, Release Phase, and ChatOps\n* Delayed Heroku Connect sync and delayed metrics, autoscaling, and alerting\n\nEach interruption will last five minutes or less. ",
+    "title": "Heroku Maintenance Update",
+    "update_type": "scheduled",
+    "systems": [
+     {
+      "name": "Apps",
+      "status": "green",
+      "services": [
+       "Apps"
+      ]
+     },
+     {
+      "name": "Data",
+      "status": "green",
+      "services": [
+       "Data"
+      ]
+     },
+     {
+      "name": "Tools",
+      "status": "green",
+      "services": [
+       "Tools"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2967,
+  "title": "Heroku Service Degradation",
+  "state": "resolved",
+  "created_at": "2026-11-11T18:18:02.938Z",
+  "updated_at": "2026-11-11T21:18:00.343Z",
+  "resolved": false,
+  "href": "https://status.heroku.com/api/v4/incidents/2967",
+  "full_url": "https://status.heroku.com/incidents/2967",
+  "duration": 3010081,
+  "resolved_at": null,
+  "review": true,
+  "systems": [
+   {
+    "name": "Apps",
+    "status": "green",
+    "services": [
+     "Apps"
+    ]
+   }
+  ],
+  "tags": [
+   "APAC"
+  ],
+  "updates": [
+   {
+    "id": 8697,
+    "created_at": "2026-11-11T21:15:19.830Z",
+    "updated_at": "2026-11-11T21:15:19.835Z",
+    "incident_id": 2967,
+    "contents": "Beginning at 15:30 UTC and continuing until 20:31 UTC on November 11, 2026, Private Spaces customers in the Tokyo region may have been unable to restart dynos or scale up due to an issue with an upstream cloud provider. Running dynos were not impacted. The issue has been resolved and the service is operating normally.",
+    "title": "Heroku Incident Update",
+    "update_type": "update",
+    "systems": [
+     {
+      "name": "Apps",
+      "status": "green",
+      "services": [
+       "Apps"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8698,
+    "created_at": "2026-11-11T21:15:00.000Z",
+    "updated_at": "2026-11-11T21:15:00.000Z",
+    "incident_id": 2967,
+    "contents": "Incident resolved.",
+    "title": "Resolved",
+    "update_type": "resolved",
+    "systems": []
+   },
+   {
+    "id": 8696,
+    "created_at": "2026-11-11T20:18:51.745Z",
+    "updated_at": "2026-11-11T20:18:51.750Z",
+    "incident_id": 2967,
+    "contents": "We are continuing to monitor a service degradation impacting Private Spaces in the Tokyo region due to an issue with an upstream cloud provider. The provider reports continued progress toward recovery, but some customers may still experience failures when restarting dynos or scaling up. Running dynos are not expected to be impacted. We'll provide an update in 60 minutes or sooner if additional information becomes available.",
+    "title": "Heroku Incident Update",
+    "update_type": "update",
+    "systems": [
+     {
+      "name": "Apps",
+      "status": "green",
+      "services": [
+       "Apps"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8695,
+    "created_at": "2026-11-11T19:17:15.686Z",
+    "updated_at": "2026-11-11T19:17:15.691Z",
+    "incident_id": 2967,
+    "contents": "We are continuing to monitor a service degradation impacting Private Spaces in the Tokyo region due to an issue with an upstream cloud provider. The provider is reporting partial recovery, but some customers may still be unable to restart dynos or scale up. Running dynos are not expected to be impacted. We'll provide an update in 60 minutes or sooner if additional information becomes available.",
+    "title": "Heroku Incident Update",
+    "update_type": "update",
+    "systems": [
+     {
+      "name": "Apps",
+      "status": "green",
+      "services": [
+       "Apps"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8694,
+    "created_at": "2026-11-11T18:16:53.518Z",
+    "updated_at": "2026-11-11T18:16:53.521Z",
+    "incident_id": 2967,
+    "contents": "We've identified a service degradation impacting Private Spaces in the Tokyo region due to an issue with an upstream cloud provider. Customers may be unable to restart dynos or scale up, because new instances can't boot. Running dynos are not expected to be impacted. We are working with the provider to monitor recovery. We'll provide an update in 60 minutes or sooner if additional information becomes available.",
+    "title": "Heroku Incident Update",
+    "update_type": "update",
+    "systems": [
+     {
+      "name": "Apps",
+      "status": "green",
+      "services": [
+       "Apps"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2966,
+  "title": "Heroku Feature Degradation",
+  "state": "resolved",
+  "created_at": "2026-10-28T10:55:09.120Z",
+  "updated_at": "2026-10-28T16:01:10.323Z",
+  "resolved": false,
+  "href": "https://status.heroku.com/api/v4/incidents/2966",
+  "full_url": "https://status.heroku.com/incidents/2966",
+  "duration": 4246186,
+  "resolved_at": null,
+  "review": false,
+  "systems": [
+   {
+    "name": "Tools",
+    "status": "green",
+    "services": [
+     "Tools"
+    ]
+   }
+  ],
+  "tags": [
+   "APAC",
+   "NA",
+   "EMEA"
+  ],
+  "updates": [
+   {
+    "id": 8692,
+    "created_at": "2026-10-28T15:59:15.496Z",
+    "updated_at": "2026-10-28T15:59:15.501Z",
+    "incident_id": 2966,
+    "contents": "The upstream errors have been resolved, and normal operations have been restored. This incident is now resolved.",
+    "title": "Heroku Incident Update",
+    "update_type": "update",
+    "systems": [
+     {
+      "name": "Tools",
+      "status": "green",
+      "services": [
+       "Tools"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8691,
+    "created_at": "2026-10-28T15:31:59.766Z",
+    "updated_at": "2026-10-28T15:31:59.770Z",
+    "incident_id": 2966,
+    "contents": "Most upstream errors have now been addressed. If you encounter errors while building Node.js packages, please retry the build. We will provide an additional update once normal operations have been fully restored.",
+    "title": "Heroku Incident Update",
+    "update_type": "update",
+    "systems": [
+     {
+      "name": "Tools",
+      "status": "green",
+      "services": [
+       "Tools"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8690,
+    "created_at": "2026-10-28T15:02:21.322Z",
+    "updated_at": "2026-10-28T15:02:21.325Z",
+    "incident_id": 2966,
+    "contents": "At this time most upstream errors and been triaged. In case of errors building nodejs packages, continue to retry. The team will post an additional update once all systems are back to normal.",
+    "title": "Heroku Incident Update",
+    "update_type": "update",
+    "systems": [
+     {
+      "name": "Tools",
+      "status": "green",
+      "services": [
+       "Tools"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8693,
+    "created_at": "2026-10-28T14:21:00.000Z",
+    "updated_at": "2026-10-28T14:21:00.000Z",
+    "incident_id": 2966,
+    "contents": "Incident resolved.",
+    "title": "Resolved",
+    "update_type": "resolved",
+    "systems": []
+   },
+   {
+    "id": 8689,
+    "created_at": "2026-10-28T10:57:42.314Z",
+    "updated_at": "2026-10-28T10:57:42.318Z",
+    "incident_id": 2966,
+    "contents": "Node.js builds are currently experiencing elevated error rates due to issues with an upstream dependency.",
+    "title": "Heroku Incident Update",
+    "update_type": "update",
+    "systems": [
+     {
+      "name": "Tools",
+      "status": "green",
+      "services": [
+       "Tools"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 8688,
+    "created_at": "2026-10-28T10:55:09.120Z",
+    "updated_at": "2026-10-28T10:55:09.120Z",
+    "incident_id": 2966,
+    "contents": "Heroku engineers are investigating.",
+    "title": "Heroku Feature Degradation",
+    "update_type": "investigating",
+    "systems": [
+     {
+      "name": "Tools",
+      "status": "green",
+      "services": [
+       "Tools"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

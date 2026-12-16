@@ -1,0 +1,93 @@
+{
+ "title": "Laravel Service Health Dashboard",
+ "timezone": "UTC",
+ "pinnedUpdate": {
+  "id": 2485673,
+  "title": "Envoyer maintenance and IP address change",
+  "text": "Envoyer will be unavailable from 10:00 to 14:00 UTC on Thursday, December 10, for planned maintenance. No deployments will run during the maintenance, including deployments from a code push. If you plan a release that day, deploy before 10:00 UTC or after 14:00 UTC.\n\nAfter the maintenance, Envoyer will connect to your servers from new IP addresses. If you limit SSH access to your servers by IP address, allow these new IP addresses:\n\n- 52.54.75.189\n- 52.86.8.22\n- 98.84.238.200\n\nAdd the new IP addresses now. Keep the current IP addresses until the maintenance ends.",
+  "pinned": true,
+  "severity": "scheduled",
+  "time": 1796896800
+ },
+ "monitors": {
+  "ungrouped": [
+   {
+    "label": "laravel.com",
+    "url": "https://laravel.com",
+    "status": "up"
+   },
+   {
+    "label": "vapor.laravel.com",
+    "url": "https://vapor.laravel.com",
+    "status": "up"
+   },
+   {
+    "label": "nova.laravel.com",
+    "url": "https://nova.laravel.com",
+    "status": "up"
+   },
+   {
+    "label": "envoyer.io",
+    "url": "https://envoyer.io",
+    "status": "up"
+   },
+   {
+    "label": "beats.envoyer.io",
+    "url": "http://beats.envoyer.io/",
+    "status": "up"
+   }
+  ]
+ },
+ "updatesPerDay": {
+  "1796860800": [
+   {
+    "id": 2485673,
+    "title": "Envoyer maintenance and IP address change",
+    "text": "Envoyer will be unavailable from 10:00 to 14:00 UTC on Thursday, December 10, for planned maintenance. No deployments will run during the maintenance, including deployments from a code push. If you plan a release that day, deploy before 10:00 UTC or after 14:00 UTC.\n\nAfter the maintenance, Envoyer will connect to your servers from new IP addresses. If you limit SSH access to your servers by IP address, allow these new IP addresses:\n\n- 52.54.75.189\n- 52.86.8.22\n- 98.84.238.200\n\nAdd the new IP addresses now. Keep the current IP addresses until the maintenance ends.",
+    "pinned": true,
+    "severity": "scheduled",
+    "time": 1796896800
+   }
+  ],
+  "1796947200": [],
+  "1797033600": {
+   "1": {
+    "id": 2493954,
+    "title": "laravel.com has recovered.",
+    "text": "",
+    "pinned": false,
+    "severity": "resolved",
+    "time": 1797072542
+   },
+   "2": {
+    "id": 2493953,
+    "title": "laravel.com appears to be down.",
+    "text": "",
+    "pinned": false,
+    "severity": "warning",
+    "time": 1797072483
+   },
+   "3": {
+    "id": 2493897,
+    "title": "laravel.com has recovered.",
+    "text": "",
+    "pinned": false,
+    "severity": "resolved",
+    "time": 1797066604
+   },
+   "4": {
+    "id": 2493894,
+    "title": "laravel.com appears to be down.",
+    "text": "",
+    "pinned": false,
+    "severity": "warning",
+    "time": 1797066544
+   }
+  },
+  "1797120000": [],
+  "1797206400": [],
+  "1797292800": [],
+  "1797379200": []
+ },
+ "summarizedStatus": "up"
+}

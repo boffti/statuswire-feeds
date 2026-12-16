@@ -1,0 +1,83 @@
+{
+ "incidents": [
+  {
+   "id": "ps_c6afe82ed042fc17",
+   "name": "Some Grok Bot messages not getting a reply",
+   "status": "resolved",
+   "impact": "minor",
+   "created_at": "2026-12-14T23:03:56.000Z",
+   "updated_at": "2026-12-14T23:36:04.000Z",
+   "resolved_at": "2026-12-14T23:36:04.000Z",
+   "incident_updates": [
+    {
+     "id": "evt_788d4c84-db97-4ca5-b204-5593b8a4271b",
+     "status": "resolved",
+     "body": "This incident has been resolved as of 22:58 UTC. Grok Bot messages are getting replies normally again.",
+     "created_at": "2026-12-14T23:36:04.000Z",
+     "affected_components": [
+      "grok-bot"
+     ]
+    },
+    {
+     "id": "evt_fd956fe2-76d0-404f-8271-75cf8a8cfa36",
+     "status": "investigating",
+     "body": "We're investigating an issue where some Grok Bot messages hang and never get a reply. Our team is actively working on a fix, and we'll share an update as soon as we have more information.",
+     "created_at": "2026-12-14T23:03:56.000Z",
+     "affected_components": [
+      "grok-bot"
+     ]
+    }
+   ],
+   "components": [
+    {
+     "slug": "grok-bot",
+     "name": "Grok Bot"
+    }
+   ]
+  },
+  {
+   "id": "ps_4ef1c61bf31169f0",
+   "name": "Elevated errors on GPT models",
+   "status": "resolved",
+   "impact": "minor",
+   "created_at": "2026-12-14T17:31:57.000Z",
+   "updated_at": "2026-12-14T18:26:51.000Z",
+   "resolved_at": "2026-12-14T18:26:51.000Z",
+   "incident_updates": [
+    {
+     "id": "evt_a7f8834e-45d1-4b59-8b83-df45e525cb7c",
+     "status": "resolved",
+     "body": "This incident has been resolved and GPT models are operating normally.",
+     "created_at": "2026-12-14T18:26:51.000Z",
+     "affected_components": [
+      "third-party-models"
+     ]
+    },
+    {
+     "id": "evt_c03e59a6-dc69-47ff-a8fa-98c724acd43c",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring for service restoration.",
+     "created_at": "2026-12-14T18:14:20.000Z",
+     "affected_components": [
+      "third-party-models"
+     ]
+    },
+    {
+     "id": "evt_14f1e8bc-eec0-4a50-a00d-683bd0d28506",
+     "status": "investigating",
+     "body": "We are investigating a service degradation affecting OpenAI GPT models.",
+     "created_at": "2026-12-14T17:31:57.000Z",
+     "affected_components": [
+      "third-party-models"
+     ]
+    }
+   ],
+   "components": [
+    {
+     "slug": "third-party-models",
+     "name": "Third-party Model Providers"
+    }
+   ]
+  }
+ ]
+}

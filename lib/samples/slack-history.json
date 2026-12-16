@@ -1,0 +1,75 @@
+[
+ {
+  "id": 1584,
+  "title": "Hybrid Post-Quantum Encryption Updates",
+  "type": "notice",
+  "status": "active",
+  "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+  "date_created": "2026-12-08T14:21:22-08:00",
+  "date_updated": "2026-12-15T14:47:05-08:00",
+  "notes": [
+   {
+    "body": "<p>Slack is updating how connections are encrypted, using hybrid post-quantum encryption to protect your data against future threats. The rollout will be gradual and starts <strong>Wednesday</strong> <strong>December 9th 2026. </strong>It will happen in phases over the course of the next two weeks and we will be posting updates here throughout. Reach out to our support team for any further questions. <br><br><strong>What you might see if something needs updating</strong></p><ul><li>Slack not loading or connecting</li><li>Issues that come and go while the rollout is in progress</li></ul><p><br>",
+    "date_created": "2026-12-08T14:21:22-08:00"
+   },
+   {
+    "body": "<p>We have started rolling out our updates. For any additional questions reach out to our support team. We anticipate that most customers will not see any impact.&nbsp;</p><p>We will be posting meaningful updates here throughout.</p>",
+    "date_created": "2026-12-09T09:25:06-08:00"
+   },
+   {
+    "body": "<p>We're continuing our phased rollout and have now reached the Asia-Pacific region, with the latest change applied at 11:12 UTC on December 11, 2026. Service health remains stable.<br>Some Windows users may see a short delay or a \"can't open this location\" prompt when opening Slack links from other desktop apps. Access isn't blocked, and we're assessing options to remove the delay.<br>From December 8 until 21:18 UTC on December 10, some desktop users had trouble loading file content, such as video previews. We resolved this issue at 21:18 UTC on December 10.<br><br>We'll be back with another ",
+    "date_created": "2026-12-11T04:46:06-08:00"
+   }
+  ],
+  "services": [
+   "Connectivity"
+  ]
+ },
+ {
+  "id": 1585,
+  "title": "Audit log events delayed in the Audit Logs UI and API ",
+  "type": "incident",
+  "status": "resolved",
+  "url": "https://slack-status.com/2026-12/bfe04fba28e0254d",
+  "date_created": "2026-12-09T08:37:05-08:00",
+  "date_updated": "2026-12-09T08:37:05-08:00",
+  "notes": [
+   {
+    "body": "<p>Audit log events appeared later than expected in the Audit Logs user interface (UI) and Application Programming Interface (API). Events appeared several minutes later than expected. We increased capacity for audit log processing, and audit log delivery has returned to normal levels. Users who pull audit logs on a schedule may see some events arrive late with their original action times and do not need to take any action. We will undertake a full investigation of the incident, establishing the technical trigger, the underlying cause, and preventive action to avoid a repeat in the future.&nbs",
+    "date_created": "2026-12-09T08:37:05-08:00"
+   }
+  ],
+  "services": [
+   "Workspace/Org Administration"
+  ]
+ },
+ {
+  "id": 1583,
+  "title": "Trouble loading Slack and saving changes.",
+  "type": "incident",
+  "status": "resolved",
+  "url": "https://slack-status.com/2026-11/b8bb993128ac94f5",
+  "date_created": "2026-11-11T07:24:01-08:00",
+  "date_updated": "2026-11-11T10:58:05-08:00",
+  "notes": [
+   {
+    "body": "<p>We're investigating a new incident.&nbsp;<br><br>Some users may be experiencing delays when loading Slack and when using Slack features. We're working to understand the full impact to users. Our team is actively investigating the issue and is focused on restoring full performance as quickly as possible. We'll provide an update as soon as possible, and not longer than 30 minutes, with further details on the impact and actions being taken.</p>",
+    "date_created": "2026-11-11T07:24:01-08:00"
+   },
+   {
+    "body": "<p>We are investigating an issue where some customers may encounter various errors across Slack, including failures when loading the app, saving preferences or profile changes, and deactivating members. Our team is actively working to resolve the issue, and we'll share our next update in 30 minutes or as soon as more information is available.</p>",
+    "date_created": "2026-11-11T07:29:54-08:00"
+   },
+   {
+    "body": "<p>We’re continuing to work on the Slack issue described in our last update. Some users may still encounter errors when loading the app, saving preferences or profile changes, and deactivating members. We’ll provide an update in 30 minutes or sooner if additional information becomes available.&nbsp;</p><p><br><br></p>",
+    "date_created": "2026-11-11T07:55:16-08:00"
+   }
+  ],
+  "services": [
+   "Connectivity",
+   "Messaging",
+   "Apps/Integrations/APIs",
+   "Workspace/Org Administration"
+  ]
+ }
+]
