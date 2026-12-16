@@ -1,6 +1,7 @@
 export type State = "ok" | "incident" | "maintenance";
 export type Kind = "incident" | "maintenance" | "notice";
 export type Item = {
+  id: string; // the source's own name for this event, the same on every read; "" when it gives none
   title: string;
   link: string;
   date: Date;
@@ -107,7 +108,7 @@ export function googleSpan(summary: string): { start: Date; end?: Date } | null 
 }
 
 // One feed entry before it is read: text fields only, the body already plain text.
-type Raw = { title: string; link: string; date: string; body: string };
+type Raw = { id: string; title: string; link: string; date: string; body: string };
 
 function build(title: string, raw: Raw[]): Feed {
   const items = raw.slice(0, 60).map((r): Item => {
@@ -136,7 +137,7 @@ function build(title: string, raw: Raw[]): Feed {
     const begun = kind === "maintenance" ? st.find((x) => /in progress/i.test(x.phase)) : undefined;
     const start = begun?.at ?? st[0]?.at ?? g?.start ?? date;
     const end = state !== "ok" ? undefined : (st.at(-1)?.at ?? g?.end ?? date);
-    return { title, link, date, summary, update, phase, state, kind, upcoming, start, end, steps: st };
+    return { id: r.id || link, title, link, date, summary, update, phase, state, kind, upcoming, start, end, steps: st };
   });
   items.sort((a, b) => b.date.getTime() - a.date.getTime());
   return { title, items };
@@ -152,6 +153,7 @@ export function parseFeed(xml: string): Feed {
   return build(
     text(doc.documentElement, "title"),
     nodes.map((n) => ({
+      id: text(n, isAtom ? "id" : "guid"),
       title: text(n, "title"),
       body: stripHtml(text(n, isAtom ? "summary, content" : "description")),
       link: isAtom ? (n.querySelector("link")?.getAttribute("href") ?? "") : text(n, "link"),
@@ -189,6 +191,7 @@ export function readFeed(xml: string): Feed {
   return build(
     plain(inner(head, ["title"])),
     blocks.slice(0, 60).map((b) => ({
+      id: inner(b, isAtom ? ["id"] : ["guid"]),
       title: plain(inner(b, ["title"])),
       body: plain(inner(b, isAtom ? ["summary", "content"] : ["description"])),
       link: isAtom ? decode(/<link\b[^>]*\bhref="([^"]*)"/i.exec(b)?.[1] ?? "") : inner(b, ["link"]),

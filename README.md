@@ -33,10 +33,10 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | Address | Contents |
 | --- | --- |
 | `/v1/current.json` | Every vendor's state right now, in one small file |
-| `/v1/vendors.json` | The catalogue: name, category, status page, feed address |
+| `/v1/vendors.json` | The catalogue: name, category and status page of every vendor covered |
 | `/v1/feeds/<vendor>.atom` | One vendor's incident history as a standard Atom feed |
 
-No key and no sign-up. Files are cached for 60 seconds, so please read them as often as you like.
+No key and no sign-up. Files are cached for 30 seconds, so please read them as often as you like.
 
 The `v1` in the path is a promise: the shape of these files will not change under you.
 
@@ -114,6 +114,8 @@ The reader logic contains no Cloudflare-specific calls. It talks to four small i
 
 You need Node 24 and pnpm.
 
+On Cloudflare the worker needs the paid Workers plan. A pass reads up to 250 vendors, and the free plan allows 50 outgoing requests per run.
+
 ```bash
 pnpm install
 pnpm check            # every adapter against its saved sample, the storage SQL, and types
@@ -142,7 +144,7 @@ Where things are:
 
 ## Good manners
 
-- The reader identifies itself as statuswire, with a link to this repo, in every request.
+- The reader identifies itself as statuswire in every request.
 - It asks for changes only, so a quiet vendor pays almost nothing to be read.
 - If you run a status page and want it read differently, or not at all, open an issue.
 

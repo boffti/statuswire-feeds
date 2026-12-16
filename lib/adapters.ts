@@ -34,6 +34,7 @@ export function statuspageItems(body: string, page = ""): Item[] {
     const state: State = done ? "ok" : kind;
     const text = (updates[0]?.body ?? "").replace(/\s+/g, " ").trim();
     return {
+      id: e.id ?? "",
       title: e.name ?? "",
       link: e.shortlink ?? (home && e.id ? `${home}/incidents/${e.id}` : home || page),
       date: when(e.updated_at, e.created_at),
@@ -82,6 +83,7 @@ export function betterstackItems(body: string): Item[] {
       const last = ups.at(-1);
       const phase = done ? (kind === "maintenance" ? "Completed" : "Resolved") : upcoming ? "Scheduled" : kind === "maintenance" ? "In progress" : words(str(at.aggregate_state));
       return {
+        id: r.id ?? "",
         title: str(at.title) ?? "",
         link: home && r.id ? `${home}/incident/${r.id}` : home,
         date: upcoming ? start : (last?.at ?? start),
@@ -126,6 +128,7 @@ export function posthogItems(body: string, page = ""): Item[] {
     const last = ups.at(-1);
     const upcoming = kind === "maintenance" && !done && start.getTime() > Date.now();
     return [{
+      id: e.id ?? "",
       title: e.name ?? "",
       link: page,
       date: upcoming ? start : (last?.at ?? when(e.published_at)),
@@ -160,7 +163,7 @@ export function ohdearItems(body: string, page = ""): Item[] {
   const items = log.flatMap((u, i): Item[] => {
     if (u.severity === "resolved") return []; // it closes the entries before it
     const text = cut(plain(u.text ?? ""));
-    const base = { title: u.title ?? "", link: page, date: at(u), summary: text, update: text, start: at(u) };
+    const base = { id: String(u.time ?? ""), title: u.title ?? "", link: page, date: at(u), summary: text, update: text, start: at(u) };
     if (u.severity === "scheduled") {
       const upcoming = at(u).getTime() > now;
       // The log gives a start and no end, so a window that has begun counts as finished.
@@ -183,7 +186,7 @@ export function ohdearItems(body: string, page = ""): Item[] {
   if ((down.length || j.summarizedStatus !== "up") && !items.some((i) => i.state === "incident")) {
     const today = new Date(new Date(now).toISOString().slice(0, 10)); // the file says "down", not since when; the day keeps this steady between reads
     const text = down.length ? `Down: ${down.join(", ")}` : `The page reports "${j.summarizedStatus}"`;
-    items.push({ title: down.length ? `${down[0]} is down` : "Service trouble", link: page, date: today, summary: text, update: text, phase: "Down", state: "incident", kind: "incident", upcoming: false, start: today, steps: [] });
+    items.push({ id: "down", title: down.length ? `${down[0]} is down` : "Service trouble", link: page, date: today, summary: text, update: text, phase: "Down", state: "incident", kind: "incident", upcoming: false, start: today, steps: [] });
   }
   return newest(items);
 }
@@ -191,7 +194,7 @@ export function ohdearItems(body: string, page = ""): Item[] {
 // Google's incident file, as used by Firebase, Google Cloud and Workspace: every recent incident, open
 // until it has an end.
 type Go = {
-  uri?: string; begin?: string; end?: string; created?: string; modified?: string; external_desc?: string; service_name?: string; status_impact?: string;
+  id?: string; uri?: string; begin?: string; end?: string; created?: string; modified?: string; external_desc?: string; service_name?: string; status_impact?: string;
   updates?: { when?: string; text?: string; status?: string }[];
 };
 const GOOGLE: Record<string, string> = { AVAILABLE: "Resolved", SERVICE_INFORMATION: "Information", SERVICE_DISRUPTION: "Disruption", SERVICE_OUTAGE: "Outage" };
@@ -205,6 +208,7 @@ export function googleItems(body: string, page = ""): Item[] {
     const done = !!e.end;
     const desc = (e.external_desc ?? "").replace(/\s+/g, " ").trim();
     return {
+      id: e.id ?? e.uri ?? "",
       title: [e.service_name, desc.length > 140 ? `${desc.slice(0, 137)}...` : desc].filter(Boolean).join(": "),
       link: page && e.uri ? `${page.replace(/\/+$/, "")}/${e.uri}` : page,
       date: when(e.modified, e.created, e.begin),
@@ -222,7 +226,7 @@ export function googleItems(body: string, page = ""): Item[] {
 }
 
 // Slack's /api/v2.0.0/history: recent entries, the active ones included. A "notice" is an announcement, not an outage.
-type Sl = { title?: string; type?: string; status?: string; url?: string; date_created?: string; date_updated?: string; notes?: { body?: string; date_created?: string }[] };
+type Sl = { id?: number | string; title?: string; type?: string; status?: string; url?: string; date_created?: string; date_updated?: string; notes?: { body?: string; date_created?: string }[] };
 export function slackItems(body: string, page = ""): Item[] {
   const raw = JSON.parse(body) as Sl[] | { active_incidents?: Sl[] };
   const j = Array.isArray(raw) ? raw : raw?.active_incidents; // /current wraps the same entries
@@ -233,6 +237,7 @@ export function slackItems(body: string, page = ""): Item[] {
     const done = e.status !== "active";
     const text = cut(notes.at(-1)?.text ?? "");
     return {
+      id: String(e.id ?? e.url ?? ""),
       title: e.title ?? "",
       link: e.url ?? page,
       date: when(e.date_updated, e.date_created),
@@ -251,7 +256,7 @@ export function slackItems(body: string, page = ""): Item[] {
 
 // Heroku's /api/v4/incidents: recent incidents and maintenance, each with its updates.
 // The file gives a maintenance window no start time of its own, so one that is announced shows as under way.
-type He = { title?: string; state?: string; full_url?: string; created_at?: string; updated_at?: string; resolved_at?: string | null; updates?: { created_at?: string; contents?: string; update_type?: string }[] };
+type He = { id?: number | string; title?: string; state?: string; full_url?: string; created_at?: string; updated_at?: string; resolved_at?: string | null; updates?: { created_at?: string; contents?: string; update_type?: string }[] };
 export function herokuItems(body: string, page = ""): Item[] {
   const raw = JSON.parse(body) as He[] | { incidents?: He[]; scheduled?: He[] };
   const j = Array.isArray(raw) ? raw : raw && Array.isArray(raw.incidents) ? [...raw.incidents, ...arr<He>(raw.scheduled)] : undefined; // /current-status wraps the same entries
@@ -263,6 +268,7 @@ export function herokuItems(body: string, page = ""): Item[] {
     const last = ups.at(-1);
     const closed = ups.findLast((u) => u.phase === "Resolved"); // updates can follow the fix
     return {
+      id: String(e.id ?? e.full_url ?? ""),
       title: e.title ?? "",
       link: e.full_url ?? page,
       date: last?.at ?? when(e.created_at), // updated_at moves months later when Heroku edits old entries

@@ -23,7 +23,9 @@ export type Row = {
 export type Db = {
   rows(): Promise<Row[]>;
   save(rows: Row[]): Promise<void>;
-  record(vendor: string, items: Item[]): Promise<void>; // incident history, keyed by item link
+  // Incident history. `items` is everything the vendor lists right now, each with an id that is the same
+  // on every read; an open entry that is no longer listed has ended.
+  record(vendor: string, items: Item[]): Promise<void>;
 };
 export type Files = { put(path: string, body: string): Promise<void> };
 export type Clock = { now(): number };
@@ -68,6 +70,16 @@ export function rowFrom(id: string, items: Item[]): Row {
   };
 }
 
+// History is keyed by an item's id, so every item needs one of its own. Where the source gives none, or
+// gives several items the same one (a page whose entries all link to the page itself), the start time
+// tells them apart. That time can move, so such an entry can be stored twice; a source with real ids cannot.
+export function named(items: Item[]): Item[] {
+  const seen = new Map<string, number>();
+  for (const i of items) seen.set(i.id, (seen.get(i.id) ?? 0) + 1);
+  const at = (d: Date) => (Number.isNaN(d.getTime()) ? "" : d.toISOString());
+  return items.map((i) => (i.id && seen.get(i.id) === 1 ? i : { ...i, id: `${i.id || i.link}#${at(i.start) || at(i.date)}` }));
+}
+
 // Read one vendor. Returns the new row when anything about it changed, and the items when it was read in full.
 async function check(env: Env, v: Vendor, row?: Row): Promise<{ row: Row; items?: Item[] } | undefined> {
   const adapter = ADAPTERS[v.via ?? "feed"];
@@ -81,7 +93,7 @@ async function check(env: Env, v: Vendor, row?: Row): Promise<{ row: Row; items?
     if (res.status === 304) return;
     if (!res.ok) throw new Error(`The status page answered ${res.status}`);
     // ponytail: no size cap while reading; the catalogue is ours. Cap the stream before reading feeds people paste in.
-    const items = adapter.read(await res.text(), v.page);
+    const items = named(adapter.read(await res.text(), v.page));
     const next: Row = { ...rowFrom(v.id, items), etag: res.headers.get("etag") ?? undefined, modified: res.headers.get("last-modified") ?? undefined };
     return JSON.stringify(next) === JSON.stringify(row) ? undefined : { row: next, items };
   } catch (e) {
@@ -119,13 +131,21 @@ export async function cycle(env: Env, vendors: Vendor[], max = 250) {
         if (!next) continue;
         published ||= !before || JSON.stringify(view(before)) !== JSON.stringify(view(next.row));
         rows.set(v.id, next.row);
-        changed.push(next.row);
-        if (next.items) await env.db.record(v.id, next.items);
+        try {
+          if (next.items) await env.db.record(v.id, next.items);
+          changed.push(next.row);
+        } catch (e) {
+          // One vendor's history failing must not cost the rest of the pass. Its row is left unsaved, so the
+          // next pass sees the same change and tries again; the snapshot below still carries what was read.
+          console.error(`history for ${v.id} was not written: ${e instanceof Error ? e.message : e}`);
+        }
       }
     }),
   );
-  if (changed.length) await env.db.save(changed);
+  // Publish before saving. If publishing fails, nothing was saved, so the next pass finds the same changes
+  // and publishes them; saving first would leave a stale snapshot that no later pass knew to replace.
   published ||= minute % BEAT === 0;
   if (published) await env.files.put(SNAPSHOT, JSON.stringify(snapshot(vendors, rows, now)));
+  if (changed.length) await env.db.save(changed);
   return { read, changed: changed.length, published };
 }

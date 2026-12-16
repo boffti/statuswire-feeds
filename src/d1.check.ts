@@ -3,21 +3,40 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
-import type { Item } from "../lib/parse.ts";
+import { statuspageItems } from "../lib/adapters.ts";
+import { type Item, readFeed } from "../lib/parse.ts";
+import { named } from "../lib/reader.ts";
 import { d1, type Sql, type Stmt } from "./d1.ts";
 
 const db = new DatabaseSync(":memory:");
 db.exec(readFileSync(new URL("../migrations/0001_init.sql", import.meta.url), "utf8"));
 let written = 0;
 const stmt = (query: string, values: unknown[] = []): Stmt & { run(): void } => ({
-  bind: (...v) => stmt(query, v),
+  bind: (...v) => {
+    assert.ok(!v.includes(undefined), "D1 refuses undefined; bind null"); // SQLite here would also refuse it, but say why
+    return stmt(query, v);
+  },
   all: async <T,>() => ({ results: db.prepare(query).all(...(values as never[])) as T[] }),
   run: () => void (written += Number(db.prepare(query).run(...(values as never[])).changes)),
 });
-const sql: Sql = { prepare: (q) => stmt(q), batch: async (list) => list.forEach((s) => (s as ReturnType<typeof stmt>).run()) };
-const store = d1(sql, () => 1_000);
+// D1 runs a batch as one transaction: all of it or none.
+const sql: Sql = {
+  prepare: (q) => stmt(q),
+  batch: async (list) => {
+    db.exec("BEGIN");
+    try {
+      list.forEach((s) => (s as ReturnType<typeof stmt>).run());
+      db.exec("COMMIT");
+    } catch (e) {
+      db.exec("ROLLBACK");
+      throw e;
+    }
+  },
+};
+const store = d1(sql, () => 50_000);
 
-const item = (over: Partial<Item>): Item => ({ title: "API errors", link: "https://status.example.com/i/1", date: new Date(5_000), summary: "", update: "", phase: "Investigating", state: "incident", kind: "incident", upcoming: false, start: new Date(4_000), steps: [], ...over });
+const item = (over: Partial<Item>): Item => ({ id: "1", title: "API errors", link: "https://status.example.com/i/1", date: new Date(5_000), summary: "", update: "", phase: "Investigating", state: "incident", kind: "incident", upcoming: false, start: new Date(4_000), steps: [], ...over });
+const all = (vendor: string) => db.prepare("SELECT id, state, phase, started_at, ended_at FROM incidents WHERE vendor = ? ORDER BY id").all(vendor).map((r) => ({ ...r }));
 const count = () => (db.prepare("SELECT COUNT(*) AS n FROM incidents").get() as { n: number }).n;
 
 // Rows come back as they went in, and saving again replaces, not duplicates.
@@ -25,21 +44,51 @@ await store.save([{ id: "a", state: "ok", open: [], planned: [] }, { id: "b", st
 await store.save([{ id: "a", state: "incident", open: [], planned: [] }]);
 assert.deepEqual((await store.rows()).sort((x, y) => x.id.localeCompare(y.id)), [{ id: "a", state: "incident", open: [], planned: [] }, { id: "b", state: "incident", open: [], planned: [], etag: "x" }]);
 
-// History: the same list again writes nothing; a change updates in place; an entry that left the page stays.
-await store.record("a", [item({}), item({ link: "https://status.example.com/i/2", start: new Date(2_000), state: "ok", phase: "Resolved", end: new Date(3_000) })]);
-assert.equal(count(), 2);
+// The same list again writes nothing.
+const done = item({ id: "2", state: "ok", phase: "Resolved", start: new Date(2_000), end: new Date(3_000) });
+await store.record("a", [item({}), done]);
 written = 0;
-await store.record("a", [item({})]);
+await store.record("a", [item({}), done]);
 assert.deepEqual([written, count()], [0, 2]);
-await store.record("a", [item({ state: "ok", phase: "Resolved", end: new Date(9_000) })]);
-assert.deepEqual([written, count()], [1, 2]);
-assert.deepEqual({ ...db.prepare("SELECT state, phase, ended_at FROM incidents WHERE link LIKE '%/i/1'").get() }, { state: "ok", phase: "Resolved", ended_at: 9_000 });
 
-// Two incidents that share a link (formats that only give the status page) are kept apart by start time.
-await store.record("b", [item({ link: "https://status.example.com", start: new Date(1) }), item({ link: "https://status.example.com", start: new Date(2) }), item({ start: new Date(Number.NaN) })]);
-assert.equal(count(), 4); // and one with no start time is left out
+// One incident stays one row while its start time moves, its kind changes, and it resolves.
+await store.record("a", [item({ start: new Date(4_500), kind: "maintenance" }), done]);
+assert.deepEqual(all("a")[0], { id: "1", state: "incident", phase: "Investigating", started_at: 4_500, ended_at: null });
+assert.equal((db.prepare("SELECT kind FROM incidents WHERE vendor = 'a' AND id = '1'").get() as { kind: string }).kind, "maintenance");
+await store.record("a", [item({ state: "ok", phase: "Resolved", start: new Date(4_800), end: new Date(9_000) }), done]);
+assert.deepEqual(all("a"), [{ id: "1", state: "ok", phase: "Resolved", started_at: 4_800, ended_at: 9_000 }, { id: "2", state: "ok", phase: "Resolved", started_at: 2_000, ended_at: 3_000 }]);
 
-// More than one batch's worth goes in whole.
-await store.record("c", Array.from({ length: 120 }, (_, n) => item({ link: `https://status.example.com/i/${n}` })));
-assert.equal(count(), 124);
+// An open incident that is no longer listed has ended; a finished one that drops off is left as it was.
+await store.record("b", [item({}), done]);
+await store.record("b", []);
+assert.deepEqual(all("b"), [{ id: "1", state: "ok", phase: "No longer listed", started_at: 4_000, ended_at: 50_000 }, { id: "2", state: "ok", phase: "Resolved", started_at: 2_000, ended_at: 3_000 }]);
+await store.record("b", [item({})]); // and if it comes back, it is open again
+assert.deepEqual(all("b")[0], { id: "1", state: "incident", phase: "Investigating", started_at: 4_000, ended_at: null });
+assert.deepEqual(all("a").map((r) => r.state), ["ok", "ok"]); // closing is per vendor
+
+// The same through the real code path: a Statuspage summary lists an incident, then stops listing it.
+const summary = readFileSync(new URL("../lib/samples/statuspage-summary.json", import.meta.url), "utf8");
+await store.record("sp", named(statuspageItems(summary)));
+const open = all("sp").filter((r) => r.state !== "ok").length;
+assert.ok(open >= 1);
+await store.record("sp", named(statuspageItems(JSON.stringify({ ...JSON.parse(summary), incidents: [], scheduled_maintenances: [] }))));
+assert.deepEqual([all("sp").length, all("sp").filter((r) => r.state !== "ok").length], [4, 0]);
+
+// And a feed whose entry carries no stamps, so its start is whatever "updated" says: three updates, one row.
+const entry = (updated: string, text: string) => `<feed xmlns="http://www.w3.org/2005/Atom"><title>X</title><entry><id>tag:x,2026:Incident/77</id><title>Login errors</title><link href="https://x.example/incidents/77"/><updated>${updated}</updated><content>${text}</content></entry></feed>`;
+for (const [at, text] of [["2026-12-16T10:00:00Z", "Investigating - looking"], ["2026-12-16T10:20:00Z", "Identified - found it"], ["2026-12-16T10:45:00Z", "Resolved - fixed"]]) {
+  await store.record("feed", named(readFeed(entry(at, text)).items));
+}
+assert.deepEqual(all("feed").map((r) => [r.id, r.state]), [["tag:x,2026:Incident/77", "ok"]]);
+
+// Sources with no id of their own: items that share one are told apart, items that have one keep it.
+const ids = named([item({ id: "" }), item({ id: "", start: new Date(8_000) }), item({ id: "dup" }), item({ id: "dup", start: new Date(8_000) }), item({ id: "own" })]).map((i) => i.id);
+assert.equal(new Set(ids).size, 5);
+assert.deepEqual([ids[0], ids[4]], ["https://status.example.com/i/1#1970-01-01T00:00:04.000Z", "own"]);
+
+// Odd input: no start time is left out, a title that is not text is stored as text, and a long list goes in whole.
+await store.record("c", [item({ id: "x", start: new Date(Number.NaN) }), item({ id: "y", title: 42 as unknown as string })]);
+assert.deepEqual(all("c").map((r) => r.id), ["y"]);
+await store.record("d", Array.from({ length: 120 }, (_, n) => item({ id: `n${n}` })));
+assert.equal(all("d").length, 120);
 console.log("d1 storage: all checks passed");
