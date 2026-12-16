@@ -25,7 +25,11 @@ const STALE_MS = 3 * 24 * 3600 * 1000; // an "open" incident older than this is 
 const WORD = /\b(resolved|completed|postmortem|scheduled|in progress|maintenance|investigating|identified|monitoring|verifying|update|degraded|outage|disruption)\b/i;
 
 // A title that *starts* with a state ("RESOLVED: …") wins; otherwise the update text, then the title.
+// A first sentence that says the work is over ("The scheduled maintenance has been completed.") beats the
+// word "scheduled" inside it. StatusCast posts plain sentences with no status word in front.
+const DONE = /^(?![^.]*\b(?:investigating|identified|monitoring|verifying)\b)[^.]{0,80}?\b(?:has|have) been (?:completed|resolved)\b/i;
 export function classify(title: string, summary: string): State | "scheduled" {
+  if (DONE.test(summary)) return "ok";
   const lead = /^\s*\[?(resolved|update|completed)\b/i.exec(title);
   const m = (lead ?? WORD.exec(summary) ?? WORD.exec(title))?.[1].toLowerCase();
   if (!m || m === "resolved" || m === "completed" || m === "postmortem") return "ok";
@@ -116,16 +120,20 @@ function build(title: string, raw: Raw[]): Feed {
     const summary = r.body.slice(0, 2000);
     const link = r.link;
     const date = new Date(r.date || 0);
-    const c = classify(title, summary);
+    const said = classify(title, summary);
     const { update, phase } = splitUpdate(summary);
     // Statuspage uses "In progress" and "Completed" only for maintenance windows.
     const kind: Kind =
-      c === "scheduled" || c === "maintenance" || /^(completed|in progress|scheduled)$/i.test(phase) ||
+      said === "scheduled" || said === "maintenance" || /^(completed|in progress|scheduled)$/i.test(phase) ||
       /maintenance|scheduled/i.test(`${title} ${phase} ${update.slice(0, 200)}`)
         ? "maintenance"
         : /^\s*(notice|info|informational)\b/i.test(title)
           ? "notice"
           : "incident";
+    // Maintenance is never an incident: a vague "update" ("Rescheduled: … has been delayed") is not an outage.
+    // Only when "update" was the sole reason: any real incident word anywhere keeps it an incident.
+    const vague = kind === "maintenance" && said === "incident" && !/\b(investigating|identified|monitoring|verifying|degraded|outage|disruption)\b/i.test(`${title} ${summary}`);
+    const c = vague ? "ok" : said;
     const upcoming = c === "scheduled" || date.getTime() > Date.now(); // some pages date maintenance in the future
     let state: State = c === "scheduled" || upcoming ? "maintenance" : c;
     if (state !== "ok" && Date.now() - date.getTime() > STALE_MS) state = "ok";
@@ -140,6 +148,15 @@ function build(title: string, raw: Raw[]): Feed {
     return { id: r.id || link, title, link, date, summary, update, phase, state, kind, upcoming, start, end, steps: st };
   });
   items.sort((a, b) => b.date.getTime() - a.date.getTime());
+  // StatusCast posts every update as its own entry under one link. Only the newest says where the event stands,
+  // so an older "scheduled" or "investigating" entry whose event has since moved on is no longer planned or open.
+  // ponytail: a link most entries share (a page that links everything to itself) is not one event, so it is left alone.
+  const byLink = new Map<string, Item[]>();
+  for (const i of items) if (i.link) byLink.set(i.link, [...(byLink.get(i.link) ?? []), i]);
+  for (const group of byLink.values()) {
+    if (group.length < 2 || (items.length >= 4 && group.length * 2 > items.length)) continue;
+    for (const old of group.slice(1)) if (old.state !== "ok" || old.upcoming) Object.assign(old, { state: "ok" as State, upcoming: false, end: old.end ?? group[0].date });
+  }
   return { title, items };
 }
 
