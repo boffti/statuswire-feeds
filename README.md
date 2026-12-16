@@ -32,6 +32,13 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | `/v1/vendors.json` | The catalogue: name, category and status page of every vendor covered |
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
 
+The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up.
+
+- Answers are kept at Cloudflare's edge for 30 seconds, so asking more often gets the same answer.
+- A failure is never kept.
+- A query string is not part of an address: the service redirects to the plain one.
+- One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count.
+
 No key and no sign-up. Files are cached for 30 seconds, so please read them as often as you like.
 
 The `v1` in the path is a promise: the shape of these files will not change under you.
@@ -204,7 +211,7 @@ A firm's whole wall (services, custom feeds, pinned parts, order, alert destinat
 
 ## Contributing
 
-The most useful contribution is an adapter for a vendor that is missing or broken. Issues opened by the nightly check are labelled and ready to pick up.
+The most useful contribution is an adapter for a vendor that is missing or broken.
 
 ## License
 
