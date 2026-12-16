@@ -1,0 +1,127 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/boffti/statuswire/main/docs/logo.svg" alt="statuswire" width="260" />
+
+# statuswire-feeds
+
+### One reader for every vendor's status page
+
+The data service behind [statuswire](https://github.com/boffti/statuswire). It reads each vendor once, turns the answer into one common shape, and publishes it as plain files anyone can use.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-34c77b?style=flat-square)](LICENSE)
+![Status: design stage](https://img.shields.io/badge/status-design%20stage-e0a030?style=flat-square)
+![Self-hostable](https://img.shields.io/badge/self--hostable-yes-34c77b?style=flat-square)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-171717?style=flat-square)
+
+[What it publishes](#what-it-publishes) · [How it works](#how-it-works) · [Write an adapter](#write-an-adapter) · [Run your own](#run-your-own)
+
+</div>
+
+<br />
+
+> [!NOTE]
+> This repo is at the design stage. The vendor list and the feed finder exist today inside the dashboard repo. Everything else on this page describes what is being built.
+
+## Why
+
+Status pages come in a dozen formats. Some publish RSS, some Atom, some their own JSON, and a few publish nothing a program can read. Every tool that wants this data solves the same problem again.
+
+statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. A reader runs them on a timer and publishes clean, identical feeds.
+
+## What it publishes
+
+| Address | Contents |
+| --- | --- |
+| `/v1/current.json` | Every vendor's state right now, in one small file |
+| `/v1/vendors.json` | The catalogue: name, category, status page, feed address |
+| `/v1/feeds/<vendor>.atom` | One vendor's incident history as a standard Atom feed |
+
+No key and no sign-up. Files are cached for 60 seconds, so please read them as often as you like.
+
+The `v1` in the path is a promise: the shape of these files will not change under you.
+
+## How it works
+
+```mermaid
+flowchart LR
+    V[Vendor status pages] -->|every 1 to 5 min| R[Reader]
+    R -->|changes only| H[(History database)]
+    R -->|snapshot and feeds| F[(Published files)]
+    F --> C[Cache]
+    C --> D[Dashboards and your tools]
+    H --> A[Alerts]
+    A --> E[Email]
+    A --> W[Chat webhooks]
+    V -.->|once a night| N[Adapter check]
+```
+
+- **The reader** asks each vendor only for what changed since last time. Vendors with an open incident are read every minute; quiet ones every few minutes.
+- **A quiet cycle writes nothing.** Only real changes reach the database and the published files.
+- **A failed read is never shown as "all clear".** If an adapter breaks, that vendor is marked "could not read" in the same cycle.
+- **The nightly check** runs every adapter against the live page and opens an issue when one stops making sense.
+
+## Three kinds of vendor
+
+| Kind | What it needs | Examples |
+| --- | --- | --- |
+| Publishes a feed | One line in the vendor list | GitHub, Stripe, Cloudflare |
+| Publishes standard JSON, feed switched off | Nothing; one shared adapter covers them | Shopify, Airtable, Miro |
+| Publishes its own JSON | A small adapter | Salesforce, Microsoft 365, Adobe, Apple |
+
+Vendors that block automated readers and offer no official data are left out. statuswire does not work around a site's protections.
+
+## Write an adapter
+
+An adapter is one function: fetch the vendor's data, return incidents in the common shape. This sketch shows the intended form; the final interface may differ.
+
+```ts
+import type { Adapter } from "../types";
+
+export const example: Adapter = {
+  id: "example",
+  url: "https://status.example.com/api/incidents",
+  parse(json) {
+    return json.incidents.map((i) => ({
+      id: String(i.id),
+      title: i.title,
+      state: i.resolved_at ? "resolved" : "open",
+      startedAt: i.created_at,
+      resolvedAt: i.resolved_at ?? null,
+      updates: i.updates.map((u) => ({ at: u.posted_at, stage: u.status, body: u.text })),
+    }));
+  },
+};
+```
+
+Each adapter ships with a saved sample of the vendor's real answer and a test against it, so you can fix one without touching anything else.
+
+## Run your own
+
+Every part has a self-hosted equivalent. A firm can run the whole service on its own machines.
+
+| Part | Hosted version | Your own install |
+| --- | --- | --- |
+| Reader and alerts | Cloudflare Workers | The same code in a container |
+| Timer | Cloudflare cron trigger | Built-in scheduler |
+| History database | Cloudflare D1 | SQLite file, or Postgres |
+| Published files | Cloudflare R2 | Local folder, or any S3-style store |
+| Email | Amazon SES | Your own SMTP server |
+| Chat alerts | Addresses users paste in | Your own Slack, Teams or Discord |
+
+The reader logic contains no Cloudflare-specific calls. It talks to four small interfaces (database, file store, mail, timer), and each environment supplies its own.
+
+## Good manners
+
+- The reader identifies itself as statuswire, with a link to this repo, in every request.
+- It asks for changes only, so a quiet vendor pays almost nothing to be read.
+- If you run a status page and want it read differently, or not at all, open an issue.
+
+## Contributing
+
+The most useful contribution is an adapter for a vendor that is missing or broken. Issues opened by the nightly check are labelled and ready to pick up.
+
+## License
+
+[MIT](LICENSE).
+
+Vendor names belong to their owners. statuswire is not affiliated with any of them.
