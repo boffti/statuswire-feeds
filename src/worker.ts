@@ -4,10 +4,23 @@ import { POPULAR } from "../lib/feeds.ts";
 import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
 import { d1, r2 } from "./d1.ts";
 
-type Bindings = { DB: D1Database; FILES: R2Bucket };
+// LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit.
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit };
 
 // Sent with every answer. Public data: any site may read it, and nobody need ask more than twice a minute.
-const PUBLIC = { "access-control-allow-origin": "*", "cache-control": "public, max-age=30" };
+// The answers are data, never a page: nothing in them may run, be framed, or be guessed to be another type.
+const SAFE = {
+  "access-control-allow-origin": "*",
+  "x-content-type-options": "nosniff",
+  "content-security-policy": "default-src 'none'; frame-ancestors 'none'",
+  "strict-transport-security": "max-age=31536000",
+  "cross-origin-resource-policy": "cross-origin",
+};
+// With `cache.enabled` in wrangler.jsonc, Cloudflare keeps an answer for max-age and serves it without running
+// this code, so storage is read about twice a minute per address however many people ask.
+const PUBLIC = { ...SAFE, "cache-control": "public, max-age=30" };
+// A failure is never kept: the next caller should get a fresh try.
+const fail = (status: number, text: string, wait: number) => new Response(text, { status, headers: { ...SAFE, "cache-control": "no-store", "retry-after": String(wait) } });
 const json = (body: string) => new Response(body, { headers: { "content-type": "application/json; charset=utf-8", ...PUBLIC } });
 
 // The catalogue, as the world sees it: who is covered and where their status page is. Not how we read them.
@@ -25,16 +38,21 @@ export default {
 
   async fetch(request, env) {
     if (request.method !== "GET" && request.method !== "HEAD") return new Response("Read only", { status: 405, headers: { allow: "GET, HEAD" } });
-    const path = new URL(request.url).pathname.replace(/^\/+/, "");
+    const url = new URL(request.url);
+    // A query string changes nothing here, but it would make a new cache entry each time and reach storage on
+    // every one. Send the caller to the plain address instead.
+    if (url.search) return new Response(null, { status: 308, headers: { ...PUBLIC, location: url.pathname } });
+    const path = url.pathname.replace(/^\/+/, "");
     if (path === "v1/vendors.json") return json(VENDORS);
+    // Past this point an answer costs a storage read, so one caller gets a fair share. Cached answers never get
+    // here. ponytail: keyed by IP address, counted per Cloudflare location and approximate (their words); many
+    // people behind one address share it. The address is used for the count and is not stored by this code.
+    if (env.LIMIT && !(await env.LIMIT.limit({ key: request.headers.get("cf-connecting-ip") ?? "unknown" })).success) return fail(429, "Too many requests. Answers change twice a minute at most.", 30);
     if (path === SNAPSHOT) {
-      // ponytail: every request reads R2. Put the bucket on a custom domain, or use the Cache API, when traffic makes that matter.
       const file = await env.FILES.get(SNAPSHOT);
-      return file ? json(await file.text()) : new Response("The reader has not published yet", { status: 503, headers: { "retry-after": "60", ...PUBLIC } });
+      return file ? json(await file.text()) : fail(503, "The reader has not published yet", 60);
     }
     // One vendor's state and recent history, built from the database on each request.
-    // ponytail: two D1 reads per request. Turn on Workers Caching (`cache.enabled` in wrangler.jsonc) so the
-    // max-age above is honoured at the edge before traffic makes that matter.
     const one = /^v1\/vendors\/(.+)\.json$/.exec(path)?.[1];
     if (one && KNOWN.has(one)) {
       const now = Date.now();
@@ -43,7 +61,7 @@ export default {
         return json(JSON.stringify(detail(one, row, incidents, now)));
       } catch (e) {
         console.error(`detail for ${one} could not be read: ${e instanceof Error ? e.message : e}`);
-        return new Response("The history could not be read just now", { status: 503, headers: { "retry-after": "60", ...PUBLIC } });
+        return fail(503, "The history could not be read just now", 60);
       }
     }
     return new Response("Not found. Try /v1/current.json, /v1/vendors.json or /v1/vendors/<id>.json", { status: 404, headers: PUBLIC });

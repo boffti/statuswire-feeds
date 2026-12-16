@@ -4,6 +4,11 @@
   "main": "src/worker.ts",
   "compatibility_date": "2026-12-01",
   // One pass a minute. The reader decides who is due; a quiet vendor is read every fourth pass.
+  // The hosted address. Self-hosting: put your own domain here, or delete this line to use workers.dev only.
+  "routes": [{ "pattern": "feeds.statuswire.foo", "custom_domain": true }],
+  // The workers.dev and preview addresses are off: they sit outside the domain, so its protections would not cover them.
+  "workers_dev": false,
+  "preview_urls": false,
   "triggers": { "crons": ["* * * * *"] },
   "d1_databases": [
     {
@@ -16,5 +21,10 @@
   ],
   // Self-hosting: `wrangler r2 bucket create statuswire-feeds` first.
   "r2_buckets": [{ "binding": "FILES", "bucket_name": "statuswire-feeds" }],
+  // Cloudflare keeps each answer for its max-age (30 seconds) and serves it without running the worker.
+  "cache": { "enabled": true },
+  // How many storage reads one address may cause a minute, in each Cloudflare location. Cached answers don't count.
+  // namespace_id is any whole number that is unique in your Cloudflare account.
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } }],
   "observability": { "enabled": true }
 }

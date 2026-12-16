@@ -43,7 +43,24 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   // The database failing is a 503 the browser can read, not the platform's error page.
   const down = { prepare: () => ({ bind: () => ({ all: async () => { throw new Error("D1_ERROR: overloaded"); } }) }) };
   const busy = await quietly(() => ask("/v1/vendors/github.json", bucket(), "GET", down));
-  assert.deepEqual([busy.status, busy.headers.get("retry-after"), busy.headers.get("access-control-allow-origin"), busy.headers.get("cache-control")], [503, "60", "*", "public, max-age=30"]);
+  assert.deepEqual([busy.status, busy.headers.get("retry-after"), busy.headers.get("access-control-allow-origin"), busy.headers.get("cache-control")], [503, "60", "*", "no-store"]); // a failure is never cached
+}
+
+// Hardening. Answers are data and say so; a failure is never cached; a query string can't make new cache entries
+// or reach storage; and one caller can't keep storage busy.
+{
+  assert.deepEqual([empty.headers.get("cache-control"), snap.headers.get("x-content-type-options"), snap.headers.get("content-security-policy"), snap.headers.get("strict-transport-security")], ["no-store", "nosniff", "default-src 'none'; frame-ancestors 'none'", "max-age=31536000"]);
+  let reads = 0;
+  const counted = { get: async () => (reads++, { text: async () => "{}" }) };
+  const bust = await ask("/v1/current.json?x=1", counted);
+  assert.deepEqual([bust.status, bust.headers.get("location"), reads], [308, "/v1/current.json", 0]);
+  const keys: string[] = [];
+  const LIMIT = { limit: async ({ key }: { key: string }) => (keys.push(key), { success: keys.length <= 2 }) };
+  const from = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`, { headers: { "cf-connecting-ip": "203.0.113.7" } }) as never, { FILES: counted, LIMIT } as never);
+  assert.deepEqual([(await from("/v1/current.json")).status, (await from("/v1/vendors.json")).status, (await from("/v1/current.json")).status], [200, 200, 200]); // the list costs no read, so it isn't counted
+  const over = await from("/v1/current.json");
+  assert.deepEqual([over.status, over.headers.get("retry-after"), over.headers.get("cache-control"), over.headers.get("access-control-allow-origin"), reads, keys], [429, "30", "no-store", "*", 2, ["203.0.113.7", "203.0.113.7", "203.0.113.7"]]);
+  console.log("worker hardening: all checks passed");
 }
 
 // A pass, with storage that can be told to fail.

@@ -31,6 +31,8 @@ All of this is public vendor data. None of it comes from people, and the code do
 | The worker, once a minute | Each vendor that is due | A GET request with `user-agent: statuswire/0.1 (+status feed reader)`. The vendor sees the worker's address and nothing about you. |
 | The public addresses | Whoever asks | The published files. Any website may read them. |
 
+Cloudflare keeps each answer at its edge for 30 seconds and serves it without running the worker. When an answer has to be read from storage, the worker counts the caller's IP address against a limit of 300 a minute. Cloudflare holds that count; the code does not store the address or write it to a log line.
+
 The code makes no other outbound request. [`outbound.json`](outbound.json) lists every outside address written in the source apart from the vendor list, and `pnpm check` fails if the source names one that is not on it.
 
 ## Logs
