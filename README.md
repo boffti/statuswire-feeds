@@ -115,7 +115,7 @@ flowchart LR
 | --- | --- | --- |
 | Publishes a feed | One line in the vendor list | GitHub, Stripe, Cloudflare |
 | Publishes standard JSON, feed switched off | Nothing; one shared adapter covers them | Shopify, Airtable, Miro |
-| Publishes its own JSON | A small adapter | Salesforce, Microsoft 365, Adobe, Apple |
+| Publishes its own JSON | A small adapter | Salesforce, Microsoft 365, Apple |
 
 Vendors that block automated readers and offer no official data are left out. statuswire does not work around a site's protections.
 
@@ -135,9 +135,21 @@ What the public Microsoft 365 data covers, and what it does not:
 - **No work or school services.** Exchange Online, Teams, SharePoint Online and OneDrive for Business health is per tenant. It sits in the Microsoft 365 admin center and behind Microsoft Graph, which needs a tenant sign-in. That is out of scope here.
 - **The enterprise card is not an incident feed.** The same page loads `/api/posts/mac`, which only says whether admins can reach Service health in the admin center. statuswire does not read it.
 - **Words.** The page's own code knows "Operational", "Service degradation" and "Service restored". Any other word makes the vendor "could not read", never "all clear".
-- **Separate parts.** Teams Free, Outlook.com and OneDrive each have their own row with their own status, so they could be shown as separate parts. Work Teams, Outlook (Exchange Online), SharePoint and OneDrive for Business cannot: there is no public data for them. Today the common shape has no parts, so a problem shows as one Microsoft 365 entry titled with the service's name.
+- **Separate parts.** Teams Free, Outlook.com and OneDrive each have their own row with their own status, so they could be shown as separate parts. Work Teams, Outlook (Exchange Online), SharePoint and OneDrive for Business cannot: there is no public data for them. A problem shows as one Microsoft 365 entry titled with the service's name, with that service as its part.
 
 Azure DevOps reports "advisory" for maintenance as well as for warnings. It is read as maintenance when the message says maintenance, and as an incident otherwise.
+
+### Suites
+
+A suite is read as one vendor. Each event names the products it touches as its parts, as the source gives them. Checked in December 2026.
+
+| Vendor | Source | What it holds |
+| --- | --- | --- |
+| Google Workspace | `www.google.com/appsstatus/dashboard/incidents.json` | Recent incidents in the same format as Google Cloud and Firebase, each naming its products (Gmail, Google Drive, Google Meet and others) |
+| Salesforce | `api.status.salesforce.com/v1/incidents/active` | Open incidents, each naming its products and instances. Planned maintenance is a separate list that is not read |
+| Apple services, Apple Developer | `www.apple.com/support/systemstatus/data/…` | Every service, each with its recent events. One event is listed under each service it touches |
+
+Apple's words are the ones its page's code knows: "ongoing", "upcoming", "resolved" and "completed". Any other word makes the vendor "could not read", never "all clear".
 
 ## Write an adapter
 

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "oZGf98jg394wcUgUyu8G",
+    "number": "6425638033788129120",
+    "begin": "2026-12-04T19:16:00+00:00",
+    "created": "2026-12-07T23:38:16+00:00",
+    "end": "2026-12-09T06:09:00+00:00",
+    "modified": "2026-12-11T18:43:35+00:00",
+    "external_desc": "**Title**\nChromeOS customers are experiencing issues installing version-pinned apps and extensions.\n**Description**\nWe are experiencing an issue with ChromeOS beginning Friday, 2026-12-04 11:16 PST.\nOur engineering team has identified the cause of this issue and has started a mitigation.\nWe will provide an update by Monday, 2026-12-07 20:00 PST with current details.\nWe apologize to all who are affected by the disruption.\n**Symptoms**\nAdministrators may observe that version-pinned, force-installed Chrome apps or extensions fail to install on newly enrolled ChromeOS devices, powerwashed devices,",
+    "updates": [
+      {
+        "created": "2026-12-11T18:43:35+00:00",
+        "modified": "2026-12-11T18:43:35+00:00",
+        "when": "2026-12-11T18:43:35+00:00",
+        "text": "# Incident Report\n## Summary\nDuring the reported incident window from 4 December 2026 at 11:16 PT to 8 December 2026 at 22:09 PT (4 days, 10 hours, 53 minutes), version-pinned, force-installed Chrome apps and extensions failed to install or appear pinned on the taskbar for newly enrolled ChromeOS devices, powerwashed devices, and new user sign-ins. The issue occurred after an automated cleanup job misclassified active pins as unpinned following a backend policy-format migration and deleted their hosted packages during sweeps between 20 October and 2 December 2026, affecting device provisioning",
+        "status": "AVAILABLE"
+      },
+      {
+        "created": "2026-12-09T23:43:13+00:00",
+        "modified": "2026-12-11T18:43:35+00:00",
+        "when": "2026-12-09T23:43:13+00:00",
+        "text": "# Preliminary Incident Report\nWe sincerely apologize for the disruption this incident caused to your business. We know how much you rely on Google Chrome OS, and we regret the impact on your productivity. We are working to address the root cause and prevent this from occurring in the future.\nPlease note, this information is based on our best knowledge at the time of posting and is subject to change as our investigation continues. A final Incident Report with preventative actions will be posted once our investigation is complete.\nIf you have experienced an impact outside of what is listed below",
+        "status": "AVAILABLE"
+      }
+    ],
+    "most_recent_update": {
+      "created": "2026-12-11T18:43:35+00:00",
+      "modified": "2026-12-11T18:43:35+00:00",
+      "when": "2026-12-11T18:43:35+00:00",
+      "text": "# Incident Report\n## Summary\nDuring the reported incident window from 4 December 2026 at 11:16 PT to 8 December 2026 at 22:09 PT (4 days, 10 hours, 53 minutes), version-pinned, force-installed Chrome apps and extensions failed to install or appear pinned on the taskbar for newly enrolled ChromeOS devices, powerwashed devices, and new user sign-ins. The issue occurred after an automated cleanup job misclassified active pins as unpinned following a backend policy-format migration and deleted their hosted packages during sweeps between 20 October and 2 December 2026, affecting device provisioning",
+      "status": "AVAILABLE"
+    },
+    "status_impact": "SERVICE_INFORMATION",
+    "severity": "low",
+    "service_key": "RjKbsvuGeE7M1pvBHmvX",
+    "service_name": "ChromeOS",
+    "affected_products": [
+      {
+        "title": "ChromeOS",
+        "id": "RjKbsvuGeE7M1pvBHmvX"
+      }
+    ],
+    "uri": "incidents/oZGf98jg394wcUgUyu8G"
+  },
+  {
+    "id": "B5V4MfnVp97nxoTYbxdX",
+    "number": "9353823205405529898",
+    "begin": "2026-09-18T05:00:00+00:00",
+    "created": "2026-09-22T21:38:51+00:00",
+    "end": "2026-09-24T18:00:00+00:00",
+    "modified": "2026-09-25T00:04:37+00:00",
+    "external_desc": "**Title:**\nGmail Android App users on the latest Gmail Android release may experience issues accessing their inbox.\n**Description:**\nOur engineering team has identified the root cause and is actively working on mitigating the issue.\nWe will provide more information by Tuesday, 2026-09-22 18:00 PDT.\n**Symptoms:**\n- Users on the Gmail Android app are finding that their accounts unexpectedly appear logged out.\n- Upon re-login, the process completes but the app fails to recognize the account.\n- Users receive an error message stating the account is already added.\n**Workaround:**\nThe workaround for ",
+    "updates": [
+      {
+        "created": "2026-09-25T00:04:24+00:00",
+        "modified": "2026-09-25T00:04:37+00:00",
+        "when": "2026-09-25T00:04:24+00:00",
+        "text": "**summary**\nGmail Android App users on the previous Gmail Android release may have experienced issues accessing their inbox.\n**Description**\nThe issue with Gmail Android App has been resolved for all affected users as of Thursday, 2026-09-24 11:00 PDT.\nWe thank you for your patience while we worked on resolving the issue.\n**Symptoms**\nUsers on the Gmail Android app may observe sudden, unexpected account logout.\nUpon re-login, the process completes but the app may fail to recognize the account.\nUsers may receive an error message stating the account is already added.\n**Workaround**\nA fix has bee",
+        "status": "AVAILABLE"
+      },
+      {
+        "created": "2026-09-24T22:29:58+00:00",
+        "modified": "2026-09-25T00:04:24+00:00",
+        "when": "2026-09-24T22:29:58+00:00",
+        "text": "**Title:**\nGmail Android App users on the latest Gmail Android release may experience issues accessing their inbox.\n**Description:**\nOur engineering team has identified the root cause and is rolling out a fix. The updated version of the Gmail app is currently available to an initial group of users to ensure stability, before a global rollout is initiated.\nWe will provide our next update by Thursday, 2026-09-24 18:30 PDT.\n**Symptoms:**\n- Users on the Gmail Android app may observe sudden, unexpected account logout.\n- Upon re-login, the process completes but the app may fail to recognize the acco",
+        "status": "SERVICE_INFORMATION"
+      }
+    ],
+    "most_recent_update": {
+      "created": "2026-09-25T00:04:24+00:00",
+      "modified": "2026-09-25T00:04:37+00:00",
+      "when": "2026-09-25T00:04:24+00:00",
+      "text": "**summary**\nGmail Android App users on the previous Gmail Android release may have experienced issues accessing their inbox.\n**Description**\nThe issue with Gmail Android App has been resolved for all affected users as of Thursday, 2026-09-24 11:00 PDT.\nWe thank you for your patience while we worked on resolving the issue.\n**Symptoms**\nUsers on the Gmail Android app may observe sudden, unexpected account logout.\nUpon re-login, the process completes but the app may fail to recognize the account.\nUsers may receive an error message stating the account is already added.\n**Workaround**\nA fix has bee",
+      "status": "AVAILABLE"
+    },
+    "status_impact": "SERVICE_INFORMATION",
+    "severity": "low",
+    "service_key": "prPt2Yra2CbGsbEm9cpC",
+    "service_name": "Gmail",
+    "affected_products": [
+      {
+        "title": "Gmail",
+        "id": "prPt2Yra2CbGsbEm9cpC"
+      }
+    ],
+    "uri": "incidents/B5V4MfnVp97nxoTYbxdX"
+  },
+  {
+    "id": "PbhPjRTjzPMk4whvjtmJ",
+    "number": "1965115762587368760",
+    "begin": "2026-09-16T14:04:00+00:00",
+    "created": "2026-09-16T16:36:16+00:00",
+    "end": "2026-09-16T14:41:00+00:00",
+    "modified": "2026-09-18T10:06:01+00:00",
+    "external_desc": "**Summary:**\nWe experienced intermittent latency with Google Drive\n**Description:**\nThe issue with Google Drive has been resolved for all affected customers as of Wednesday, 2026-09-16 07:41 PDT.\nWe thank you for your patience while we worked on resolving the issue. **Customer Symptoms:**\nUsers may have been unable to access Google Drive, experienced intermittent latency, or were unexpectedly prompted with CAPTCHAs when attempting to use the service.\n**Workaround:**\nUsers were advised to retry actions.",
+    "updates": [
+      {
+        "created": "2026-09-18T10:06:01+00:00",
+        "modified": "2026-09-18T10:06:01+00:00",
+        "when": "2026-09-18T10:06:01+00:00",
+        "text": "# Incident Report\n## Summary\nOn Wednesday, 16 September 2026, Google Drive experienced an issue where a subset of traffic was dropped for a duration of 39 minutes.\nWe sincerely apologize for the disruption this incident caused to your business. We recognize the critical role Google Cloud plays in your operations and deeply regret the impact on your services. Our engineering teams have resolved the issue and have taken immediate measures to address the incident. Additionally, engineering teams are conducting a comprehensive review of the incident to fully address the root cause and prevent the ",
+        "status": "AVAILABLE"
+      },
+      {
+        "created": "2026-09-16T20:14:08+00:00",
+        "modified": "2026-09-18T10:06:01+00:00",
+        "when": "2026-09-16T20:14:08+00:00",
+        "text": "# Preliminary Incident Report\nWe sincerely apologize for the disruption this incident caused to your business. We know how much you rely on Google Workspace, and we regret the impact on your productivity. We are working to address the root cause and prevent this from occurring in the future.\nPlease note, this information is based on our best knowledge at the time of posting and is subject to change as our investigation continues. A final Incident Report with preventative actions will be posted once our investigation is complete.\nIf you have experienced an impact outside of what is listed below",
+        "status": "AVAILABLE"
+      }
+    ],
+    "most_recent_update": {
+      "created": "2026-09-18T10:06:01+00:00",
+      "modified": "2026-09-18T10:06:01+00:00",
+      "when": "2026-09-18T10:06:01+00:00",
+      "text": "# Incident Report\n## Summary\nOn Wednesday, 16 September 2026, Google Drive experienced an issue where a subset of traffic was dropped for a duration of 39 minutes.\nWe sincerely apologize for the disruption this incident caused to your business. We recognize the critical role Google Cloud plays in your operations and deeply regret the impact on your services. Our engineering teams have resolved the issue and have taken immediate measures to address the incident. Additionally, engineering teams are conducting a comprehensive review of the incident to fully address the root cause and prevent the ",
+      "status": "AVAILABLE"
+    },
+    "status_impact": "SERVICE_DISRUPTION",
+    "severity": "medium",
+    "service_key": "VHNA7p3Z5p3iakj5sA8V",
+    "service_name": "Google Drive",
+    "affected_products": [
+      {
+        "title": "Google Drive",
+        "id": "VHNA7p3Z5p3iakj5sA8V"
+      }
+    ],
+    "uri": "incidents/PbhPjRTjzPMk4whvjtmJ"
+  }
+]

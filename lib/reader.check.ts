@@ -333,6 +333,55 @@ import { azureDevopsItems, azureItems, m365Items } from "./adapters.ts";
 
 }
 
+// Suites, each against a saved real answer (December 2026), then edited for what the day's sample can't show.
+// Each event names the products it touches as its parts. HIG-333.
+import { appleItems, salesforceItems } from "./adapters.ts";
+{
+  const sample = (name: string) => readFileSync(new URL(`./samples/${name}`, import.meta.url), "utf8");
+  const edit = (name: string, change: (j: any) => void) => { const j = JSON.parse(sample(name)); change(j); return JSON.stringify(j); }; // eslint-disable-line @typescript-eslint/no-explicit-any
+  const notJson = (read: (b: string) => unknown) => { assert.throws(() => read("<html>Access denied</html>")); assert.throws(() => read('{"error":"nope"}')); };
+
+  // Google Workspace: Google's incident file. All three finished; the bold "**Title**" heading is not in the title.
+  const gw = googleItems(sample("google-workspace-incidents.json"), "https://www.google.com/appsstatus/dashboard");
+  assert.deepEqual(gw.map((i) => [i.state, i.parts]), [["ok", ["ChromeOS"]], ["ok", ["Gmail"]], ["ok", ["Google Drive"]]]);
+  assert.equal(gw[0].title, "ChromeOS: ChromeOS customers are experiencing issues installing version-pinned apps and extensions."); // the first section, not the rest
+  assert.equal(gw[0].link, "https://www.google.com/appsstatus/dashboard/incidents/oZGf98jg394wcUgUyu8G");
+  assert.equal(rowFrom("googleworkspace", gw).state, "ok");
+  const gwOpen = rowFrom("googleworkspace", googleItems(edit("google-workspace-incidents.json", (j) => { delete j[1].end; })));
+  assert.deepEqual([gwOpen.state, gwOpen.open.map((o) => o.title.split(":")[0])], ["incident", ["Gmail"]]);
+
+  // Salesforce: one Agentforce degradation was open on the day the sample was saved.
+  const sf = salesforceItems(sample("salesforce-active.json"), "https://status.salesforce.com");
+  assert.deepEqual(sf.map((i) => [i.id, i.title, i.state, i.phase, i.impact, i.parts]), [["20004610", "Agentforce: Degradation", "incident", "Active", "minor", ["Agentforce"]]]);
+  assert.deepEqual([sf[0].start.toISOString(), sf[0].link, sf[0].steps.length], ["2026-11-23T16:44:00.000Z", "https://help.salesforce.com/s/issue?id=a02g700000FNXaX", 3]);
+  assert.ok(sf[0].steps[0].at < sf[0].steps[2].at && sf[0].update.startsWith("We've deployed the fix")); // oldest first; newest update
+  assert.equal(rowFrom("salesforce", sf).state, "incident");
+  assert.equal(rowFrom("salesforce", salesforceItems("[]")).state, "ok"); // nothing active: all fine
+  assert.equal(rowFrom("salesforce", salesforceItems(edit("salesforce-active.json", (j) => (j[0].status = "Resolved")))).state, "ok");
+  assert.equal(rowFrom("salesforce", salesforceItems(edit("salesforce-active.json", (j) => (j[0].status = "Some new word")))).state, "incident"); // listed as active: not read as fine
+  notJson(salesforceItems);
+
+  // Apple services: nothing posted on the day. Apple Developer: one past issue listed under five services, read once.
+  assert.deepEqual(appleItems(sample("apple-consumer.json"), "https://www.apple.com/support/systemstatus/"), []);
+  const dev = appleItems(sample("apple-developer.jsonp"), "https://developer.apple.com/system-status/");
+  const iap = dev.find((i) => i.id === "1000006023")!;
+  assert.deepEqual([iap.state, iap.kind, iap.phase, iap.parts!.length, iap.start.toISOString(), iap.end!.toISOString()], ["ok", "incident", "Resolved", 5, "2026-12-09T00:20:00.000Z", "2026-12-09T02:20:00.000Z"]);
+  assert.equal(new Set(dev.map((i) => i.id)).size, dev.length);
+  assert.equal(rowFrom("appledeveloper", dev).state, "ok");
+  const appleOpen = rowFrom("apple", appleItems(edit("apple-consumer.json", (j) => {
+    j.services.find((s: any) => s.serviceName === "App Store").events.push({ messageId: "1", statusType: "Outage", eventStatus: "ongoing", message: "Users are experiencing a problem with this service.", epochStartDate: Date.parse("2026-12-17T06:00:00Z"), epochEndDate: null, usersAffected: "Some users are affected", affectedServices: ["App Store"] }); // eslint-disable-line @typescript-eslint/no-explicit-any
+  })));
+  assert.deepEqual([appleOpen.state, appleOpen.open.map((o) => [o.title, o.phase])], ["incident", [["App Store: Outage", "Outage"]]]);
+  const applePlanned = rowFrom("apple", appleItems(edit("apple-consumer.json", (j) => {
+    j.services[0].events.push({ messageId: "2", statusType: "Maintenance", eventStatus: "upcoming", message: "Scheduled maintenance", epochStartDate: Date.now() + 86_400_000, epochEndDate: Date.now() + 90_000_000, affectedServices: [j.services[0].serviceName] });
+  })));
+  assert.deepEqual([applePlanned.state, applePlanned.planned.length], ["ok", 1]);
+  assert.throws(() => appleItems(edit("apple-consumer.json", (j) => j.services[0].events.push({ messageId: "3", statusType: "Outage", eventStatus: "wobbly" }))), /wobbly/);
+  assert.throws(() => appleItems(edit("apple-consumer.json", (j) => j.services[0].events.push({ messageId: "4", statusType: "Glitch", eventStatus: "ongoing" }))), /Glitch/);
+  notJson(appleItems);
+  console.log("suite adapters: all checks passed");
+}
+
 // Fastly (StatusCast): plain sentences, one feed entry per update, no status word in front. HIG-362.
 {
   assert.equal(classify("Rome (FCO) Maintenance", "The scheduled maintenance has been completed."), "ok"); // "scheduled" inside a finished notice
@@ -382,4 +431,53 @@ import { azureDevopsItems, azureItems, m365Items } from "./adapters.ts";
     Date.now = real;
   }
   console.log("maintenance never hides an outage: all checks passed");
+}
+
+// Status.io feeds (GitLab, CoreWeave, DreamHost…): updates oldest first, "December 16, 2026 2:34PM UTC Resolved - …".
+// Every entry used to read as open with no phase, the first (oldest) word deciding. statusio-coreweave.xml is a real
+// read of Dec 17 2026 plus two HAND-EDITED entries (ids ending beef and cafe): the Argo CD incident with its Resolved
+// update removed, so it is open, and the power maintenance as first announced, moved to Dec 21 so it is still to come.
+// No real feed had an open incident or future maintenance that day.
+import { statusIo } from "./parse.ts";
+{
+  const real = Date.now;
+  Date.now = () => Date.parse("2026-12-16T23:00:00Z");
+  try {
+    const items = readFeed(readFileSync(new URL("./samples/statusio-coreweave.xml", import.meta.url), "utf8")).items;
+    const by = (end: string) => items.find((i) => i.link.endsWith(end))!;
+    const resolved = by("c6cb"), completed = by("ff3c"), active = by("848c"), open = by("beef"), planned = by("cafe");
+    assert.deepEqual([resolved.state, resolved.kind, resolved.phase, resolved.upcoming], ["ok", "incident", "Resolved", false]);
+    assert.deepEqual(resolved.steps.map((s) => s.phase), ["Investigating", "Identified", "Monitoring", "Identified", "Resolved"]);
+    assert.deepEqual([resolved.start.toISOString(), resolved.end?.toISOString()], ["2026-12-16T05:54:00.000Z", "2026-12-16T14:34:00.000Z"]);
+    assert.deepEqual([completed.state, completed.kind, completed.phase, completed.upcoming], ["ok", "maintenance", "Completed", false]);
+    assert.equal(completed.start.toISOString(), "2026-12-14T11:00:00.000Z"); // from "Active", not the announcement
+    assert.deepEqual([active.state, active.kind, active.phase, active.upcoming], ["maintenance", "maintenance", "Active", false]); // under way
+    assert.deepEqual([open.state, open.kind, open.phase, open.end], ["incident", "incident", "Identified", undefined]);
+    assert.deepEqual([planned.state, planned.kind, planned.phase, planned.upcoming], ["maintenance", "maintenance", "Scheduled", true]);
+    const row = rowFrom("coreweave", items);
+    assert.equal(row.state, "incident");
+    assert.deepEqual(row.open.map((o) => [o.kind, o.phase]), [["incident", "Identified"], ["maintenance", "Active"]]);
+    assert.deepEqual(row.planned.map((o) => o.phase), ["Scheduled"]);
+  } finally {
+    Date.now = real;
+  }
+  // GitLab stamps in 24-hour time.
+  const gl = readFeed(readFileSync(new URL("./samples/statusio-gitlab.xml", import.meta.url), "utf8")).items[0];
+  assert.deepEqual([gl.state, gl.kind, gl.phase, gl.steps.length, gl.end?.toISOString()], ["ok", "incident", "Resolved", 3, "2026-12-17T06:25:00.000Z"]);
+  // DreamHost stamps in Pacific time; the item's link is an incident even when its title says "Maintenance".
+  const dh = statusIo("December 14, 2026 1:48PM PST Monitoring - Applying a patch. December 15, 2026 5:10AM PST Resolved - Done.", "https://status.io/pages/incident/575f/1", new Date("2026-12-15T13:10:20Z"))!;
+  assert.deepEqual([dh.phase, dh.said, dh.kind, dh.update], ["Resolved", "ok", "incident", "Done."]);
+  assert.deepEqual(dh.steps.map((s) => s.at.toISOString()), ["2026-12-14T21:48:00.000Z", "2026-12-15T13:10:00.000Z"]);
+  // A word it does not know is not an all clear; cancelled maintenance is over.
+  assert.equal(statusIo("December 15, 2026 5:10AM UTC Postponed - Later.", "https://status.io/pages/incident/a/1", new Date("2026-12-15T05:10:00Z"))!.said, "incident");
+  assert.equal(statusIo("December 15, 2026 5:10AM UTC Paused - Later.", "https://status.io/pages/maintenance/a/1", new Date("2026-12-15T05:10:00Z"))!.said, "maintenance");
+  assert.equal(statusIo("December 15, 2026 5:10AM UTC Cancelled - Not needed.", "https://status.io/pages/maintenance/a/1", new Date("2026-12-15T05:10:00Z"))!.said, "ok");
+  // Statuspage (newest first, "Dec 13, 21:00 UTC") is not mistaken for it and reads as before.
+  assert.equal(statusIo("Dec 13 , 21:00 UTC Resolved - Fine. Dec 13 , 19:47 UTC Investigating - Looking.", "", new Date()), null);
+  const sp = readFeed(
+    `<rss version="2.0"><channel><title>s</title><item><title>Webhooks delayed</title><link>https://www.githubstatus.com/incidents/x</link><pubDate>Sun, 13 Dec 2026 21:00:12 +0000</pubDate>` +
+      `<description>&lt;p&gt;&lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;21:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - Fine.&lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec &lt;var data-var='date'&gt;13&lt;/var&gt;, &lt;var data-var='time'&gt;19:47&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - Looking.&lt;/p&gt;</description></item></channel></rss>`,
+  ).items[0];
+  assert.deepEqual([sp.state, sp.kind, sp.phase, sp.update, sp.steps.map((s) => s.phase)], ["ok", "incident", "Resolved", "Fine.", ["Investigating", "Resolved"]]);
+  console.log("status.io feeds: all checks passed");
 }

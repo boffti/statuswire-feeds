@@ -3,7 +3,7 @@
 // in a browser and in a check against a saved sample.
 import { type Feed, type Item, parseFeed, plain, readFeed, type State } from "./parse.ts";
 
-export type Via = "feed" | "statuspage" | "betterstack" | "posthog" | "ohdear" | "google" | "slack" | "heroku" | "m365" | "azure" | "azuredevops";
+export type Via = "feed" | "statuspage" | "betterstack" | "posthog" | "ohdear" | "google" | "slack" | "heroku" | "m365" | "azure" | "azuredevops" | "salesforce" | "apple";
 // `page` is the vendor's public status page, for formats that give no link of their own.
 export type Adapter = { accept: string; read(body: string, page?: string): Item[] };
 
@@ -217,10 +217,14 @@ export function googleItems(body: string, page = ""): Item[] {
     const ups = arr<NonNullable<Go["updates"]>[number]>(e.updates).map((u) => ({ at: when(u.when), phase: say(u.status), text: (u.text ?? "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim() })).sort((a, b) => a.at.getTime() - b.at.getTime());
     const last = ups.at(-1);
     const done = !!e.end;
-    const desc = (e.external_desc ?? "").replace(/\s+/g, " ").trim();
+    const flat = (s: string) => s.replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
+    const desc = flat(e.external_desc ?? "");
+    // Workspace descriptions come in bold-headed sections ("**Title**", "**Summary:**", "**Description**"): the title is the first one's text.
+    const head = (e.external_desc ?? "").match(/^\s*\*\*\s*(?:title|summary|description)\s*:?\s*\*\*([^]*?)(?=\*\*[^*\n]{1,40}\*\*|$)/i);
+    const line = head ? flat(head[1]) : desc;
     return {
       id: e.id ?? e.uri ?? "",
-      title: [e.service_name, desc.length > 140 ? `${desc.slice(0, 137)}...` : desc].filter(Boolean).join(": "),
+      title: [e.service_name, line.length > 140 ? `${line.slice(0, 137)}...` : line].filter(Boolean).join(": "),
       link: page && e.uri ? `${page.replace(/\/+$/, "")}/${e.uri}` : page,
       date: when(e.modified, e.created, e.begin),
       summary: cut(last?.text ?? desc),
@@ -377,6 +381,99 @@ export function azureDevopsItems(body: string, page = ""): Item[] {
   return newest(items);
 }
 
+// Salesforce's /v1/incidents/active (api.status.salesforce.com): open incidents, each with the products
+// (`serviceKeys`) and instances it touches and its updates. No title: the product and the kind stand in.
+// The list is of active incidents, so an entry is open unless it says it is over.
+// ponytail: planned maintenance is a separate list (/v1/maintenances) and is not read yet.
+type Sf = {
+  id?: number | string; status?: string; type?: string; createdAt?: string; updatedAt?: string; additionalInformation?: string | null;
+  serviceKeys?: string[]; instanceKeys?: string[];
+  IncidentImpacts?: { startTime?: string; endTime?: string | null; severity?: string }[];
+  IncidentEvents?: { type?: string; message?: string; createdAt?: string }[];
+};
+export function salesforceItems(body: string, page = ""): Item[] {
+  const j = JSON.parse(body) as Sf[];
+  if (!Array.isArray(j) || (j.length > 0 && !("IncidentEvents" in j[0] && "serviceKeys" in j[0]))) throw new Error("Not a Salesforce incident list");
+  return newest(j.map((e): Item => {
+    const ups = arr<NonNullable<Sf["IncidentEvents"]>[number]>(e.IncidentEvents)
+      .map((u) => ({ at: when(u.createdAt), phase: words(String(u.type ?? "").replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase()), text: (u.message ?? "").replace(/\s+/g, " ").trim() }))
+      .sort((a, b) => a.at.getTime() - b.at.getTime());
+    const impacts = arr<NonNullable<Sf["IncidentImpacts"]>[number]>(e.IncidentImpacts);
+    const starts = impacts.flatMap((i) => (i.startTime ? [Date.parse(i.startTime)] : []));
+    const done = /^(resolved|closed)$/i.test(e.status ?? "");
+    const last = ups.at(-1);
+    const parts = arr<string>(e.serviceKeys).filter((s) => typeof s === "string");
+    return {
+      id: String(e.id ?? ""),
+      title: [parts.join(", "), words((e.type ?? "Incident").toLowerCase())].filter(Boolean).join(": "),
+      link: e.additionalInformation || page,
+      date: last?.at ?? when(e.updatedAt, e.createdAt),
+      summary: cut(last?.text ?? ""),
+      update: cut(last?.text ?? ""),
+      phase: done ? "Resolved" : words(e.status || "Active"),
+      state: done ? "ok" : "incident",
+      kind: "incident",
+      upcoming: false,
+      start: starts.length ? new Date(Math.min(...starts)) : when(e.createdAt),
+      ...(done && { end: when(e.updatedAt) }),
+      steps: ups.map(({ at, phase, text }) => ({ at, phase, text })),
+      ...said(impacts[0]?.severity),
+      ...(parts.length && { parts }),
+    };
+  }));
+}
+
+// Apple's system status files (consumer services, and the developer one wrapped in `jsonCallback(...)`): every
+// service, each with its recent events. One event is listed under each service it touches, so events are joined
+// by messageId. The words are the ones the page's own code knows: eventStatus "ongoing", "upcoming", "resolved",
+// "completed"; statusType "Outage", "Issue", "Performance", "Maintenance". A word not seen before is not read as fine.
+type Ap = { messageId?: string; statusType?: string; eventStatus?: string; message?: string; epochStartDate?: number | null; epochEndDate?: number | null; usersAffected?: string; affectedServices?: string[] };
+const APPLE_STATUS = new Set(["ongoing", "upcoming", "resolved", "completed"]);
+const APPLE_TYPE = new Set(["outage", "issue", "performance", "maintenance"]);
+export function appleItems(body: string, page = ""): Item[] {
+  const j = JSON.parse(body.trim().replace(/^jsonCallback\(/, "").replace(/\);?$/, "")) as { services?: { serviceName?: string; events?: Ap[] }[] };
+  if (!j || !Array.isArray(j.services)) throw new Error("Not an Apple system status file");
+  const byId = new Map<string, { e: Ap; names: string[] }>();
+  for (const s of j.services)
+    for (const e of arr<Ap>(s.events)) {
+      const status = String(e.eventStatus ?? "").toLowerCase(), type = String(e.statusType ?? "").toLowerCase();
+      if (!APPLE_STATUS.has(status)) throw new Error(`Apple says "${e.eventStatus}" for ${s.serviceName}`);
+      if (!APPLE_TYPE.has(type)) throw new Error(`Apple says "${e.statusType}" for ${s.serviceName}`);
+      const key = e.messageId || `${s.serviceName}#${e.epochStartDate}`;
+      const had = byId.get(key) ?? byId.set(key, { e, names: [] }).get(key)!;
+      if (s.serviceName) had.names.push(s.serviceName);
+    }
+  const now = Date.now();
+  return newest([...byId].map(([id, { e, names }]): Item => {
+    const status = String(e.eventStatus).toLowerCase();
+    const kind = String(e.statusType).toLowerCase() === "maintenance" ? "maintenance" : "incident";
+    const done = status === "resolved" || status === "completed";
+    const start = new Date(e.epochStartDate ?? 0);
+    const end = e.epochEndDate ? new Date(e.epochEndDate) : undefined;
+    const upcoming = status === "upcoming" || (kind === "maintenance" && !done && start.getTime() > now);
+    const parts = [...new Set([...arr<string>(e.affectedServices), ...names])].filter((n) => typeof n === "string");
+    const text = cut([e.message, e.usersAffected].filter(Boolean).join(" ").replace(/\s+/g, " ").trim());
+    const shown = parts.length > 3 ? `${parts.slice(0, 3).join(", ")} and ${parts.length - 3} more` : parts.join(", ");
+    return {
+      id,
+      title: [shown, words(String(e.statusType).toLowerCase())].filter(Boolean).join(": "),
+      link: page,
+      date: upcoming ? start : (done ? (end ?? start) : start),
+      summary: text,
+      update: text,
+      phase: done ? (kind === "maintenance" ? "Completed" : "Resolved") : upcoming ? "Scheduled" : kind === "maintenance" ? "In progress" : words(String(e.statusType).toLowerCase()),
+      state: done ? "ok" : kind,
+      kind,
+      upcoming,
+      start,
+      ...(done && { end: end ?? start }),
+      steps: [],
+      ...said(e.statusType),
+      ...(parts.length && { parts }),
+    };
+  }));
+}
+
 const JSON_ONLY = "application/json, */*;q=0.1";
 export const ADAPTERS: Record<Via, Adapter> = {
   feed: { accept: "application/atom+xml, application/rss+xml, application/xml, text/xml, */*;q=0.1", read: (body) => readFeed(body).items },
@@ -390,6 +487,8 @@ export const ADAPTERS: Record<Via, Adapter> = {
   m365: { accept: JSON_ONLY, read: m365Items },
   azure: { accept: "application/rss+xml, application/xml, text/xml, */*;q=0.1", read: azureItems },
   azuredevops: { accept: JSON_ONLY, read: azureDevopsItems },
+  salesforce: { accept: JSON_ONLY, read: salesforceItems },
+  apple: { accept: "application/json, text/javascript, */*;q=0.1", read: appleItems },
 };
 
 // For the dashboard, which reads in a browser and wants a Feed.

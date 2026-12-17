@@ -1,0 +1,74 @@
+[
+  {
+    "id": 20004610,
+    "externalId": "98200789",
+    "message": {
+      "rootCause": null,
+      "actionPlan": null,
+      "pathToResolution": null
+    },
+    "additionalInformation": "https://help.salesforce.com/s/issue?id=a02g700000FNXaX",
+    "isCore": false,
+    "affectsAll": false,
+    "status": "Active",
+    "type": "Degradation",
+    "createdAt": "2026-11-27T11:05:07.518Z",
+    "updatedAt": "2026-12-11T11:23:59.931Z",
+    "instanceKeys": [
+      "ISR12",
+      "NA247",
+      "USA348",
+      "USA414",
+      "USA592",
+      "USA604",
+      "USA676",
+      "USA678",
+      "USA696",
+      "USA1000",
+      "USA1186",
+      "USA1270",
+      "USA1290"
+    ],
+    "serviceKeys": [
+      "Agentforce"
+    ],
+    "IncidentImpacts": [
+      {
+        "id": 20004952,
+        "startTime": "2026-11-23T16:44:00.000Z",
+        "endTime": null,
+        "type": "featurePerfDegradation",
+        "severity": "minor",
+        "createdAt": "2026-11-27T11:05:07.616Z",
+        "updatedAt": "2026-11-27T11:05:07.620Z",
+        "startTimeCreatedAt": "2026-11-27T11:05:07.616Z",
+        "startTimeModifiedAt": null,
+        "endTimeCreatedAt": null,
+        "endTimeModifiedAt": null
+      }
+    ],
+    "IncidentEvents": [
+      {
+        "id": 20006622,
+        "type": "update",
+        "message": "We've deployed the fix to an additional affected instance and confirmed that customers can now upload media files as expected. We're continuing to deploy the fix across the remaining affected instances.\n\nWe'll provide another update when we have more information, or once we've confirmed the issue is resolved.\n",
+        "createdAt": "2026-12-11T11:21:04.164Z",
+        "updatedAt": "2026-12-11T11:21:04.168Z"
+      },
+      {
+        "id": 20006621,
+        "type": "update",
+        "message": "We deployed the fix for the issue preventing a subset of customers from uploading media files in Media File Management to one of the instances and confirmed that uploads work there. We're continuing to deploy the fix to the remaining affected instances. \nWe'll provide another update when we have more information, or once we've confirmed the issue is resolved.",
+        "createdAt": "2026-12-11T06:56:31.037Z",
+        "updatedAt": "2026-12-11T06:56:31.041Z"
+      },
+      {
+        "id": 20006528,
+        "type": "update",
+        "message": "We’re investigating an issue affecting customers using Agentforce Contact Center (AFCC) Native Voice with Media File Management enabled. Affected customers are unable to upload new media files, such as automated voice prompts and hold music, which may prevent administrators from completing their IVR setup and configuration. Existing media files and live calls remain unaffected. We’ve identified a file access permissions issue that is preventing uploads in affected orgs, and we are working to restore functionality.\n\nWe’ll provide another update in 30 minutes, or sooner if additional information becomes available.",
+        "createdAt": "2026-11-27T11:14:25.150Z",
+        "updatedAt": "2026-11-27T11:14:25.154Z"
+      }
+    ]
+  }
+]
