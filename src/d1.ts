@@ -11,27 +11,54 @@ export type Sql = {
 export type Stmt = { bind(...values: unknown[]): Stmt; all<T>(): Promise<{ results: T[] }> };
 
 const UPSERT_ROW = "INSERT INTO vendors (id, row) VALUES (?, ?) ON CONFLICT (id) DO UPDATE SET row = excluded.row";
+// The state log: a row for each vendor whose state now differs from its last logged one, so it writes only on a
+// change, and running it twice writes nothing. "Could not read" counts from the first failed read, as the published
+// snapshot does; `fails` only paces retries, so it is not logged. `at` is when the change was stored: it happened
+// since the vendor's previous read. Comparing every vendor, not just the saved ones, means a change stored by
+// anything else (an older build, a batch that failed half way) is caught at the next save.
+// ponytail: about 750 rows read per save (every vendor and its last log row); compare only the saved ids if reads ever matter.
+const LOG = `INSERT INTO vendor_log (vendor, at, state, reason)
+SELECT id, ?, state, reason FROM (SELECT id, CASE WHEN json_extract(row, '$.unread') IS NOT NULL THEN 'unread' ELSE json_extract(row, '$.state') END AS state,
+  substr(json_extract(row, '$.unread'), 1, 200) AS reason FROM vendors) v
+WHERE json_array(v.state, v.reason) IS NOT (SELECT json_array(l.state, l.reason) FROM vendor_log l WHERE l.vendor = v.id ORDER BY l.at DESC, l.seq DESC LIMIT 1)`;
 // The WHERE keeps an unchanged incident from being written again: a vendor's whole list is passed in
 // whenever any one entry changes.
+// `updated_at` (published as `at`) moves only when a published column changes: the stored-only ones (STORED) are
+// filled in on rows written before they existed without moving them. `end_inferred` is always 0 here: an incident
+// the source lists has, if any, the source's own end.
 const COLUMNS = ["link", "title", "kind", "state", "phase", "started_at", "ended_at", "upcoming"];
-const UPSERT_INCIDENT = `INSERT INTO incidents (vendor, id, ${COLUMNS.join(", ")}, updated_at) VALUES (?, ?, ${COLUMNS.map(() => "?").join(", ")}, ?)
-ON CONFLICT (vendor, id) DO UPDATE SET ${[...COLUMNS, "updated_at"].map((c) => `${c} = excluded.${c}`).join(", ")}
-WHERE ${COLUMNS.map((c) => `${c} IS NOT excluded.${c}`).join(" OR ")}`;
+const STORED = ["impact", "parts", "end_inferred"];
+const differs = (cols: string[]) => cols.map((c) => `${c} IS NOT excluded.${c}`).join(" OR ");
+const UPSERT_INCIDENT = `INSERT INTO incidents (vendor, id, ${[...COLUMNS, ...STORED].join(", ")}, updated_at) VALUES (?, ?, ${[...COLUMNS, ...STORED].map(() => "?").join(", ")}, ?)
+ON CONFLICT (vendor, id) DO UPDATE SET ${[...COLUMNS, ...STORED].map((c) => `${c} = excluded.${c}`).join(", ")},
+  updated_at = CASE WHEN ${differs(COLUMNS)} THEN excluded.updated_at ELSE updated_at END
+WHERE ${differs([...COLUMNS, ...STORED])}`;
 // Some sources list only what is open (Statuspage's summary), so the only sign an incident ended is that
 // it is gone. The ids travel as one JSON value, which keeps the statement inside D1's 100-value limit.
 // ponytail: a read that parses but comes back short closes entries that are still open; the next full read
 // reopens them. Require two reads in a row before closing if that ever shows up in the history.
 // A planned window that drops off the page (cancelled, or a source that marked it finished but still planned)
-// is closed too, so nothing stays "upcoming" forever. An end it already had is kept.
-const CLOSE_UNLISTED = `UPDATE incidents SET state = 'ok', upcoming = 0, phase = 'No longer listed', ended_at = COALESCE(ended_at, ?), updated_at = ?
-WHERE vendor = ? AND (state != 'ok' OR upcoming = 1) AND id NOT IN (SELECT value FROM json_each(?))`;
-// Every step of every listed incident, as one JSON value: [incident, at, n, phase, body, stamped]. `n` tells
-// apart steps stamped the same minute. A step seen again keeps the text it had when it was newest; sources
-// carry only the newest update's text.
-const UPSERT_UPDATES = `INSERT INTO incident_updates (vendor, incident, at, n, phase, body, stamped)
-SELECT ?, json_extract(value, '$[0]'), json_extract(value, '$[1]'), json_extract(value, '$[2]'), json_extract(value, '$[3]'), json_extract(value, '$[4]'), json_extract(value, '$[5]') FROM json_each(?) WHERE true
-ON CONFLICT (vendor, incident, at, n) DO UPDATE SET phase = excluded.phase, body = CASE WHEN excluded.body != '' THEN excluded.body ELSE body END, stamped = excluded.stamped
-WHERE phase IS NOT excluded.phase OR stamped IS NOT excluded.stamped OR (excluded.body != '' AND body IS NOT excluded.body)`;
+// is closed too, so nothing stays "upcoming" forever. An end it already had is kept; an end set here is marked
+// `end_inferred`, so statistics can leave it out (SET reads the row as it was, so ended_at here is the old one).
+// It also marks rows an older build closed this way after migration 0003 ran (its backfill rule, on rows already
+// closed), touching nothing else on them, so a deploy that lags the migration heals at the vendor's next record.
+const CLOSE_UNLISTED = `UPDATE incidents SET state = 'ok', upcoming = 0, phase = 'No longer listed', ended_at = COALESCE(ended_at, ?),
+  updated_at = CASE WHEN state = 'ok' AND upcoming = 0 THEN updated_at ELSE ? END,
+  end_inferred = CASE WHEN ended_at IS NULL OR (state = 'ok' AND upcoming = 0) THEN 1 ELSE end_inferred END
+WHERE vendor = ? AND ((state != 'ok' OR upcoming = 1) AND id NOT IN (SELECT value FROM json_each(?))
+  OR state = 'ok' AND upcoming = 0 AND phase = 'No longer listed' AND ended_at = updated_at AND end_inferred = 0)`;
+// Every step of one listed incident, as one JSON value: [incident, at, n, phase, body, stamped, step_text]. `n` tells
+// apart steps stamped the same minute. `body` is what the detail publishes: the newest update's text, which a step
+// seen again keeps. `step_text` is each step's own text where the source gives it (null where not), kept unpublished;
+// a later read without it keeps the one stored. One statement per incident: with every step's text, one vendor's
+// whole list could pass D1's 2 MB limit on a single value. ponytail: one incident with ~900 full-length steps still
+// would; split its steps across statements then.
+const UPSERT_UPDATES = `INSERT INTO incident_updates (vendor, incident, at, n, phase, body, stamped, step_text)
+SELECT ?, json_extract(value, '$[0]'), json_extract(value, '$[1]'), json_extract(value, '$[2]'), json_extract(value, '$[3]'), json_extract(value, '$[4]'), json_extract(value, '$[5]'), json_extract(value, '$[6]') FROM json_each(?) WHERE true
+ON CONFLICT (vendor, incident, at, n) DO UPDATE SET phase = excluded.phase, body = CASE WHEN excluded.body != '' THEN excluded.body ELSE body END, stamped = excluded.stamped,
+  step_text = COALESCE(excluded.step_text, step_text)
+WHERE phase IS NOT excluded.phase OR stamped IS NOT excluded.stamped OR (excluded.body != '' AND body IS NOT excluded.body)
+  OR (excluded.step_text IS NOT NULL AND step_text IS NOT excluded.step_text)`;
 // A vendor's recent history: anything still open (planned windows not yet begun are open), and whatever
 // finished, or is dated, since the cutoff. ponytail: capped at 200 incidents; page it if a vendor ever has more in a month.
 const HISTORY = `SELECT id, link, title, kind, state, phase, started_at, ended_at, updated_at, upcoming,
@@ -43,20 +70,24 @@ const CHUNK = 50; // statements per batch; a batch is one transaction and counts
 const ms = (d?: Date) => (d && !Number.isNaN(d.getTime()) ? d.getTime() : null);
 // Vendor text, kept to a sane size.
 const text = (s: unknown, max: number) => String(s ?? "").slice(0, max);
+// The same, but absent stays absent (NULL), never "".
+const maybe = (s: unknown, max: number) => (s == null ? null : text(s, max));
+// Up to 20 component names, as JSON; NULL where the source names none.
+const parts = (i: Item) => (i.parts ? JSON.stringify(i.parts.slice(0, 20).map((p) => text(p, 100))) : null);
 
 // The steps to keep for one item, oldest first. The newest carries the item's update text. A source that stamps
 // no steps gives one per read, at the item's date and marked unstamped, so its story still builds up as it is read.
 // ponytail: Oh Dear's newest step is the recovery but its text is the warning's; fix there if it matters.
-function story(i: Item): [string, number, number, string, string, number][] {
+function story(i: Item): [string, number, number, string, string, number, string | null][] {
   const id = text(i.id, 300);
   const stamped = i.steps.length > 0;
-  const list = stamped ? i.steps.map((s) => [ms(s.at), text(s.phase, 100)] as const) : [[ms(i.date), text(i.phase, 100)] as const];
+  const list = stamped ? i.steps.map((s) => [ms(s.at), text(s.phase, 100), maybe(s.text, 2000)] as const) : [[ms(i.date), text(i.phase, 100), null] as const];
   const seen = new Map<number, number>(); // steps so far at each instant
-  return list.flatMap(([at, phase], k) => {
+  return list.flatMap(([at, phase, own], k) => {
     if (!at || at <= 0) return [];
     const n = seen.get(at) ?? 0;
     seen.set(at, n + 1);
-    return [[id, at, n, phase, k === list.length - 1 ? text(i.update, 2000) : "", stamped ? 1 : 0]];
+    return [[id, at, n, phase, k === list.length - 1 ? text(i.update, 2000) : "", stamped ? 1 : 0, own]];
   });
 }
 
@@ -68,12 +99,16 @@ export function d1(sql: Sql, now: () => number): Db & { history: History } {
   };
   return {
     rows: async () => (await sql.prepare("SELECT row FROM vendors").all<{ row: string }>()).results.map((r) => JSON.parse(r.row) as Row),
-    save: (rows) => batches(rows.map((r) => sql.prepare(UPSERT_ROW).bind(r.id, JSON.stringify(r)))),
+    save: async (rows) => {
+      await batches(rows.map((r) => sql.prepare(UPSERT_ROW).bind(r.id, JSON.stringify(r))));
+      // Apart from the rows, so a log that fails costs only the log: the next save logs whatever still differs.
+      await sql.batch([sql.prepare(LOG).bind(now())]).catch((e) => console.error(`vendor log was not written: ${e instanceof Error ? e.message : e}`));
+    },
     record: (vendor, items: Item[]) => {
       const kept = items.filter((i) => ms(i.start) !== null); // no start time, no place in a history
       return batches([
-        ...kept.map((i) => sql.prepare(UPSERT_INCIDENT).bind(vendor, text(i.id, 300), text(i.link, 500), text(i.title, 500), i.kind, i.state, text(i.phase, 100), ms(i.start), ms(i.end), i.upcoming ? 1 : 0, ms(i.date) ?? now())),
-        sql.prepare(UPSERT_UPDATES).bind(vendor, JSON.stringify(kept.flatMap(story))),
+        ...kept.map((i) => sql.prepare(UPSERT_INCIDENT).bind(vendor, text(i.id, 300), text(i.link, 500), text(i.title, 500), i.kind, i.state, text(i.phase, 100), ms(i.start), ms(i.end), i.upcoming ? 1 : 0, maybe(i.impact, 50), parts(i), 0, ms(i.date) ?? now())),
+        ...kept.map(story).filter((s) => s.length).map((s) => sql.prepare(UPSERT_UPDATES).bind(vendor, JSON.stringify(s))),
         sql.prepare(CLOSE_UNLISTED).bind(now(), now(), vendor, JSON.stringify(items.map((i) => text(i.id, 300)))),
       ]);
     },

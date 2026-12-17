@@ -33,6 +33,10 @@ assert.deepEqual(s.map((x) => [x.phase, x.at.toISOString()]), [
   ["Update", "2026-12-13T19:47:00.000Z"],
   ["Resolved", "2026-12-13T21:00:00.000Z"],
 ]);
+assert.deepEqual(s.map((x) => x.text), ["Looking.", "Failed over.", "Fine."]); // each update's own text
+// An entry cut at its length limit may have cut the oldest update short: that one gets no text, not part of one.
+const cut = steps(`Dec 13 , 21:00 UTC Resolved - Fine. Dec 13 , 18:01 UTC Investigating - ${"x".repeat(2000)}`.slice(0, 2000), new Date("2026-12-13T21:05:00Z"));
+assert.deepEqual(cut.map((x) => x.text), [undefined, "Fine."]);
 // December stamps on a January post belong to the previous year
 assert.equal(steps("Dec 31 , 23:50 UTC Investigating - x", new Date("2027-01-01T01:00:00Z"))[0].at.toISOString(), "2026-12-31T23:50:00.000Z");
 // Local-time stamps become real instants. Apify stamps in CET: 16:04 CET is 15:04 UTC.
@@ -124,6 +128,17 @@ import { readFeed, currentState } from "./parse.ts";
   await cycle(env, v), minute++, await cycle(env, v);
   assert.equal(sent.length, n + 2);
   assert.equal(sent.at(-1), null); // and never conditionally while something is open
+
+  // A read that fails with no message at all (an Error without one, or a thrown "") is still a failed read.
+  for (const thrown of [new Error(""), ""]) {
+    answer = () => { throw thrown; };
+    await cycle(env, v), minute++;
+    assert.deepEqual([seen().unread, seen().state], ["The status page could not be read", "incident"]); // last known state, said to be stale
+    assert.equal(turns(rows.get("a"), "a"), 8); // and paced as a failure: tried again next minute
+    answer = () => new Response(feed("Investigating"), { headers: { etag: "2" } });
+    await cycle(env, v), minute++;
+    assert.equal(seen().unread, undefined);
+  }
   console.log("reader: all checks passed");
 }
 
@@ -141,6 +156,12 @@ import { named, rowFrom } from "./reader.ts";
   assert.ok(plugin.steps[0].at < plugin.steps[1].at); // oldest first
   assert.equal(plugin.start.toISOString(), "2026-12-15T20:25:28.000Z"); // no started_at here, so when it was opened
   assert.ok(plugin.update.length > 20 && plugin.link.startsWith("https://"));
+  // An older update whose body is not text is still read, not taken for a page that could not be read.
+  const odd = JSON.parse(readFileSync(new URL("./samples/statuspage-summary.json", import.meta.url), "utf8"));
+  odd.incidents[0].incident_updates.at(-1).body = 42;
+  odd.incidents[1].incident_updates.at(-1).body = { html: "x" };
+  const oddText = (k: number) => statuspageItems(JSON.stringify(odd)).find((i) => i.id === odd.incidents[k].id)!.steps[0].text;
+  assert.deepEqual([oddText(0), oddText(1)], ["42", "[object Object]"]);
   const lhr = by("LHR"), ewr = by("EWR");
   assert.deepEqual([lhr.state, lhr.kind, lhr.phase, lhr.upcoming], ["maintenance", "maintenance", "In progress", false]);
   assert.deepEqual([ewr.kind, ewr.upcoming, ewr.start.toISOString()], ["maintenance", true, "2026-12-16T07:00:00.000Z"]); // starts when scheduled, not when announced
@@ -215,6 +236,8 @@ import { googleItems, herokuItems, ohdearItems, posthogItems, slackItems } from 
   const down = named(ohdearItems(edit("ohdear.json", (j) => { j.monitors.ungrouped[0].status = "down"; j.summarizedStatus = "down"; }), "https://status.laravel.com")).find((i) => i.phase === "Down")!;
   assert.equal(down.id, `https://status.laravel.com#${new Date().toISOString().slice(0, 10)}T00:00:00.000Z`);
   notJson(ohdearItems);
+  // A resolved entry whose text is not text still closes its incident.
+  assert.equal(ohdearItems(edit("ohdear.json", (j) => { for (const d of Object.values<any>(j.updatesPerDay)) for (const u of Object.values<any>(d)) if (u.severity === "resolved") u.text = 7; })).length, od.length); // eslint-disable-line @typescript-eslint/no-explicit-any
 
   // Google's format (Firebase): finished incidents; one with its end removed is open.
   const go = googleItems(sample("google-incidents.json"), "https://status.firebase.google.com");

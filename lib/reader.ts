@@ -100,7 +100,8 @@ async function check(env: Env, v: Vendor, row?: Row): Promise<{ row: Row; items?
     return JSON.stringify(next) === JSON.stringify(row) ? undefined : { row: next, items };
   } catch (e) {
     // Never green when blind: keep what was last known, but say it could not be read.
-    const unread = e instanceof Error && e.name === "TimeoutError" ? "The status page did not answer in time" : e instanceof Error ? e.message : String(e);
+    // An error with no message still gives a reason: an empty one would read as "fine" everywhere it is tested.
+    const unread = (e instanceof Error && e.name === "TimeoutError" ? "The status page did not answer in time" : e instanceof Error ? e.message : String(e)) || "The status page could not be read";
     const fails = Math.min((row?.fails ?? 0) + 1, 2);
     if (row?.unread === unread && row.fails === fails) return;
     return { row: { ...(row ?? { id: v.id, state: "ok", open: [], planned: [], blind: true }), unread, fails } };
@@ -129,7 +130,7 @@ export const DETAIL_DAYS = 30;
 
 // One vendor's detail: its state and about a month of incidents, each with every update, oldest first.
 // Close to the dashboard's Feed: an incident is an Item with `date` = `at`, `update` = the last update's text
-// and `steps` = `updates`. ponytail: no `parts`; no adapter passes a vendor's components through yet.
+// and `steps` = `updates`. ponytail: no `parts`; components are stored (incidents.parts), not published.
 export function detail(id: string, row: Row | undefined, past: Past[], now: number) {
   const iso = (ms: number) => new Date(ms).toISOString();
   const incidents = past.map((p) => {
