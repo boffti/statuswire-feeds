@@ -9,6 +9,8 @@ The rules both repos follow are written once, in the dashboard repo: [statuswire
 ## What it reads
 
 - **Vendor status pages.** Only the pages in the vendor list (`lib/feeds.ts` and `lib/catalog.json`). It asks for each page's public feed or data file with a plain GET request.
+- **By the reading rules** written in the dashboard repo: [How vendor pages are read](https://github.com/boffti/statuswire/blob/main/TRUST.md#how-vendor-pages-are-read). It sends its own user agent, reads at a polite pace, and does not get past a bot check, a CAPTCHA or a sign-in. It does not read `robots.txt` itself; it reads only the addresses in the vendor list.
+- **Two kinds of address that `robots.txt` disallows**, because the vendor itself documents or links them for machine reading. Atlassian Statuspage's JSON files at `/api/v2/`, which each Statuspage site documents on its own `/api` page, while its `robots.txt` says `Disallow: /api/`. A status.io page's own RSS feed at `/pages/<id>/rss`, which the page links for feed readers, while its `robots.txt` says `Disallow: /pages/*`. GitLab's feed is one of these.
 - **Nothing you type.** The public addresses accept only GET and HEAD, and read no request body.
 - **Nothing secret.** The worker has no passwords, keys or tokens. Its only bindings are the database and the file bucket.
 

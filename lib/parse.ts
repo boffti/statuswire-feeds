@@ -103,6 +103,39 @@ export function steps(summary: string, date: Date): { at: Date; phase: string; t
   return raw.map((x) => ({ at: new Date(x.at.getTime() - off), phase: x.phase, ...(x.text !== undefined && { text: x.text }) })).reverse();
 }
 
+// Status.io (status.gitlab.com, CoreWeave, DreamHost…) lists updates OLDEST first, each stamped with its year:
+// "December 11, 2026 8:40PM UTC Scheduled - text December 14, 2026 11:00AM UTC Active - text". The last one is
+// where the event stands. Its links say which sort it is: status.io/pages/incident/… or /pages/maintenance/….
+// Read from the whole entry, not the cut summary: oldest first means the cut would drop the newest update.
+const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+const SIO = /([A-Z][a-z]{2,8}) (\d{1,2}), (\d{4}) (\d{1,2}):(\d{2}) ?([AP]M)? ([A-Z]{2,5})\s+([A-Za-z][A-Za-z ]{1,20}?)\s+-\s+/g;
+type Said = State | "scheduled";
+export function statusIo(body: string, link: string, date: Date): { phase: string; update: string; said: Said; kind: Kind; steps: Item["steps"] } | null {
+  const found = [...body.matchAll(SIO)].filter((m) => MONTHS.includes(m[1].toLowerCase()));
+  if (!found.length || found[0].index !== 0) return null;
+  const raw = found.map((m, k) => {
+    const [, mon, d, y, h, min, ap, zone, phase] = m;
+    const hour = (Number(h) % (ap ? 12 : 24)) + (ap === "PM" ? 12 : 0);
+    const at = new Date(Date.UTC(Number(y), MONTHS.indexOf(mon.toLowerCase()), Number(d), hour, Number(min)));
+    return { at, zone, phase, text: body.slice(m.index + m[0].length, found[k + 1]?.index ?? body.length).trim() };
+  });
+  const last = raw.at(-1)!;
+  const off = zoneOffset(last.zone, last.at, date);
+  const p = last.phase.toLowerCase();
+  const kind: Kind = /\/pages\/maintenance\//.test(link) || (!/\/pages\/incident\//.test(link) && raw.some((x) => /^(scheduled|planned|active|in progress|completed?)$/i.test(x.phase))) ? "maintenance" : "incident";
+  // Over when it says so; planned while only announced; any other word, known or not, means still open.
+  // ponytail: the feed gives a window's times only in prose, so "Scheduled" stays planned until the page posts "Active".
+  const said: Said = /^(resolved|completed?|cancell?ed)$/.test(p) ? "ok" : kind === "maintenance" && /^(scheduled|planned)$/.test(p) ? "scheduled" : kind;
+  return {
+    phase: last.phase,
+    update: last.text,
+    said,
+    kind,
+    // a zone we can't place: claim no times rather than wrong ones
+    steps: off === undefined ? [] : raw.map((x) => ({ at: new Date(x.at.getTime() - off), phase: x.phase, text: x.text })),
+  };
+}
+
 // Google Cloud: "Incident began at 2026-10-19 23:00 and ended at 2026-10-20 05:08 (all times are US/Pacific)".
 function pacific(local: string): Date {
   const guess = new Date(`${local.replace(" ", "T")}:00Z`);
@@ -126,10 +159,11 @@ function build(title: string, raw: Raw[]): Feed {
     const summary = r.body.slice(0, SUMMARY);
     const link = r.link;
     const date = new Date(r.date || 0);
-    const said = classify(title, summary);
-    const { update, phase } = splitUpdate(summary);
+    const sio = statusIo(r.body, link, date);
+    const said = sio?.said ?? classify(title, summary);
+    const { update, phase } = sio ?? splitUpdate(summary);
     // Statuspage uses "In progress" and "Completed" only for maintenance windows.
-    const kind: Kind =
+    const kind: Kind = sio ? sio.kind :
       said === "scheduled" || said === "maintenance" || /^(completed|in progress|scheduled)$/i.test(phase) ||
       /maintenance|scheduled/i.test(`${title} ${phase} ${update.slice(0, 200)}`)
         ? "maintenance"
@@ -144,11 +178,11 @@ function build(title: string, raw: Raw[]): Feed {
     let state: State = c === "scheduled" || upcoming ? "maintenance" : c;
     if (state !== "ok" && Date.now() - date.getTime() > STALE_MS) state = "ok";
     if (kind === "notice") state = "ok"; // announcements aren't outages
-    const st = steps(summary, date);
+    const st = sio?.steps ?? steps(summary, date);
     const g = st.length ? null : googleSpan(summary);
     // ponytail: feeds with one stamp (incident.io, Slack) give a point in time, not a span
-    // Maintenance is announced ("Scheduled") long before it starts; count from "In progress".
-    const begun = kind === "maintenance" ? st.find((x) => /in progress/i.test(x.phase)) : undefined;
+    // Maintenance is announced ("Scheduled") long before it starts; count from "In progress" (Status.io: "Active").
+    const begun = kind === "maintenance" ? st.find((x) => /in progress|active/i.test(x.phase)) : undefined;
     const start = begun?.at ?? st[0]?.at ?? g?.start ?? date;
     const end = state !== "ok" ? undefined : (st.at(-1)?.at ?? g?.end ?? date);
     // ponytail: no impact or parts from a feed: Statuspage's names them only in prose ("This incident affected: …").

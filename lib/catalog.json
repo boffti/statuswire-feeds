@@ -665,6 +665,14 @@
   "health": true
  },
  {
+  "id": "dreamhost",
+  "name": "DreamHost",
+  "category": "Hosting",
+  "domain": "dreamhost.com",
+  "url": "https://www.dreamhoststatus.com/pages/575f0f606826303142000510/rss",
+  "page": "https://www.dreamhoststatus.com"
+ },
+ {
   "id": "laravelforge",
   "name": "Laravel Forge",
   "category": "Hosting",
@@ -894,6 +902,14 @@
   "url": "https://status.civo.com/index.xml",
   "page": "https://status.civo.com",
   "relay": true
+ },
+ {
+  "id": "coreweave",
+  "name": "CoreWeave",
+  "category": "Cloud",
+  "domain": "coreweave.com",
+  "url": "https://status.coreweave.com/pages/5e126e998f2f032e1f8f0f4b/rss",
+  "page": "https://status.coreweave.com"
  },
  {
   "id": "lambda",
@@ -1780,6 +1796,14 @@
   "relay": true
  },
  {
+  "id": "bamboohr",
+  "name": "BambooHR",
+  "category": "HR",
+  "domain": "bamboohr.com",
+  "url": "https://status.bamboohr.com/pages/54f0de009d6f51e7140002b7/rss",
+  "page": "https://status.bamboohr.com"
+ },
+ {
   "id": "greenhouse",
   "name": "Greenhouse",
   "category": "HR",
@@ -1880,6 +1904,14 @@
   "health": true
  },
  {
+  "id": "neon",
+  "name": "Neon",
+  "category": "Data",
+  "domain": "neon.tech",
+  "url": "https://neonstatus.com/pages/6878fc85709daa75be6c7e3c/rss",
+  "page": "https://neonstatus.com"
+ },
+ {
   "id": "turso",
   "name": "Turso",
   "category": "Data",
@@ -1905,6 +1937,14 @@
   "url": "https://status.snowflake.com/history.atom",
   "page": "https://status.snowflake.com",
   "health": true
+ },
+ {
+  "id": "databricks",
+  "name": "Databricks",
+  "category": "Data",
+  "domain": "databricks.com",
+  "url": "https://status.databricks.com/pages/5cf02dde58a00904bda41926/rss",
+  "page": "https://status.databricks.com"
  },
  {
   "id": "elastic",
@@ -2005,6 +2045,14 @@
   "page": "https://www.xatastatus.com",
   "relay": true,
   "health": true
+ },
+ {
+  "id": "singlestore",
+  "name": "SingleStore",
+  "category": "Data",
+  "domain": "singlestore.com",
+  "url": "https://status.singlestore.com/pages/5f75344c593ae004ba02aaa6/rss",
+  "page": "https://status.singlestore.com"
  },
  {
   "id": "tinybird",
@@ -2136,6 +2184,14 @@
   "relay": true
  },
  {
+  "id": "dashlane",
+  "name": "Dashlane",
+  "category": "Security",
+  "domain": "dashlane.com",
+  "url": "https://status.dashlane.com/pages/5aabcb89fccc4b04d3774443/rss",
+  "page": "https://status.dashlane.com"
+ },
+ {
   "id": "duo",
   "name": "Duo",
   "category": "Security",
@@ -2198,6 +2254,14 @@
   "page": "https://status.infisical.com",
   "relay": true,
   "health": true
+ },
+ {
+  "id": "letsencrypt",
+  "name": "Let's Encrypt",
+  "category": "Security",
+  "domain": "letsencrypt.org",
+  "url": "https://letsencrypt.status.io/pages/55957a99e800baa4470002da/rss",
+  "page": "https://letsencrypt.status.io"
  },
  {
   "id": "digicert",
@@ -3006,6 +3070,14 @@
   "health": true
  },
  {
+  "id": "commercetools",
+  "name": "commercetools",
+  "category": "Commerce",
+  "domain": "commercetools.com",
+  "url": "https://status.commercetools.com/pages/56e4295370fe4ece420002bb/rss",
+  "page": "https://status.commercetools.com"
+ },
+ {
   "id": "medusa",
   "name": "Medusa",
   "category": "Commerce",
@@ -3057,6 +3129,14 @@
   "url": "https://status.twitch.com/history.atom",
   "page": "https://status.twitch.com",
   "health": true
+ },
+ {
+  "id": "brightcove",
+  "name": "Brightcove",
+  "category": "Media",
+  "domain": "brightcove.com",
+  "url": "https://status.brightcove.com/pages/534ec4a0b79718bb73000083/rss",
+  "page": "https://status.brightcove.com"
  },
  {
   "id": "jwplayer",
