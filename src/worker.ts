@@ -2,7 +2,7 @@
 // what the reader published. All the logic lives in lib/, which knows nothing about Cloudflare.
 import { POPULAR } from "../lib/feeds.ts";
 import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
-import { d1, r2 } from "./d1.ts";
+import { alone, d1, r2 } from "./d1.ts";
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit.
 type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit };
@@ -28,12 +28,13 @@ const KNOWN = new Set(POPULAR.map((v) => v.id));
 const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, name, category, page, ...(domain && { domain }) })) });
 
 export default {
-  // ponytail: nothing stops a pass that runs over a minute from overlapping the next, and the older one
-  // then saves last. Passes take seconds; take a lock (a row in D1) if the logs ever show one near a minute.
+  // A pass still running when the next minute's starts keeps it from running (see `alone` in d1.ts).
   async scheduled(_controller, env) {
+    const start = Date.now();
     // The runtime's fetch has to be called as a plain function, so it is wrapped and not handed over as is.
-    const out = await cycle({ db: d1(env.DB, Date.now), files: r2(env.FILES), clock: { now: Date.now }, fetch: (input, init) => fetch(input, init) }, POPULAR);
-    console.log(`read ${out.read}, changed ${out.changed}, ${out.published ? "published" : "nothing to publish"}`);
+    const out = await alone(env.DB, Date.now, () => cycle({ db: d1(env.DB, Date.now), files: r2(env.FILES), clock: { now: Date.now }, fetch: (input, init) => fetch(input, init) }, POPULAR));
+    // On Cloudflare the clock moves only at reads and writes, so this is the pass's time up to its last write.
+    console.log(out ? `read ${out.read}, changed ${out.changed}, ${out.published ? "published" : "nothing to publish"}, took ${Date.now() - start} ms` : "skipped: another pass is still running");
   },
 
   async fetch(request, env) {
