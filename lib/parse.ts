@@ -13,7 +13,9 @@ export type Item = {
   upcoming: boolean;
   start: Date; // when it began, as best the feed tells
   end?: Date; // when it was resolved; undefined while open
-  steps: { at: Date; phase: string }[]; // every stamped update, oldest first (Statuspage only)
+  steps: { at: Date; phase: string; text?: string }[]; // every stamped update, oldest first; `text` where the source gives each one's own
+  impact?: string; // how bad, in the source's own word (Statuspage's "major", Google's "high"); absent where it gives none
+  parts?: string[]; // the components the source says it touches, by name; absent where it names none
 };
 export type Feed = { title: string; items: Item[] };
 
@@ -82,19 +84,23 @@ export function zoneOffset(zone: string, newest: Date, date: Date): number | und
 // and step back a year when that lands in the future (a Dec incident posted in Jan).
 // ponytail: one offset per item, so an incident that spans a clock change is an hour out on one side
 const STEP = new RegExp(`(${STAMP.source})\\s+([A-Za-z][A-Za-z ]{1,20}?)\\s+-\\s+`, "g");
-export function steps(summary: string, date: Date): { at: Date; phase: string }[] {
-  const raw = [...summary.matchAll(STEP)]
-    .map((m) => {
+const SUMMARY = 2000; // characters of a feed entry's text kept
+export function steps(summary: string, date: Date): { at: Date; phase: string; text?: string }[] {
+  const found = [...summary.matchAll(STEP)];
+  const raw = found
+    .map((m, k) => {
       const zone = / ([A-Z]{2,5})$/.exec(m[1])![1];
       let at = new Date(`${m[1].replace(/\s+,|,/g, "").slice(0, -zone.length - 1)} ${date.getUTCFullYear()} UTC`);
       if (at.getTime() > date.getTime() + 86_400_000 * 31) at = new Date(at.setUTCFullYear(at.getUTCFullYear() - 1));
-      return { at, phase: m[2], zone };
+      // Each update's text runs to the next stamp. The oldest runs to the end, which may be where the entry was cut: no text then.
+      const to = found[k + 1]?.index ?? (summary.length < SUMMARY ? summary.length : -1);
+      return { at, phase: m[2], zone, ...(to >= 0 && { text: summary.slice(m.index + m[0].length, to).trim() }) };
     })
     .filter((x) => !isNaN(x.at.getTime()));
   if (!raw.length) return [];
   const off = zoneOffset(raw[0].zone, raw[0].at, date);
   if (off === undefined) return []; // a zone we can't place: claim no times rather than wrong ones
-  return raw.map((x) => ({ at: new Date(x.at.getTime() - off), phase: x.phase })).reverse();
+  return raw.map((x) => ({ at: new Date(x.at.getTime() - off), phase: x.phase, ...(x.text !== undefined && { text: x.text }) })).reverse();
 }
 
 // Google Cloud: "Incident began at 2026-10-19 23:00 and ended at 2026-10-20 05:08 (all times are US/Pacific)".
@@ -117,7 +123,7 @@ type Raw = { id: string; title: string; link: string; date: string; body: string
 function build(title: string, raw: Raw[]): Feed {
   const items = raw.slice(0, 60).map((r): Item => {
     const title = r.title;
-    const summary = r.body.slice(0, 2000);
+    const summary = r.body.slice(0, SUMMARY);
     const link = r.link;
     const date = new Date(r.date || 0);
     const said = classify(title, summary);
@@ -145,6 +151,8 @@ function build(title: string, raw: Raw[]): Feed {
     const begun = kind === "maintenance" ? st.find((x) => /in progress/i.test(x.phase)) : undefined;
     const start = begun?.at ?? st[0]?.at ?? g?.start ?? date;
     const end = state !== "ok" ? undefined : (st.at(-1)?.at ?? g?.end ?? date);
+    // ponytail: no impact or parts from a feed: Statuspage's names them only in prose ("This incident affected: …").
+    // Read the vendor's summary JSON instead if statistics need them.
     return { id: r.id || link, title, link, date, summary, update, phase, state, kind, upcoming, start, end, steps: st };
   });
   items.sort((a, b) => b.date.getTime() - a.date.getTime());
