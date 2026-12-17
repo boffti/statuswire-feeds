@@ -8,10 +8,10 @@
     "check": "node --experimental-strip-types --no-warnings lib/reader.check.ts && node --experimental-strip-types --no-warnings lib/wall-file.check.ts && node --experimental-strip-types --no-warnings src/d1.check.ts && node --experimental-strip-types --no-warnings src/worker.check.ts && node --experimental-strip-types --no-warnings scripts/outbound.check.ts && tsc --noEmit",
     "read": "node --experimental-strip-types --no-warnings scripts/read.ts",
     "wall:check": "node --experimental-strip-types --no-warnings scripts/wall-check.ts",
-    "dev": "wrangler dev --test-scheduled",
-    "migrate:local": "wrangler d1 migrations apply statuswire --local",
-    "migrate": "wrangler d1 migrations apply statuswire --remote",
-    "deploy": "pnpm migrate && wrangler deploy"
+    "dev": "WRANGLER_SEND_METRICS=false wrangler dev --test-scheduled",
+    "migrate:local": "WRANGLER_SEND_METRICS=false wrangler d1 migrations apply statuswire --local",
+    "migrate": "WRANGLER_SEND_METRICS=false wrangler d1 migrations apply statuswire --remote",
+    "deploy": "pnpm migrate && WRANGLER_SEND_METRICS=false wrangler deploy"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261214.1",

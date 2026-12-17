@@ -41,13 +41,22 @@ The code makes no other outbound request. [`outbound.json`](outbound.json) lists
 
 ## Logs
 
-`wrangler.jsonc` turns on Cloudflare's Workers Logs (`observability.enabled`). Cloudflare's documentation says these logs hold request details, can include client IP addresses, and are kept for up to 7 days. ([Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/)) Whoever runs the worker can read them. Set `observability.enabled` to `false` to stop that.
+`wrangler.jsonc` keeps Cloudflare's Workers Logs on (`observability.logs.enabled`) for the worker's own lines, and turns off the record Cloudflare would otherwise write for every request (`observability.logs.invocation_logs: false`). ([Wrangler configuration](https://developers.cloudflare.com/workers/wrangler/configuration/#observability))
+
+What is kept is what the code writes with `console.log` and `console.error`, plus errors the worker does not catch:
+
+- Each once-a-minute run: how many vendors it read and changed, and whether it published.
+- When something fails: which vendor's history or detail could not be read or written, and why, or that the change log could not be written.
+
+None of these lines contains a caller's address, headers or IP address. The request record, which holds the request's address, headers (including `CF-Connecting-IP`, the caller's IP address) and Cloudflare's facts about the caller such as country, is not written. ([Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/#invocation-logs))
+
+The logs are stored in the Cloudflare account that runs the worker, for seven days, and whoever runs the worker can read them. ([Observability pricing](https://developers.cloudflare.com/observability/pricing/)) Set `observability.logs.enabled` to `false` to keep no logs at all.
 
 ## Running your own copy
 
 The database and the bucket are created in your own Cloudflare account, and the project has no access to them. The `database_id` in `wrangler.jsonc` is the project's database: create your own and replace it. Your worker sends requests to vendors and nowhere else.
 
-`wrangler` itself sends anonymous usage data to Cloudflare unless you set `WRANGLER_SEND_METRICS=false`. ([Wrangler telemetry](https://github.com/cloudflare/workers-sdk/blob/main/packages/wrangler/telemetry.md)) `pnpm install` downloads packages from the npm registry.
+`wrangler` itself sends usage data about each command to Cloudflare unless told not to. `pnpm dev`, `pnpm migrate`, `pnpm migrate:local`, `pnpm deploy` and the release workflow set `WRANGLER_SEND_METRICS=false`. If you run `wrangler` yourself, set it too. ([Wrangler telemetry](https://github.com/cloudflare/workers-sdk/blob/main/packages/wrangler/telemetry.md)) `wrangler deploy` would also send Cloudflare the names and versions of this project's npm packages; `wrangler.jsonc` turns that off (`dependencies_instrumentation`). ([Wrangler configuration](https://developers.cloudflare.com/workers/wrangler/configuration/)) `pnpm install` downloads packages from the npm registry.
 
 ## Reporting a problem
 
