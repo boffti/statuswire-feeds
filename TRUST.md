@@ -20,6 +20,7 @@ The rules both repos follow are written once, in the dashboard repo: [statuswire
 | Database, table `vendor_log` | Each change in a vendor's state (ok, incident, maintenance, or could not be read, with why), and when it was stored. One row per change; none while nothing changes | Kept with no limit. The code never deletes a row. |
 | Database, table `incidents` | Every incident and maintenance window seen: vendor, link, title, kind, state, start and end. Also its impact and the components it touched, as the source gives them, and whether its end was inferred because the source stopped listing it | Kept with no limit. The code never deletes a row. |
 | Database, table `incident_updates` | Each update a vendor posted on an incident: its time, its status word, its text as published, and its own text where the source gives each update's | Kept with no limit. The code never deletes a row. |
+| Database, table `pass_lock` | While a reader pass runs, one row: a random id for that pass and when the row lapses (15 minutes on) | Deleted when the pass ends; ignored once it lapses |
 | File bucket, `v1/current.json` | The published snapshot of every vendor's state | Overwritten. Only the latest is kept. |
 | A local folder `.reader/`, only with `pnpm read` | The same, as files, on your machine | Until you delete it |
 

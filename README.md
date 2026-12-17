@@ -104,6 +104,7 @@ flowchart LR
 ```
 
 - **The reader** asks each vendor only for what changed since last time. Vendors with an open incident are read every minute; quiet ones every few minutes.
+- **One pass at a time.** A pass that starts while the last one is still running does nothing, so an older read can never overwrite a newer one. A pass that is killed holds the next ones off for at most 15 minutes.
 - **A quiet cycle writes nothing.** Only real changes reach the database and the published files. A few vendors change their caching headers on every read; their row is saved each time, and nothing else is.
 - **A failed read is never shown as "all clear".** If an adapter breaks, that vendor is marked "could not read" in the same cycle.
 - **Some of what it stores is for statistics and is not published.** A log of each vendor's changes of state, "could not read" and why included; each incident's impact and components as the source gives them, and whether its end was inferred; and each update's own text. A vendor removed from the catalogue keeps its last logged state, so statistics use the catalogue to decide which vendors count. None of it changes the files above. See [TRUST.md](TRUST.md#what-it-stores).

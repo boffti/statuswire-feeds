@@ -6,7 +6,7 @@ import { DatabaseSync } from "node:sqlite";
 import { ADAPTERS, statuspageItems, type Via } from "../lib/adapters.ts";
 import { type Item, readFeed } from "../lib/parse.ts";
 import { detail, named, type Row, snapshot } from "../lib/reader.ts";
-import { d1, type Sql, type Stmt } from "./d1.ts";
+import { alone, d1, LOCK_MS, type Sql, type Stmt } from "./d1.ts";
 
 const db = new DatabaseSync(":memory:");
 const migrations = new URL("../migrations/", import.meta.url);
@@ -230,6 +230,57 @@ assert.deepEqual(db.prepare("SELECT body, step_text FROM incident_updates WHERE 
   assert.deepEqual([(nolog.prepare("SELECT id FROM vendors").all()).map((r) => r.id), said.length], [["s"], 1]);
 }
 console.log("d1 storage: all checks passed");
+
+// Two passes started together on one database: one runs, the other does nothing. Each takes the lock before
+// either looks to see who holds it, as two passes on Cloudflare can.
+{
+  const base = new DatabaseSync(":memory:");
+  for (const f of readdirSync(migrations).filter((f) => f.endsWith(".sql")).sort()) base.exec(readFileSync(new URL(f, migrations), "utf8"));
+  const at = (t: number) => () => t;
+  const ran: string[] = [];
+  const pass = (name: string, until?: Promise<unknown>) => async () => { ran.push(name); await until; return name; };
+  let finish = () => {};
+  const a = alone(over(base), at(0), pass("a", new Promise<void>((r) => (finish = r))));
+  const b = alone(over(base), at(0), pass("b"));
+  assert.equal(await b, undefined);
+  finish();
+  assert.deepEqual([await a, ran], ["a", ["a"]]);
+  // A pass lets go when it ends, and when it throws.
+  assert.equal(await alone(over(base), at(1), pass("c")), "c");
+  await assert.rejects(alone(over(base), at(2), async () => { throw new Error("feed parser crashed"); }), /feed parser crashed/);
+  assert.equal(await alone(over(base), at(3), pass("d")), "d");
+  // A pass killed outright never lets go: its lock holds until it lapses, then the next pass runs.
+  void alone(over(base), at(10), () => new Promise(() => {}));
+  assert.equal(await alone(over(base), at(10 + LOCK_MS - 1), pass("too soon")), undefined);
+  assert.equal(await alone(over(base), at(10 + LOCK_MS), pass("e")), "e");
+  // One that lets go after its lock lapsed frees only its own, never the lock a later pass took since.
+  let slowEnds = () => {}, laterEnds = () => {};
+  const slow = alone(over(base), at(100 * LOCK_MS), pass("slow", new Promise<void>((r) => (slowEnds = r))));
+  await new Promise((r) => setImmediate(r)); // slow holds the lock and is running
+  const later = alone(over(base), at(101 * LOCK_MS), pass("later", new Promise<void>((r) => (laterEnds = r))));
+  await new Promise((r) => setImmediate(r));
+  slowEnds();
+  assert.equal(await slow, "slow");
+  assert.equal(await alone(over(base), at(101 * LOCK_MS), pass("while later runs")), undefined);
+  laterEnds();
+  assert.equal(await later, "later");
+  assert.deepEqual(ran, ["a", "c", "d", "e", "slow", "later"]);
+  assert.equal((base.prepare("SELECT COUNT(*) AS n FROM pass_lock").get() as { n: number }).n, 0);
+  // Deployed before migration 0004: the pass runs unlocked, as before, and says so. Any other failure runs nothing.
+  const said: unknown[] = [];
+  const err = console.error;
+  console.error = (m: unknown) => void said.push(m);
+  try {
+    const bare = new DatabaseSync(":memory:");
+    assert.equal(await alone(over(bare), at(0), pass("unlocked")), "unlocked");
+    const busy: Sql = { prepare: () => { throw new Error("D1_ERROR: database is overloaded"); }, batch: async () => {} };
+    await assert.rejects(alone(busy, at(0), pass("never")), /overloaded/);
+  } finally {
+    console.error = err;
+  }
+  assert.deepEqual([ran.slice(6), said.length], [["unlocked"], 1]);
+  console.log("pass lock: all checks passed");
+}
 
 // The new migration on a database the old schema already filled, as the hosted one is: old rows keep their meaning,
 // the end of one closed as no longer listed is marked inferred and no other is, and the code then works on it.

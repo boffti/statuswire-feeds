@@ -66,6 +66,38 @@ const HISTORY = `SELECT id, link, title, kind, state, phase, started_at, ended_a
 FROM incidents i WHERE vendor = ? AND (state != 'ok' OR COALESCE(ended_at, updated_at) >= ?)
 ORDER BY updated_at DESC LIMIT 200`;
 const CHUNK = 50; // statements per batch; a batch is one transaction and counts as one query
+// A pass started before the last one finished would save and publish what it read, and if it finished last, put back
+// what the newer pass had replaced. So a pass first takes the lock, in one statement: the database runs statements
+// one at a time, so of two passes one gets it, and the other does nothing. The lock lapses LOCK_MS after it was
+// taken whether or not its holder let go. 15 minutes is the longest Cloudflare lets a scheduled run go on, so a pass
+// is always over when its lock lapses. (One pass is at most 250 reads, 6 at a time, 8 seconds each: under 6 minutes
+// of reading.) ponytail: a pass killed outright (over its CPU time, say) never lets go, so it holds the next passes
+// off for up to 15 minutes; shorten this towards the reading bound if the logs ever show that.
+export const LOCK_MS = 15 * 60_000;
+const TAKE = `INSERT INTO pass_lock (name, holder, expires) VALUES ('pass', ?, ?)
+ON CONFLICT (name) DO UPDATE SET holder = excluded.holder, expires = excluded.expires WHERE pass_lock.expires <= ?`;
+const message = (e: unknown) => (e instanceof Error ? e.message : String(e));
+
+// Runs `pass` unless another pass holds the lock; then it returns undefined and runs nothing.
+export async function alone<T>(sql: Sql, now: () => number, pass: () => Promise<T>): Promise<T | undefined> {
+  const me = crypto.randomUUID();
+  const at = now();
+  try {
+    await sql.prepare(TAKE).bind(me, at + LOCK_MS, at).all();
+    const [lock] = (await sql.prepare("SELECT holder FROM pass_lock WHERE name = 'pass'").all<{ holder: string }>()).results;
+    if (lock?.holder !== me) return undefined;
+  } catch (e) {
+    // This build deployed before its migration: run unlocked, as builds before it did, rather than not at all.
+    if (!message(e).includes("no such table: pass_lock")) throw e;
+    console.error("pass lock table missing (migration 0004 not applied): running unlocked");
+    return pass();
+  }
+  try {
+    return await pass();
+  } finally {
+    await sql.prepare("DELETE FROM pass_lock WHERE name = 'pass' AND holder = ?").bind(me).all().catch((e) => console.error(`pass lock not freed, it lapses on its own: ${message(e)}`));
+  }
+}
 
 const ms = (d?: Date) => (d && !Number.isNaN(d.getTime()) ? d.getTime() : null);
 // Vendor text, kept to a sane size.
