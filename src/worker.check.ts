@@ -16,7 +16,8 @@ const snap = await ask("/v1/current.json", bucket('{"v":1}'));
 assert.deepEqual([snap.status, await snap.text(), snap.headers.get("content-type"), snap.headers.get("access-control-allow-origin"), snap.headers.get("cache-control")], [200, '{"v":1}', "application/json; charset=utf-8", "*", "public, max-age=30"]);
 const list = (await (await ask("/v1/vendors.json", bucket())).json()) as { v: number; vendors: Record<string, unknown>[] };
 assert.ok(list.v === 1 && list.vendors.length > 300);
-assert.deepEqual([...new Set(list.vendors.flatMap(Object.keys))].sort(), ["category", "domain", "id", "name", "page"]); // where to look, not how we read it
+assert.deepEqual([...new Set(list.vendors.flatMap(Object.keys))].sort(), ["category", "domain", "id", "name", "number", "page"]); // where to look, not how we read it
+assert.ok(list.vendors.every((v) => Number.isInteger(v.number))); // every vendor has its permanent number
 assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (await ask("/nope", bucket())).status], [405, 404]);
 
 // One vendor's detail: read from the database (the queries themselves are checked in d1.check.ts), same headers
