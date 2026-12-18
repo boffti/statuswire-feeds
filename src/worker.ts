@@ -5,9 +5,11 @@ import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
 import { alone, d1, r2 } from "./d1.ts";
 import NUMBERS from "../lib/numbers.json" with { type: "json" };
 import { badge, badgeState } from "../lib/badge.ts";
+import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
 
-// LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit.
-type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit };
+// LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
+// served as static files through this code (wrangler.jsonc, `assets`).
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher };
 
 // Sent with every answer. Public data: any site may read it, and nobody need ask more than twice a minute.
 // The answers are data, never a page: nothing in them may run, be framed, or be guessed to be another type.
@@ -25,6 +27,10 @@ const PUBLIC = { ...SAFE, "cache-control": "public, max-age=30" };
 const fail = (status: number, text: string, wait: number) => new Response(text, { status, headers: { ...SAFE, "cache-control": "no-store", "retry-after": String(wait) } });
 // A badge is kept a minute, as often as the reader runs. One that could not be drawn from the snapshot is not kept.
 const svg = (body: string, status = 200) => new Response(body, { status, headers: { "content-type": "image/svg+xml; charset=utf-8", ...SAFE, "cache-control": status === 200 ? "public, max-age=60" : "no-store" } });
+// A logo changes only when a maintainer runs scripts/logos.ts and deploys, so it is kept a week. The sandbox keeps an
+// SVG opened on its own from running anything, on top of the content-security-policy every answer has.
+const IMAGE = { png: "image/png", svg: "image/svg+xml" };
+const image = (body: ReadableStream | null, ext: "png" | "svg") => new Response(body, { headers: { "content-type": IMAGE[ext], ...SAFE, "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; sandbox", "cache-control": "public, max-age=604800" } });
 const json = (body: string) => new Response(body, { headers: { "content-type": "application/json; charset=utf-8", ...PUBLIC } });
 
 // The catalogue, as the world sees it: who is covered and where their status page is. Not how we read them.
@@ -32,7 +38,9 @@ const json = (body: string) => new Response(body, { headers: { "content-type": "
 const KNOWN = new Set(POPULAR.map((v) => v.id));
 const NAME = new Map(POPULAR.map((v) => [v.id, v.name]));
 const NUMBER = NUMBERS as Record<string, number>;
-const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }) })) });
+// Which vendors have a logo, and its file type. Collected by hand with scripts/logos.ts; see logos/.
+const LOGO = LOGO_INDEX as Record<string, { ext: "png" | "svg" }>;
+const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }), ...(LOGO[id] && { logo: true }) })) });
 
 export default {
   // A pass still running when the next minute's starts keeps it from running (see `alone` in d1.ts).
@@ -52,6 +60,15 @@ export default {
     if (url.search) return new Response(null, { status: 308, headers: { ...PUBLIC, location: url.pathname } });
     const path = url.pathname.replace(/^\/+/, "");
     if (path === "v1/vendors.json") return json(VENDORS);
+    // A vendor's logo, from the files deployed with this code: no storage read, so not counted against the limit.
+    // A vendor without one (or an id the catalogue does not know) gets a 404 the browser may keep an hour.
+    const logo = /^v1\/logo\/([a-z0-9-]+)$/.exec(path)?.[1];
+    if (path.startsWith("v1/logo/")) {
+      const entry = logo && Object.hasOwn(LOGO, logo) && KNOWN.has(logo) ? LOGO[logo] : undefined;
+      const file = entry && env.LOGOS ? await env.LOGOS.fetch(new URL(`/${logo}.${entry.ext}`, url)) : undefined;
+      if (file?.ok) return image(file.body, entry!.ext);
+      return new Response("No logo for this vendor", { status: 404, headers: { ...SAFE, "cache-control": "public, max-age=3600" } });
+    }
     // An id the catalogue does not know gets a grey badge at once, without a storage read. Its text is not echoed back.
     const asked = /^v1\/badge\/(.+)\.svg$/.exec(path)?.[1];
     if (asked !== undefined && !KNOWN.has(asked)) return svg(badge("statuswire", "unknown"), 404);
@@ -81,6 +98,6 @@ export default {
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json or /v1/badge/<id>.svg", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/badge/<id>.svg or /v1/logo/<id>", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;

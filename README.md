@@ -29,13 +29,14 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | Address | Contents |
 | --- | --- |
 | `/v1/current.json` | Every vendor's state right now, in one small file |
-| `/v1/vendors.json` | The catalogue: name, category, status page and permanent number of every vendor covered |
+| `/v1/vendors.json` | The catalogue: name, category, status page and permanent number of every vendor covered, and `logo: true` for each one with a logo |
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
 | `/v1/badge/<id>.svg` | A small status badge for one vendor, "<name> \| operational", "incident", "maintenance" or "unknown", drawn from `/v1/current.json`. "unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a grey "unknown" badge with status 404. |
+| `/v1/logo/<id>` | The vendor's logo: a square PNG (128 pixels, or 64 where the site only had a small icon) or a small SVG. `404` for a vendor without one. |
 
 The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up.
 
-- Answers are kept at Cloudflare's edge for 30 seconds, and badges for 60, so asking more often gets the same answer.
+- Answers are kept at Cloudflare's edge for 30 seconds, badges for 60, and logos for a week, so asking more often gets the same answer.
 - A failure is never kept.
 - A query string is not part of an address: the service redirects to the plain one.
 - One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count.
@@ -221,6 +222,20 @@ Where things are:
 | `lib/samples/` | Saved real answers the checks run against |
 | `src/worker.ts`, `src/d1.ts` | The Cloudflare side: timer, D1, R2 and the public addresses |
 | `migrations/` | The database schema |
+
+## Logos
+
+Each vendor's logo is the icon its own website gives browsers: the `apple-touch-icon`, a web manifest icon, a `<link rel="icon">`, or `/favicon.ico`, from the vendor's own domain or, failing that, its status page. The marks belong to their owners; they are shown only to say which service is which, as a browser tab or bookmark does.
+
+They are collected once, by a maintainer, and kept in this repo, so a copy you run has them too:
+
+```bash
+pnpm logos                       # reads only vendors that have no logo yet
+pnpm logos -- --only github,npm  # reads these again
+pnpm logos -- --again            # reads every vendor again
+```
+
+The script follows the [good manners](#good-manners) below and the reading rules: one request at a time per site with a pause, `robots.txt` obeyed for pages and the usual icon addresses, and an icon the page itself links read even where `robots.txt` does not allow it, as the reading rules permit. It stops at a bot check or sign-in and never retries. It keeps a square icon of 64 pixels or more where there is one, scales it to 128 pixels (a smaller one to 64), and stores it as `logos/<id>.png`; a small plain SVG is kept as `logos/<id>.svg` when there is no such icon. A hosting platform's default icon (see `GENERIC` in `lib/icon.ts`) is never used. A mark drawn only in white on a clear background is redrawn in near-black, so it shows on the wall's light chip. `lib/logos.json` lists each logo, where it came from, and its tone. At the end it prints how many vendors have one and which do not.
 
 ## Describe a wall in a file
 
