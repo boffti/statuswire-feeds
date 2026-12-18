@@ -16,7 +16,8 @@ const snap = await ask("/v1/current.json", bucket('{"v":1}'));
 assert.deepEqual([snap.status, await snap.text(), snap.headers.get("content-type"), snap.headers.get("access-control-allow-origin"), snap.headers.get("cache-control")], [200, '{"v":1}', "application/json; charset=utf-8", "*", "public, max-age=30"]);
 const list = (await (await ask("/v1/vendors.json", bucket())).json()) as { v: number; vendors: Record<string, unknown>[] };
 assert.ok(list.v === 1 && list.vendors.length > 300);
-assert.deepEqual([...new Set(list.vendors.flatMap(Object.keys))].sort(), ["category", "domain", "id", "name", "number", "page"]); // where to look, not how we read it
+assert.deepEqual([...new Set(list.vendors.flatMap(Object.keys))].sort(), ["category", "domain", "id", "logo", "name", "number", "page"]); // where to look, not how we read it
+assert.ok(list.vendors.every((v) => v.logo === undefined || v.logo === true));
 assert.ok(list.vendors.every((v) => Number.isInteger(v.number))); // every vendor has its permanent number
 assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (await ask("/nope", bucket())).status], [405, 404]);
 
@@ -33,6 +34,30 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   assert.deepEqual([nope.status, nope.headers.get("cache-control"), body.includes(">unknown</text>"), body.includes("no-such-vendor"), reads], [404, "no-store", true, false, 2]);
   const early = await ask("/v1/badge/github.svg", bucket());
   assert.deepEqual([early.status, early.headers.get("cache-control"), (await early.text()).includes(">unknown</text>")], [503, "no-store", true]); // nothing published yet
+}
+
+// Logos: the deployed file for a vendor that has one, kept a week, readable from any site, never run as a page. No
+// storage read and no rate limit. Anything else is a 404, and an odd id never reaches the files.
+{
+  const index = (await import("../lib/logos.json", { with: { type: "json" } })).default as Record<string, { ext: string }>;
+  const id = Object.keys(index)[0];
+  const asked: string[] = [];
+  const LOGOS = { fetch: async (u: URL) => (asked.push(u.pathname), new Response(u.pathname === `/${id}.${index[id].ext}` ? "image bytes" : "nope", { status: u.pathname === `/${id}.${index[id].ext}` ? 200 : 404 })) };
+  const LIMIT = { limit: async () => ({ success: false }) }; // would refuse anything it is asked about
+  const logo = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: bucket(), LOGOS, LIMIT } as never);
+  if (id) {
+    const ok = await logo(`/v1/logo/${id}`);
+    assert.deepEqual([ok.status, await ok.text(), ok.headers.get("content-type"), ok.headers.get("cache-control"), ok.headers.get("access-control-allow-origin"), ok.headers.get("x-content-type-options")], [200, "image bytes", index[id].ext === "svg" ? "image/svg+xml" : "image/png", "public, max-age=604800", "*", "nosniff"]);
+    assert.match(ok.headers.get("content-security-policy")!, /default-src 'none'.*sandbox/);
+    assert.equal(list.vendors.find((v) => v.id === id)!.logo, true);
+  }
+  const none = (await import("../lib/feeds.ts")).POPULAR.find((v) => !index[v.id]);
+  for (const path of [...(none ? [`/v1/logo/${none.id}`] : []), "/v1/logo/no-such-vendor", "/v1/logo/..%2Fwrangler.jsonc", "/v1/logo/github.png", "/v1/logo/toString"]) {
+    const res = await logo(path);
+    assert.deepEqual([path, res.status, res.headers.get("cache-control")], [path, 404, "public, max-age=3600"]);
+  }
+  if (none) assert.equal(list.vendors.find((v) => v.id === none.id)!.logo, undefined);
+  assert.deepEqual(asked, id ? [`/${id}.${index[id].ext}`] : []);
 }
 
 // One vendor's detail: read from the database (the queries themselves are checked in d1.check.ts), same headers

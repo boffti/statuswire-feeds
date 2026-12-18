@@ -11,8 +11,9 @@ The rules both repos follow are written once, in the dashboard repo: [statuswire
 - **Vendor status pages.** Only the pages in the vendor list (`lib/feeds.ts` and `lib/catalog.json`). It asks for each page's public feed or data file with a plain GET request.
 - **By the reading rules** written in the dashboard repo: [How vendor pages are read](https://github.com/boffti/statuswire/blob/main/TRUST.md#how-vendor-pages-are-read). It sends its own user agent, reads at a polite pace, and does not get past a bot check, a CAPTCHA or a sign-in. It does not read `robots.txt` itself; it reads only the addresses in the vendor list.
 - **Two kinds of address that `robots.txt` disallows**, because the vendor itself documents or links them for machine reading. Atlassian Statuspage's JSON files at `/api/v2/`, which each Statuspage site documents on its own `/api` page, while its `robots.txt` says `Disallow: /api/`. A status.io page's own RSS feed at `/pages/<id>/rss`, which the page links for feed readers, while its `robots.txt` says `Disallow: /pages/*`. GitLab's feed is one of these.
+- **Vendor websites, once, by hand, for logos.** `pnpm logos` (scripts/logos.ts) is run by a maintainer, never by the worker. For each vendor it reads the home page of the vendor's own domain, and its status page when that gave no good icon, then the icons those pages link and `/apple-touch-icon.png` and `/favicon.ico`. It sends the same user agent, asks one site one thing at a time with a pause, obeys `robots.txt` for pages and those two usual addresses, and reads an icon the page itself links even where `robots.txt` does not allow it, since the vendor points readers at it. It stops at a bot check or sign-in and does not retry. The files it keeps are decoded and checked as images before they are stored; nothing it reads is run.
 - **Nothing you type.** The public addresses accept only GET and HEAD, and read no request body.
-- **Nothing secret.** The worker has no passwords, keys or tokens. Its only bindings are the database and the file bucket.
+- **Nothing secret.** The worker has no passwords, keys or tokens. Its only bindings are the database, the file bucket, the rate limit and the logo files.
 
 ## What it stores
 
@@ -24,6 +25,7 @@ The rules both repos follow are written once, in the dashboard repo: [statuswire
 | Database, table `incident_updates` | Each update a vendor posted on an incident: its time, its status word, its text as published, and its own text where the source gives each update's | Kept with no limit. The code never deletes a row. |
 | Database, table `pass_lock` | While a reader pass runs, one row: a random id for that pass and when the row lapses (15 minutes on) | Deleted when the pass ends; ignored once it lapses |
 | File bucket, `v1/current.json` | The published snapshot of every vendor's state | Overwritten. Only the latest is kept. |
+| This repo, `logos/` and `lib/logos.json` | One small PNG or SVG per vendor that has a logo, and where each came from. Deployed with the worker as static files | Until a maintainer runs `pnpm logos` again |
 | A local folder `.reader/`, only with `pnpm read` | The same, as files, on your machine | Until you delete it |
 
 All of this is public vendor data. None of it comes from people, and the code does not record who reads the published files or who loads a badge. A badge shown on a page is loaded by each viewer's browser, or by whatever displays that page, and reaches the worker like any other request.
@@ -35,11 +37,12 @@ All of this is public vendor data. None of it comes from people, and the code do
 | From | To | What |
 | --- | --- | --- |
 | The worker, once a minute | Each vendor that is due | A GET request with `user-agent: statuswire/0.1 (+status feed reader)`. The vendor sees the worker's address and nothing about you. |
-| The public addresses | Whoever asks | The published files, and the badges drawn from them. Any website may read them or show a badge. |
+| The public addresses | Whoever asks | The published files, the badges drawn from them, and the vendor logos. Any website may read them or show a badge or logo. A wall that shows logos asks for one per vendor on it, so the worker's host sees which catalogue vendors that wall shows; the code does not store or log it. |
+| `pnpm logos`, on a maintainer's machine, when run | Each vendor's own website and status page | GET requests for the home page and its icons, with the same user agent. The vendor sees that machine's address. |
 
-Cloudflare keeps each answer at its edge for 30 seconds and serves it without running the worker. When an answer has to be read from storage, the worker counts the caller's IP address against a limit of 300 a minute. Cloudflare holds that count; the code does not store the address or write it to a log line.
+Cloudflare keeps each answer at its edge for 30 seconds (a logo for a week) and serves it without running the worker. When an answer has to be read from storage, the worker counts the caller's IP address against a limit of 300 a minute. Cloudflare holds that count; the code does not store the address or write it to a log line.
 
-The code makes no other outbound request. [`outbound.json`](outbound.json) lists every outside address written in the source apart from the vendor list, and `pnpm check` fails if the source names one that is not on it.
+The worker makes no other outbound request. [`outbound.json`](outbound.json) lists every outside address written in the source apart from the vendor list, and `pnpm check` fails if the source names one that is not on it.
 
 ## Logs
 

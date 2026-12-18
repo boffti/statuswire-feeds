@@ -21,6 +21,9 @@
   ],
   // Self-hosting: `wrangler r2 bucket create statuswire-feeds` first.
   "r2_buckets": [{ "binding": "FILES", "bucket_name": "statuswire-feeds" }],
+  // The vendor logos in logos/, deployed with the worker and read through the LOGOS binding at /v1/logo/<id>.
+  // run_worker_first: every request reaches the code above first, so the files are never served at their own paths.
+  "assets": { "directory": "./logos", "binding": "LOGOS", "run_worker_first": true },
   // Cloudflare keeps each answer for its max-age (30 seconds) and serves it without running the worker.
   "cache": { "enabled": true },
   // How many storage reads one address may cause a minute, in each Cloudflare location. Cached answers don't count.
