@@ -20,6 +20,21 @@ assert.deepEqual([...new Set(list.vendors.flatMap(Object.keys))].sort(), ["categ
 assert.ok(list.vendors.every((v) => Number.isInteger(v.number))); // every vendor has its permanent number
 assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (await ask("/nope", bucket())).status], [405, 404]);
 
+// Badges: drawn from the snapshot, an SVG kept a minute, readable from any site. An unknown id costs no read.
+{
+  let reads = 0;
+  const snapFile = { get: async () => (reads++, { text: async () => '{"v":1,"vendors":{"github":{"state":"incident"},"slack":{"state":"ok","unread":"timed out"}}}' }) };
+  const gh = await ask("/v1/badge/github.svg", snapFile);
+  assert.deepEqual([gh.status, gh.headers.get("content-type"), gh.headers.get("cache-control"), gh.headers.get("access-control-allow-origin"), gh.headers.get("set-cookie")], [200, "image/svg+xml; charset=utf-8", "public, max-age=60", "*", null]);
+  assert.ok((await gh.text()).includes(">incident</text>"));
+  assert.ok((await (await ask("/v1/badge/slack.svg", snapFile)).text()).includes(">unknown</text>")); // its last read failed
+  const nope = await ask("/v1/badge/no-such-vendor.svg", snapFile);
+  const body = await nope.text();
+  assert.deepEqual([nope.status, nope.headers.get("cache-control"), body.includes(">unknown</text>"), body.includes("no-such-vendor"), reads], [404, "no-store", true, false, 2]);
+  const early = await ask("/v1/badge/github.svg", bucket());
+  assert.deepEqual([early.status, early.headers.get("cache-control"), (await early.text()).includes(">unknown</text>")], [503, "no-store", true]); // nothing published yet
+}
+
 // One vendor's detail: read from the database (the queries themselves are checked in d1.check.ts), same headers
 // as the snapshot. Only vendors in the catalogue have one.
 {

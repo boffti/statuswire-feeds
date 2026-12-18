@@ -31,13 +31,20 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | `/v1/current.json` | Every vendor's state right now, in one small file |
 | `/v1/vendors.json` | The catalogue: name, category, status page and permanent number of every vendor covered |
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
+| `/v1/badge/<id>.svg` | A small status badge for one vendor, "<name> \| operational", "incident", "maintenance" or "unknown", drawn from `/v1/current.json`. "unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a grey "unknown" badge with status 404. |
 
 The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up.
 
-- Answers are kept at Cloudflare's edge for 30 seconds, so asking more often gets the same answer.
+- Answers are kept at Cloudflare's edge for 30 seconds, and badges for 60, so asking more often gets the same answer.
 - A failure is never kept.
 - A query string is not part of an address: the service redirects to the plain one.
 - One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count.
+
+To show a badge in a README:
+
+```markdown
+[![GitHub status](https://feeds.statuswire.foo/v1/badge/github.svg)](https://www.githubstatus.com)
+```
 
 No key and no sign-up. Files are cached for 30 seconds, so please read them as often as you like.
 

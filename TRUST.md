@@ -26,7 +26,7 @@ The rules both repos follow are written once, in the dashboard repo: [statuswire
 | File bucket, `v1/current.json` | The published snapshot of every vendor's state | Overwritten. Only the latest is kept. |
 | A local folder `.reader/`, only with `pnpm read` | The same, as files, on your machine | Until you delete it |
 
-All of this is public vendor data. None of it comes from people, and the code does not record who reads the published files.
+All of this is public vendor data. None of it comes from people, and the code does not record who reads the published files or who loads a badge. A badge shown on a page is loaded by each viewer's browser, or by whatever displays that page, and reaches the worker like any other request.
 
 `vendor_log`, the impact, the components, the inferred-end mark and each update's own text are stored for statistics. None of them is published: the public addresses serve the same files with or without them.
 
@@ -35,7 +35,7 @@ All of this is public vendor data. None of it comes from people, and the code do
 | From | To | What |
 | --- | --- | --- |
 | The worker, once a minute | Each vendor that is due | A GET request with `user-agent: statuswire/0.1 (+status feed reader)`. The vendor sees the worker's address and nothing about you. |
-| The public addresses | Whoever asks | The published files. Any website may read them. |
+| The public addresses | Whoever asks | The published files, and the badges drawn from them. Any website may read them or show a badge. |
 
 Cloudflare keeps each answer at its edge for 30 seconds and serves it without running the worker. When an answer has to be read from storage, the worker counts the caller's IP address against a limit of 300 a minute. Cloudflare holds that count; the code does not store the address or write it to a log line.
 
