@@ -4,6 +4,7 @@ import { POPULAR } from "../lib/feeds.ts";
 import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
 import { alone, d1, r2 } from "./d1.ts";
 import NUMBERS from "../lib/numbers.json" with { type: "json" };
+import { badge, badgeState } from "../lib/badge.ts";
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit.
 type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit };
@@ -22,11 +23,14 @@ const SAFE = {
 const PUBLIC = { ...SAFE, "cache-control": "public, max-age=30" };
 // A failure is never kept: the next caller should get a fresh try.
 const fail = (status: number, text: string, wait: number) => new Response(text, { status, headers: { ...SAFE, "cache-control": "no-store", "retry-after": String(wait) } });
+// A badge is kept a minute, as often as the reader runs. One that could not be drawn from the snapshot is not kept.
+const svg = (body: string, status = 200) => new Response(body, { status, headers: { "content-type": "image/svg+xml; charset=utf-8", ...SAFE, "cache-control": status === 200 ? "public, max-age=60" : "no-store" } });
 const json = (body: string) => new Response(body, { headers: { "content-type": "application/json; charset=utf-8", ...PUBLIC } });
 
 // The catalogue, as the world sees it: who is covered and where their status page is. Not how we read them.
 // `number` is the vendor's permanent number (lib/numbers.json), the one shared wall links hold.
 const KNOWN = new Set(POPULAR.map((v) => v.id));
+const NAME = new Map(POPULAR.map((v) => [v.id, v.name]));
 const NUMBER = NUMBERS as Record<string, number>;
 const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }) })) });
 
@@ -48,10 +52,19 @@ export default {
     if (url.search) return new Response(null, { status: 308, headers: { ...PUBLIC, location: url.pathname } });
     const path = url.pathname.replace(/^\/+/, "");
     if (path === "v1/vendors.json") return json(VENDORS);
+    // An id the catalogue does not know gets a grey badge at once, without a storage read. Its text is not echoed back.
+    const asked = /^v1\/badge\/(.+)\.svg$/.exec(path)?.[1];
+    if (asked !== undefined && !KNOWN.has(asked)) return svg(badge("statuswire", "unknown"), 404);
     // Past this point an answer costs a storage read, so one caller gets a fair share. Cached answers never get
     // here. ponytail: keyed by IP address, counted per Cloudflare location and approximate (their words); many
     // people behind one address share it. The address is used for the count and is not stored by this code.
     if (env.LIMIT && !(await env.LIMIT.limit({ key: request.headers.get("cf-connecting-ip") ?? "unknown" })).success) return fail(429, "Too many requests. Answers change twice a minute at most.", 30);
+    // A status badge for one vendor, drawn from the snapshot the wall reads.
+    if (asked) {
+      const file = await env.FILES.get(SNAPSHOT);
+      const entry = file ? (JSON.parse(await file.text()) as { vendors?: Record<string, { state?: string; unread?: string }> }).vendors?.[asked] : undefined;
+      return svg(badge(NAME.get(asked)!, badgeState(entry)), file ? 200 : 503);
+    }
     if (path === SNAPSHOT) {
       const file = await env.FILES.get(SNAPSHOT);
       return file ? json(await file.text()) : fail(503, "The reader has not published yet", 60);
@@ -68,6 +81,6 @@ export default {
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json or /v1/vendors/<id>.json", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json or /v1/badge/<id>.svg", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;
