@@ -3,6 +3,7 @@
 import { POPULAR } from "../lib/feeds.ts";
 import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
 import { alone, d1, r2 } from "./d1.ts";
+import NUMBERS from "../lib/numbers.json" with { type: "json" };
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit.
 type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit };
@@ -24,8 +25,10 @@ const fail = (status: number, text: string, wait: number) => new Response(text, 
 const json = (body: string) => new Response(body, { headers: { "content-type": "application/json; charset=utf-8", ...PUBLIC } });
 
 // The catalogue, as the world sees it: who is covered and where their status page is. Not how we read them.
+// `number` is the vendor's permanent number (lib/numbers.json), the one shared wall links hold.
 const KNOWN = new Set(POPULAR.map((v) => v.id));
-const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, name, category, page, ...(domain && { domain }) })) });
+const NUMBER = NUMBERS as Record<string, number>;
+const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }) })) });
 
 export default {
   // A pass still running when the next minute's starts keeps it from running (see `alone` in d1.ts).

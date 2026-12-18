@@ -29,7 +29,7 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | Address | Contents |
 | --- | --- |
 | `/v1/current.json` | Every vendor's state right now, in one small file |
-| `/v1/vendors.json` | The catalogue: name, category and status page of every vendor covered |
+| `/v1/vendors.json` | The catalogue: name, category, status page and permanent number of every vendor covered |
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
 
 The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up.
@@ -65,7 +65,8 @@ type Current = {
 };
 
 // /v1/vendors.json
-type Vendors = { v: 1; vendors: { id: string; name: string; category: string; page: string; domain?: string }[] };
+// `number` belongs to that vendor for good: it never changes and is never given to another vendor. Shared wall links hold it.
+type Vendors = { v: 1; vendors: { id: string; number: number; name: string; category: string; page: string; domain?: string }[] };
 
 // /v1/vendors/<id>.json, for any id in /v1/vendors.json. Built from the reader's history on request.
 type Detail = {
@@ -209,6 +210,7 @@ Where things are:
 | `lib/reader.ts` | The reader: who is due, what changed, when to publish. No platform calls |
 | `lib/adapters.ts` | One pure function per publishing format |
 | `lib/feeds.ts`, `lib/catalog.json` | The vendor catalogue |
+| `lib/numbers.json` | Each vendor's permanent number. Only ever grows: a new vendor takes the next number, a removed one keeps its line. `scripts/numbers.check.ts` holds it to that. The dashboard keeps a copy |
 | `lib/samples/` | Saved real answers the checks run against |
 | `src/worker.ts`, `src/d1.ts` | The Cloudflare side: timer, D1, R2 and the public addresses |
 | `migrations/` | The database schema |
