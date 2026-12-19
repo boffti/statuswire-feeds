@@ -16,7 +16,7 @@ import { limitKey } from "./ip.ts";
 // MCP_COUNT "on" keeps usage counts for /mcp in the database (src/counts.ts); anything else, or unset, counts nothing.
 type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string };
 
-// Sent with every answer. Public data: any site may read it, and nobody need ask more than twice a minute.
+// Sent with every answer but those from /mcp, which carry their own (below). Public data: any site may read it, and nobody need ask more than twice a minute.
 // The answers are data, never a page: nothing in them may run, be framed, or be guessed to be another type.
 const SAFE = {
   "access-control-allow-origin": "*",
@@ -73,8 +73,9 @@ async function vendorDetail(env: Bindings, id: string) {
 }
 
 // The MCP server (lib/mcp.ts) at /mcp: Streamable HTTP, stateless, no sign-in, because everything it reads is already
-// public. A fresh server answers each request and nothing is kept between them. It counts against the same limit as
-// the files (an IPv6 caller by its /64, src/ip.ts), and a request is one JSON-RPC message of at most 64 KiB. The SDK's
+// public. A fresh server answers each request and nothing is kept between them. It uses the same rate limit as the files:
+// an IPv4 address shares one count with its file requests, an IPv6 one is counted by its /64 (src/ip.ts), apart from
+// its file requests, which count the full address. A request is one JSON-RPC message of at most 64 KiB. The SDK's
 // own diagnostics are not logged (`logger: {}`); the only lines are the tools' "could not be read" ones, which name a
 // catalogue vendor and nothing about the caller.
 // With MCP_COUNT on, each tool call and each protocol request in lib/mcp.ts's PROTOCOL list adds one to a daily count,
@@ -120,7 +121,11 @@ async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionCon
   // reads and writes nothing.
   if (originValidationResponse(request, [url.hostname])) return refuse(403, -32000, "Forbidden: a page on another site may not call this server");
   // Every other request counts against the limit. Nothing is written for one over it.
-  if (env.LIMIT && !(await env.LIMIT.limit({ key: limitKey(request.headers.get("cf-connecting-ip")) })).success) return sealed(fail(429, "Too many requests. Answers change twice a minute at most.", 30));
+  if (env.LIMIT && !(await env.LIMIT.limit({ key: limitKey(request.headers.get("cf-connecting-ip")) })).success) {
+    const res = refuse(429, -32000, "Too many requests. Answers change twice a minute at most.");
+    res.headers.set("retry-after", "30");
+    return res;
+  }
   let parsedBody: unknown;
   if (request.method === "POST") {
     const body = await capped(request, MCP_BODY);

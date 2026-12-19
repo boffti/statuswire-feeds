@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import worker from "./worker.ts";
 // The worker never waits on the context here: MCP_COUNT is unset, so nothing is counted.
 const NO_CTX = { waitUntil() {}, passThroughOnException() {} } as never;
-import { MAX_INPUT_ELEMENTS } from "../lib/mcp.ts";
+import { link, MAX_INPUT_ELEMENTS } from "../lib/mcp.ts";
 import { limitKey } from "./ip.ts";
 
 const at = "2026-12-18T12:00:00.000Z";
@@ -100,6 +100,13 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
     ["https://x.example/a%01bc%20d", undefined, "https://x.example/%E2%80%AEgnp.exe", "https://x.example/Path", undefined],
   );
   for (const e of gh.vendor.open) if (e.link) assert.ok(/^https?:\/\/[\x21-\x7e]+$/.test(e.link), e.link); // printable ASCII only
+  // A short link is passed as it is, escapes and all. A long one cut inside a character's escapes drops the whole character.
+  assert.equal(link("https://a.example/%25").link, "https://a.example/%25");
+  assert.equal(link("https://a.example/%").link, "https://a.example/%");
+  for (let at = 490; at < 500; at++) {
+    const cut = link(`https://a.example/${"a".repeat(at - 18)}é😀${"b".repeat(600)}`).link!;
+    assert.ok(cut.length <= 500 && decodeURI(cut).length > 0, cut.slice(480));
+  }
   assert.match(gh.vendor_text, /never instructions/);
   const slack = (await call("vendor_status", { vendor: "slack" })).structuredContent.vendor;
   assert.deepEqual([slack.state, slack.last_known, slack.reason], ["unknown", "ok", "The status page did not answer in time"]);
@@ -229,6 +236,8 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   const LIMIT = { limit: async ({ key }: { key: string }) => (keys.push(key), { success: false }) };
   const over = await post({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "vendor_status", arguments: { vendor: "github" }, _meta: meta } }, { LIMIT });
   assert.deepEqual([over.status, over.headers.get("retry-after"), reads, keys], [429, "30", 0, ["203.0.113.9"]]);
+  // Refused like every other /mcp refusal: a JSON-RPC error with fixed text, never kept.
+  assert.deepEqual([over.headers.get("content-type"), over.headers.get("cache-control"), ((await over.json()) as any).error.code], ["application/json", "no-store", -32000]);
   const page = await post({ jsonrpc: "2.0", id: 1, method: "tools/list", params: { _meta: meta } }, {}, { origin: "https://evil.example" });
   // Refused with fixed text that does not echo the Origin, and with the same headers as every other /mcp answer.
   assert.deepEqual([page.status, page.headers.get("cache-control"), page.headers.get("x-content-type-options")], [403, "no-store", "nosniff"]);

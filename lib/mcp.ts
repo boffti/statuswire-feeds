@@ -29,9 +29,10 @@ const BY_ID = new Map(POPULAR.map((v) => [v.id, v]));
 const cut = (s: string | undefined, n: number) => (s && s.length > n ? `${s.slice(0, n - 1)}…` : s);
 
 // A vendor's link is passed on only as a parsed http(s) address with no user name or password, in the URL parser's own
-// form (`href`: spaces, control and direction characters percent-encoded), cut to 500 characters without leaving half an
-// escape. Anything else, or a link that does not parse, is left out.
-function link(s: unknown): { link?: string } {
+// form (`href`: spaces, control and direction characters percent-encoded). One longer than 500 characters is cut to 500,
+// then backed up so it ends on neither half an escape nor part of a character's UTF-8 escapes. Anything else, or a link
+// that does not parse, is left out.
+export function link(s: unknown): { link?: string } {
   if (typeof s !== "string") return {};
   let u: URL;
   try {
@@ -40,8 +41,20 @@ function link(s: unknown): { link?: string } {
     return {};
   }
   if ((u.protocol !== "http:" && u.protocol !== "https:") || u.username || u.password) return {};
-  return { link: u.href.slice(0, MAX_LINK).replace(/%[0-9a-f]?$/i, "") };
+  if (u.href.length <= MAX_LINK) return { link: u.href };
+  let href = u.href.slice(0, MAX_LINK).replace(/%[0-9a-f]?$/i, "");
+  // A character is at most four escapes, so a cut leaves at most three of them unfinished.
+  for (let i = 0; i < 3 && !decodes(/(%[0-9a-f]{2})*$/i.exec(href)![0]); i++) href = href.slice(0, -3);
+  return { link: href };
 }
+const decodes = (escapes: string) => {
+  try {
+    decodeURIComponent(escapes);
+    return true;
+  } catch {
+    return false;
+  }
+};
 // Text a vendor wrote reaches the caller only through these, cut to length and in a field named for what it is.
 const event = (e: Event) => ({ title: cut(e.title, 200)!, kind: e.kind, phase: cut(e.phase, 60)!, at: e.at, ...link(e.link) });
 // At most MAX_EVENTS of a list, and how many were left out when there were more.
