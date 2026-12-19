@@ -25,10 +25,10 @@ The rules both repos follow are written once, in the dashboard repo: [statuswire
 | Database, table `incident_updates` | Each update a vendor posted on an incident: its time, its status word, its text as published, and its own text where the source gives each update's | Kept with no limit. The code never deletes a row. |
 | Database, table `pass_lock` | While a reader pass runs, one row: a random id for that pass and when the row lapses (15 minutes on) | Deleted when the pass ends; ignored once it lapses |
 | File bucket, `v1/current.json` | The published snapshot of every vendor's state | Overwritten. Only the latest is kept. |
-| This repo, `logos/` and `lib/logos.json` | One small PNG or SVG per vendor that has a logo, and where each came from. Deployed with the worker as static files | Until a maintainer runs `pnpm logos` again |
+| This repo, `logos/` and `lib/logos.json` | One small PNG or SVG per vendor that has a logo, and where each came from, plus the smaller copies the badge carries inside it (`logos/small/`). Deployed with the worker as static files | Until a maintainer runs `pnpm logos` again |
 | A local folder `.reader/`, only with `pnpm read` | The same, as files, on your machine | Until you delete it |
 
-All of this is public vendor data. None of it comes from people, and the code does not record who reads the published files or who loads a badge. A badge shown on a page is loaded by each viewer's browser, or by whatever displays that page, and reaches the worker like any other request.
+All of this is public vendor data. None of it comes from people, and the code does not record who reads the published files or who loads a badge. A badge shown on a page is loaded by each viewer's browser, or by whatever displays that page, and reaches the worker like any other request. The badge carries its vendor's logo inside it, so it makes no second request, to the worker or anywhere else.
 
 `vendor_log`, the impact, the components, the inferred-end mark and each update's own text are stored for statistics. None of them is published: the public addresses serve the same files with or without them.
 

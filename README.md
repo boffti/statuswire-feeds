@@ -31,14 +31,14 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | `/v1/current.json` | Every vendor's state right now, in one small file |
 | `/v1/vendors.json` | The catalogue: name, category, status page and permanent number of every vendor covered, and `logo: true` for each one with a logo |
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
-| `/v1/badge/<id>.svg` | A small status badge for one vendor, "<name> \| operational", "incident", "maintenance" or "unknown", drawn from `/v1/current.json`. "unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a grey "unknown" badge with status 404. |
+| `/v1/badge/<id>.svg` | A small status badge for one vendor, drawn from `/v1/current.json`: a rounded pill with the vendor's logo, its name, a coloured dot and one word, "Operational", "Incident", "Maintenance" or "Unknown". "Unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a "statuswire" badge saying "Unknown", with status 404. Options below. |
 | `/v1/logo/<id>` | The vendor's logo: a square PNG (128 pixels, or 64 where the site only had a small icon) or a small SVG. `404` for a vendor without one. |
 
 The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up.
 
 - Answers are kept at Cloudflare's edge for 30 seconds, badges for 60, and logos for a week, so asking more often gets the same answer.
 - A failure is never kept.
-- A query string is not part of an address: the service redirects to the plain one.
+- A query string is not part of an address: the service redirects to the plain one. The one exception is a badge's `style` and `theme`, below; any other query on a badge redirects to the plain badge, or to the one with those options.
 - One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count.
 
 To show a badge in a README:
@@ -46,6 +46,16 @@ To show a badge in a README:
 ```markdown
 [![GitHub status](https://feeds.statuswire.foo/v1/badge/github.svg)](https://www.githubstatus.com)
 ```
+
+The badge is a pill 24 pixels tall: the vendor's logo on a small white chip, its name, a divider, a dot and the state word. Only the dot has colour: green operational, red incident, blue maintenance, grey unknown. During an incident a ring pulses out of the dot, except for viewers who ask their system for less motion. The logo is inside the SVG, so showing a badge loads nothing else; a vendor without a logo gets the pill without one.
+
+| Option | Effect |
+| --- | --- |
+| none | The pill, light or dark to match the viewer's own setting (`prefers-color-scheme`) |
+| `?theme=light`, `?theme=dark` | The pill in that theme only, whatever the viewer's setting |
+| `?style=flat` | The flat two-box badge, "<name> \| operational", "incident", "maintenance" or "unknown", on a dark and a coloured box. `theme` does not apply to it. |
+
+Any other `style` or `theme` value gets the plain pill.
 
 No key and no sign-up. Files are cached for 30 seconds, so please read them as often as you like.
 
@@ -236,6 +246,8 @@ pnpm logos -- --again            # reads every vendor again
 ```
 
 The script follows the [good manners](#good-manners) below and the reading rules: one request at a time per site with a pause, `robots.txt` obeyed for pages and the usual icon addresses, and an icon the page itself links read even where `robots.txt` does not allow it, as the reading rules permit. It stops at a bot check or sign-in and never retries. It keeps a square icon of 64 pixels or more where there is one, scales it to 128 pixels (a smaller one to 64), and stores it as `logos/<id>.png`; a small plain SVG is kept as `logos/<id>.svg` when there is no such icon. A hosting platform's default icon (see `GENERIC` in `lib/icon.ts`) is never used. A mark drawn only in white on a clear background is redrawn in near-black, so it shows on the wall's light chip. `lib/logos.json` lists each logo, where it came from, and its tone. At the end it prints how many vendors have one and which do not.
+
+The badge carries its logo inside the SVG, so it uses small copies kept in `logos/small/`: each PNG scaled to 48 pixels, and each SVG as it is. An SVG over 6 KB has no copy, and its vendor's badge shows no logo. After `pnpm logos`, run `pnpm logos:small` to make them again; `pnpm check` fails if a copy is missing or out of date.
 
 ## Describe a wall in a file
 

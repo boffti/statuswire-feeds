@@ -1,4 +1,4 @@
-// Run: pnpm logos            (fetches only vendors that have no logo yet)
+// Run: pnpm logos            (fetches only vendors that have no logo yet), then pnpm logos:small for the badge's copies
 //      pnpm logos -- --again  (fetches every vendor again)
 //      pnpm logos -- --only github,npm
 // Collects each catalogue vendor's own site icon once, by hand, and stores it in logos/ with an entry in lib/logos.json.
