@@ -6,10 +6,14 @@ import { alone, d1, r2 } from "./d1.ts";
 import NUMBERS from "../lib/numbers.json" with { type: "json" };
 import { badge, badgeState, base64, type Logo, type Look, look, lookQuery, pill } from "../lib/badge.ts";
 import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
+import { createMcpHandler, originValidationResponse } from "@modelcontextprotocol/server";
+import { mcpServer, type Current } from "../lib/mcp.ts";
+import { counter } from "./counts.ts";
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
 // served as static files through this code (wrangler.jsonc, `assets`).
-type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher };
+// MCP_COUNT "on" keeps usage counts for /mcp in the database (src/counts.ts); anything else, or unset, counts nothing.
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string };
 
 // Sent with every answer. Public data: any site may read it, and nobody need ask more than twice a minute.
 // The answers are data, never a page: nothing in them may run, be framed, or be guessed to be another type.
@@ -60,6 +64,47 @@ async function badgeLogo(id: string, url: URL, files?: Fetcher): Promise<Logo | 
 }
 const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }), ...(LOGO[id] && { logo: true }) })) });
 
+// One vendor's state and recent history, built from the database: /v1/vendors/<id>.json and the MCP's vendor_history.
+async function vendorDetail(env: Bindings, id: string) {
+  const now = Date.now();
+  const { row, incidents } = await d1(env.DB, () => now).history(id, now - DETAIL_DAYS * 86_400_000);
+  return detail(id, row, incidents, now);
+}
+
+// The MCP server (lib/mcp.ts) at /mcp: Streamable HTTP, stateless, no sign-in, because everything it reads is already
+// public. A fresh server answers each request and nothing is kept between them. It counts against the same limit as
+// the files, and a request body is at most 64 KiB. The SDK's own diagnostics are not logged (`logger: {}`); the only
+// lines are the tools' "could not be read" ones, which name a catalogue vendor and nothing about the caller.
+// With MCP_COUNT on, each tool call, each protocol request in lib/mcp.ts's PROTOCOL list and each rate-limited request
+// adds one to a daily count, written after the answer is built.
+const MCP_BODY = 64 * 1024;
+async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionContext): Promise<Response> {
+  const count = env.MCP_COUNT === "on" && ctx ? counter(env.DB, (p) => ctx.waitUntil(p)) : undefined;
+  // A page in a browser may not call it: an Origin header that is not this host's own gets a 403 (the spec's guard
+  // against DNS rebinding). MCP apps send none.
+  const foreign = originValidationResponse(request, [url.hostname]);
+  if (foreign) return foreign;
+  // ponytail: a refused request costs a database write when counting is on, so a caller past the limit causes one write per
+  // request. Drop this count if that ever shows up in the bill.
+  if (env.LIMIT && !(await env.LIMIT.limit({ key: request.headers.get("cf-connecting-ip") ?? "unknown" })).success) {
+    count?.({ kind: "http", name: "rate_limited", outcome: "refused" });
+    return fail(429, "Too many requests. Answers change twice a minute at most.", 30);
+  }
+  const source = {
+    current: async () => {
+      const file = await env.FILES.get(SNAPSHOT);
+      return file ? (JSON.parse(await file.text()) as Current) : undefined;
+    },
+    vendor: (id: string) => vendorDetail(env, id),
+  };
+  const handler = createMcpHandler(() => mcpServer(source, url.origin, console.error, count), { maxRequestBodySize: MCP_BODY, logger: {} });
+  const res = await handler.fetch(request);
+  const headers = new Headers(res.headers);
+  headers.set("cache-control", "no-store");
+  headers.set("x-content-type-options", "nosniff");
+  return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+}
+
 export default {
   // A pass still running when the next minute's starts keeps it from running (see `alone` in d1.ts).
   async scheduled(_controller, env) {
@@ -70,9 +115,10 @@ export default {
     console.log(out ? `read ${out.read}, changed ${out.changed}, ${out.published ? "published" : "nothing to publish"}, took ${Date.now() - start} ms` : "skipped: another pass is still running");
   },
 
-  async fetch(request, env) {
-    if (request.method !== "GET" && request.method !== "HEAD") return new Response("Read only", { status: 405, headers: { allow: "GET, HEAD" } });
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname === "/mcp") return mcp(request, env, url, ctx);
+    if (request.method !== "GET" && request.method !== "HEAD") return new Response("Read only", { status: 405, headers: { allow: "GET, HEAD" } });
     const path = url.pathname.replace(/^\/+/, "");
     // A badge's look comes from its query string (lib/badge.ts, `look`): `?style=flat` or `?theme=light|dark`.
     const asked = /^v1\/badge\/(.+)\.svg$/.exec(path)?.[1];
@@ -112,15 +158,13 @@ export default {
     // One vendor's state and recent history, built from the database on each request.
     const one = /^v1\/vendors\/(.+)\.json$/.exec(path)?.[1];
     if (one && KNOWN.has(one)) {
-      const now = Date.now();
       try {
-        const { row, incidents } = await d1(env.DB, () => now).history(one, now - DETAIL_DAYS * 86_400_000);
-        return json(JSON.stringify(detail(one, row, incidents, now)));
+        return json(JSON.stringify(await vendorDetail(env, one)));
       } catch (e) {
         console.error(`detail for ${one} could not be read: ${e instanceof Error ? e.message : e}`);
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/badge/<id>.svg or /v1/logo/<id>", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/badge/<id>.svg, /v1/logo/<id> or the MCP server at /mcp", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;

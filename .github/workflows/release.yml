@@ -57,7 +57,8 @@ jobs:
         run: mkdir release dist
 
       # Scanned before install, so it lists what the lockfile pins and not whatever the install happened to leave.
-      # The worker bundle has no runtime dependencies. Everything in the lockfile is build and test tooling.
+      # The worker bundle's only runtime dependencies are the MCP server's: @modelcontextprotocol/server (and its core),
+      # zod and @opentelemetry/api (TRUST.md, "Code from others in the worker"). The rest of the lockfile is build and test tooling.
       # The action downloads Syft when it runs. TODO: set `syft-version` to pin it, once a version is chosen.
       - name: SBOM from the lockfile
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
