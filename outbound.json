@@ -1,4 +1,5 @@
 {
   "www.w3.org": "The SVG namespace in the status badge (lib/badge.ts). Not a request.",
-  "feeds.statuswire.foo": "The hosted copy of this service. scripts/mcp.ts, the local MCP server, reads its public /v1/ files unless told another copy with --from. Not used by the worker."
+  "feeds.statuswire.foo": "The hosted copy of this service. scripts/mcp.ts, the local MCP server, reads its public /v1/ files unless told another copy with --from. Not used by the worker.",
+  "modelcontextprotocol.io": "A link in a comment in src/worker.ts, to the MCP specification's changelog. Not a request."
 }

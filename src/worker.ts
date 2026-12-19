@@ -9,6 +9,7 @@ import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
 import { createMcpHandler, originValidationResponse } from "@modelcontextprotocol/server";
 import { mcpServer, type Current } from "../lib/mcp.ts";
 import { counter } from "./counts.ts";
+import { limitKey } from "./ip.ts";
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
 // served as static files through this code (wrangler.jsonc, `assets`).
@@ -73,36 +74,79 @@ async function vendorDetail(env: Bindings, id: string) {
 
 // The MCP server (lib/mcp.ts) at /mcp: Streamable HTTP, stateless, no sign-in, because everything it reads is already
 // public. A fresh server answers each request and nothing is kept between them. It counts against the same limit as
-// the files, and a request body is at most 64 KiB. The SDK's own diagnostics are not logged (`logger: {}`); the only
-// lines are the tools' "could not be read" ones, which name a catalogue vendor and nothing about the caller.
-// With MCP_COUNT on, each tool call, each protocol request in lib/mcp.ts's PROTOCOL list and each rate-limited request
-// adds one to a daily count, written after the answer is built.
+// the files (an IPv6 caller by its /64, src/ip.ts), and a request is one JSON-RPC message of at most 64 KiB. The SDK's
+// own diagnostics are not logged (`logger: {}`); the only lines are the tools' "could not be read" ones, which name a
+// catalogue vendor and nothing about the caller.
+// With MCP_COUNT on, each tool call and each protocol request in lib/mcp.ts's PROTOCOL list adds one to a daily count,
+// written after the answer is built. A request refused here (origin, rate limit, size, batch) is not counted.
 const MCP_BODY = 64 * 1024;
-async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionContext): Promise<Response> {
-  const count = env.MCP_COUNT === "on" && ctx ? counter(env.DB, (p) => ctx.waitUntil(p)) : undefined;
-  // A page in a browser may not call it: an Origin header that is not this host's own gets a 403 (the spec's guard
-  // against DNS rebinding). MCP apps send none.
-  const foreign = originValidationResponse(request, [url.hostname]);
-  if (foreign) return foreign;
-  // ponytail: a refused request costs a database write when counting is on, so a caller past the limit causes one write per
-  // request. Drop this count if that ever shows up in the bill.
-  if (env.LIMIT && !(await env.LIMIT.limit({ key: request.headers.get("cf-connecting-ip") ?? "unknown" })).success) {
-    count?.({ kind: "http", name: "rate_limited", outcome: "refused" });
-    return fail(429, "Too many requests. Answers change twice a minute at most.", 30);
-  }
-  const source = {
-    current: async () => {
-      const file = await env.FILES.get(SNAPSHOT);
-      return file ? (JSON.parse(await file.text()) as Current) : undefined;
-    },
-    vendor: (id: string) => vendorDetail(env, id),
-  };
-  const handler = createMcpHandler(() => mcpServer(source, url.origin, console.error, count), { maxRequestBodySize: MCP_BODY, logger: {} });
-  const res = await handler.fetch(request);
+// Every answer from /mcp, the SDK's and the refusals below alike, is never kept and never sniffed as another type.
+function sealed(res: Response): Response {
   const headers = new Headers(res.headers);
   headers.set("cache-control", "no-store");
   headers.set("x-content-type-options", "nosniff");
   return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+}
+// A refusal in JSON-RPC's own shape, with fixed text: nothing the caller sent is echoed back.
+const refuse = (status: number, code: number, message: string) =>
+  sealed(new Response(JSON.stringify({ jsonrpc: "2.0", error: { code, message }, id: null }), { status, headers: { "content-type": "application/json" } }));
+// The body, read up to `max` bytes and no further. Undefined when it is longer.
+async function capped(request: Request, max: number): Promise<Uint8Array<ArrayBuffer> | undefined> {
+  if (Number(request.headers.get("content-length") ?? 0) > max) return undefined;
+  if (!request.body) return new Uint8Array();
+  const parts: Uint8Array[] = [];
+  let size = 0;
+  const reader = request.body.getReader();
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > max) {
+      await reader.cancel().catch(() => {});
+      return undefined;
+    }
+    parts.push(value);
+  }
+  const body = new Uint8Array(size);
+  let at = 0;
+  for (const p of parts) body.set(p, (at += p.byteLength) - p.byteLength);
+  return body;
+}
+// Whether a body's top-level JSON is an array: the first byte after JSON whitespace is "[".
+function isBatch(body: Uint8Array): boolean {
+  for (const b of body) if (b !== 0x20 && b !== 0x09 && b !== 0x0a && b !== 0x0d) return b === 0x5b;
+  return false;
+}
+async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionContext): Promise<Response> {
+  const count = env.MCP_COUNT === "on" && ctx ? counter(env.DB, (p) => ctx.waitUntil(p)) : undefined;
+  // Every request counts against the limit, refused or not. Nothing is written for one over it.
+  if (env.LIMIT && !(await env.LIMIT.limit({ key: limitKey(request.headers.get("cf-connecting-ip")) })).success) return sealed(fail(429, "Too many requests. Answers change twice a minute at most.", 30));
+  // A page in a browser may not call it: an Origin header that is not this host's own gets a 403 (the spec's guard
+  // against DNS rebinding). MCP apps send none. The text is fixed: the Origin is not echoed back.
+  if (originValidationResponse(request, [url.hostname])) return refuse(403, -32000, "Forbidden: a page on another site may not call this server");
+  let forward = request;
+  if (request.method === "POST") {
+    const body = await capped(request, MCP_BODY);
+    if (!body) return refuse(413, -32000, `Payload Too Large: Request body must not exceed ${MCP_BODY} bytes`);
+    // One message per request. A JSON-RPC batch (a top-level array) would run up to 100 calls, each with its own
+    // storage read and count, for one request against the rate limit. MCP took batching out of the protocol in
+    // revision 2025-06-18 ("Remove support for JSON-RPC batching", PR #416,
+    // https://modelcontextprotocol.io/specification/2025-06-18/changelog, read 2026-12-18).
+    if (isBatch(body)) return refuse(400, -32600, "Invalid Request: send one JSON-RPC message per request; batches are not accepted");
+    forward = new Request(request, { body });
+  }
+  // The snapshot is read and parsed at most once per request, however the tools ask for it.
+  let snapshot: Promise<Current | undefined> | undefined;
+  const source = {
+    current: () =>
+      (snapshot ??= (async () => {
+        const file = await env.FILES.get(SNAPSHOT);
+        return file ? (JSON.parse(await file.text()) as Current) : undefined;
+      })()),
+    vendor: (id: string) => vendorDetail(env, id),
+  };
+  const handler = createMcpHandler(() => mcpServer(source, url.origin, console.error, count), { maxRequestBodySize: MCP_BODY, logger: {} });
+  return sealed(await handler.fetch(forward));
 }
 
 export default {

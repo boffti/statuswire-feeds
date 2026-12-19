@@ -19,7 +19,9 @@ const over = (base: DatabaseSync) => ({
     }),
   }),
 });
-const DB = over(db);
+// Every count write goes through here, so a check can see how many one request made.
+let upserts = 0;
+const DB = { prepare: (q: string) => (q.includes("mcp_counts") && upserts++, over(db).prepare(q)) };
 
 const SNAP = JSON.stringify({ v: 1, at: "2026-12-18T12:00:00.000Z", vendors: { github: { state: "ok" }, stripe: { state: "ok" } } });
 const FILES = { get: async () => ({ text: async () => SNAP }) };
@@ -126,12 +128,48 @@ assert.deepEqual(db.prepare("PRAGMA table_info(mcp_counts)").all().map((c) => c.
   assert.deepEqual([n("protocol", "tools/list", "ok"), n("protocol", "initialize", "ok"), n("protocol", "server/discover", "ok")], [1, 1, 1]);
 }
 
-// Over the rate limit: one "refused" count, with no tool, since the request is not read.
+// Over the rate limit: refused before it is read, and nothing is written, however many come.
 {
+  const before = JSON.stringify(rows());
   const LIMIT = { limit: async () => ({ success: false }) };
-  const res = await post({ method: "tools/call", params: { name: "vendor_status", arguments: { vendor: "github" }, _meta: meta } }, { LIMIT });
+  upserts = 0;
+  for (let i = 0; i < 20; i++) {
+    const res = await post({ method: "tools/call", params: { name: "vendor_status", arguments: { vendor: "github" }, _meta: meta } }, { LIMIT });
+    assert.equal(res.status, 429);
+  }
   await flush();
-  assert.deepEqual([res.status, n("http", "rate_limited", "refused")], [429, 1]);
+  assert.deepEqual([upserts, JSON.stringify(rows())], [0, before]);
+}
+
+// One HTTP request makes at most one count write, whatever it holds. A batch is refused and writes nothing, so the
+// per-server note in lib/mcp.ts never sees two calls at once.
+{
+  const raw = async (body: string, headers: Record<string, string> = {}) => {
+    const req = new Request("https://feeds.example/mcp", { method: "POST", headers: { "content-type": "application/json", accept: "application/json, text/event-stream", "cf-connecting-ip": IP, ...headers }, body });
+    const res = await worker.fetch(req as never, { FILES, DB, MCP_COUNT: "on" } as never, ctx as never);
+    await res.text();
+    await flush();
+    return res.status;
+  };
+  const tool = (id: number, vendor: string) => ({ jsonrpc: "2.0", id, method: "tools/call", params: { name: "vendor_status", arguments: { vendor } } });
+  const before = JSON.stringify(rows());
+  for (const body of [JSON.stringify([tool(1, "github"), tool(2, "stripe"), tool(3, "github")]), JSON.stringify(Array.from({ length: 100 }, (_, i) => tool(i, "github")))]) {
+    upserts = 0;
+    assert.deepEqual([await raw(body), upserts], [400, 0]);
+  }
+  assert.equal(JSON.stringify(rows()), before);
+  for (const [body, headers] of [
+    [JSON.stringify(tool(1, "github")), {}],
+    [JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/list" }), {}],
+    [JSON.stringify({ jsonrpc: "2.0", method: "notifications/initialized" }), {}],
+    [JSON.stringify({ jsonrpc: "2.0", id: 1, method: "resources/list" }), {}],
+    ["{not json", {}],
+    [JSON.stringify(tool(1, "github")), { origin: "https://evil.example" }],
+  ] as const) {
+    upserts = 0;
+    await raw(body, headers);
+    assert.ok(upserts <= 1, `${upserts} writes for ${body.slice(0, 60)}`);
+  }
 }
 
 // Off unless MCP_COUNT is "on": nothing is written.

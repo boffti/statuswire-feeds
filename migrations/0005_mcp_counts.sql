@@ -5,8 +5,8 @@
 -- Written only when the worker's MCP_COUNT is "on" (wrangler.jsonc). Safe on a live database: made only if missing.
 CREATE TABLE IF NOT EXISTS mcp_counts (
   day TEXT NOT NULL, -- UTC, YYYY-MM-DD
-  kind TEXT NOT NULL, -- tool | protocol | http
-  name TEXT NOT NULL, -- a tool's name, or "unknown"; a protocol method (initialize, tools/list...); for http, "rate_limited"
+  kind TEXT NOT NULL, -- tool | protocol
+  name TEXT NOT NULL, -- a tool's name, or "unknown"; a protocol method (initialize, tools/list...)
   outcome TEXT NOT NULL, -- ok | error | refused
   vendor TEXT NOT NULL DEFAULT '', -- the catalogue vendor the call was about, once found there; '' otherwise
   list TEXT NOT NULL DEFAULT '', -- current_problems only: none | 1-10 | 11-50 | 51-200, the number of ids passed; '' otherwise
