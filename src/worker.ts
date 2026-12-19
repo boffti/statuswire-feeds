@@ -4,7 +4,7 @@ import { POPULAR } from "../lib/feeds.ts";
 import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
 import { alone, d1, r2 } from "./d1.ts";
 import NUMBERS from "../lib/numbers.json" with { type: "json" };
-import { badge, badgeState } from "../lib/badge.ts";
+import { badge, badgeState, base64, type Logo, look, lookQuery, pill } from "../lib/badge.ts";
 import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
@@ -40,6 +40,13 @@ const NAME = new Map(POPULAR.map((v) => [v.id, v.name]));
 const NUMBER = NUMBERS as Record<string, number>;
 // Which vendors have a logo, and its file type. Collected by hand with scripts/logos.ts; see logos/.
 const LOGO = LOGO_INDEX as Record<string, { ext: "png" | "svg" }>;
+// The pill carries the vendor's logo inside it: the small copy in logos/small/ (scripts/badge-logos.ts), read from the
+// files deployed with this code, never from the network. No copy, or no LOGOS binding, is a pill without a logo.
+async function badgeLogo(id: string, url: URL, files?: Fetcher): Promise<Logo | undefined> {
+  const entry = Object.hasOwn(LOGO, id) ? LOGO[id] : undefined;
+  const file = entry && files ? await files.fetch(new URL(`/small/${id}.${entry.ext}`, url)) : undefined;
+  return file?.ok ? { type: entry!.ext, data: base64(new Uint8Array(await file.arrayBuffer())) } : undefined;
+}
 const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }), ...(LOGO[id] && { logo: true }) })) });
 
 export default {
@@ -55,10 +62,14 @@ export default {
   async fetch(request, env) {
     if (request.method !== "GET" && request.method !== "HEAD") return new Response("Read only", { status: 405, headers: { allow: "GET, HEAD" } });
     const url = new URL(request.url);
-    // A query string changes nothing here, but it would make a new cache entry each time and reach storage on
-    // every one. Send the caller to the plain address instead.
-    if (url.search) return new Response(null, { status: 308, headers: { ...PUBLIC, location: url.pathname } });
     const path = url.pathname.replace(/^\/+/, "");
+    // A badge's look comes from its query string (lib/badge.ts, `look`): `?style=flat` or `?theme=light|dark`.
+    const asked = /^v1\/badge\/(.+)\.svg$/.exec(path)?.[1];
+    const want = asked === undefined ? undefined : look(url.searchParams);
+    // Any other query string changes nothing here, but it would make a new cache entry each time and reach storage on
+    // every one. Send the caller to the plain address instead, or for a badge to the one way of asking for its look.
+    const query = want ? lookQuery(want) : "";
+    if (url.search !== query) return new Response(null, { status: 308, headers: { ...PUBLIC, location: url.pathname + query } });
     if (path === "v1/vendors.json") return json(VENDORS);
     // A vendor's logo, from the files deployed with this code: no storage read, so not counted against the limit.
     // A vendor without one (or an id the catalogue does not know) gets a 404 the browser may keep an hour.
@@ -70,17 +81,17 @@ export default {
       return new Response("No logo for this vendor", { status: 404, headers: { ...SAFE, "cache-control": "public, max-age=3600" } });
     }
     // An id the catalogue does not know gets a grey badge at once, without a storage read. Its text is not echoed back.
-    const asked = /^v1\/badge\/(.+)\.svg$/.exec(path)?.[1];
-    if (asked !== undefined && !KNOWN.has(asked)) return svg(badge("statuswire", "unknown"), 404);
+    if (asked !== undefined && !KNOWN.has(asked)) return svg(want!.style === "flat" ? badge("statuswire", "unknown") : pill("statuswire", "unknown", want!.theme), 404);
     // Past this point an answer costs a storage read, so one caller gets a fair share. Cached answers never get
     // here. ponytail: keyed by IP address, counted per Cloudflare location and approximate (their words); many
     // people behind one address share it. The address is used for the count and is not stored by this code.
     if (env.LIMIT && !(await env.LIMIT.limit({ key: request.headers.get("cf-connecting-ip") ?? "unknown" })).success) return fail(429, "Too many requests. Answers change twice a minute at most.", 30);
     // A status badge for one vendor, drawn from the snapshot the wall reads.
     if (asked) {
-      const file = await env.FILES.get(SNAPSHOT);
+      const [file, logo] = await Promise.all([env.FILES.get(SNAPSHOT), want!.style === "flat" ? undefined : badgeLogo(asked, url, env.LOGOS)]);
       const entry = file ? (JSON.parse(await file.text()) as { vendors?: Record<string, { state?: string; unread?: string }> }).vendors?.[asked] : undefined;
-      return svg(badge(NAME.get(asked)!, badgeState(entry)), file ? 200 : 503);
+      const state = badgeState(entry);
+      return svg(want!.style === "flat" ? badge(NAME.get(asked)!, state) : pill(NAME.get(asked)!, state, want!.theme, logo), file ? 200 : 503);
     }
     if (path === SNAPSHOT) {
       const file = await env.FILES.get(SNAPSHOT);
