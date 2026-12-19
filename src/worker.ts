@@ -6,12 +6,17 @@ import { alone, d1, r2 } from "./d1.ts";
 import NUMBERS from "../lib/numbers.json" with { type: "json" };
 import { badge, badgeState, base64, type Logo, type Look, look, lookQuery, pill } from "../lib/badge.ts";
 import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
+import { createMcpHandler, originValidationResponse } from "@modelcontextprotocol/server";
+import { mcpServer, type Current } from "../lib/mcp.ts";
+import { counter } from "./counts.ts";
+import { limitKey } from "./ip.ts";
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
 // served as static files through this code (wrangler.jsonc, `assets`).
-type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher };
+// MCP_COUNT "on" keeps usage counts for /mcp in the database (src/counts.ts); anything else, or unset, counts nothing.
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string };
 
-// Sent with every answer. Public data: any site may read it, and nobody need ask more than twice a minute.
+// Sent with every answer but those from /mcp, which carry their own (below). Public data: any site may read it, and nobody need ask more than twice a minute.
 // The answers are data, never a page: nothing in them may run, be framed, or be guessed to be another type.
 const SAFE = {
   "access-control-allow-origin": "*",
@@ -60,6 +65,101 @@ async function badgeLogo(id: string, url: URL, files?: Fetcher): Promise<Logo | 
 }
 const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }), ...(LOGO[id] && { logo: true }) })) });
 
+// One vendor's state and recent history, built from the database: /v1/vendors/<id>.json and the MCP's vendor_history.
+async function vendorDetail(env: Bindings, id: string) {
+  const now = Date.now();
+  const { row, incidents } = await d1(env.DB, () => now).history(id, now - DETAIL_DAYS * 86_400_000);
+  return detail(id, row, incidents, now);
+}
+
+// The MCP server (lib/mcp.ts) at /mcp: Streamable HTTP, stateless, no sign-in, because everything it reads is already
+// public. A fresh server answers each request and nothing is kept between them. It uses the same rate limit as the files:
+// an IPv4 address shares one count with its file requests, an IPv6 one is counted by its /64 (src/ip.ts), apart from
+// its file requests, which count the full address. A request is one JSON-RPC message of at most 64 KiB. The SDK's
+// own diagnostics are not logged (`logger: {}`); the only lines are the tools' "could not be read" ones, which name a
+// catalogue vendor and nothing about the caller.
+// With MCP_COUNT on, each tool call and each protocol request in lib/mcp.ts's PROTOCOL list adds one to a daily count,
+// written after the answer is built. A request refused here (origin, rate limit, size, bad JSON, batch) is not counted.
+const MCP_BODY = 64 * 1024;
+// Every answer from /mcp, the SDK's and the refusals below alike, is never kept and never sniffed as another type.
+function sealed(res: Response): Response {
+  const headers = new Headers(res.headers);
+  headers.set("cache-control", "no-store");
+  headers.set("x-content-type-options", "nosniff");
+  return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+}
+// A refusal in JSON-RPC's own shape, with fixed text: nothing the caller sent is echoed back.
+const refuse = (status: number, code: number, message: string) =>
+  sealed(new Response(JSON.stringify({ jsonrpc: "2.0", error: { code, message }, id: null }), { status, headers: { "content-type": "application/json" } }));
+// The body, read up to `max` bytes and no further. Undefined when it is longer.
+async function capped(request: Request, max: number): Promise<Uint8Array<ArrayBuffer> | undefined> {
+  if (Number(request.headers.get("content-length") ?? 0) > max) return undefined;
+  if (!request.body) return new Uint8Array();
+  const parts: Uint8Array[] = [];
+  let size = 0;
+  const reader = request.body.getReader();
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > max) {
+      await reader.cancel().catch(() => {});
+      return undefined;
+    }
+    parts.push(value);
+  }
+  const body = new Uint8Array(size);
+  let at = 0;
+  for (const p of parts) body.set(p, (at += p.byteLength) - p.byteLength);
+  return body;
+}
+async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionContext): Promise<Response> {
+  const count = env.MCP_COUNT === "on" && ctx ? counter(env.DB, (p) => ctx.waitUntil(p)) : undefined;
+  // A page in a browser may not call it: an Origin header that is not this host's own gets a 403 (the spec's guard
+  // against DNS rebinding). MCP apps send none. The text is fixed: the Origin is not echoed back. Checked before the
+  // rate limit, so a site cannot spend its visitors' share of the limit by having their browsers post here: a 403
+  // reads and writes nothing.
+  if (originValidationResponse(request, [url.hostname])) return refuse(403, -32000, "Forbidden: a page on another site may not call this server");
+  // Every other request counts against the limit. Nothing is written for one over it.
+  if (env.LIMIT && !(await env.LIMIT.limit({ key: limitKey(request.headers.get("cf-connecting-ip")) })).success) {
+    const res = refuse(429, -32000, "Too many requests. Answers change twice a minute at most.");
+    res.headers.set("retry-after", "30");
+    return res;
+  }
+  let parsedBody: unknown;
+  if (request.method === "POST") {
+    const body = await capped(request, MCP_BODY);
+    if (!body) return refuse(413, -32000, `Payload Too Large: Request body must not exceed ${MCP_BODY} bytes`);
+    // Decoded and parsed here, once, exactly as the SDK would (its readRequestBody: `new TextDecoder()`, which drops a
+    // leading byte-order mark, then JSON.parse), and the parsed value is what the SDK gets (`parsedBody`, so it reads
+    // and parses nothing itself). The worker and the SDK therefore judge the same value.
+    const text = new TextDecoder().decode(body);
+    if (!text) return refuse(400, -32700, "Parse error: the request body is empty");
+    try {
+      parsedBody = JSON.parse(text);
+    } catch {
+      return refuse(400, -32700, "Parse error: Invalid JSON");
+    }
+    // One message per request. A JSON-RPC batch (a top-level array) would run up to 100 calls, each with its own
+    // storage read and count, for one request against the rate limit. MCP took batching out of the protocol in
+    // revision 2025-06-18 ("Remove support for JSON-RPC batching", PR #416,
+    // https://modelcontextprotocol.io/specification/2025-06-18/changelog, read 2026-12-18).
+    if (Array.isArray(parsedBody)) return refuse(400, -32600, "Invalid Request: send one JSON-RPC message per request; batches are not accepted");
+  }
+  // The snapshot is read and parsed at most once per request, however the tools ask for it.
+  let snapshot: Promise<Current | undefined> | undefined;
+  const source = {
+    current: () =>
+      (snapshot ??= (async () => {
+        const file = await env.FILES.get(SNAPSHOT);
+        return file ? (JSON.parse(await file.text()) as Current) : undefined;
+      })()),
+    vendor: (id: string) => vendorDetail(env, id),
+  };
+  const handler = createMcpHandler(() => mcpServer(source, url.origin, console.error, count), { maxRequestBodySize: MCP_BODY, logger: {} });
+  return sealed(await handler.fetch(request, parsedBody === undefined ? undefined : { parsedBody }));
+}
+
 export default {
   // A pass still running when the next minute's starts keeps it from running (see `alone` in d1.ts).
   async scheduled(_controller, env) {
@@ -70,9 +170,10 @@ export default {
     console.log(out ? `read ${out.read}, changed ${out.changed}, ${out.published ? "published" : "nothing to publish"}, took ${Date.now() - start} ms` : "skipped: another pass is still running");
   },
 
-  async fetch(request, env) {
-    if (request.method !== "GET" && request.method !== "HEAD") return new Response("Read only", { status: 405, headers: { allow: "GET, HEAD" } });
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname === "/mcp") return mcp(request, env, url, ctx);
+    if (request.method !== "GET" && request.method !== "HEAD") return new Response("Read only", { status: 405, headers: { allow: "GET, HEAD" } });
     const path = url.pathname.replace(/^\/+/, "");
     // A badge's look comes from its query string (lib/badge.ts, `look`): `?style=flat` or `?theme=light|dark`.
     const asked = /^v1\/badge\/(.+)\.svg$/.exec(path)?.[1];
@@ -112,15 +213,13 @@ export default {
     // One vendor's state and recent history, built from the database on each request.
     const one = /^v1\/vendors\/(.+)\.json$/.exec(path)?.[1];
     if (one && KNOWN.has(one)) {
-      const now = Date.now();
       try {
-        const { row, incidents } = await d1(env.DB, () => now).history(one, now - DETAIL_DAYS * 86_400_000);
-        return json(JSON.stringify(detail(one, row, incidents, now)));
+        return json(JSON.stringify(await vendorDetail(env, one)));
       } catch (e) {
         console.error(`detail for ${one} could not be read: ${e instanceof Error ? e.message : e}`);
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/badge/<id>.svg or /v1/logo/<id>", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/badge/<id>.svg, /v1/logo/<id> or the MCP server at /mcp", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;

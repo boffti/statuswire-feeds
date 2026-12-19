@@ -5,10 +5,12 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "check": "node --experimental-strip-types --no-warnings lib/reader.check.ts && node --experimental-strip-types --no-warnings lib/wall-file.check.ts && node --experimental-strip-types --no-warnings lib/badge.check.ts && node --experimental-strip-types --no-warnings lib/icon.check.ts && node --experimental-strip-types --no-warnings src/d1.check.ts && node --experimental-strip-types --no-warnings src/worker.check.ts && node --experimental-strip-types --no-warnings scripts/outbound.check.ts && node --experimental-strip-types --no-warnings scripts/numbers.check.ts && node --experimental-strip-types --no-warnings scripts/badge-logos.ts --check && tsc --noEmit",
+    "check": "node --experimental-strip-types --no-warnings lib/reader.check.ts && node --experimental-strip-types --no-warnings lib/wall-file.check.ts && node --experimental-strip-types --no-warnings lib/badge.check.ts && node --experimental-strip-types --no-warnings lib/icon.check.ts && node --experimental-strip-types --no-warnings src/d1.check.ts && node --experimental-strip-types --no-warnings src/worker.check.ts && node --experimental-strip-types --no-warnings src/mcp.check.ts && node --experimental-strip-types --no-warnings src/counts.check.ts && node --experimental-strip-types --no-warnings scripts/outbound.check.ts && node --experimental-strip-types --no-warnings scripts/numbers.check.ts && node --experimental-strip-types --no-warnings scripts/badge-logos.ts --check && tsc --noEmit",
     "read": "node --experimental-strip-types --no-warnings scripts/read.ts",
     "logos": "node --experimental-strip-types --no-warnings scripts/logos.ts",
     "logos:small": "node --experimental-strip-types --no-warnings scripts/badge-logos.ts",
+    "mcp": "node --experimental-strip-types --no-warnings scripts/mcp.ts",
+    "mcp:counts": "node --experimental-strip-types --no-warnings scripts/mcp-counts.ts",
     "wall:check": "node --experimental-strip-types --no-warnings scripts/wall-check.ts",
     "dev": "WRANGLER_SEND_METRICS=false wrangler dev --test-scheduled",
     "migrate:local": "WRANGLER_SEND_METRICS=false wrangler d1 migrations apply statuswire --local",
@@ -22,6 +24,8 @@
     "wrangler": "^4.173.1"
   },
   "dependencies": {
-    "yaml": "^2.9.1"
+    "@modelcontextprotocol/server": "2.5.0",
+    "yaml": "^2.9.1",
+    "zod": "4.6.6"
   }
 }

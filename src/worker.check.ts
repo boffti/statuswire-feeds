@@ -6,9 +6,11 @@ import type { Item } from "../lib/parse.ts";
 import { cycle, type Db, type Row } from "../lib/reader.ts";
 import worker from "./worker.ts";
 import { badge } from "../lib/badge.ts";
+// The worker never waits on the context here: MCP_COUNT is unset, so nothing is counted.
+const NO_CTX = { waitUntil() {}, passThroughOnException() {} } as never;
 
 const bucket = (body?: string) => ({ get: async () => (body === undefined ? null : { text: async () => body }) });
-const ask = (path: string, files: unknown, method = "GET", DB?: unknown) => worker.fetch(new Request(`https://feeds.example${path}`, { method }) as never, { FILES: files, DB } as never);
+const ask = (path: string, files: unknown, method = "GET", DB?: unknown) => worker.fetch(new Request(`https://feeds.example${path}`, { method }) as never, { FILES: files, DB } as never, NO_CTX);
 const quietly = async <T,>(f: () => Promise<T>) => { const say = console.error; console.error = () => {}; try { return await f(); } finally { console.error = say; } };
 
 const empty = await ask("/v1/current.json", bucket());
@@ -75,7 +77,7 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   const index = (await import("../lib/logos.json", { with: { type: "json" } })).default as Record<string, { ext: string }>;
   const asked: string[] = [];
   const LOGOS = { fetch: async (u: URL) => (asked.push(u.pathname), u.pathname === "/small/github.png" ? new Response(Uint8Array.from([1, 2, 3])) : new Response("nope", { status: 404 })) };
-  const withLogos = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: snapFile, LOGOS } as never);
+  const withLogos = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: snapFile, LOGOS } as never, NO_CTX);
   assert.equal(index.github?.ext, "png");
   const logoed = await (await withLogos("/v1/badge/github.svg")).text();
   assert.ok(logoed.includes('<image href="data:image/png;base64,AQID"'));
@@ -87,7 +89,7 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   assert.deepEqual(asked, ["/small/github.png", `/small/slack.${index.slack?.ext}`]);
   // A logo read that throws is a pill without a logo, not a failed badge.
   const broken = { fetch: async () => { throw new Error("assets are down"); } };
-  const unread = await worker.fetch(new Request("https://feeds.example/v1/badge/github.svg") as never, { FILES: snapFile, LOGOS: broken } as never);
+  const unread = await worker.fetch(new Request("https://feeds.example/v1/badge/github.svg") as never, { FILES: snapFile, LOGOS: broken } as never, NO_CTX);
   const unreadBody = await unread.text();
   assert.deepEqual([unread.status, unreadBody.includes(">Incident</text>"), unreadBody.includes("<image")], [200, true, false]);
 }
@@ -100,7 +102,7 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   const asked: string[] = [];
   const LOGOS = { fetch: async (u: URL) => (asked.push(u.pathname), new Response(u.pathname === `/${id}.${index[id].ext}` ? "image bytes" : "nope", { status: u.pathname === `/${id}.${index[id].ext}` ? 200 : 404 })) };
   const LIMIT = { limit: async () => ({ success: false }) }; // would refuse anything it is asked about
-  const logo = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: bucket(), LOGOS, LIMIT } as never);
+  const logo = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: bucket(), LOGOS, LIMIT } as never, NO_CTX);
   if (id) {
     const ok = await logo(`/v1/logo/${id}`);
     assert.deepEqual([ok.status, await ok.text(), ok.headers.get("content-type"), ok.headers.get("cache-control"), ok.headers.get("access-control-allow-origin"), ok.headers.get("x-content-type-options")], [200, "image bytes", index[id].ext === "svg" ? "image/svg+xml" : "image/png", "public, max-age=604800", "*", "nosniff"]);
@@ -153,14 +155,14 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   assert.deepEqual([bust.status, bust.headers.get("location"), reads], [308, "/v1/current.json", 0]);
   // The redirect never sends a browser to another site: an address starting "//host" or "/\\host" stays on this one.
   for (const [path, to] of [["//evil.example/x?a=1", "/evil.example/x"], ["/\\evil.example?a=1", "/evil.example"], ["///evil.example/v1/badge/github.svg?x=1", "/evil.example/v1/badge/github.svg"], ["//v1/badge/github.svg?style=round", "/v1/badge/github.svg"]]) {
-    const res = await worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: counted } as never);
+    const res = await worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: counted } as never, NO_CTX);
     const where = res.headers.get("location")!;
     assert.deepEqual([path, res.status, where, new URL(where, "https://feeds.example/").host], [path, 308, to, "feeds.example"]);
   }
   assert.equal(reads, 0);
   const keys: string[] = [];
   const LIMIT = { limit: async ({ key }: { key: string }) => (keys.push(key), { success: keys.length <= 2 }) };
-  const from = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`, { headers: { "cf-connecting-ip": "203.0.113.7" } }) as never, { FILES: counted, LIMIT } as never);
+  const from = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`, { headers: { "cf-connecting-ip": "203.0.113.7" } }) as never, { FILES: counted, LIMIT } as never, NO_CTX);
   assert.deepEqual([(await from("/v1/current.json")).status, (await from("/v1/vendors.json")).status, (await from("/v1/current.json")).status], [200, 200, 200]); // the list costs no read, so it isn't counted
   const over = await from("/v1/current.json");
   assert.deepEqual([over.status, over.headers.get("retry-after"), over.headers.get("cache-control"), over.headers.get("access-control-allow-origin"), reads, keys], [429, "30", "no-store", "*", 2, ["203.0.113.7", "203.0.113.7", "203.0.113.7"]]);

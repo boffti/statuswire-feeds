@@ -33,13 +33,14 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
 | `/v1/badge/<id>.svg` | A small status badge for one vendor, drawn from `/v1/current.json`: a rounded pill with the vendor's logo, its name, a coloured dot and one word, "Operational", "Incident", "Maintenance" or "Unknown". "Unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a "statuswire" badge saying "Unknown", with status 404. Options below. |
 | `/v1/logo/<id>` | The vendor's logo: a square PNG (128 pixels, or 64 where the site only had a small icon) or a small SVG. `404` for a vendor without one. |
+| `/mcp` | An MCP server for AI assistants, over the same data: find a vendor, one vendor's status, everything broken right now (or on a list of ids), one vendor's history. It counts which tools are called and how often, per day, in its own database, never who calls. See [docs/mcp.md](docs/mcp.md). |
 
 The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up.
 
 - Answers are kept at Cloudflare's edge for 30 seconds, badges for 60, and logos for a week, so asking more often gets the same answer.
 - A failure is never kept.
-- A query string is not part of an address: the service redirects to the plain one. The one exception is a badge's `style` and `theme`, below; any other query on a badge redirects to the plain badge, or to the one with those options.
-- One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count.
+- A query string is not part of an address: the service redirects to the plain one. The one exception is a badge's `style` and `theme`, below; any other query on a badge redirects to the plain badge, or to the one with those options. `/mcp` ignores it.
+- One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count. Each request to `/mcp` counts as one, except one refused for its `Origin` (another site's page), which reads and writes nothing. For `/mcp` an IPv6 address is counted by its /64, apart from its file requests.
 
 To show a badge in a README:
 
@@ -127,6 +128,7 @@ flowchart LR
 - **A quiet cycle writes nothing.** Only real changes reach the database and the published files. A few vendors change their caching headers on every read; their row is saved each time, and nothing else is.
 - **A failed read is never shown as "all clear".** If an adapter breaks, that vendor is marked "could not read" in the same cycle.
 - **Some of what it stores is for statistics and is not published.** A log of each vendor's changes of state, "could not read" and why included; each incident's impact and components as the source gives them, and whether its end was inferred; and each update's own text. A vendor removed from the catalogue keeps its last logged state, so statistics use the catalogue to decide which vendors count. None of it changes the files above. See [TRUST.md](TRUST.md#what-it-stores).
+- **The MCP server counts its use.** Per UTC day: each tool and protocol request, how it ended, the catalogue vendor it was about, and for `current_problems` only how many ids it was given. Nothing about the caller. `pnpm mcp:counts` prints them; `MCP_COUNT` in `wrangler.jsonc` turns them off. See [docs/mcp.md](docs/mcp.md#usage-counts).
 
 ## Three kinds of vendor
 
@@ -231,6 +233,8 @@ Where things are:
 | `lib/numbers.json` | Each vendor's permanent number. Only ever grows: a new vendor takes the next number, a removed one keeps its line. `scripts/numbers.check.ts` holds it to that. The dashboard keeps a copy |
 | `lib/samples/` | Saved real answers the checks run against |
 | `src/worker.ts`, `src/d1.ts` | The Cloudflare side: timer, D1, R2 and the public addresses |
+| `lib/mcp.ts`, `scripts/mcp.ts` | The MCP server's tools, and the same server over stdio on your machine ([docs/mcp.md](docs/mcp.md)) |
+| `src/counts.ts`, `scripts/mcp-counts.ts` | The MCP server's usage counts, and the script that prints them |
 | `migrations/` | The database schema |
 
 ## Logos
