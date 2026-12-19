@@ -42,14 +42,14 @@ Every successful answer has typed fields (`structuredContent`, checked against t
 
 State `unknown` means the vendor's page has not been read yet, or its last read failed. The answer then gives the reason and, kept apart, the last state that was read. It is never shown as working.
 
-Titles, phases, reasons and update text are written by the vendors. The server's instructions tell the model to treat them as untrusted third-party content, and every answer that carries them says so in `vendor_text`. They are cut to length: titles to 200 characters, update text to 600. A vendor's link is passed on only when it starts with `http://` or `https://`, cut to 500 characters, and is left out otherwise. At most 10 open and 10 planned events are shown per vendor; `open_left_out` and `planned_left_out` say how many more there were.
+Titles, phases, reasons and update text are written by the vendors. The server's instructions tell the model to treat them as untrusted third-party content, and every answer that carries them says so in `vendor_text`. They are cut to length: titles to 200 characters, update text to 600. A vendor's link is passed on only when it parses as an `http:` or `https:` address with no user name or password, in the parser's own form (spaces, control and direction characters percent-encoded) and cut to 500 characters; otherwise it is left out. At most 10 open and 10 planned events are shown per vendor; `open_left_out` and `planned_left_out` say how many more there were.
 
 ## Limits
 
 - A request is one JSON-RPC message, at most 64 KiB. A larger body gets `413`; a batch (a JSON array of messages) gets `400`, since MCP took batching out of the protocol in revision 2025-06-18.
 - A `current_problems` call takes at most 200 ids; arguments past the schema are refused before any tool runs.
-- Each request to `/mcp` counts against the same limit as the files: 300 a minute from one address in each Cloudflare location, then `429` with `retry-after`. An IPv6 address counts by its /64, the block one network is usually given.
-- A request with an `Origin` header for another site gets `403`, with fixed text, so a web page cannot call it from a visitor's browser. MCP apps send none.
+- Each request to `/mcp`, apart from one refused for its `Origin`, counts against the same limit as the files: 300 a minute from one address in each Cloudflare location, then `429` with `retry-after`. An IPv6 address counts by its /64, the block one network is usually given.
+- A request with an `Origin` header for another site gets `403`, with fixed text, so a web page cannot call it from a visitor's browser. That check comes before the rate limit, so such a request reads and writes nothing and costs the visitor none of their limit. MCP apps send none.
 - `GET` answers `405`: there is no event stream to open, and nothing changes the tool list.
 - No tool fetches an address it is given. The tools read the snapshot and the history this service already holds.
 

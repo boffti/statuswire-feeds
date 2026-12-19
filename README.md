@@ -40,7 +40,7 @@ The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; t
 - Answers are kept at Cloudflare's edge for 30 seconds, badges for 60, and logos for a week, so asking more often gets the same answer.
 - A failure is never kept.
 - A query string is not part of an address: the service redirects to the plain one. The one exception is a badge's `style` and `theme`, below; any other query on a badge redirects to the plain badge, or to the one with those options. `/mcp` ignores it.
-- One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count. Each request to `/mcp` counts as one.
+- One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count. Each request to `/mcp` counts as one, except one refused for its `Origin` (another site's page), which reads and writes nothing.
 
 To show a badge in a README:
 
