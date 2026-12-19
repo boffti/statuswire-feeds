@@ -28,8 +28,20 @@ export const MAX_INPUT_ELEMENTS = MAX_WALL + 20; // everything one call's argume
 const BY_ID = new Map(POPULAR.map((v) => [v.id, v]));
 const cut = (s: string | undefined, n: number) => (s && s.length > n ? `${s.slice(0, n - 1)}…` : s);
 
-// A vendor's link is passed on only as a web address, at most 500 characters; anything else is left out.
-const link = (s: unknown) => (typeof s === "string" && /^https?:\/\//i.test(s) ? { link: s.slice(0, MAX_LINK) } : {});
+// A vendor's link is passed on only as a parsed http(s) address with no user name or password, in the URL parser's own
+// form (`href`: spaces, control and direction characters percent-encoded), cut to 500 characters without leaving half an
+// escape. Anything else, or a link that does not parse, is left out.
+function link(s: unknown): { link?: string } {
+  if (typeof s !== "string") return {};
+  let u: URL;
+  try {
+    u = new URL(s);
+  } catch {
+    return {};
+  }
+  if ((u.protocol !== "http:" && u.protocol !== "https:") || u.username || u.password) return {};
+  return { link: u.href.slice(0, MAX_LINK).replace(/%[0-9a-f]?$/i, "") };
+}
 // Text a vendor wrote reaches the caller only through these, cut to length and in a field named for what it is.
 const event = (e: Event) => ({ title: cut(e.title, 200)!, kind: e.kind, phase: cut(e.phase, 60)!, at: e.at, ...link(e.link) });
 // At most MAX_EVENTS of a list, and how many were left out when there were more.

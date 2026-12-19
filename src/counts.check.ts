@@ -153,7 +153,9 @@ assert.deepEqual(db.prepare("PRAGMA table_info(mcp_counts)").all().map((c) => c.
   };
   const tool = (id: number, vendor: string) => ({ jsonrpc: "2.0", id, method: "tools/call", params: { name: "vendor_status", arguments: { vendor } } });
   const before = JSON.stringify(rows());
-  for (const body of [JSON.stringify([tool(1, "github"), tool(2, "stripe"), tool(3, "github")]), JSON.stringify(Array.from({ length: 100 }, (_, i) => tool(i, "github")))]) {
+  const hundred = JSON.stringify(Array.from({ length: 100 }, (_, i) => tool(i, "github")));
+  // A byte-order mark in front, which the decoder drops, must not let a batch through either.
+  for (const body of [JSON.stringify([tool(1, "github"), tool(2, "stripe"), tool(3, "github")]), hundred, `\uFEFF${hundred}`, `\uFEFF \n${hundred}`]) {
     upserts = 0;
     assert.deepEqual([await raw(body), upserts], [400, 0]);
   }
