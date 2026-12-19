@@ -42,33 +42,33 @@ Every successful answer has typed fields (`structuredContent`, checked against t
 
 State `unknown` means the vendor's page has not been read yet, or its last read failed. The answer then gives the reason and, kept apart, the last state that was read. It is never shown as working.
 
-Titles, phases, reasons and update text are written by the vendors. The server's instructions tell the model to treat them as untrusted third-party content, and every answer that carries them says so in `vendor_text`. They are cut to length: titles to 200 characters, update text to 600.
+Titles, phases, reasons and update text are written by the vendors. The server's instructions tell the model to treat them as untrusted third-party content, and every answer that carries them says so in `vendor_text`. They are cut to length: titles to 200 characters, update text to 600. A vendor's link is passed on only when it starts with `http://` or `https://`, cut to 500 characters, and is left out otherwise. At most 10 open and 10 planned events are shown per vendor; `open_left_out` and `planned_left_out` say how many more there were.
 
 ## Limits
 
-- One request body is at most 64 KiB; larger ones get `413`.
+- A request is one JSON-RPC message, at most 64 KiB. A larger body gets `413`; a batch (a JSON array of messages) gets `400`, since MCP took batching out of the protocol in revision 2025-06-18.
 - A `current_problems` call takes at most 200 ids; arguments past the schema are refused before any tool runs.
-- Each request to `/mcp` counts against the same limit as the files: 300 a minute from one address in each Cloudflare location, then `429` with `retry-after`.
-- A request with an `Origin` header for another site gets `403`, so a web page cannot call it from a visitor's browser. MCP apps send none.
+- Each request to `/mcp` counts against the same limit as the files: 300 a minute from one address in each Cloudflare location, then `429` with `retry-after`. An IPv6 address counts by its /64, the block one network is usually given.
+- A request with an `Origin` header for another site gets `403`, with fixed text, so a web page cannot call it from a visitor's browser. MCP apps send none.
 - `GET` answers `405`: there is no event stream to open, and nothing changes the tool list.
 - No tool fetches an address it is given. The tools read the snapshot and the history this service already holds.
 
 ## What it reads, stores and sends
 
-It reads the JSON-RPC request and nothing else about the caller. No log line names a caller, a question or an answer. The only lines it writes are "could not be read" ones, naming the catalogue vendor, and "could not be written" ones for a usage count. The rate limit counts the caller's IP address in Cloudflare, as for the files. See [TRUST.md](../TRUST.md).
+It reads the JSON-RPC request and nothing else about the caller. No log line names a caller, a question or an answer. The only lines it writes are "could not be read" ones, naming the catalogue vendor, and "could not be written" ones for a usage count. The rate limit counts the caller's IP address in Cloudflare, as for the files (an IPv6 address by its /64). See [TRUST.md](../TRUST.md).
 
 ## Usage counts
 
 With `MCP_COUNT` set to `on` (it is, in `wrangler.jsonc`), the worker counts what is called, per UTC day, in its own database, table `mcp_counts`. It never records who called, and sends the counts nowhere.
 
-Each tool call, each `initialize`, `server/discover`, `tools/list` or `ping`, and each request refused by the rate limit adds one to one row. Nothing else is counted: not a notification, another method, a body that is not valid JSON-RPC or is too large, a `GET`, or a request refused for its `Origin`.
+Each tool call and each `initialize`, `server/discover`, `tools/list` or `ping` adds one to one row. Nothing else is counted: not a notification, another method, a body that is not valid JSON-RPC, a batch, a body that is too large, a `GET`, a request refused for its `Origin`, or a request over the rate limit, which writes nothing at all.
 
 | Column | Holds |
 | --- | --- |
 | `day` | The UTC date |
-| `kind` | `tool`, `protocol` (a request that is not a tool call) or `http` (refused before it was read) |
-| `name` | The tool's name, or `unknown` for a name it does not have; the protocol method: `initialize`, `server/discover`, `tools/list` or `ping`; for `http`, `rate_limited` |
-| `outcome` | `ok`; `error` (the tool ran and could not answer); `refused` (input that failed its schema, an unknown tool, an id not in the catalogue for `vendor_history`, or over the rate limit) |
+| `kind` | `tool`, or `protocol` (a request that is not a tool call) |
+| `name` | The tool's name, or `unknown` for a name it does not have; the protocol method: `initialize`, `server/discover`, `tools/list` or `ping` |
+| `outcome` | `ok`; `error` (the tool ran and could not answer); `refused` (input that failed its schema, an unknown tool, or an id not in the catalogue for `vendor_history`) |
 | `vendor` | For `find_vendor` (when the query is exactly one vendor's id or name), `vendor_status` and `vendor_history`: the catalogue vendor's id, once found. Otherwise empty |
 | `list` | For `current_problems`: `none`, `1-10`, `11-50` or `51-200`, how many ids it was given. Not the ids, because a list of vendors can identify a wall |
 | `count` | How many times |
