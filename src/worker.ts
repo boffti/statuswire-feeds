@@ -4,7 +4,7 @@ import { POPULAR } from "../lib/feeds.ts";
 import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
 import { alone, d1, r2 } from "./d1.ts";
 import NUMBERS from "../lib/numbers.json" with { type: "json" };
-import { badge, badgeState, base64, type Logo, look, lookQuery, pill } from "../lib/badge.ts";
+import { badge, badgeState, base64, type Logo, type Look, look, lookQuery, pill } from "../lib/badge.ts";
 import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
@@ -26,7 +26,12 @@ const PUBLIC = { ...SAFE, "cache-control": "public, max-age=30" };
 // A failure is never kept: the next caller should get a fresh try.
 const fail = (status: number, text: string, wait: number) => new Response(text, { status, headers: { ...SAFE, "cache-control": "no-store", "retry-after": String(wait) } });
 // A badge is kept a minute, as often as the reader runs. One that could not be drawn from the snapshot is not kept.
-const svg = (body: string, status = 200) => new Response(body, { status, headers: { "content-type": "image/svg+xml; charset=utf-8", ...SAFE, "cache-control": status === 200 ? "public, max-age=60" : "no-store" } });
+const svg = (body: string, status = 200, extra = {}) => new Response(body, { status, headers: { "content-type": "image/svg+xml; charset=utf-8", ...SAFE, ...extra, "cache-control": status === 200 ? "public, max-age=60" : "no-store" } });
+// The pill styles itself with an inline <style> and carries its logo as a data: image, so its policy allows those two
+// and nothing else: still no script, no outside address, no framing. Opened on its own in a tab it then draws as it does
+// through <img>. The flat badge keeps the shared policy.
+const PILL = { "content-security-policy": "default-src 'none'; img-src data:; style-src 'unsafe-inline'; frame-ancestors 'none'" };
+const policy = (want: Look) => (want.style === "flat" ? {} : PILL);
 // A logo changes only when a maintainer runs scripts/logos.ts and deploys, so it is kept a week. The sandbox keeps an
 // SVG opened on its own from running anything, on top of the content-security-policy every answer has.
 const IMAGE = { png: "image/png", svg: "image/svg+xml" };
@@ -41,11 +46,17 @@ const NUMBER = NUMBERS as Record<string, number>;
 // Which vendors have a logo, and its file type. Collected by hand with scripts/logos.ts; see logos/.
 const LOGO = LOGO_INDEX as Record<string, { ext: "png" | "svg" }>;
 // The pill carries the vendor's logo inside it: the small copy in logos/small/ (scripts/badge-logos.ts), read from the
-// files deployed with this code, never from the network. No copy, or no LOGOS binding, is a pill without a logo.
+// files deployed with this code, never from the network. No copy, no LOGOS binding, or a read that fails for any
+// reason is a pill without a logo, never a failed badge.
 async function badgeLogo(id: string, url: URL, files?: Fetcher): Promise<Logo | undefined> {
   const entry = Object.hasOwn(LOGO, id) ? LOGO[id] : undefined;
-  const file = entry && files ? await files.fetch(new URL(`/small/${id}.${entry.ext}`, url)) : undefined;
-  return file?.ok ? { type: entry!.ext, data: base64(new Uint8Array(await file.arrayBuffer())) } : undefined;
+  if (!entry || !files) return undefined;
+  try {
+    const file = await files.fetch(new URL(`/small/${id}.${entry.ext}`, url));
+    return file.ok ? { type: entry.ext, data: base64(new Uint8Array(await file.arrayBuffer())) } : undefined;
+  } catch {
+    return undefined;
+  }
 }
 const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }), ...(LOGO[id] && { logo: true }) })) });
 
@@ -68,8 +79,9 @@ export default {
     const want = asked === undefined ? undefined : look(url.searchParams);
     // Any other query string changes nothing here, but it would make a new cache entry each time and reach storage on
     // every one. Send the caller to the plain address instead, or for a badge to the one way of asking for its look.
+    // The address is rebuilt from `path`, which has no leading slashes, so it can never read as another site (`//host`).
     const query = want ? lookQuery(want) : "";
-    if (url.search !== query) return new Response(null, { status: 308, headers: { ...PUBLIC, location: url.pathname + query } });
+    if (url.search !== query) return new Response(null, { status: 308, headers: { ...PUBLIC, location: `/${path}${query}` } });
     if (path === "v1/vendors.json") return json(VENDORS);
     // A vendor's logo, from the files deployed with this code: no storage read, so not counted against the limit.
     // A vendor without one (or an id the catalogue does not know) gets a 404 the browser may keep an hour.
@@ -81,7 +93,7 @@ export default {
       return new Response("No logo for this vendor", { status: 404, headers: { ...SAFE, "cache-control": "public, max-age=3600" } });
     }
     // An id the catalogue does not know gets a grey badge at once, without a storage read. Its text is not echoed back.
-    if (asked !== undefined && !KNOWN.has(asked)) return svg(want!.style === "flat" ? badge("statuswire", "unknown") : pill("statuswire", "unknown", want!.theme), 404);
+    if (asked !== undefined && !KNOWN.has(asked)) return svg(want!.style === "flat" ? badge("statuswire", "unknown") : pill("statuswire", "unknown", want!.theme), 404, policy(want!));
     // Past this point an answer costs a storage read, so one caller gets a fair share. Cached answers never get
     // here. ponytail: keyed by IP address, counted per Cloudflare location and approximate (their words); many
     // people behind one address share it. The address is used for the count and is not stored by this code.
@@ -91,7 +103,7 @@ export default {
       const [file, logo] = await Promise.all([env.FILES.get(SNAPSHOT), want!.style === "flat" ? undefined : badgeLogo(asked, url, env.LOGOS)]);
       const entry = file ? (JSON.parse(await file.text()) as { vendors?: Record<string, { state?: string; unread?: string }> }).vendors?.[asked] : undefined;
       const state = badgeState(entry);
-      return svg(want!.style === "flat" ? badge(NAME.get(asked)!, state) : pill(NAME.get(asked)!, state, want!.theme, logo), file ? 200 : 503);
+      return svg(want!.style === "flat" ? badge(NAME.get(asked)!, state) : pill(NAME.get(asked)!, state, want!.theme, logo), file ? 200 : 503, policy(want!));
     }
     if (path === SNAPSHOT) {
       const file = await env.FILES.get(SNAPSHOT);

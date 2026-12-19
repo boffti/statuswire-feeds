@@ -35,6 +35,17 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   const flat = await ask("/v1/badge/github.svg?style=flat", snapFile);
   assert.deepEqual(headers(flat), headers(gh));
   assert.equal(await flat.text(), badge("GitHub", "incident")); // exactly the old badge
+  // The pill's policy lets it use its own <style> and its data: logo, so it draws when opened on its own in a tab; it
+  // still runs no script and loads nothing from outside. The flat badge keeps every header it had, policy included.
+  const every = (r: Response) => { const all: string[][] = []; r.headers.forEach((v, k) => all.push([k, v])); return all.sort(); };
+  const PILL_POLICY = "default-src 'none'; img-src data:; style-src 'unsafe-inline'; frame-ancestors 'none'";
+  const FLAT_HEADERS = [["access-control-allow-origin", "*"], ["cache-control", "public, max-age=60"], ["content-security-policy", "default-src 'none'; frame-ancestors 'none'"], ["content-type", "image/svg+xml; charset=utf-8"], ["cross-origin-resource-policy", "cross-origin"], ["strict-transport-security", "max-age=31536000"], ["x-content-type-options", "nosniff"]];
+  assert.deepEqual(every(flat), FLAT_HEADERS);
+  assert.deepEqual(every(gh), FLAT_HEADERS.map(([k, v]) => [k, k === "content-security-policy" ? PILL_POLICY : v]));
+  for (const [path, files, status] of [["/v1/badge/no-such-vendor.svg", snapFile, 404], ["/v1/badge/github.svg?theme=dark", snapFile, 200], ["/v1/badge/github.svg", bucket(), 503]] as const) {
+    const [round, square] = [await ask(path, files), await ask(`${path.split("?")[0]}?style=flat`, files)];
+    assert.deepEqual([round.status, round.headers.get("content-security-policy"), square.status, square.headers.get("content-security-policy")], [status, PILL_POLICY, status, "default-src 'none'; frame-ancestors 'none'"]);
+  }
   assert.ok((await (await ask("/v1/badge/slack.svg", snapFile)).text()).includes(">Unknown</text>")); // its last read failed
   assert.ok((await (await ask("/v1/badge/slack.svg?style=flat", snapFile)).text()).includes(">unknown</text>"));
   // A pinned theme carries that theme only.
@@ -46,7 +57,7 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
     const body = await nope.text();
     assert.deepEqual([nope.status, nope.headers.get("cache-control"), body.includes(`>${style}</text>`), body.includes("no-such-vendor")], [404, "no-store", true, false]);
   }
-  assert.equal(reads, 6);
+  assert.equal(reads, 8);
   const early = await ask("/v1/badge/github.svg", bucket());
   assert.deepEqual([early.status, early.headers.get("cache-control"), (await early.text()).includes(">Unknown</text>")], [503, "no-store", true]); // nothing published yet
   const earlyFlat = await ask("/v1/badge/github.svg?style=flat", bucket());
@@ -58,7 +69,7 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
     await Promise.all(["/v1/badge/github.svg?style=round", "/v1/badge/github.svg?style=flat&theme=dark", "/v1/badge/github.svg?theme=blue", "/v1/badge/github.svg?theme=dark&x=1", "/v1/badge/github.svg?style=pill&theme=light", "/v1/badge/no-such-vendor.svg?style=%3Cx%3E"].map(moved)),
     [[308, "/v1/badge/github.svg", "public, max-age=30"], [308, "/v1/badge/github.svg?style=flat", "public, max-age=30"], [308, "/v1/badge/github.svg", "public, max-age=30"], [308, "/v1/badge/github.svg?theme=dark", "public, max-age=30"], [308, "/v1/badge/github.svg?theme=light", "public, max-age=30"], [308, "/v1/badge/no-such-vendor.svg", "public, max-age=30"]],
   );
-  assert.equal(reads, 6);
+  assert.equal(reads, 8);
   // The logo: the small copy from the deployed files, inside the SVG. Nothing else is fetched; a vendor without a copy,
   // or a copy that cannot be read, gets the pill without a logo. The flat badge never asks for it.
   const index = (await import("../lib/logos.json", { with: { type: "json" } })).default as Record<string, { ext: string }>;
@@ -74,6 +85,11 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   await withLogos("/v1/badge/github.svg?style=flat");
   await withLogos("/v1/badge/no-such-vendor.svg");
   assert.deepEqual(asked, ["/small/github.png", `/small/slack.${index.slack?.ext}`]);
+  // A logo read that throws is a pill without a logo, not a failed badge.
+  const broken = { fetch: async () => { throw new Error("assets are down"); } };
+  const unread = await worker.fetch(new Request("https://feeds.example/v1/badge/github.svg") as never, { FILES: snapFile, LOGOS: broken } as never);
+  const unreadBody = await unread.text();
+  assert.deepEqual([unread.status, unreadBody.includes(">Incident</text>"), unreadBody.includes("<image")], [200, true, false]);
 }
 
 // Logos: the deployed file for a vendor that has one, kept a week, readable from any site, never run as a page. No
@@ -135,6 +151,13 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   const counted = { get: async () => (reads++, { text: async () => "{}" }) };
   const bust = await ask("/v1/current.json?x=1", counted);
   assert.deepEqual([bust.status, bust.headers.get("location"), reads], [308, "/v1/current.json", 0]);
+  // The redirect never sends a browser to another site: an address starting "//host" or "/\\host" stays on this one.
+  for (const [path, to] of [["//evil.example/x?a=1", "/evil.example/x"], ["/\\evil.example?a=1", "/evil.example"], ["///evil.example/v1/badge/github.svg?x=1", "/evil.example/v1/badge/github.svg"], ["//v1/badge/github.svg?style=round", "/v1/badge/github.svg"]]) {
+    const res = await worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: counted } as never);
+    const where = res.headers.get("location")!;
+    assert.deepEqual([path, res.status, where, new URL(where, "https://feeds.example/").host], [path, 308, to, "feeds.example"]);
+  }
+  assert.equal(reads, 0);
   const keys: string[] = [];
   const LIMIT = { limit: async ({ key }: { key: string }) => (keys.push(key), { success: keys.length <= 2 }) };
   const from = (path: string) => worker.fetch(new Request(`https://feeds.example${path}`, { headers: { "cf-connecting-ip": "203.0.113.7" } }) as never, { FILES: counted, LIMIT } as never);
