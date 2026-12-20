@@ -173,7 +173,7 @@ jobs:
           version=$(jq -r 'select(.type == "deploy") | .version_id' "$RUNNER_TEMP/wrangler-output.ndjson" | tail -n 1)
           {
             echo "### Deployed statuswire-feeds"
-            echo "Version ID: \`${version:-not found in Wrangler's output}\`"
+            echo "Version ID: \`${version:-not found in the Wrangler output}\`"
             echo ""
             echo "To go back to the worker version before this one, from a checkout of this repo:"
             echo '```'
