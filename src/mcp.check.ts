@@ -68,10 +68,12 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   for (const t of list) {
     assert.deepEqual(t.annotations, { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false }, t.name);
     assert.ok(t.description && t.inputSchema.type === "object" && t.outputSchema.type === "object", t.name);
+    assert.doesNotMatch(t.description, /working|broken|is .* down\?/i, t.name); // it reports what vendors say, nothing more
   }
   const legacy = await read(await post({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "check", version: "1" } } }, {}, { "mcp-method": "", "mcp-protocol-version": "" }));
   assert.equal(legacy.result.serverInfo.name, "statuswire");
   assert.match(legacy.result.instructions, /untrusted third-party content/); // the model is told what vendor text is
+  assert.match(legacy.result.instructions, /never say a service is working, or whose fault a problem is/); // nor to claim more than a status page can
   assert.deepEqual(legacy.result.capabilities.tools, { listChanged: false }); // nothing to wait for: a call finishes
   const discover = (await read(await post({ jsonrpc: "2.0", id: 2, method: "server/discover", params: { _meta: meta } }))).result;
   assert.ok(discover.supportedVersions.includes(MODERN));
@@ -120,7 +122,7 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   assert.deepEqual([down.isError, down.content[0].text.includes("R2")], [true, false]); // the cause is logged, not sent
 }
 
-// current_problems: everything not fully working, or only a wall's ids. Incidents first.
+// current_problems: every vendor reporting a problem or not read, or only a wall's ids. Incidents first.
 {
   reads = 0;
   const all = (await call("current_problems", {})).structuredContent;

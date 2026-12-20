@@ -1,6 +1,6 @@
 # The MCP server
 
-An AI assistant that speaks the [Model Context Protocol](https://modelcontextprotocol.io) can ask statuswire "is GitHub down?" or "what is broken on my wall?". The answers come from the same public data as `/v1/`.
+An AI assistant that speaks the [Model Context Protocol](https://modelcontextprotocol.io) can ask statuswire "what does GitHub's status page say?" or "which services on my wall report a problem?". The answers come from the same public data as `/v1/`.
 
 There is no key, no account and no sign-in: everything it reads is already public.
 
@@ -34,13 +34,13 @@ All four only read. Each is marked read-only, idempotent and closed-world in its
 | Tool | Answers | Reads |
 | --- | --- | --- |
 | `find_vendor` | Which id a name, website or category has. `query`, `limit` (up to 20) | The catalogue only |
-| `vendor_status` | Is one vendor working right now: its state, anything open or planned, its last finished incident. `vendor` (id or exact name); a name it does not know gets the closest ids | `/v1/current.json` |
-| `current_problems` | Every vendor with an incident, maintenance, or a page that could not be read. `ids` (up to 200, such as a wall's), `include_maintenance`, `limit` (up to 100). Incidents first | `/v1/current.json` |
+| `vendor_status` | What one vendor's status page reports right now: its state, anything open or planned, its last finished incident. `vendor` (id or exact name); a name it does not know gets the closest ids | `/v1/current.json` |
+| `current_problems` | Every vendor reporting an incident or maintenance, or whose page could not be read. `ids` (up to 200, such as a wall's), `include_maintenance`, `limit` (up to 100). Incidents first | `/v1/current.json` |
 | `vendor_history` | One vendor's incidents of the last `days` (1 to 30), newest first, each with its five newest updates. `id`, `days`, `limit` (up to 20) | `/v1/vendors/<id>.json` |
 
 Every successful answer has typed fields (`structuredContent`, checked against the tool's output schema) and the same as JSON text. It says when its data was published (`at`) and which public file it came from (`source`).
 
-State `unknown` means the vendor's page has not been read yet, or its last read failed. The answer then gives the reason and, kept apart, the last state that was read. It is never shown as working.
+State `unknown` means the vendor's page has not been read yet, or its last read failed. The answer then gives the reason and, kept apart, the last state that was read. It is never shown as normal.
 
 Titles, phases, reasons and update text are written by the vendors. The server's instructions tell the model to treat them as untrusted third-party content, and every answer that carries them says so in `vendor_text`. They are cut to length: titles to 200 characters, update text to 600. A vendor's link is passed on only when it parses as an `http:` or `https:` address with no user name or password, in the parser's own form (spaces, control and direction characters percent-encoded) and cut to 500 characters; otherwise it is left out. At most 10 open and 10 planned events are shown per vendor; `open_left_out` and `planned_left_out` say how many more there were.
 

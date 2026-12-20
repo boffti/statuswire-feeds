@@ -33,7 +33,7 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
 | `/v1/badge/<id>.svg` | A small status badge for one vendor, drawn from `/v1/current.json`: a rounded pill with the vendor's logo, its name, a coloured dot and one word, "Operational", "Incident", "Maintenance" or "Unknown". "Unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a "statuswire" badge saying "Unknown", with status 404. Options below. |
 | `/v1/logo/<id>` | The vendor's logo: a square PNG (128 pixels, or 64 where the site only had a small icon) or a small SVG. `404` for a vendor without one. |
-| `/mcp` | An MCP server for AI assistants, over the same data: find a vendor, one vendor's status, everything broken right now (or on a list of ids), one vendor's history. It counts which tools are called and how often, per day, in its own database, never who calls. See [docs/mcp.md](docs/mcp.md). |
+| `/mcp` | An MCP server for AI assistants, over the same data: find a vendor, one vendor's status, every vendor reporting a problem right now (or on a list of ids), one vendor's history. It counts which tools are called and how often, per day, in its own database, never who calls. See [docs/mcp.md](docs/mcp.md). |
 
 The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up.
 
