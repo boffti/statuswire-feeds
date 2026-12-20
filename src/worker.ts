@@ -3,6 +3,7 @@
 import { POPULAR } from "../lib/feeds.ts";
 import { cycle, DETAIL_DAYS, detail, SNAPSHOT } from "../lib/reader.ts";
 import { alone, d1, r2 } from "./d1.ts";
+import { HEALTH, HEALTH_DAYS, health } from "../lib/health.ts";
 import NUMBERS from "../lib/numbers.json" with { type: "json" };
 import { badge, badgeState, base64, type Logo, type Look, look, lookQuery, pill } from "../lib/badge.ts";
 import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
@@ -210,6 +211,19 @@ export default {
       const file = await env.FILES.get(SNAPSHOT);
       return file ? json(await file.text()) : fail(503, "The reader has not published yet", 60);
     }
+    // How well each vendor's page is being read, from the state log the reader already keeps (lib/health.ts).
+    if (path === HEALTH) {
+      try {
+        const now = Date.now();
+        const db = d1(env.DB, () => now);
+        const [rows, log, file] = await Promise.all([db.rows(), db.healthLog(now - HEALTH_DAYS * 86_400_000), env.FILES.get(SNAPSHOT)]);
+        const published = file ? (JSON.parse(await file.text()) as { at?: string }).at : undefined;
+        return json(JSON.stringify(health({ now, ids: POPULAR.map((v) => v.id), rows, ...log, published })));
+      } catch (e) {
+        console.error(`health could not be read: ${e instanceof Error ? e.message : e}`);
+        return fail(503, "The reading record could not be read just now", 60);
+      }
+    }
     // One vendor's state and recent history, built from the database on each request.
     const one = /^v1\/vendors\/(.+)\.json$/.exec(path)?.[1];
     if (one && KNOWN.has(one)) {
@@ -220,6 +234,6 @@ export default {
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/badge/<id>.svg, /v1/logo/<id> or the MCP server at /mcp", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/badge/<id>.svg, /v1/logo/<id> or the MCP server at /mcp", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;

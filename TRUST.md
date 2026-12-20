@@ -33,7 +33,7 @@ Apart from `mcp_counts`, all of this is public vendor data. None of it comes fro
 
 The MCP server stores only `mcp_counts`: what was called, how it ended and how many times a day, never who called. It does not store an IP address, a user agent, the MCP app's name or version (which an MCP app sends when it connects), the arguments, a request id, or any time finer than the day. A vendor is stored only as a catalogue id the tool found, so a typo or anything else a caller typed never reaches the table, and the ids passed to `current_problems` are not stored, because a list of vendors can identify a wall. The count is written after the answer is built and is not waited for; if it fails, the answer is the same. `pnpm mcp:counts` prints the counts; they have no public address. `scripts/mcp.ts`, the MCP server over stdio, counts nothing. A badge shown on a page is loaded by each viewer's browser, or by whatever displays that page, and reaches the worker like any other request. The badge carries its vendor's logo inside it, so it makes no second request, to the worker or anywhere else.
 
-`vendor_log`, the impact, the components, the inferred-end mark and each update's own text are stored for statistics. None of them is published: the public addresses serve the same files with or without them.
+The impact, the components, the inferred-end mark and each update's own text are stored for statistics and are not published. `vendor_log` is published only in summary, at `/v1/health.json`: per vendor, when its reads started failing, its most recent failure and why, and the share of the last 7 days its page could be read. It is built from the table on each request and adds no read of any page.
 
 ## What it sends, and to where
 

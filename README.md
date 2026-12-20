@@ -31,6 +31,7 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | `/v1/current.json` | Every vendor's state right now, in one small file |
 | `/v1/vendors.json` | The catalogue: name, category, status page and permanent number of every vendor covered, and `logo: true` for each one with a logo |
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
+| `/v1/health.json` | How well each vendor's status page is being read: working, failing or stale, why the last read failed, when the last failure was, and the share of the last 7 days the page could be read. Built from the reader's own state log on request. Limits below |
 | `/v1/badge/<id>.svg` | A small status badge for one vendor, drawn from `/v1/current.json`: a rounded pill with the vendor's logo, its name, a coloured dot and one word, "Operational", "Incident", "Maintenance" or "Unknown". "Unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a "statuswire" badge saying "Unknown", with status 404. Options below. |
 | `/v1/logo/<id>` | The vendor's logo: a square PNG (128 pixels, or 64 where the site only had a small icon) or a small SVG. `404` for a vendor without one. |
 | `/mcp` | An MCP server for AI assistants, over the same data: find a vendor, one vendor's status, every vendor reporting a problem right now (or on a list of ids), one vendor's history. It counts which tools are called and how often, per day, in its own database, never who calls. See [docs/mcp.md](docs/mcp.md). |
@@ -108,9 +109,29 @@ type Detail = {
     updates: { at: string; phase: string; text?: string; unstamped?: true }[]; // oldest first
   }[];
 };
+
+// /v1/health.json. Every vendor in /v1/vendors.json, built from the reader's state log on request.
+type Health = {
+  v: 1;
+  at: string; // when this answer was built
+  days: 7;
+  published?: string; // when the reader last published /v1/current.json. Published at least every 5 minutes; much older means the reader has stopped, and with it every vendor's reading
+  totals: { working: number; failing: number; stale: number };
+  vendors: Record<string, {
+    status: "working" | "failing" | "stale"; // working: the last read worked. failing: it did not, for under an hour. stale: an hour or more, or never read
+    never_read?: true;
+    reason?: string; // why the last read failed
+    failing_since?: string; // when its reads started failing; the last good read was the one before
+    last_failure?: { at: string; reason: string }; // the newest failure, over or not
+    readable?: number; // 0 to 1: the share of the time from `since` to now its page could be read
+    since?: string; // 7 days ago, or when the log first saw the vendor if later
+  }>;
+};
 ```
 
 In a detail, `updates` is every step the reader has seen. `text` is there for the steps that were newest when read; history kept from before updates were stored has none. An update marked `unstamped` was not given a time by the vendor: `at` is the incident's date when the reader saw it, so treat it as "by then", not as the moment it happened. The vendor's components ("parts") are not published.
+
+The state log has a row when a vendor's state changes, not one per read. So `/v1/health.json` knows when reads started and stopped failing, to the minute of the read that changed it, but not when a working vendor was last read: that is every 1 to 4 minutes while the reader runs, which `published` shows. `readable` is a share of time, not of reads. The log started with migration 0003, so a copy younger than 7 days covers less, as `since` says.
 
 ## How it works
 

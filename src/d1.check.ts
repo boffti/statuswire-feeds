@@ -398,3 +398,40 @@ INSERT INTO incident_updates (vendor, incident, at, n, phase, body) VALUES ('v',
   }
 }
 console.log("published output unchanged, statistics stored: all checks passed");
+
+// /v1/health.json: the real statements over a state log, then lib/health.ts on what they return.
+{
+  const { health, STALE_MS } = await import("../lib/health.ts");
+  const h = new DatabaseSync(":memory:");
+  for (const f of readdirSync(migrations).filter((f) => f.endsWith(".sql")).sort()) h.exec(readFileSync(new URL(f, migrations), "utf8"));
+  const DAY = 86_400_000;
+  const now = 30 * DAY;
+  const from = now - 7 * DAY;
+  const add = (vendor: string, at: number, state: string, reason: string | null = null) =>
+    h.prepare("INSERT INTO vendor_log (vendor, at, state, reason) VALUES (?, ?, ?, ?)").run(vendor, at, state, reason);
+  // a: fine all week, but failed for a day long before it. b: failed for the last 1.75 days, the reason changing on
+  // the way. c: started failing 10 minutes ago. d: first logged 2 days ago. e: never read.
+  add("a", 1 * DAY, "ok"); add("a", 2 * DAY, "unread", "The status page answered 503"); add("a", 3 * DAY, "incident"); add("a", now - 3 * DAY, "ok");
+  add("b", 1 * DAY, "ok"); add("b", now - 1.75 * DAY, "unread", "timeout"); add("b", now - DAY, "unread", "The status page answered 500");
+  add("c", 1 * DAY, "ok"); add("c", now - 10 * 60_000, "unread", "timeout");
+  add("d", now - 2 * DAY, "maintenance");
+  const log = await d1(over(h), () => now).healthLog(from);
+  const rows: Row[] = [
+    { id: "a", state: "ok", open: [], planned: [] },
+    { id: "b", state: "ok", open: [], planned: [], unread: "The status page answered 500", fails: 2 },
+    { id: "c", state: "ok", open: [], planned: [], unread: "timeout", fails: 1 },
+    { id: "d", state: "maintenance", open: [], planned: [] },
+    { id: "e", state: "ok", open: [], planned: [], blind: true, unread: "timeout", fails: 2 },
+  ];
+  const out = health({ now, ids: ["a", "b", "c", "d", "e", "f"], rows, ...log, published: "2026-12-19T00:00:00.000Z" });
+  assert.deepEqual(out.totals, { working: 2, failing: 1, stale: 3 });
+  assert.deepEqual(out.vendors.a, { status: "working", last_failure: { at: new Date(2 * DAY).toISOString(), reason: "The status page answered 503" }, readable: 1, since: new Date(from).toISOString() });
+  assert.deepEqual(out.vendors.b, { status: "stale", reason: "The status page answered 500", failing_since: new Date(now - 1.75 * DAY).toISOString(), last_failure: { at: new Date(now - DAY).toISOString(), reason: "The status page answered 500" }, readable: 0.75, since: new Date(from).toISOString() });
+  assert.equal(out.vendors.c.status, "failing"); // under STALE_MS
+  assert.ok(now - Date.parse(out.vendors.c.failing_since!) < STALE_MS);
+  assert.deepEqual([out.vendors.d.readable, out.vendors.d.since], [1, new Date(now - 2 * DAY).toISOString()]); // covered only since it was first logged
+  assert.deepEqual([out.vendors.e.status, out.vendors.e.never_read, out.vendors.e.reason], ["stale", true, "timeout"]);
+  assert.deepEqual(out.vendors.f, { status: "stale", never_read: true, reason: "The reader has not read this vendor yet" }); // no row, no log: nothing claimed
+  assert.equal(out.published, "2026-12-19T00:00:00.000Z");
+}
+console.log("health: all checks passed");

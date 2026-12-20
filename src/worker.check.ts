@@ -145,6 +145,23 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   assert.deepEqual([busy.status, busy.headers.get("retry-after"), busy.headers.get("access-control-allow-origin"), busy.headers.get("cache-control")], [503, "60", "*", "no-store"]); // a failure is never cached
 }
 
+// The reading record: built from the database and the snapshot's time (the queries are checked in d1.check.ts).
+{
+  const results = (q: string) => (q.includes("FROM vendors") ? [{ row: JSON.stringify({ id: "slack", state: "ok", unread: "timed out", open: [], planned: [] }) }] : q.includes("MIN(at)") ? [{ vendor: "slack", at: Date.now() - 5 * 60_000, state: "unread" }] : []);
+  const stmt = (q: string) => ({ bind: () => stmt(q), all: async () => ({ results: results(q) }) });
+  const DB = { prepare: stmt };
+  const snap = { get: async () => ({ text: async () => '{"v":1,"at":"2026-12-19T10:00:00.000Z","vendors":{}}' }) };
+  const res = await ask("/v1/health.json", snap, "GET", DB);
+  assert.deepEqual([res.status, res.headers.get("access-control-allow-origin"), res.headers.get("cache-control")], [200, "*", "public, max-age=30"]);
+  const body = (await res.json()) as { published: string; totals: Record<string, number>; vendors: Record<string, { status: string; reason?: string }> };
+  assert.equal(body.published, "2026-12-19T10:00:00.000Z");
+  assert.deepEqual([body.vendors.slack.status, body.vendors.slack.reason, body.vendors.github.status], ["failing", "timed out", "stale"]); // github: never read
+  assert.equal(Object.values(body.totals).reduce((a, b) => a + b), Object.keys(body.vendors).length);
+  const down = { prepare: () => ({ bind: () => ({ all: async () => { throw new Error("D1_ERROR: overloaded"); } }), all: async () => { throw new Error("D1_ERROR: overloaded"); } }) };
+  const busy = await quietly(() => ask("/v1/health.json", snap, "GET", down));
+  assert.deepEqual([busy.status, busy.headers.get("cache-control")], [503, "no-store"]);
+}
+
 // Hardening. Answers are data and say so; a failure is never cached; a query string can't make new cache entries
 // or reach storage; and one caller can't keep storage busy.
 {

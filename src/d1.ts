@@ -1,6 +1,7 @@
 // The reader's database and file store on Cloudflare: D1 and R2. Only this file and worker.ts know
 // which platform they run on; a container build swaps these two for Postgres and a folder.
 import type { Item } from "../lib/parse.ts";
+import type { HealthInput, LogRow } from "../lib/health.ts";
 import type { Db, Files, History, Past, Row } from "../lib/reader.ts";
 
 // The slice of D1 this file uses, so a check can stand in for it without the platform.
@@ -123,9 +124,18 @@ function story(i: Item): [string, number, number, string, string, number, string
   });
 }
 
+// For /v1/health.json (lib/health.ts): the state log over a window, and the few rows around it. SQLite keeps the other
+// columns of the row that gave MAX(at), so each GROUP BY returns that row. ponytail: these scan vendor_log's recent
+// rows on each request (a few thousand at most, since it logs only changes); keep a table of totals if it ever grows.
+const LOG_WINDOW = "SELECT vendor, at, state FROM vendor_log WHERE at >= ?";
+const LOG_BEFORE = "SELECT vendor, state, MAX(at) AS at FROM vendor_log WHERE at < ? GROUP BY vendor";
+const LAST_FAIL = "SELECT vendor, state, reason, MAX(at) AS at FROM vendor_log WHERE state = 'unread' GROUP BY vendor";
+const FAILING_SINCE = `SELECT vendor, state, MIN(at) AS at FROM vendor_log l WHERE state = 'unread'
+  AND at > COALESCE((SELECT MAX(at) FROM vendor_log g WHERE g.vendor = l.vendor AND g.state != 'unread'), -1) GROUP BY vendor`;
+
 type Stored = { id: string; link: string; title: string; kind: Past["kind"]; state: Past["state"]; phase: string; started_at: number; ended_at: number | null; updated_at: number; upcoming: number; updates: string };
 
-export function d1(sql: Sql, now: () => number): Db & { history: History } {
+export function d1(sql: Sql, now: () => number): Db & { history: History; healthLog(from: number): Promise<Pick<HealthInput, "window" | "before" | "lastFail" | "failingSince">> } {
   const batches = async (statements: Stmt[]) => {
     for (let i = 0; i < statements.length; i += CHUNK) await sql.batch(statements.slice(i, i + CHUNK));
   };
@@ -143,6 +153,15 @@ export function d1(sql: Sql, now: () => number): Db & { history: History } {
         ...kept.map(story).filter((s) => s.length).map((s) => sql.prepare(UPSERT_UPDATES).bind(vendor, JSON.stringify(s))),
         sql.prepare(CLOSE_UNLISTED).bind(now(), now(), vendor, JSON.stringify(items.map((i) => text(i.id, 300)))),
       ]);
+    },
+    healthLog: async (from: number) => {
+      const [window, before, lastFail, failingSince] = await Promise.all([
+        sql.prepare(LOG_WINDOW).bind(from).all<LogRow>(),
+        sql.prepare(LOG_BEFORE).bind(from).all<LogRow>(),
+        sql.prepare(LAST_FAIL).all<LogRow & { reason: string }>(),
+        sql.prepare(FAILING_SINCE).all<LogRow>(),
+      ]);
+      return { window: window.results, before: before.results, lastFail: lastFail.results, failingSince: failingSince.results };
     },
     history: async (vendor, since) => {
       const [rows, found] = await Promise.all([
