@@ -201,6 +201,8 @@ Each adapter ships with a saved sample of the vendor's real answer and a test ag
 
 The reader logic contains no Cloudflare-specific calls. It talks to three small interfaces (database, file store, clock), and each environment supplies its own. `pnpm read` runs it on your machine with plain files.
 
+`pnpm run deploy` applies the pending D1 migrations to the remote database, then deploys the worker with Wrangler, using `wrangler.jsonc`. This repo's own hosted service is deployed by `.github/workflows/ci.yml`: after the checks pass on a push to `main`, it lists the migrations it is about to apply, runs `pnpm run deploy`, writes the deployed version id and the rollback command to the run's summary, and checks that feeds.statuswire.foo answers. It deploys only when the repo's `production` environment holds `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; without them, as on a fork, the deploy job does nothing.
+
 ## Run it on your machine
 
 You need Node 24 and pnpm.
