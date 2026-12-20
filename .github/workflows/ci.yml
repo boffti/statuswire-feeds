@@ -1,0 +1,197 @@
+# CI and deploy: checks every pull request and every push to main. After the checks pass on a push to main, it applies the
+# pending D1 migrations and deploys the worker exactly as `pnpm run deploy` does, then smoke-checks feeds.statuswire.foo.
+#
+# The deploy job does nothing unless the `production` environment holds CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+# A fork or a self-hosted copy without them gets a green run with a one-line "skipped" summary. Self-hosters keep
+# deploying by hand with `pnpm run deploy`.
+#
+# Sources, read on 2026-12-19:
+#   Action versions and hashes: each repo's latest release tag, resolved through the GitHub API (same as release.yml).
+#   setup-node caching (pnpm is not cached by setup-node unless pre-installed, so actions/cache is used directly):
+#     https://github.com/actions/setup-node/blob/v7.2.0/README.md
+#   Wrangler CI login (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID) and WRANGLER_OUTPUT_FILE_PATH (ND-JSON with a
+#     `deploy` entry holding `version_id`): https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+#   D1 migrations: `list` shows the unapplied ones; `apply` skips its confirmation in CI but still takes a backup; a
+#     failing migration is rolled back and the ones before it stay applied:
+#     https://developers.cloudflare.com/workers/wrangler/commands/d1/
+#   `wrangler rollback` with no id goes back to the version before the latest; `--message` skips the prompts. It does
+#     not undo D1 migrations: https://developers.cloudflare.com/workers/wrangler/commands/workers/#rollback
+
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# No permissions by default. Each job asks for what it needs.
+permissions: {}
+
+# A new push to a pull request cancels its older run. Pushes to main each get their own run (run_id is unique).
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+          package-manager-cache: false # pnpm's store is cached below
+
+      # The version the lockfile was made with (see release.yml).
+      - name: Install pnpm
+        run: npm install --global pnpm@12.4.2
+
+      - name: Find the pnpm store
+        id: store
+        run: echo "path=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
+
+      # Pull requests read and write their own cache scope; they cannot write main's. The deploy job reads no cache.
+      - name: Cache the pnpm store
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ steps.store.outputs.path }}
+          key: pnpm-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+          restore-keys: pnpm-${{ runner.os }}-
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # Every adapter against its saved sample, the storage SQL, the MCP server, the catalogue numbers, and `tsc --noEmit`.
+      - name: Run the checks and the type check
+        run: pnpm check
+
+      # Bundles what `wrangler deploy` would upload. Deploys nothing and needs no Cloudflare login.
+      - name: Bundle the worker
+        run: pnpm exec wrangler deploy --dry-run --outdir "$RUNNER_TEMP/dist"
+        env:
+          WRANGLER_SEND_METRICS: "false"
+
+  deploy:
+    name: Migrate and deploy the feed service
+    needs: checks
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # Secrets live in this environment. Restrict it to the main branch, so no other branch's workflow can read them.
+    environment:
+      name: production
+      url: https://feeds.statuswire.foo
+    # Two merges never migrate or deploy at once. A queued deploy waits for the running one instead of cancelling it.
+    concurrency:
+      group: deploy-feeds
+      cancel-in-progress: false
+    permissions:
+      contents: read
+    # The token is given only to the steps that run Wrangler, never to the install.
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - name: Decide whether to deploy
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_SECRETS: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          if [ "$HAS_SECRETS" != "true" ]; then
+            echo "::warning::Deploy skipped: no Cloudflare secrets in the production environment."
+            echo "Deploy skipped: the \`production\` environment has no CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID." >> "$GITHUB_STEP_SUMMARY"
+            echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # Two merges close together: if this commit is no longer the tip of main, the newer run deploys instead,
+          # so an older commit never lands on top of a newer one.
+          tip=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [ "$tip" != "$GITHUB_SHA" ]; then
+            echo "Deploy skipped: main has moved on to $tip, whose own run deploys it. If that run fails, nothing deploys until the next merge to main." >> "$GITHUB_STEP_SUMMARY"
+            echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          echo "go=true" >> "$GITHUB_OUTPUT"
+
+      - name: Check out the code
+        if: steps.gate.outputs.go == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        if: steps.gate.outputs.go == 'true'
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+          package-manager-cache: false # a job holding deploy secrets reads no cache
+
+      - name: Install pnpm
+        if: steps.gate.outputs.go == 'true'
+        run: npm install --global pnpm@12.4.2
+
+      - name: Install dependencies
+        if: steps.gate.outputs.go == 'true'
+        run: pnpm install --frozen-lockfile
+
+      # Shown before anything changes: the migrations the next step will apply to the live database.
+      - name: List the migrations to apply
+        if: steps.gate.outputs.go == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          pnpm exec wrangler d1 migrations list statuswire --remote | tee "$RUNNER_TEMP/migrations.txt"
+          {
+            echo "### Migrations to apply to the live database"
+            echo '```'
+            cat "$RUNNER_TEMP/migrations.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # `pnpm run deploy` = `pnpm migrate` (wrangler d1 migrations apply statuswire --remote), then `wrangler deploy`.
+      # A failed migration stops it before the worker is deployed.
+      - name: Migrate and deploy (pnpm run deploy)
+        if: steps.gate.outputs.go == 'true'
+        run: pnpm run deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_OUTPUT_FILE_PATH: ${{ runner.temp }}/wrangler-output.ndjson
+
+      - name: Record the version and the rollback command
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          version=$(jq -r 'select(.type == "deploy") | .version_id' "$RUNNER_TEMP/wrangler-output.ndjson" | tail -n 1)
+          {
+            echo "### Deployed statuswire-feeds"
+            echo "Version ID: \`${version:-not found in Wrangler's output}\`"
+            echo ""
+            echo "To go back to the worker version before this one, from a checkout of this repo:"
+            echo '```'
+            echo 'pnpm exec wrangler rollback --message "Roll back a bad deploy"'
+            echo '```'
+            echo "A rollback does not undo D1 migrations: the database keeps the newer schema."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Smoke check feeds.statuswire.foo
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          fail=0
+          for path in /v1/current.json /v1/vendors.json; do
+            body="$RUNNER_TEMP/smoke.json"
+            code=$(curl -s -o "$body" -w '%{http_code}' --retry 3 --retry-all-errors --max-time 20 "https://feeds.statuswire.foo$path")
+            if [ "$code" = 200 ] && jq -e . "$body" > /dev/null; then echo "ok   $path -> 200, JSON"
+            else echo "::error::Smoke check failed: $path answered $code, or not with JSON"; fail=1; fi
+          done
+          if [ "$fail" = 1 ]; then
+            echo "**Smoke check FAILED.** See the rollback command above." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "Smoke check passed: /v1/current.json and /v1/vendors.json answer 200 with JSON." >> "$GITHUB_STEP_SUMMARY"
