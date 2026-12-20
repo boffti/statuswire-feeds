@@ -97,6 +97,7 @@ jobs:
     permissions:
       contents: read
     # The token is given only to the steps that run Wrangler, never to the install.
+    env:
       WRANGLER_SEND_METRICS: "false"
     steps:
       - name: Decide whether to deploy
@@ -147,6 +148,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
+          set -o pipefail # a failed list stops the job before anything is applied
           pnpm exec wrangler d1 migrations list statuswire --remote | tee "$RUNNER_TEMP/migrations.txt"
           {
             echo "### Migrations to apply to the live database"
