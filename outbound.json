@@ -8,5 +8,6 @@
   "app.statuswire.foo": "The hosted dashboard. Webhook alerts' stop links point at its /alerts page (ALERTS_APP_URL). A link in messages, not a request.",
   "docs.slack.dev": "Links in comments in src/alerts.ts, to Slack's OAuth and incoming-webhook docs. Not a request.",
   "docs.discord.com": "Links in comments in src/alerts.ts and lib/alerts.ts, to Discord's OAuth2, webhook and message-limit docs. Not a request.",
-  "github.com": "A link in a comment in lib/alerts.ts, to the Standard Webhooks spec. Not a request."
+  "github.com": "A link in a comment in lib/alerts.ts, to the Standard Webhooks spec. Not a request.",
+  "developers.cloudflare.com": "A link in a comment in lib/alerts.ts, to Cloudflare's docs on which addresses a worker's fetch refuses. Not a request."
 }

@@ -205,10 +205,12 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   assert.equal((await worker.fetch(long as never, { FILES: files() } as never, NO_CTX)).status, 413);
 }
 
-// The rate-limit key: IPv4 as it is, IPv6 by its /64, so one network cannot rotate through addresses.
+// The rate-limit key: IPv4 as it is, IPv6 by its /64, so one network cannot rotate through addresses. Widened to /48
+// for the cap on alert subscriptions per network.
 {
+  assert.deepEqual(["2001:db8:1:2::1", "2001:db8:1:ffff::9", "203.0.113.9"].map((ip) => limitKey(ip, 48)), ["2001:db8:1::/48", "2001:db8:1::/48", "203.0.113.9"]);
   assert.deepEqual(
-    ["203.0.113.9", "2001:db8:1:2::1", "2001:0DB8:0001:0002:ffff:0:0:99", "2001:db8:1:3::1", "::ffff:192.0.2.1", "::ffff:c000:201", "0:0:0:0:0:ffff:192.0.2.1", "::1", "64:ff9b::192.0.2.1", "2001:db8:1:2::1.2.3.4", "fe80::1%eth0", null].map(limitKey),
+    ["203.0.113.9", "2001:db8:1:2::1", "2001:0DB8:0001:0002:ffff:0:0:99", "2001:db8:1:3::1", "::ffff:192.0.2.1", "::ffff:c000:201", "0:0:0:0:0:ffff:192.0.2.1", "::1", "64:ff9b::192.0.2.1", "2001:db8:1:2::1.2.3.4", "fe80::1%eth0", null].map((ip) => limitKey(ip)),
     ["203.0.113.9", "2001:db8:1:2::/64", "2001:db8:1:2::/64", "2001:db8:1:3::/64", "192.0.2.1", "192.0.2.1", "192.0.2.1", "0:0:0:0::/64", "64:ff9b:0:0::/64", "2001:db8:1:2::/64", "fe80:0:0:0::/64", "unknown"],
   );
   const keys: string[] = [];

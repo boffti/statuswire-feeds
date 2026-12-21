@@ -61,8 +61,8 @@ const db = fresh();
 const io: Io = { sql: over(db), fetch: net, now: () => t, sleep: async (ms) => void slept.push(ms) };
 let allow = true;
 const env: AlertEnv = { ALERTS_KEY: KEY, ALERT_LIMIT: { limit: async () => ({ success: allow }) } as RateLimit, ALERTS_APP_URL: "https://app.example" };
-const call = async (method: string, path: string, opts: { body?: unknown; auth?: string; env?: AlertEnv } = {}) => {
-  const res = await alerts(new Request(`https://feeds.example${path}`, { method, headers: { ...(opts.auth && { authorization: `Bearer ${opts.auth}` }), "content-type": "application/json" }, ...(opts.body !== undefined && { body: JSON.stringify(opts.body) }) }), opts.env ?? env, io);
+const call = async (method: string, path: string, opts: { body?: unknown; auth?: string; env?: AlertEnv; ip?: string } = {}) => {
+  const res = await alerts(new Request(`https://feeds.example${path}`, { method, headers: { ...(opts.auth && { authorization: `Bearer ${opts.auth}` }), ...(opts.ip && { "cf-connecting-ip": opts.ip }), "content-type": "application/json" }, ...(opts.body !== undefined && { body: JSON.stringify(opts.body) }) }), opts.env ?? env, io);
   const text = await res.text();
   return { status: res.status, headers: res.headers, json: text ? JSON.parse(text) : undefined };
 };
@@ -130,6 +130,31 @@ allow = false;
 assert.equal((await call("POST", "/v1/alerts", { body: { url: "https://x.example/h", vendors: ["npm"] } })).status, 429);
 assert.equal((await call("DELETE", `/v1/alerts/${id}`, { auth: manage })).status, 429);
 allow = true;
+// At most 10 active subscriptions per network: an IPv4 address, or an IPv6 address by its /48. Refused before any
+// test is sent. Only 16 bits of an HMAC of the network are stored, never the address; a paused one frees its place.
+{
+  const add = (n: number, ip: string) => (routes.set(`https://net${n}.example/h`, okay), call("POST", "/v1/alerts", { ip, body: { url: `https://net${n}.example/h`, vendors: ["npm"] } }));
+  for (let n = 0; n < 10; n++) assert.equal((await add(n, `2001:db8:5:${n}::1`)).status, 201);
+  calls = [];
+  const full = await add(10, "2001:db8:5:ffff::2"); // another /64 in the same /48
+  assert.deepEqual([full.status, full.json.error, calls.length], [429, "This network already has 10 alert subscriptions. Stop one before adding another.", 0]);
+  assert.equal((await add(10, "198.51.100.7")).status, 201);
+  const nets = (db.prepare("SELECT DISTINCT net FROM alert_subs WHERE hint LIKE 'net%'").all() as { net: string }[]).map((r) => r.net).sort();
+  const mac = (k: string) => createHmac("sha256", KEY).update(`net:${k}`).digest("hex").slice(0, 4);
+  assert.deepEqual(nets, [mac("2001:db8:5::/48"), mac("198.51.100.7")].sort());
+  assert.ok(!dump().includes("2001:db8") && !dump().includes("198.51.100"));
+  db.prepare("UPDATE alert_subs SET paused = 'x', paused_at = ? WHERE hint LIKE 'net0.%'").run(t);
+  assert.equal((await add(11, "2001:db8:5::9")).status, 201);
+  // A test does not turn the paused one back on while its network is full, and sends nothing.
+  const p0 = (db.prepare("SELECT id, manage_hash FROM alert_subs WHERE hint LIKE 'net0.%'").get() as { id: string }).id;
+  const k0 = (await add(12, "192.0.2.50")).json; // a manage key we know, moved onto the full network's value
+  db.prepare("UPDATE alert_subs SET net = (SELECT net FROM alert_subs WHERE id = ?), paused = 'x', paused_at = ? WHERE id = ?").run(p0, t, k0.id);
+  calls = [];
+  assert.deepEqual([(await call("POST", `/v1/alerts/${k0.id}/test`, { auth: k0.manage })).status, calls.length], [429, 0]);
+  db.prepare("UPDATE alert_subs SET paused = 'x', paused_at = ? WHERE hint LIKE 'net1.%'").run(t);
+  assert.equal((await call("POST", `/v1/alerts/${k0.id}/test`, { auth: k0.manage })).status, 200);
+  db.prepare("DELETE FROM alert_subs WHERE hint LIKE 'net%'").run();
+}
 
 // Auth: the manage key reads and changes; a wrong or missing key, or the stop key, does not.
 assert.equal((await call("GET", `/v1/alerts/${id}`)).status, 401);
