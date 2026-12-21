@@ -34,6 +34,7 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | `/v1/health.json` | How well each vendor's status page is being read: working, failing or stale, why the last read failed, when the last failure was, and the share of the last 7 days the page could be read. Built from the reader's own state log on request. Limits below |
 | `/v1/badge/<id>.svg` | A small status badge for one vendor, drawn from `/v1/current.json`: a rounded pill with the vendor's logo, its name, a coloured dot and one word, "Operational", "Incident", "Maintenance" or "Unknown". "Unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a "statuswire" badge saying "Unknown", with status 404. Options below. |
 | `/v1/logo/<id>` | The vendor's logo: a square PNG (128 pixels, or 64 where the site only had a small icon) or a small SVG. `404` for a vendor without one. |
+| `/v1/alerts` | Webhook alerts: a Slack, Discord or any HTTPS webhook address gets a message when a vendor it picked opens, updates or resolves an incident. No account. Off unless the copy has an `ALERTS_KEY` secret. See [Webhook alerts](#webhook-alerts) |
 | `/mcp` | An MCP server for AI assistants, over the same data: find a vendor, one vendor's status, every vendor reporting a problem right now (or on a list of ids), one vendor's history. It counts which tools are called and how often, per day, in its own database, never who calls. See [docs/mcp.md](docs/mcp.md). |
 
 The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up.
@@ -133,6 +134,29 @@ In a detail, `updates` is every step the reader has seen. `text` is there for th
 
 The state log has a row when a vendor's state changes, not one per read. So `/v1/health.json` knows when reads started and stopped failing, to the minute of the read that changed it, but not when a working vendor was last read: that is every 1 to 4 minutes while the reader runs, which `published` shows. `readable` is a share of time, not of reads. The log started with migration 0003, so a copy younger than 7 days covers less, as `since` says.
 
+## Webhook alerts
+
+The dashboard's Alerts page uses these; any client may. Every answer is JSON, never cached, with `access-control-allow-origin: *`. An error is `{ "error": "<a sentence for a person>" }`. Without the `ALERTS_KEY` secret every address here answers `404` "Alerts are off on this copy".
+
+| Call | Does |
+| --- | --- |
+| `GET /v1/alerts` | `{ "on": true }`, plus `slack` and `discord` client ids where the copy has that app set up |
+| `POST /v1/alerts` | `{ "vendors": [ids], "url": "<webhook address>" }`, or `{ "vendors", "provider": "slack" \| "discord", "code", "redirect_uri" }` after Add to Slack or Add to Discord. Sends a test message and stores the subscription only if it gets a 2xx answer. `201` `{ id, manage, hint, kind, channel?, secret? }`: `manage` is shown this once; `secret` (`whsec_…`) comes for a generic address only. `400` a refused body or address, `409` the address already has alerts, `422` the test failed (the error says why), `429` too many changes, `503` the copy is full |
+| `GET /v1/alerts/<id>` | With `Authorization: Bearer <manage>`: `{ id, hint, kind, channel, vendors, paused, last, dropped, created_at }` |
+| `PATCH /v1/alerts/<id>` | With the manage key, `{ "vendors": [ids] }`: changes the vendor list. The address cannot be changed: delete and add again |
+| `POST /v1/alerts/<id>/test` | With the manage key: sends the test again, at most 5 an hour. A 2xx answer turns a paused subscription back on |
+| `DELETE /v1/alerts/<id>` | With the manage key, or the stop key from any alert's stop link: deletes it, its send records and its Discord message ids. `204` |
+
+What it sends and how:
+
+- **When.** After each reader pass, for each incident (not maintenance) a vendor opens, moves to a new stage, resolves or stops listing. Several changes to one incident waiting at once become one message with its stage now.
+- **What a message holds.** The vendor and its logo, the stage as a word and a colour (Investigating red, Identified orange, Monitoring blue, Resolved green, any other stage word grey), the incident's title linked to the vendor's page, the newest update, the impact, start time and components the vendor gives (the duration once it ends), each stage with its time, a line when another vendor on the same subscription names the same provider (Cloudflare, AWS and the like) in an open incident that started within an hour, links to the vendor's status page and the dashboard, and the stop link. Missing facts are left out.
+- **Formats.** Slack (`hooks.slack.com/services/…`): a plain `text` for notifications, and the message in one attachment with a colour bar; a new message for each stage, since Slack webhooks cannot edit; link previews off. Discord (`discord.com/api/webhooks/…`): one embed with link buttons, with mentions turned off. The first message for an incident is posted with `?wait=true&with_components=true` and its id kept; later stages edit it (`PATCH …/messages/<id>`); when it ends a short new message is also posted, so the channel is notified; if the first message was deleted, a new one is posted instead. Any other address: JSON with `type` (`incident.opened`, `incident.updated`, `incident.resolved` or `test`), `text`, `vendor`, `incident` (with `impact`, `components` and `status`, the stage word above), `related` (`[{ vendor, name, provider }]`), `at` and `stop`, signed with [Standard Webhooks](https://www.standardwebhooks.com) headers (`webhook-id`, the same on every retry; `webhook-timestamp`; `webhook-signature`). Messages say what the vendor reports, never who is at fault.
+- **Limits.** 10 changes a minute per network; 20 messages an hour per subscription, past which they are dropped and counted; 5 a pass, a second apart; one subscription per address; at most 100 vendors each; `ALERTS_MAX` subscriptions per copy (10,000 when unset).
+- **Failures.** No answer, `429` or `5xx` is tried again after 1, 5, 15 and 60 minutes, or after `Retry-After` when longer. `404` or `410`, `401` or `403` from Discord, or 3 failed sends in a row pause the subscription. Redirects are not followed.
+
+[TRUST.md](TRUST.md#alerts-v1alerts-only-when-the-copy-has-an-alerts_key-secret) says what is stored and for how long.
+
 ## How it works
 
 ```mermaid
@@ -224,6 +248,15 @@ The reader logic contains no Cloudflare-specific calls. It talks to three small 
 
 `pnpm run deploy` applies the pending D1 migrations to the remote database, then deploys the worker with Wrangler, using `wrangler.jsonc`. This repo's own hosted service is deployed by `.github/workflows/ci.yml`: after the checks pass on a push to `main`, it lists the migrations it is about to apply, runs `pnpm run deploy`, writes the deployed version id and the rollback command to the run's summary, and checks that feeds.statuswire.foo answers. It deploys only when the repo's `production` environment holds `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; without them, as on a fork, the deploy job does nothing.
 
+To run webhook alerts on your copy:
+
+1. Set the key: `openssl rand -base64 32 | wrangler secret put ALERTS_KEY`. Losing or changing it makes stored addresses unreadable.
+2. Set `ALERTS_APP_URL` in `wrangler.jsonc` to your dashboard: stop links open its `/alerts` page, and "Open your wall" its root. Set `ALERTS_LOGO_URL` to your copy's public address: Slack and Discord fetch vendor logos from its `/v1/logo/<id>`. `""` sends no logos. Use your own `namespace_id` for `ALERT_LIMIT` if 1002 is taken in your account.
+3. `pnpm run deploy` applies the migrations (`0006_alerts.sql`, `0007_alert_messages.sql`) and deploys.
+4. For Add to Slack: a Slack app with incoming webhooks on, the redirect URL set to your dashboard's `/alerts`, and its id and secret set with `wrangler secret put SLACK_CLIENT_ID` and `SLACK_CLIENT_SECRET`. For Add to Discord: a Discord application with the same redirect URL, and `DISCORD_CLIENT_ID` and `DISCORD_CLIENT_SECRET`. Without them the buttons are hidden and pasting an address works as before.
+
+Alerts send from the same once-a-minute run as the reader, so they also need the paid Workers plan.
+
 ## Run it on your machine
 
 You need Node 24 and pnpm.
@@ -246,6 +279,8 @@ curl http://localhost:8787/v1/current.json
 curl http://localhost:8787/v1/vendors/github.json
 ```
 
+For webhook alerts locally, put test values in `.dev.vars` (git ignores it): `ALERTS_KEY` (any random string) and `ALERTS_ALLOW_LOCAL="on"`, which lets alerts go to `http://127.0.0.1:<port>/…` or `http://localhost:<port>/…` on this machine. The path picks the format: `/services/…` is Slack's, `/api/webhooks/…` Discord's, anything else the generic JSON. Never set it on a deployed copy.
+
 Where things are:
 
 | Path | What it holds |
@@ -257,6 +292,7 @@ Where things are:
 | `lib/samples/` | Saved real answers the checks run against |
 | `src/worker.ts`, `src/d1.ts` | The Cloudflare side: timer, D1, R2 and the public addresses |
 | `lib/mcp.ts`, `scripts/mcp.ts` | The MCP server's tools, and the same server over stdio on your machine ([docs/mcp.md](docs/mcp.md)) |
+| `lib/alerts.ts`, `src/alerts.ts` | Webhook alerts: what is worth one and what is sent (no platform calls), then the API, storage and sending on Cloudflare |
 | `src/counts.ts`, `scripts/mcp-counts.ts` | The MCP server's usage counts, and the script that prints them |
 | `migrations/` | The database schema |
 
