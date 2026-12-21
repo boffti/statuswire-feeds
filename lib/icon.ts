@@ -306,6 +306,10 @@ export const GENERIC = new Set([
   "1e9664e05d1a3dc5cd67ee3b3c17215526a04a3b0a2e018bd26c5fa73482392f",
   "5d71ac87ecfc852fef52505af1eade3674709a530e7ed2ddb3ff44ab62db52f7",
   "f140e6b87ce676b2388742ebce8292476ba938f73a49c4c15e86565a224bb93d",
+  // Better Stack status pages' "operational" favicon: a white tick on green.
+  "4a98629aac4c4be550d1c9eebbdade51ed628b4b9841ad08ffc8e326477448d7",
+  // StatusIQ's default status-page favicon: a clipboard and a megaphone.
+  "6100099afc8541bccb29d0263e9f4edcaa6d67d627b2b76669a8340977e7d582",
 ]);
 export const sha256 = (b: Uint8Array) => createHash("sha256").update(b).digest("hex");
 
