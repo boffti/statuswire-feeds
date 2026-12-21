@@ -1,7 +1,8 @@
 // The rate-limit key for /mcp: an IPv4 address as it is, an IPv6 address by its /64. One IPv6 network is usually
 // handed a whole /64, so keying on the full address would let one caller rotate through 2^64 keys. The key goes to
-// the rate-limit binding only; it is not stored or logged by this code.
-export function limitKey(ip: string | null): string {
+// the rate-limit binding, and is not logged. Only src/alerts.ts stores anything from it: 16 bits of an HMAC. `bits` widens the IPv6 block: the cap on alert
+// subscriptions per network (src/alerts.ts) keys by /48, since a /48 is 65,536 /64s and a host hands out /48s cheaply.
+export function limitKey(ip: string | null, bits: 48 | 64 = 64): string {
   if (!ip) return "unknown";
   if (!ip.includes(":")) return ip;
   const addr = ip.split("%")[0].toLowerCase(); // a zone id ("fe80::1%eth0") is not part of the address
@@ -10,7 +11,7 @@ export function limitKey(ip: string | null): string {
   // Only an IPv4-mapped address (::ffff:a.b.c.d, or the same written in hex) is an IPv4 caller, keyed as that address.
   // Any other address, one with a dotted tail included (64:ff9b::192.0.2.1), is keyed by its /64.
   if (groups.slice(0, 5).every((g) => g === 0) && groups[5] === 0xffff) return [groups[6] >> 8, groups[6] & 255, groups[7] >> 8, groups[7] & 255].join(".");
-  return `${groups.slice(0, 4).map((g) => g.toString(16)).join(":")}::/64`;
+  return `${groups.slice(0, bits / 16).map((g) => g.toString(16)).join(":")}::/${bits}`;
 }
 
 // An IPv6 address as its eight 16-bit groups, or undefined when it is not one. A dotted IPv4 tail is two groups.

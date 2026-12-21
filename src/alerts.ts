@@ -2,7 +2,7 @@
 // inside the same lock. What is worth an alert and what is sent live in lib/alerts.ts. Everything here is off until
 // the copy has an ALERTS_KEY secret (`wrangler secret put ALERTS_KEY`): the API then answers 404 and drain() is not run.
 // Secrets: ALERTS_KEY encrypts stored addresses (AES-GCM, key derived with HKDF), keys their HMAC (one subscription per
-// address) and derives each subscription's stop key. A manage key is random, shown once, and stored only as a SHA-256
+// address) and the network value behind the cap of PER_NETWORK, and derives each subscription's stop key. A manage key is random, shown once, and stored only as a SHA-256
 // hash. Nothing here logs an address, a key, a token or a request; the only log lines are counts and database errors.
 import { address, alertBody, b64, type Detail, endedBody, hint, type Kind, type Links, type Sendable, signed, testBody, type Vendor, whsec } from "../lib/alerts.ts";
 import { related } from "../lib/correlate.ts";
@@ -36,6 +36,7 @@ const PASS_MAX = 300; // messages per pass
 const LANES = 6; // subscriptions sent to at once (Cloudflare's limit on open connections)
 const RETRY_MIN = [1, 5, 15, 60]; // minutes before tries 2 to 5; then the send has failed
 const PAUSE_AFTER = 3; // failed sends in a row
+const PER_NETWORK = 10; // active (not paused) subscriptions made from one network
 const HOUR = 3_600_000;
 const DAY = 24 * HOUR;
 
@@ -168,8 +169,8 @@ function pick(v: unknown): string[] | string {
 }
 const names = (ids: string[]) => ids.map((id) => CATALOG.get(id) ?? { id, name: id, page: "" });
 
-type SubRow = { id: string; url_enc: string; hint: string; kind: Kind; channel: string | null; vendors: string; sign_enc: string | null; manage_hash: string; created_at: number; paused: string | null; last: string | null; dropped: number };
-const LOAD = `SELECT id, url_enc, hint, kind, channel, vendors, sign_enc, manage_hash, created_at, paused,
+type SubRow = { id: string; url_enc: string; hint: string; kind: Kind; channel: string | null; vendors: string; sign_enc: string | null; manage_hash: string; created_at: number; paused: string | null; net: string | null; last: string | null; dropped: number };
+const LOAD = `SELECT id, url_enc, hint, kind, channel, vendors, sign_enc, manage_hash, created_at, paused, net,
   (SELECT json_array(at, status) FROM alert_sends WHERE sub = s.id AND at IS NOT NULL ORDER BY at DESC LIMIT 1) AS last,
   (SELECT COUNT(*) FROM alert_sends WHERE sub = s.id AND state = 'dropped') AS dropped
 FROM alert_subs s WHERE id = ?`;
@@ -181,6 +182,10 @@ const bearer = (request: Request) => /^Bearer ([A-Za-z0-9_-]{20,100})$/.exec(req
 // A test message, counted against TESTS_PER_HOUR in one statement: no row back means over the limit.
 const TEST = `UPDATE alert_subs SET tests = CASE WHEN tests_from <= ?1 THEN 1 ELSE tests + 1 END, tests_from = CASE WHEN tests_from <= ?1 THEN ?2 ELSE tests_from END
 WHERE id = ?3 AND (tests_from <= ?1 OR tests < ${TESTS_PER_HOUR}) RETURNING id`;
+
+// Active subscriptions sharing a network value, for the cap of PER_NETWORK on adding one and on turning one back on.
+const active = async (io: Io, net: string) => (await io.sql.prepare("SELECT COUNT(*) AS n FROM alert_subs WHERE net = ? AND paused IS NULL").bind(net).all<{ n: number }>()).results[0].n;
+const full = `This network already has ${PER_NETWORK} alert subscriptions. Stop one before adding another.`;
 
 async function body(request: Request): Promise<Record<string, unknown> | undefined> {
   const raw = await capped(request, 16 * 1024);
@@ -227,7 +232,8 @@ export async function alerts(request: Request, env: AlertEnv, io: Io): Promise<R
       await io.sql.prepare("UPDATE alert_subs SET vendors = ? WHERE id = ?").bind(JSON.stringify(vendors), id).all();
       return answer(200, view({ ...row, vendors: JSON.stringify(vendors) }));
     }
-    // POST /v1/alerts/:id/test. A 2xx turns a paused subscription back on.
+    // POST /v1/alerts/:id/test. A 2xx turns a paused subscription back on, but not past its network's cap.
+    if (row.paused && row.net && (await active(io, row.net)) >= PER_NETWORK) return no(429, full);
     const now = io.now();
     if (!(await io.sql.prepare(TEST).bind(now - HOUR, now, id).all()).results.length) return no(429, `At most ${TESTS_PER_HOUR} test messages an hour. Try again later.`, { "retry-after": "3600" });
     const aesKey = await aes(key);
@@ -252,6 +258,12 @@ async function create(request: Request, env: AlertEnv, io: Io, key: string): Pro
   const max = set > 0 ? set : 10_000;
   const [{ n }] = (await io.sql.prepare("SELECT COUNT(*) AS n FROM alert_subs").all<{ n: number }>()).results;
   if (n >= max) return no(503, "This copy has as many alert subscriptions as it can take");
+  // At most PER_NETWORK active subscriptions per network, so a few networks cannot fill ALERTS_MAX with addresses of
+  // their own. Stored as 16 bits of an HMAC of the network (IPv4, or IPv6 by /48), never the IP address: a value is
+  // shared by about 65,000 IPv4 addresses. ponytail: counted before the test send, so requests racing in the same
+  // second can pass the cap by a few; ALERT_LIMIT (10 a minute) bounds that.
+  const net = hex(await hmac(key, `net:${limitKey(request.headers.get("cf-connecting-ip"), 48)}`)).slice(0, 4);
+  if ((await active(io, net)) >= PER_NETWORK) return no(429, full);
   let raw: unknown = b.url;
   let channel: string | undefined;
   if (raw === undefined) {
@@ -278,8 +290,8 @@ async function create(request: Request, env: AlertEnv, io: Io, key: string): Pro
   if (!ok(sent)) return no(422, why(kind, sent));
   const aesKey = await aes(key);
   try {
-    await io.sql.prepare(`INSERT INTO alert_subs (id, url_enc, url_mac, hint, kind, channel, vendors, sign_enc, manage_hash, created_at, tests, tests_from) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?)`)
-      .bind(id, await seal(aesKey, id, enc.encode(url)), mac, hint(url), kind, channel ?? null, JSON.stringify(vendors), sign ? await seal(aesKey, id, sign) : null, hex(await sha256(manage)), now, now).all();
+    await io.sql.prepare(`INSERT INTO alert_subs (id, url_enc, url_mac, hint, kind, channel, vendors, sign_enc, manage_hash, created_at, tests, tests_from, net) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?)`)
+      .bind(id, await seal(aesKey, id, enc.encode(url)), mac, hint(url), kind, channel ?? null, JSON.stringify(vendors), sign ? await seal(aesKey, id, sign) : null, hex(await sha256(manage)), now, now, net).all();
   } catch (e) {
     if (String(e instanceof Error ? e.message : e).includes("UNIQUE")) return no(409, taken); // added twice at once
     throw e;
