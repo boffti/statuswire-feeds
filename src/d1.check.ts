@@ -435,3 +435,37 @@ console.log("published output unchanged, statistics stored: all checks passed");
   assert.equal(out.published, "2026-12-19T00:00:00.000Z");
 }
 console.log("health: all checks passed");
+
+// Alert events: record() compares what was stored with what was just read and writes each change once, in the same
+// transaction as the incidents. Only with alerts on, and only for kind "incident".
+{
+  const a = new DatabaseSync(":memory:");
+  for (const f of readdirSync(migrations).filter((f) => f.endsWith(".sql")).sort()) a.exec(readFileSync(new URL(f, migrations), "utf8"));
+  let t = 1_000;
+  const on = d1(over(a), () => t, true);
+  const events = () => a.prepare("SELECT vendor, incident, kind, phase, text, at FROM alert_events ORDER BY seq").all().map((r) => `${r.vendor} ${r.incident} ${r.kind} ${r.phase} @${r.at}`);
+  await on.record("v", [item({}), item({ id: "m", kind: "maintenance", state: "maintenance" })]);
+  await on.record("v", [item({ update: "still looking" })]); // new text, same stage: nothing; the maintenance drops off: nothing
+  t = 2_000;
+  await on.record("v", [item({ phase: "Identified" })]);
+  t = 3_000;
+  await on.record("v", [item({ phase: "Resolved", state: "ok", end: new Date(9_000) })]);
+  await on.record("v", [item({ id: "gone" })]);
+  t = 4_000;
+  await on.record("v", []);
+  assert.deepEqual(events(), ["v 1 opened Investigating @1000", "v 1 updated Identified @2000", "v 1 resolved Resolved @3000", "v gone opened Investigating @3000", "v gone resolved No longer listed @4000"]);
+  // The same reads again (a retried pass, history owed): nothing new.
+  await on.record("v", [item({ id: "gone" })]); // reopened with the stage it opened with: the unique key keeps the first
+  assert.equal(events().length, 5);
+  // A batch that fails writes no event either: the next read finds the change again.
+  a.exec("ALTER TABLE incident_updates RENAME TO iu");
+  await assert.rejects(on.record("v", [item({ id: "new", steps: [{ at: new Date(4_000), phase: "Investigating" }] })]));
+  assert.equal(events().length, 5);
+  a.exec("ALTER TABLE iu RENAME TO incident_updates");
+  await on.record("v", [item({ id: "new", steps: [{ at: new Date(4_000), phase: "Investigating" }] })]);
+  assert.equal(events().at(-1), "v new opened Investigating @4000");
+  // Alerts off: the same change stores no event.
+  await d1(over(a), () => t, false).record("w", [item({})]);
+  assert.equal((a.prepare("SELECT COUNT(*) AS n FROM alert_events WHERE vendor = 'w'").get() as { n: number }).n, 0);
+}
+console.log("alert events: all checks passed");

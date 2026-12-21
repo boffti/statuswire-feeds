@@ -28,14 +28,27 @@
   "cache": { "enabled": true },
   // How many storage reads one address may cause a minute, in each Cloudflare location. Cached answers don't count.
   // namespace_id is any whole number that is unique in your Cloudflare account.
-  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } }],
+  // ALERT_LIMIT: changes to webhook alerts (add, test, change, delete) one address may make a minute. Cloudflare allows
+  // a period of 10 or 60 seconds only.
+  "ratelimits": [
+    { "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } },
+    { "name": "ALERT_LIMIT", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } }
+  ],
   // Workers Logs keeps the worker's own log lines and errors. The per-request record (address, headers with the caller's
   // IP, location) is off: `invocation_logs` in Cloudflare's Wrangler configuration docs, read 2026-12-16.
   "observability": { "logs": { "enabled": true, "invocation_logs": false } },
   // "on": the MCP server at /mcp counts which tools are called and how often, per day, in this worker's own database
   // (table mcp_counts; TRUST.md says what is and is not kept). Never who calls, and sent nowhere. Read them with
   // `pnpm mcp:counts`. Self-hosting: set it to "off", or delete it, to count nothing.
-  "vars": { "MCP_COUNT": "on" },
+  // ALERTS_APP_URL: the dashboard that webhook alerts' stop links open (<it>/alerts#stop=…). Self-hosting: your own.
+  // ALERTS_LOGO_URL: this feed service's public address. Slack's and Discord's servers fetch <it>/v1/logo/<vendor id>
+  // to show the vendor's logo in an alert. Self-hosting: your own public address, or "" for alerts without logos.
+  // Webhook alerts stay off until the worker has the ALERTS_KEY secret. Secrets are never written in this file; set
+  // them with `wrangler secret put`: ALERTS_KEY (`openssl rand -base64 32 | wrangler secret put ALERTS_KEY`), and for
+  // the Add to Slack and Add to Discord buttons SLACK_CLIENT_ID, SLACK_CLIENT_SECRET, DISCORD_CLIENT_ID and
+  // DISCORD_CLIENT_SECRET. Optional vars: ALERTS_MAX (subscriptions this copy takes, 10000 when unset). For `pnpm dev`,
+  // put test values in .dev.vars, which git ignores; ALERTS_ALLOW_LOCAL = "on" there lets alerts go to this machine.
+  "vars": { "MCP_COUNT": "on", "ALERTS_APP_URL": "https://app.statuswire.foo", "ALERTS_LOGO_URL": "https://feeds.statuswire.foo" },
   // Wrangler sends the names and versions of this project's npm packages to Cloudflare on each deploy unless this is off
   // (`dependencies_instrumentation` in Cloudflare's Wrangler configuration docs, read 2026-12-16).
   "dependencies_instrumentation": { "enabled": false }

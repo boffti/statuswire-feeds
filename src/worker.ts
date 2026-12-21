@@ -11,11 +11,16 @@ import { createMcpHandler, originValidationResponse } from "@modelcontextprotoco
 import { mcpServer, type Current } from "../lib/mcp.ts";
 import { counter } from "./counts.ts";
 import { limitKey } from "./ip.ts";
+import { capped } from "./body.ts";
+import { type AlertEnv, alerts, drain } from "./alerts.ts";
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
 // served as static files through this code (wrangler.jsonc, `assets`).
 // MCP_COUNT "on" keeps usage counts for /mcp in the database (src/counts.ts); anything else, or unset, counts nothing.
-type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string };
+// AlertEnv (src/alerts.ts) is webhook alerts: off unless the ALERTS_KEY secret is set.
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string } & AlertEnv;
+// The runtime's fetch has to be called as a plain function, so it is wrapped and not handed over as is.
+const send: typeof fetch = (input, init) => fetch(input, init);
 
 // Sent with every answer but those from /mcp, which carry their own (below). Public data: any site may read it, and nobody need ask more than twice a minute.
 // The answers are data, never a page: nothing in them may run, be framed, or be guessed to be another type.
@@ -92,28 +97,6 @@ function sealed(res: Response): Response {
 // A refusal in JSON-RPC's own shape, with fixed text: nothing the caller sent is echoed back.
 const refuse = (status: number, code: number, message: string) =>
   sealed(new Response(JSON.stringify({ jsonrpc: "2.0", error: { code, message }, id: null }), { status, headers: { "content-type": "application/json" } }));
-// The body, read up to `max` bytes and no further. Undefined when it is longer.
-async function capped(request: Request, max: number): Promise<Uint8Array<ArrayBuffer> | undefined> {
-  if (Number(request.headers.get("content-length") ?? 0) > max) return undefined;
-  if (!request.body) return new Uint8Array();
-  const parts: Uint8Array[] = [];
-  let size = 0;
-  const reader = request.body.getReader();
-  for (;;) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    size += value.byteLength;
-    if (size > max) {
-      await reader.cancel().catch(() => {});
-      return undefined;
-    }
-    parts.push(value);
-  }
-  const body = new Uint8Array(size);
-  let at = 0;
-  for (const p of parts) body.set(p, (at += p.byteLength) - p.byteLength);
-  return body;
-}
 async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionContext): Promise<Response> {
   const count = env.MCP_COUNT === "on" && ctx ? counter(env.DB, (p) => ctx.waitUntil(p)) : undefined;
   // A page in a browser may not call it: an Origin header that is not this host's own gets a 403 (the spec's guard
@@ -163,17 +146,27 @@ async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionCon
 
 export default {
   // A pass still running when the next minute's starts keeps it from running (see `alone` in d1.ts).
+  // With ALERTS_KEY set, the reader also records alert events, and the alerts are sent after it, inside the same lock,
+  // so two passes never send the same alert. An alerts failure costs only the alerts.
   async scheduled(_controller, env) {
     const start = Date.now();
-    // The runtime's fetch has to be called as a plain function, so it is wrapped and not handed over as is.
-    const out = await alone(env.DB, Date.now, () => cycle({ db: d1(env.DB, Date.now), files: r2(env.FILES), clock: { now: Date.now }, fetch: (input, init) => fetch(input, init) }, POPULAR));
+    const out = await alone(env.DB, Date.now, async () => {
+      const read = await cycle({ db: d1(env.DB, Date.now, !!env.ALERTS_KEY), files: r2(env.FILES), clock: { now: Date.now }, fetch: send }, POPULAR);
+      const alerted = env.ALERTS_KEY
+        ? await drain({ sql: env.DB, fetch: send, now: Date.now }, env).catch((e) => void console.error(`alerts: the pass's sends stopped: ${e instanceof Error ? e.message : e}`))
+        : undefined;
+      return { ...read, alerted };
+    });
+    const a = out?.alerted;
     // On Cloudflare the clock moves only at reads and writes, so this is the pass's time up to its last write.
-    console.log(out ? `read ${out.read}, changed ${out.changed}, ${out.published ? "published" : "nothing to publish"}, took ${Date.now() - start} ms` : "skipped: another pass is still running");
+    console.log(out ? `read ${out.read}, changed ${out.changed}, ${out.published ? "published" : "nothing to publish"}${a ? `, alerts sent ${a.sent}, retrying ${a.retrying}, failed ${a.failed}, paused ${a.paused}, dropped ${a.dropped}` : ""}, took ${Date.now() - start} ms` : "skipped: another pass is still running");
   },
 
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === "/mcp") return mcp(request, env, url, ctx);
+    // Webhook alerts take writes, so they are routed before the read-only rule (src/alerts.ts).
+    if (url.pathname === "/v1/alerts" || url.pathname.startsWith("/v1/alerts/")) return alerts(request, env, { sql: env.DB, fetch: send, now: Date.now });
     if (request.method !== "GET" && request.method !== "HEAD") return new Response("Read only", { status: 405, headers: { allow: "GET, HEAD" } });
     const path = url.pathname.replace(/^\/+/, "");
     // A badge's look comes from its query string (lib/badge.ts, `look`): `?style=flat` or `?theme=light|dark`.
@@ -234,6 +227,6 @@ export default {
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/badge/<id>.svg, /v1/logo/<id> or the MCP server at /mcp", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/badge/<id>.svg, /v1/logo/<id>, webhook alerts at /v1/alerts, or the MCP server at /mcp", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;

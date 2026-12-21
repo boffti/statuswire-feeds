@@ -3,6 +3,7 @@
 import type { Item } from "../lib/parse.ts";
 import type { HealthInput, LogRow } from "../lib/health.ts";
 import type { Db, Files, History, Past, Row } from "../lib/reader.ts";
+import { changes, type Open } from "../lib/alerts.ts";
 
 // The slice of D1 this file uses, so a check can stand in for it without the platform.
 export type Sql = {
@@ -66,6 +67,13 @@ const HISTORY = `SELECT id, link, title, kind, state, phase, started_at, ended_a
   (SELECT json_group_array(json_array(at, n, phase, body, stamped)) FROM incident_updates u WHERE u.vendor = i.vendor AND u.incident = i.id) AS updates
 FROM incidents i WHERE vendor = ? AND (state != 'ok' OR COALESCE(ended_at, updated_at) >= ?)
 ORDER BY updated_at DESC LIMIT 200`;
+// Alerts (lib/alerts.ts, `changes`): the vendor's open incidents as stored before this read, and the events found by
+// comparing them with what it lists now, written as one statement. The unique key (vendor, incident, kind, phase)
+// makes a retried read or an owed history write each event once.
+const OPEN = "SELECT id, phase, title, link, started_at FROM incidents WHERE vendor = ? AND kind = 'incident' AND state != 'ok' AND upcoming = 0";
+const EVENTS = `INSERT OR IGNORE INTO alert_events (vendor, incident, kind, phase, title, link, text, started_at, ended_at, at)
+SELECT ?, json_extract(value, '$.incident'), json_extract(value, '$.kind'), json_extract(value, '$.phase'), json_extract(value, '$.title'),
+  json_extract(value, '$.link'), json_extract(value, '$.text'), json_extract(value, '$.start'), json_extract(value, '$.end'), ? FROM json_each(?)`;
 const CHUNK = 50; // statements per batch; a batch is one transaction and counts as one query
 // A pass started before the last one finished would save and publish what it read, and if it finished last, put back
 // what the newer pass had replaced. So a pass first takes the lock, in one statement: the database runs statements
@@ -135,7 +143,8 @@ const FAILING_SINCE = `SELECT vendor, state, MIN(at) AS at FROM vendor_log l WHE
 
 type Stored = { id: string; link: string; title: string; kind: Past["kind"]; state: Past["state"]; phase: string; started_at: number; ended_at: number | null; updated_at: number; upcoming: number; updates: string };
 
-export function d1(sql: Sql, now: () => number): Db & { history: History; healthLog(from: number): Promise<Pick<HealthInput, "window" | "before" | "lastFail" | "failingSince">> } {
+// `alerts`: also record alert events (only when the copy has ALERTS_KEY, so a copy without alerts stores none).
+export function d1(sql: Sql, now: () => number, alerts = false): Db & { history: History; healthLog(from: number): Promise<Pick<HealthInput, "window" | "before" | "lastFail" | "failingSince">> } {
   const batches = async (statements: Stmt[]) => {
     for (let i = 0; i < statements.length; i += CHUNK) await sql.batch(statements.slice(i, i + CHUNK));
   };
@@ -146,9 +155,15 @@ export function d1(sql: Sql, now: () => number): Db & { history: History; health
       // Apart from the rows, so a log that fails costs only the log: the next save logs whatever still differs.
       await sql.batch([sql.prepare(LOG).bind(now())]).catch((e) => console.error(`vendor log was not written: ${e instanceof Error ? e.message : e}`));
     },
-    record: (vendor, items: Item[]) => {
+    record: async (vendor, items: Item[]) => {
       const kept = items.filter((i) => ms(i.start) !== null); // no start time, no place in a history
+      const events = alerts ? changes((await sql.prepare(OPEN).bind(vendor).all<Open>()).results, items) : [];
+      // The events go first, in the same batch (one transaction) as the incidents they were found against. A list
+      // long enough to need a second batch can fail after the first committed: the events are then stored and the
+      // incidents not, so the next read finds the same events again and the unique key ignores them. Never the
+      // other way round, which would lose an alert.
       return batches([
+        ...(events.length ? [sql.prepare(EVENTS).bind(vendor, now(), JSON.stringify(events))] : []),
         ...kept.map((i) => sql.prepare(UPSERT_INCIDENT).bind(vendor, text(i.id, 300), text(i.link, 500), text(i.title, 500), i.kind, i.state, text(i.phase, 100), ms(i.start), ms(i.end), i.upcoming ? 1 : 0, maybe(i.impact, 50), parts(i), 0, ms(i.date) ?? now())),
         ...kept.map(story).filter((s) => s.length).map((s) => sql.prepare(UPSERT_UPDATES).bind(vendor, JSON.stringify(s))),
         sql.prepare(CLOSE_UNLISTED).bind(now(), now(), vendor, JSON.stringify(items.map((i) => text(i.id, 300)))),
