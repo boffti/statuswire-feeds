@@ -21,6 +21,8 @@ assert.deepEqual(kinds([], [item({ state: "ok", phase: "Resolved" })]), []); // 
 assert.deepEqual(kinds([], [item({ kind: "maintenance", state: "maintenance" }), item({ id: "n", kind: "notice" }), item({ id: "u", upcoming: true })]), []);
 assert.deepEqual(kinds([], [item({ start: new Date(Number.NaN) })]), []); // no start, never stored, never alerted
 assert.deepEqual(kinds([open({ id: "x".repeat(300) })], [item({ id: "x".repeat(400) })]), []); // ids cut as d1.ts cuts them
+// A vendor's page data stored as open by an older build (lib/adapters.ts, METADATA) closes without a message; a real one beside it does not.
+assert.deepEqual(kinds([open({ id: "data", title: "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSJ9" }), open()], []), [`1 resolved ${UNLISTED}`]);
 const unlisted = changes([open()], [])[0];
 assert.deepEqual([unlisted.end, unlisted.title, unlisted.start], [null, "API errors", 4_000]); // no end claimed
 assert.equal(changes([], [item({ update: "y".repeat(900) })])[0].text.length, 500);

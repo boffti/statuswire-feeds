@@ -1,0 +1,188 @@
+{
+  "page": {
+    "id": "jbt6k9g57c34",
+    "name": "Oracle NetSuite Service",
+    "url": "https://status.netsuite.com",
+    "time_zone": "Etc/UTC",
+    "updated_at": "2026-12-22T18:54:53.538Z"
+  },
+  "incidents": [
+    {
+      "id": "8l3s9z8nwp6j",
+      "name": "_system_metadata:eyJ1cHRpbWUiOiI5OS45OSIsInJlcXVlc3RzX3NlcnZlZCI6NzUxMTcwODI3NTE2fQo=",
+      "status": "monitoring",
+      "created_at": "2026-12-22T18:00:14.677Z",
+      "updated_at": "2026-12-22T18:00:14.750Z",
+      "monitoring_at": "2026-12-22T18:00:14.739Z",
+      "resolved_at": null,
+      "impact": "none",
+      "shortlink": "https://stspg.io/ct9dpqt8zh4s",
+      "started_at": "2026-12-22T18:00:14.668Z",
+      "page_id": "jbt6k9g57c34",
+      "incident_updates": [
+        {
+          "id": "wqd3b0y98sd8",
+          "status": "monitoring",
+          "body": "_metadata_dcs:eyJOb3J0aCBBbWVyaWNhIjpbIlVTIEFzaGJ1cm4gMSIsIlVTIEFzaGJ1cm4gMiIsIlVTIEFzaGJ1\ncm4gMyIsIlVTIEFzaGJ1cm4gNCIsIlVTIEFzaGJ1cm4gNSIsIlVTIEFzaGJ1cm4gNiIsIlVTIEFz\naGJ1cm4gNyIsIlVTIEFzaGJ1cm4gOCIsIlVTIEFzaGJ1cm4gUyIsIlVTIENoaWNhZ28gMSIsIlVT\nIENoaWNhZ28gMiIsIlVTIENoaWNhZ28gMyIsIlVTIENoaWNhZ28gNCIsIlVTIENoaWNhZ28gNSIs\nIlVTIENoaWNhZ28gNiIsIlVTIFBob2VuaXggMSIsIlVTIFBob2VuaXggMiIsIlVTIFBob2VuaXgg\nMyIsIlVTIFBob2VuaXggNCIsIlVTIFBob2VuaXggNSIsIlVTIFBob2VuaXggNiIsIlVTIFBob2Vu\naXggNyIsIlVTIFBob2VuaXggOCIsIlVTIFBob2VuaXggUyIsIlVTIFNhbiBKb3NlIDEiLCJVUyBT\nYW4gSm9zZSAyIiwiQ0EgTW9udHJlYWwiLCJDQSBUb3JvbnRvIl0sIkxhdGluIEFtZXJpY2EiOlsi\nU0EgU2FvIFBhdWxvIiwiU0EgVmluaGVkbyJdLCJFdXJvcGUsIE1pZGRsZSBFYXN0ICYgQWZyaWNh\nIjpbIkVVIEFtc3RlcmRhbSAxIiwiRVUgQW1zdGVyZGFtIDIiLCJFVSBGcmFua2Z1cnQgMSIsIkVV\nIEZyYW5rZnVydCAyIiwiVUsgTG9uZG9uIiwiVUsgTmV3cG9ydCJdLCJBc2lhIFBhY2lmaWMiOlsi\nQVAgSHlkZXJhYmFkIiwiQVAgTXVtYmFpIiwiQVAgVG9reW8iLCJBUCBPc2FrYSIsIkFQIE1lbGJv\ndXJuZSIsIkFQIFN5ZG5leSJdfQo=",
+          "incident_id": "8l3s9z8nwp6j",
+          "created_at": "2026-12-22T18:00:14.739Z",
+          "updated_at": "2026-12-22T18:00:14.739Z",
+          "display_at": "2026-12-22T18:00:14.739Z",
+          "deliver_notifications": false,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [],
+      "reminder_intervals": null
+    },
+    {
+      "id": "dfl9228323jv",
+      "name": "NetSuite Service | EU Frankfurt",
+      "status": "resolved",
+      "created_at": "2026-12-16T06:28:36.785Z",
+      "updated_at": "2026-12-16T09:56:56.790Z",
+      "monitoring_at": "2026-12-16T07:41:09.510Z",
+      "resolved_at": "2026-12-16T09:56:56.767Z",
+      "impact": "major",
+      "shortlink": "https://stspg.io/bn5ynz63j52l",
+      "started_at": "2026-12-16T06:28:36.742Z",
+      "page_id": "jbt6k9g57c34",
+      "incident_updates": [
+        {
+          "id": "5sc7yw15cw8w",
+          "status": "resolved",
+          "body": "<p>We have resolved the issue affecting NetSuite Service in EU Frankfurt.<br><br><strong>Customer Impact:</strong> Customers may have experienced a degradation of service when using NetSuite Service.<br><br>If you are still experiencing issues, please contact NetSuite Customer Support through your standard method.</p><br><br><b>Start Time:</b> 2026-12-16T06:25:51.449000+00:00<br><b>End Time:</b> 2026-12-16T09:55:00.348000+00:00<br>",
+          "incident_id": "dfl9228323jv",
+          "created_at": "2026-12-16T09:56:56.767Z",
+          "updated_at": "2026-12-16T09:56:56.767Z",
+          "display_at": "2026-12-16T09:56:56.767Z",
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "q8s58q3y4slj",
+          "status": "monitoring",
+          "body": "<p>We are applying a fix to alleviate the issue affecting NetSuite Service in EU Frankfurt. Some customers are starting to experience service recovery, and we are continuing to monitor mitigation progress.<br><br><strong>Customer Impact:</strong> Customers may experience a degradation of service when using NetSuite Service.</p>",
+          "incident_id": "dfl9228323jv",
+          "created_at": "2026-12-16T08:56:30.667Z",
+          "updated_at": "2026-12-16T08:56:30.667Z",
+          "display_at": "2026-12-16T08:56:30.667Z",
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "ntm8l3kq5z0n",
+          "status": "monitoring",
+          "body": "<p>We are applying a fix to mitigate the issue affecting NetSuite Service in EU Frankfurt.<br><br><strong>Customer Impact:</strong> Customers may experience a degradation of service when using NetSuite Service.</p>",
+          "incident_id": "dfl9228323jv",
+          "created_at": "2026-12-16T07:41:09.510Z",
+          "updated_at": "2026-12-16T07:41:09.510Z",
+          "display_at": "2026-12-16T07:41:09.510Z",
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "jw75s5frmckn",
+          "status": "identified",
+          "body": "<p>We have identified the issue affecting NetSuite Service in EU Frankfurt.<br><br><strong>Customer Impact:</strong> Customers may experience a degradation of service when using NetSuite Service.</p>",
+          "incident_id": "dfl9228323jv",
+          "created_at": "2026-12-16T06:42:23.022Z",
+          "updated_at": "2026-12-16T06:42:23.022Z",
+          "display_at": "2026-12-16T06:42:23.022Z",
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        },
+        {
+          "id": "lscbvqqlgvtg",
+          "status": "investigating",
+          "body": "<p>We're investigating an issue affecting the NetSuite Service in EU Frankfurt. Further details will be provided shortly.<br><br><strong>Customer Impact:</strong> The current scope and nature of the event are unknown at this time.</p>",
+          "incident_id": "dfl9228323jv",
+          "created_at": "2026-12-16T06:28:37.365Z",
+          "updated_at": "2026-12-16T06:28:37.365Z",
+          "display_at": "2026-12-16T06:28:37.365Z",
+          "deliver_notifications": true,
+          "custom_tweet": null,
+          "tweet_id": null
+        }
+      ],
+      "components": [
+        {
+          "id": "04l6j5n93q9h",
+          "name": "EU Frankfurt 1",
+          "status": "operational"
+        },
+        {
+          "id": "10t9rshk1t82",
+          "name": "EU Frankfurt 1",
+          "status": "operational"
+        },
+        {
+          "id": "zqb8n53qqr65",
+          "name": "EU Frankfurt 1",
+          "status": "operational"
+        },
+        {
+          "id": "3tf5d4cvt4sw",
+          "name": "EU Frankfurt 1",
+          "status": "operational"
+        },
+        {
+          "id": "655gwftpqcdq",
+          "name": "EU Frankfurt 1",
+          "status": "operational"
+        },
+        {
+          "id": "yhyx7dfy44fh",
+          "name": "EU Frankfurt 1",
+          "status": "operational"
+        },
+        {
+          "id": "zstt90pfh3z8",
+          "name": "EU Frankfurt 1",
+          "status": "operational"
+        },
+        {
+          "id": "pq052kcy34l8",
+          "name": "EU Frankfurt 2",
+          "status": "operational"
+        },
+        {
+          "id": "d14yvkd4vt4l",
+          "name": "EU Frankfurt 2",
+          "status": "operational"
+        },
+        {
+          "id": "vrm7ypwgr1vp",
+          "name": "EU Frankfurt 2",
+          "status": "operational"
+        },
+        {
+          "id": "btvrcgmp24hk",
+          "name": "EU Frankfurt 2",
+          "status": "operational"
+        },
+        {
+          "id": "zxjvj3nsy8j2",
+          "name": "EU Frankfurt 2",
+          "status": "operational"
+        },
+        {
+          "id": "ts99677fzp06",
+          "name": "EU Frankfurt 2",
+          "status": "operational"
+        },
+        {
+          "id": "310kjsxrfhdb",
+          "name": "EU Frankfurt 2",
+          "status": "operational"
+        }
+      ],
+      "reminder_intervals": null
+    }
+  ]
+}

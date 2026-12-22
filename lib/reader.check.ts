@@ -169,6 +169,15 @@ import { named, rowFrom } from "./reader.ts";
   assert.deepEqual([row.state, row.open.length, row.planned.map((p) => p.title)], ["incident", 3, ["EWR (Newark) on 2026-12-16"]]);
   assert.throws(() => statuspageItems("<html>Access denied</html>"));
   assert.throws(() => statuspageItems('{"error":"not found"}'));
+  // NetSuite's page posts data for its own scripts as an "incident" every hour. It is dropped; the real one beside it is kept.
+  const ns = JSON.parse(readFileSync(new URL("./samples/netsuite-incidents.json", import.meta.url), "utf8"));
+  assert.ok(ns.incidents[0].name.startsWith("_system_metadata:eyJ") && ns.incidents[0].status === "monitoring");
+  const real = statuspageItems(JSON.stringify(ns));
+  assert.deepEqual(real.map((i) => [i.title, i.state, i.steps.length]), [["NetSuite Service | EU Frankfurt", "ok", 5]]);
+  assert.equal(rowFrom("netsuite", real).state, "ok");
+  // Any words in the title keep it: only the prefix and one unbroken base64 JSON object is data.
+  for (const name of ["_system_metadata: logins failing", "_system_metadata:outage", `${ns.incidents[0].name} logins failing`, `Errors in ${ns.incidents[0].name}`])
+    assert.equal(statuspageItems(JSON.stringify({ incidents: [{ ...ns.incidents[0], name }] }))[0]?.state, "incident", name);
   console.log("statuspage adapter: all checks passed");
 }
 
