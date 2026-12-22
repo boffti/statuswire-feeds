@@ -1892,7 +1892,7 @@
  },
  "glide": {
   "ext": "png",
-  "url": "https://statushq-us-bucket.s3.us-east-1.amazonaws.com/uploads/status_pages/favicon/original/4162-Glide-avatar--squared.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAY55CVXVTNBXMMWVV%2F20261218%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T024157Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=5b4daf8af1827c1fa658bf8556b3474b2270a32dbec30be830eac848381b2a80",
+  "url": "https://statushq-us-bucket.s3.us-east-1.amazonaws.com/uploads/status_pages/favicon/original/4162-Glide-avatar--squared.png",
   "tone": "mixed"
  },
  "globale": {
