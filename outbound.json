@@ -1,11 +1,11 @@
 {
   "www.w3.org": "The SVG namespace in the status badge (lib/badge.ts). Not a request.",
-  "feeds.statuswire.foo": "The hosted copy of this service. scripts/mcp.ts, the local MCP server, reads its public /v1/ files unless told another copy with --from. The worker does not request it: webhook alerts name its /v1/logo/<vendor id> in Slack and Discord messages (ALERTS_LOGO_URL), and Slack's and Discord's servers fetch that logo from their own IP addresses when they show the message.",
+  "feeds.statuswire.foo": "The hosted copy of this service. scripts/mcp.ts, the local MCP server, reads its public /v1/ files unless told another copy with --from. The worker does not request it: on the hosted copy, webhook alerts name its /v1/logo/<vendor id> in Slack and Discord messages (ALERTS_LOGO_URL in wrangler.jsonc; no default in the code), and Slack's and Discord's servers fetch that logo from their own IP addresses when they show the message.",
   "modelcontextprotocol.io": "A link in a comment in src/worker.ts, to the MCP specification's changelog. Not a request.",
   "hooks.slack.com": "Webhook alerts (src/alerts.ts): messages to Slack incoming-webhook addresses that people paste in or add with Add to Slack. The address itself comes from them, never from the source.",
   "discord.com": "Webhook alerts (src/alerts.ts): the code exchange for Add to Discord (/api/oauth2/token), and messages to Discord webhook addresses people paste in or add with the button: a POST for an incident's first message, PATCH edits of it at later stages (/messages/<id>), and a short POST when it ends.",
   "slack.com": "Webhook alerts (src/alerts.ts): the code exchange for Add to Slack (/api/oauth.v2.access).",
-  "app.statuswire.foo": "The hosted dashboard. Webhook alerts' stop links point at its /alerts page (ALERTS_APP_URL). A link in messages, not a request.",
+  "app.statuswire.foo": "The hosted dashboard. On the hosted copy, webhook alerts' stop links point at its /alerts page (ALERTS_APP_URL in wrangler.jsonc; no default in the code). A link in messages, not a request.",
   "docs.slack.dev": "Links in comments in src/alerts.ts, to Slack's OAuth and incoming-webhook docs. Not a request.",
   "docs.discord.com": "Links in comments in src/alerts.ts and lib/alerts.ts, to Discord's OAuth2, webhook and message-limit docs. Not a request.",
   "github.com": "A link in a comment in lib/alerts.ts, to the Standard Webhooks spec. Not a request.",

@@ -12,7 +12,7 @@ import { mcpServer, type Current } from "../lib/mcp.ts";
 import { counter } from "./counts.ts";
 import { limitKey } from "./ip.ts";
 import { capped } from "./body.ts";
-import { type AlertEnv, alerts, drain } from "./alerts.ts";
+import { type AlertEnv, alerts, drain, unset } from "./alerts.ts";
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
 // served as static files through this code (wrangler.jsonc, `assets`).
@@ -150,9 +150,12 @@ export default {
   // so two passes never send the same alert. An alerts failure costs only the alerts.
   async scheduled(_controller, env) {
     const start = Date.now();
+    const missing = unset(env);
+    if (missing) console.error(`alerts: ${missing}; nothing is recorded or sent`);
+    const on = !!env.ALERTS_KEY && !missing;
     const out = await alone(env.DB, Date.now, async () => {
-      const read = await cycle({ db: d1(env.DB, Date.now, !!env.ALERTS_KEY), files: r2(env.FILES), clock: { now: Date.now }, fetch: send }, POPULAR);
-      const alerted = env.ALERTS_KEY
+      const read = await cycle({ db: d1(env.DB, Date.now, on), files: r2(env.FILES), clock: { now: Date.now }, fetch: send }, POPULAR);
+      const alerted = on
         ? await drain({ sql: env.DB, fetch: send, now: Date.now }, env).catch((e) => void console.error(`alerts: the pass's sends stopped: ${e instanceof Error ? e.message : e}`))
         : undefined;
       return { ...read, alerted };

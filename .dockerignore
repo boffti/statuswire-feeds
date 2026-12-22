@@ -1,0 +1,11 @@
+# Only what the image needs: package files, src, lib, migrations, logos.
+*
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!src/
+!lib/
+!migrations/
+!logos/
+**/*.check.ts
+lib/samples/

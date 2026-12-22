@@ -247,6 +247,14 @@ Each adapter ships with a saved sample of the vendor's real answer and a test ag
 
 The reader logic contains no Cloudflare-specific calls. It talks to three small interfaces (database, file store, clock), and each environment supplies its own. `pnpm read` runs it on your machine with plain files.
 
+To run it on your own Cloudflare account (the paid Workers plan, below), `wrangler.jsonc` needs your names in place of this project's:
+
+1. `wrangler d1 create statuswire`, and put the `database_id` it prints in `wrangler.jsonc`.
+2. `wrangler r2 bucket create statuswire-feeds`.
+3. Change `routes` to your own domain, or delete it and set `workers_dev` to `true` for a `*.workers.dev` address.
+4. Set `ALERTS_APP_URL` and `ALERTS_LOGO_URL` under `vars` to your dashboard and your copy, or delete them (they matter only with alerts, below). Set `MCP_COUNT` as you like ([TRUST.md](TRUST.md)).
+5. `pnpm run deploy`.
+
 `pnpm run deploy` applies the pending D1 migrations to the remote database, then deploys the worker with Wrangler, using `wrangler.jsonc`. This repo's own hosted service is deployed by `.github/workflows/ci.yml`: after the checks pass on a push to `main`, it lists the migrations it is about to apply, runs `pnpm run deploy`, writes the deployed version id and the rollback command to the run's summary, and checks that feeds.statuswire.foo answers. It deploys only when the repo's `production` environment holds `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; without them, as on a fork, the deploy job does nothing.
 
 To run webhook alerts on your copy:
@@ -263,6 +271,18 @@ On the paid plan, requests and CPU time are billed by use, so a flood of request
 - **Billing > Spend limits:** a monthly limit on Workers usage charges. When it is reached, Cloudflare blocks new invocations of every Worker in the account (HTTP visitors get error `1103`; cron runs stop too) until you raise it or the next billing period starts. Blocking is not instant, so the bill can pass the limit a little. It does not cover D1, R2 or the subscription fee. [Docs](https://developers.cloudflare.com/workers/platform/spend-management/)
 - **Billing > Billable Usage > Budget alerts:** an email when the account's usage spend for the period crosses an amount. It blocks nothing and is checked once a day. [Docs](https://developers.cloudflare.com/billing/manage/budget-alerts/)
 - **Security > Security rules > Rate limiting rules,** on the zone the worker's domain is in: counts per IP address at Cloudflare's edge, before the worker runs, so blocked requests are not Worker invocations. A Free zone gets 1 rule with a 10-second period; Pro gets 2. [Docs](https://developers.cloudflare.com/waf/rate-limiting-rules/#availability)
+
+## Run in Docker
+
+`src/node.ts` runs the same worker on Node 24, without Cloudflare: a SQLite file and a folder in `/data` stand in for D1 and R2, and a timer runs the pass each minute. It refuses to connect to private, loopback and link-local addresses, as Cloudflare does.
+
+```bash
+docker build -t statuswire-feeds .
+docker run -d --name statuswire-feeds -p 127.0.0.1:8787:8787 -v statuswire-feeds:/data statuswire-feeds
+curl http://127.0.0.1:8787/v1/current.json   # after the first pass, about a minute
+```
+
+It runs as a non-root user and writes only to `/data`. Alerts and MCP counts are off unless set. `docker stop` lets a running pass finish (up to 25 seconds). Back up the database with `docker exec statuswire-feeds node --no-warnings src/node.ts backup /data/backup.db`. Settings are environment variables: `PORT`, `DATA_DIR`, `MCP_COUNT`, `ALERTS_KEY`, `ALERTS_APP_URL`, `ALERTS_LOGO_URL`, the Slack and Discord ids and secrets, and `CLIENT_IP_HEADER` (the header your reverse proxy sets to the visitor's address, such as `x-real-ip`, or `cf-connecting-ip` behind a Cloudflare Tunnel; without it, limits count per connecting address). A bad setting stops it at startup with the reason. The dashboard repo's `compose.yaml` runs it with the dashboard ([docs/self-host.md](https://github.com/boffti/statuswire/blob/main/docs/self-host.md)).
 
 ## Run it on your machine
 

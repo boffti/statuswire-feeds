@@ -11,6 +11,9 @@ importers:
       '@modelcontextprotocol/server':
         specifier: 2.5.0
         version: 2.5.0
+      undici:
+        specifier: 8.13.1
+        version: 8.13.1
       yaml:
         specifier: ^2.9.1
         version: 2.9.1

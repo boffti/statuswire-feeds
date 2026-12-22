@@ -50,8 +50,8 @@ export function changes(open: Open[], items: Item[]): AlertEvent[] {
 // here: a deployed worker's fetch refuses names resolving to 0/8, 10/8, 127/8, 169.254/16, 172.16/12, 192.168/16,
 // ::1, fc00::/7 and fe80::/10 (530, error 1016) and to Cloudflare's own addresses (409, error 1024), whatever the
 // compatibility flags. https://developers.cloudflare.com/workers/runtime-apis/fetch/#outbound-fetch-ip-protections
-// (read 2026-12-21). ponytail: that protection is not in local workerd (`wrangler dev`); check the resolved address if
-// this ever runs outside Cloudflare.
+// (read 2026-12-21). That protection is not in local workerd (`wrangler dev`). In Docker, src/node.ts checks the
+// resolved address of every connection, redirects included.
 // `local` is ALERTS_ALLOW_LOCAL, set only in .dev.vars: plain HTTP to this machine on a named port, kind by path.
 export function address(raw: unknown, local = false): { url: string; kind: Kind } | { error: string } {
   if (typeof raw !== "string" || !raw.trim() || raw.length > 500) return { error: "Paste a webhook address of at most 500 characters" };
