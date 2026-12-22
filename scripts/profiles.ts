@@ -26,7 +26,7 @@ const only = args.find((_: string, i: number) => args[i - 1] === "--only")?.spli
 const today = new Date().toISOString().slice(0, 10);
 mkdirSync(DIR, { recursive: true });
 mkdirSync(CACHE, { recursive: true });
-const seeds = (existsSync(`${DIR}/sources.json`) ? JSON.parse(readFileSync(`${DIR}/sources.json`, "utf8")) : {}) as Record<string, { subprocessors?: string; domain?: string }>;
+const seeds = (existsSync(`${DIR}/sources.json`) ? JSON.parse(readFileSync(`${DIR}/sources.json`, "utf8")) : {}) as Record<string, { subprocessors?: string; domain?: string; notList?: string[] }>;
 const DOMAIN = new Map((catalog as { id: string; domain?: string }[]).filter((c) => c.domain).map((c) => [c.id, c.domain!]));
 const NAMES = names(POPULAR.map((v) => ({ id: v.id, name: v.name, category: (v as { category?: string }).category })));
 const sha = (s: string) => createHash("sha256").update(s).digest("hex");
@@ -122,6 +122,8 @@ async function profile(id: string, domain: string | undefined, before?: Profile)
   let providers: Provider[] | Unknown | undefined;
   let listWhy: Unknown["unknown"] | undefined;
   const tryList = async (c: { url: string; how: Source["how"]; from?: string }) => {
+    // An address a maintainer marked as not this vendor's own list (another product's) is passed over.
+    if (seeds[id]?.notList?.includes(c.url)) return;
     const p = await r.read(c.url);
     if (!ok(p)) return void (listWhy ??= why([p]));
     if (/pdf/.test(p.type) || /\.pdf$/i.test(p.url)) return void (listWhy = "pdf");

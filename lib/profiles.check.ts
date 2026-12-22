@@ -82,6 +82,25 @@ assert.deepEqual(listRows(changes, all).map((r) => r.name), ["Cloudflare, Inc."]
 // A header that names the sub-processor column keeps plain names no catalogue knows (Rapyd's card printers).
 const plain = `<table><tr><th>Sub-Processor name</th><th>Processing Location</th></tr><tr><td>Allpay</td><td>UK</td></tr><tr><td>Idemia</td><td>EEA</td></tr><tr><td>Umslag</td><td>Iceland</td></tr></table>`;
 assert.deepEqual(listRows(plain, all).map((r) => r.name), ["Allpay", "Idemia", "Umslag"]);
+// A list laid out as one <ul> per row (Planful) is read as a table.
+const rowsAsLists = `<h1>List of Sub-Processors</h1><ul><li>Company Name</li><li>Activities</li></ul><ul><li>Cloudflare, Inc.</li><li>CDN</li></ul><ul><li>Pendo Labs</li><li>Analytics</li></ul><ul><li>Umslag ehf.</li><li>Printing</li></ul>`;
+assert.deepEqual(listRows(rowsAsLists, all).map((r) => r.name), ["Cloudflare, Inc.", "Pendo Labs", "Umslag ehf."]);
+// Menus of many short lists are not a grid and are passed over at once (this took 13 s when items could span lists).
+const menus = `<h1>Subprocessors</h1>${"<ul>" + "<li>x</li>".repeat(40) + "</ul>"}`.repeat(2);
+const started = Date.now();
+assert.deepEqual(listRows(menus, all), []);
+assert.ok(Date.now() - started < 1000, "lists of menu items take too long to read");
+// A name cell that goes on with the address is named by its first line (Parallels).
+const lined = `<table><tr><th>Sub-processor</th><th>Purpose</th></tr><tr><td>Cloudflare, Inc. <br>101 Townsend Street<br>San Francisco</td><td>CDN</td></tr><tr><td>Modal Labs, Inc.*<p>*Only for customers who buy GPUs</p></td><td>Compute</td></tr><tr><td><p>Wiz, Inc.</p></td><td>Security</td></tr><tr><td>Google LLC<br>(Google Cloud Platform)</td><td>Hosting</td></tr></table>`;
+assert.deepEqual(listRows(lined, all).map((r) => r.name), ["Cloudflare, Inc.", "Modal Labs, Inc.*", "Wiz, Inc.", "Google LLC (Google Cloud Platform)"]);
+// The vendor's own group members (DocuSign) are not its providers, in the table or as list items.
+const members = `<h1>Subprocessors</h1><table><tr><td>Acme Group Member</td><td>Country location(s)</td></tr><tr><td>Acme France SAS</td><td>France</td></tr><tr><td>Seal Software Egypt LLC</td><td>Egypt</td></tr><tr><td>Contract Analytics AB</td><td>Sweden</td></tr></table>`;
+assert.deepEqual(listRows(members, all, { name: "Acme" }), []);
+// A table of the vendor's own companies under a header that is not "group member" (Amplitude's "Acme Affiliates"), whose
+// purpose column opens with a provider's name ("Remote access …"), gives no rows; the providers' table beside it does.
+const affiliates = `<table><tr><th>Subprocessor</th><th>Purpose</th></tr><tr><td>Datadog, Inc.</td><td>Monitoring</td></tr></table><table><tr><th>Acme Affiliates</th><th>Purpose</th><th>Location</th></tr><tr><td>Acme Canada Limited</td><td>Remote access for support</td><td>Canada</td></tr><tr><td>Acme Analytics, B.V.</td><td>Remote access for support</td><td>Netherlands</td></tr></table>`;
+const withRemote = names([{ id: "datadog", name: "Datadog" }, { id: "remote", name: "Remote" }]);
+assert.deepEqual(listRows(affiliates, withRemote, { name: "Acme" }).map((r) => r.name), ["Datadog, Inc."]);
 // Case 2: a label repeated before the name is not part of it.
 const labelled = `<table><tr><th>Provider</th><th>Purpose</th></tr><tr><td>Provider Hubspot, Inc.</td><td>CRM</td></tr><tr><td>Entity Name: Amazon Web Services, Inc.</td><td>Hosting</td></tr></table>`;
 assert.deepEqual(listRows(labelled, wide).map((r) => [r.name, r.catalog]), [["Hubspot, Inc.", "hubspot"], ["Amazon Web Services, Inc.", "aws"]]);

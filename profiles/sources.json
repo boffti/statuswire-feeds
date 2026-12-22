@@ -44,6 +44,11 @@
  "sentry": {
   "subprocessors": "https://sentry.io/legal/subprocessors/"
  },
+ "thousandeyes": {
+  "notList": [
+   "https://www.thousandeyes.com/legal/samknows-subprocessors"
+  ]
+ },
  "zoom": {
   "subprocessors": "https://explore.zoom.us/en/subprocessors/"
  }

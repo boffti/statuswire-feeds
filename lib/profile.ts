@@ -167,6 +167,13 @@ const bare = (cell: string, head?: string) => (head && cell.startsWith(`${head} 
 const dominated = (rows: { name: string }[]) =>
   rows.length >= 10 && Math.max(...Object.values(rows.reduce<Record<string, number>>((m, r) => ((m[r.name] = (m[r.name] ?? 0) + 1), m), {}))) > rows.length / 2;
 const HEAD = /name|purpose|activit|service|function|location|countr|region|entity|provider|vendor|company|sub-?processor|description|nature/i;
+// A cell's first line, with any line after it that is only a bracket ("Google LLC" then "(Google Cloud Platform)").
+const firstLine = (cell: string) => {
+  const [head, ...rest] = cell.split(/<br\b[^>]*>|<p\b[^>]*>/i).map(text);
+  let name = head;
+  for (const l of rest) if (/^\(/.test(l)) name = `${name} ${l}`; else break;
+  return name;
+};
 export function listRows(html: string, all: Name[], self: { id?: string; name?: string } = {}): Omit<Provider, "source">[] {
   const page = pageText(html);
   const out: Omit<Provider, "source">[] = [];
@@ -186,8 +193,15 @@ export function listRows(html: string, all: Name[], self: { id?: string; name?: 
   const part = head ? body.slice(head.at, end) : body;
   // Only a table that is the list: not a cookie table, and named so by its header or with at least a quarter of its names
   // (1 at least) a known provider or a company's legal name. ponytail: a list of mostly unknown sole traders would be dropped; none seen.
-  for (const t of html.matchAll(/<table\b[\s\S]*?<\/table>/gi)) {
-    const rows = [...t[0].matchAll(/<tr\b[\s\S]*?<\/tr>/gi)].map((r) => ({ head: !/<td\b/i.test(r[0]), cells: [...r[0].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((c) => text(c[1])), html: r[0] }));
+  // A table laid out as one <ul> per row and one <li> per cell (Planful), under a row of column names, is read as a table.
+  // An item's text may not run past its own </li>, so each run of lists matches one way only (no backtracking on menus).
+  const grids = html.replace(/(?:<ul\b[^>]*>(?:\s*<li\b[^>]*>(?:(?!<\/?(?:[uo]l|li)\b)[\s\S])*<\/li>){2,}\s*<\/ul>\s*){3,}/gi, (m) => {
+    const first = [...(m.match(/<ul\b[\s\S]*?<\/ul>/i)?.[0] ?? "").matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map((c) => text(c[1]));
+    return first.every((c) => c.length <= 40) && first.some((c) => HEAD.test(c)) ? `<table>${m.replace(/<(\/?)ul\b[^>]*>/gi, "<$1tr>").replace(/<(\/?)li\b[^>]*>/gi, "<$1td>")}</table>` : m;
+  });
+  const group: string[] = []; // the vendor's own group tables, kept out of the list-item reading below too
+  for (const t of grids.matchAll(/<table\b[\s\S]*?<\/table>/gi)) {
+    const rows = [...t[0].matchAll(/<tr\b[\s\S]*?<\/tr>/gi)].map((r) => ({ head: !/<td\b/i.test(r[0]), cells: [...r[0].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((c) => text(c[1])), lines: [...r[0].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((c) => firstLine(c[1])), html: r[0] }));
     // A header written with <td>: a first row of short cells that read like column names.
     if (rows.length && !rows.some((r) => r.head) && rows[0].cells.every((c) => c.length <= 40 && !likely(c)) && rows[0].cells.some((c) => HEAD.test(c))) rows[0].head = true;
     const header = rows.find((r) => r.head)?.cells ?? [];
@@ -202,7 +216,18 @@ export function listRows(html: string, all: Name[], self: { id?: string; name?: 
     // A header that names no entity column (a serial number first): the column with the most provider-like cells.
     const width = Math.max(0, ...body.map((r) => r.cells.length));
     const hits = (i: number) => body.filter((r) => likely(bare(r.cells[i] ?? "", header[i]))).length;
-    if (ent < 0) ent = Array.from({ length: width }, (_, i) => i).reduce((a, b) => (hits(b) > hits(a) ? b : a), 0);
+    // ...never its purpose or location column, where a sentence can open with a provider's name ("Remote access for …").
+    if (ent < 0) ent = Array.from({ length: width }, (_, i) => i).filter((i) => i !== pur && i !== loc).reduce((a, b) => (hits(b) > hits(a) ? b : a), 0);
+    // A table whose first column is mostly the vendor's own companies (Amplitude's "Amplitude Affiliates") is its group.
+    if (body.length && body.filter((r) => own(bare(r.cells[0] ?? "", header[0]))).length > body.length / 2) {
+      group.push(t[0]);
+      continue;
+    }
+    // A table of the vendor's own group companies (DocuSign's "Group Member" column; an "Affiliates" column can be third parties) is not its providers.
+    if (/group member|intra-?group/i.test(header[ent] ?? rows[0]?.cells[ent] ?? "")) {
+      group.push(t[0]);
+      continue;
+    }
     // One name in most rows (the vendor's group company beside each product): the column with the most distinct
     // provider-like names, and no table when none has them.
     const same = (i: number) => Math.max(0, ...Object.values(body.reduce<Record<string, number>>((m, r) => ((m[nameAt(bare(r.cells[i] ?? "", header[i]), all)?.name ?? bare(r.cells[i] ?? "", header[i])] = (m[nameAt(bare(r.cells[i] ?? "", header[i]), all)?.name ?? bare(r.cells[i] ?? "", header[i])] ?? 0) + 1), m), {})));
@@ -216,7 +241,9 @@ export function listRows(html: string, all: Name[], self: { id?: string; name?: 
     const says = /sub-?processor|service provider|third[- ]part|vendor/i.test(header[ent] ?? "");
     if (!says && hits(ent) < Math.max(1, body.length / 4)) continue;
     for (const r of body) {
-      const entity = bare(r.cells[ent] ?? "", header[ent]);
+      // A name cell that goes on to the company's address over more lines (Parallels), or to a footnote in a paragraph
+      // (Planful's "Boomi*"), is named by its first line; a cell that opens with a paragraph keeps its whole text.
+      const entity = bare(r.lines[ent] || r.cells[ent] || "", header[ent]);
       if (!entity || entity.length > 160 || NOTNAME.test(entity) || CHANGE.test(entity) || !/\p{L}{2}/u.test(entity)) continue;
       keep({ name: entity, catalog: nameAt(entity, all)?.id, purpose: pur >= 0 ? r.cells[pur] || undefined : undefined, location: loc >= 0 ? r.cells[loc] || undefined : undefined, from: "list", quote: cut(text(r.html)) });
     }
@@ -245,8 +272,9 @@ export function listRows(html: string, all: Name[], self: { id?: string; name?: 
     });
     if (found.length >= 3) found.forEach(keep);
   };
-  from([...part.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map((m) => m[1]), false);
-  if (!out.length) from(part.split(/<\/?(?:p|div|h[1-6]|br|section|article|tr|li|ul|span|td)\b[^>]*>/i), true);
+  const rest = group.reduce((h, g) => h.replace(g, " "), part);
+  from([...rest.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)].map((m) => m[1]), false);
+  if (!out.length) from(rest.split(/<\/?(?:p|div|h[1-6]|br|section|article|tr|li|ul|span|td)\b[^>]*>/i), true);
   return dominated(out) ? [] : out;
 }
 /** Sentences in which the vendor says where it hosts ("we", "our"), naming a hosting or cloud provider other than itself.
