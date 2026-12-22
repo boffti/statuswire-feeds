@@ -104,6 +104,7 @@
   },
   {
    "name": "Adobe e-sign",
+   "catalog": "adobe",
    "purpose": "E-Signing Documents",
    "from": "list",
    "quote": "Adobe e-sign E-Signing Documents USA https://www.adobe.com/",

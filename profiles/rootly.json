@@ -132,6 +132,7 @@
   },
   {
    "name": "TypeSafe AI (TypeSafe AI, Inc.)",
+   "catalog": "typesafeai",
    "purpose": "AI functionality",
    "location": "US",
    "from": "list",

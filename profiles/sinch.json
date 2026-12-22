@@ -92,6 +92,7 @@
   },
   {
    "name": "Amplitude, Inc. Address: 201 Third Street, Suite 200, San Francisco, CA 94103, USA Registered Company Number (Delaware, USA): 5072121 LEI: 984500EZ87C703978858",
+   "catalog": "amplitude",
    "from": "list",
    "quote": "Amplitude, Inc. Address: 201 Third Street, Suite 200, San Francisco, CA 94103, USA Registered Company Number (Delaware, USA): 5072121 LEI: 984500EZ87C703978858 US • Messaging (MM2) • Sinch Engage (MessageMedia) Web analytics of platform usage",
    "source": 1
@@ -180,6 +181,7 @@
   },
   {
    "name": "Zendesk, Inc. Address: 181 Fremont Street, 17th Floor, San Francisco, CA 94105, USA Registered Company Number (Delaware, USA): 4661237 LEI: 549300SLI6BN94BKKO36",
+   "catalog": "zendesk",
    "from": "list",
    "quote": "Zendesk, Inc. Address: 181 Fremont Street, 17th Floor, San Francisco, CA 94105, USA Registered Company Number (Delaware, USA): 4661237 LEI: 549300SLI6BN94BKKO36 USA, EU, APAC • Messaging • Voice API • In-App Calling • Verification • Sinch Engage (MessageMedia) • Engage Classic (MessengerPeople) • Chatlayer • Mailgun • Mailjet • Email on Acid • Elastic SIP Trunking Customer Support Platform",
    "source": 1

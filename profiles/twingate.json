@@ -115,6 +115,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "from": "list",
    "quote": "Zendesk, Inc. (United States) Customer communications system",
    "source": 1

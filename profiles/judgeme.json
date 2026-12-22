@@ -1,0 +1,34 @@
+{
+ "id": "judgeme",
+ "domain": "judge.me",
+ "sources": [],
+ "does": {
+  "unknown": "refused",
+  "tried": [
+   "https://judge.me/",
+   "https://www.judge.me/"
+  ]
+ },
+ "audience": {
+  "unknown": "refused",
+  "tried": [
+   "https://judge.me/",
+   "https://www.judge.me/"
+  ]
+ },
+ "kind": {
+  "unknown": "refused",
+  "tried": [
+   "https://judge.me/",
+   "https://www.judge.me/"
+  ]
+ },
+ "providers": {
+  "unknown": "refused",
+  "tried": [
+   "https://judge.me/",
+   "https://www.judge.me/"
+  ]
+ },
+ "lists": {}
+}

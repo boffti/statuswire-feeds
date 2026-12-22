@@ -111,6 +111,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Service Portal",
    "location": "United States",
    "from": "list",

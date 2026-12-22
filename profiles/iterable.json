@@ -87,6 +87,7 @@
   },
   {
    "name": "Hightouch*",
+   "catalog": "hightouch",
    "purpose": "Data Import (Reverse ETL).",
    "location": "United States.Ireland.**",
    "from": "list",

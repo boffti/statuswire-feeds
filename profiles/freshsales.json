@@ -1,0 +1,34 @@
+{
+ "id": "freshsales",
+ "domain": "freshworks.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshworks.com/",
+   "https://www.freshworks.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshworks.com/",
+   "https://www.freshworks.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshworks.com/",
+   "https://www.freshworks.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshworks.com/",
+   "https://www.freshworks.com/"
+  ]
+ },
+ "lists": {}
+}

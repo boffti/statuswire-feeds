@@ -38,6 +38,7 @@
  "providers": [
   {
    "name": "Adobe Inc.",
+   "catalog": "adobe",
    "from": "list",
    "quote": "Adobe Inc. E-signature service (Acrobat Sign) for Greenhouse Recruiting - upon enablement by customer",
    "source": 1
@@ -51,6 +52,7 @@
   },
   {
    "name": "Amplitude, Inc.",
+   "catalog": "amplitude",
    "from": "list",
    "quote": "Amplitude, Inc. Product analytics for UX/UI analysis and in-app experiences",
    "source": 1
@@ -235,6 +237,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "from": "list",
    "quote": "Zendesk, Inc. Customer support ticketing system",
    "source": 1

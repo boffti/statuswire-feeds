@@ -1,0 +1,53 @@
+{
+ "id": "nebius",
+ "domain": "nebius.com",
+ "sources": [
+  {
+   "url": "https://nebius.com/",
+   "read": "2026-12-22",
+   "sha256": "5643ce8233fd4ca40b795886e258dfbf49896a66a87f2ed420f88418d13ec389",
+   "how": "home"
+  },
+  {
+   "url": "https://nebius.com/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "2f0edea9ac85e7b669817d94fc377690103303fb6cbee2d769c095e368424e42",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Build and scale faster on the purpose-built AI cloud, engineered from silicon to API.",
+  "quote": "Build and scale faster on the purpose-built AI cloud, engineered from silicon to API.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Nebius builds AI infrastructure and services for teams that train, fine-tune and serve models and build agents.",
+  "quote": "Nebius builds AI infrastructure and services for teams that train, fine-tune and serve models and build agents.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nebius.com/",
+   "https://nebius.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://nebius.com/",
+   "https://nebius.com/llms.txt",
+   "https://docs.nebius.com/legal/",
+   "https://docs.nebius.com/legal/privacy/",
+   "https://nebius.com/trust-center",
+   "https://nebius.com/about",
+   "https://nebius.com/sitemap.xml",
+   "https://nebius.com/server-sitemap.xml",
+   "https://docs.nebius.com/sitemap.xml",
+   "https://docs.nebius.com/legal/sub-processors"
+  ]
+ },
+ "lists": {
+  "trust": "https://nebius.com/trust-center"
+ }
+}

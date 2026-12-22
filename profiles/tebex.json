@@ -1,0 +1,45 @@
+{
+ "id": "tebex",
+ "domain": "tebex.io",
+ "sources": [
+  {
+   "url": "https://www.tebex.io/",
+   "read": "2026-12-22",
+   "sha256": "7a53157e5c354fefb293f8074a5ffed2a519102f123c9423d21d94951b4a84b9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "We handle the operational complexity behind game monetization so studios can focus on building great games",
+  "quote": "We handle the operational complexity behind game monetization so studios can focus on building great games",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tebex.io/",
+   "https://www.tebex.io/",
+   "https://www.tebex.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tebex.io/",
+   "https://www.tebex.io/",
+   "https://www.tebex.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tebex.io/",
+   "https://www.tebex.io/",
+   "https://www.tebex.io/llms.txt",
+   "https://www.tebex.io/terms-creator-agreement/privacy-policy",
+   "https://www.tebex.io/about",
+   "https://www.tebex.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

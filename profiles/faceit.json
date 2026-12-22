@@ -1,0 +1,34 @@
+{
+ "id": "faceit",
+ "domain": "faceit.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://faceit.com/",
+   "https://www.faceit.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://faceit.com/",
+   "https://www.faceit.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://faceit.com/",
+   "https://www.faceit.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://faceit.com/",
+   "https://www.faceit.com/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,42 @@
+{
+ "id": "nodejs",
+ "domain": "nodejs.org",
+ "sources": [
+  {
+   "url": "https://nodejs.org/en",
+   "read": "2026-12-22",
+   "sha256": "5a6857639e7eca48e882bdfc6c67daad65e219ecd3b80120426e36236ac1a182",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+  "quote": "Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nodejs.org/",
+   "https://nodejs.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nodejs.org/",
+   "https://nodejs.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nodejs.org/",
+   "https://nodejs.org/llms.txt",
+   "https://nodejs.org/en/about",
+   "https://nodejs.org/sitemap.xml",
+   "https://nodejs.org/learn/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

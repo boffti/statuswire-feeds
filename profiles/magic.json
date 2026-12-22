@@ -1,0 +1,42 @@
+{
+ "id": "magic",
+ "domain": "magic.link",
+ "sources": [
+  {
+   "url": "https://magic.link/",
+   "read": "2026-12-22",
+   "sha256": "57625fc1a6c68a4f4155b28c52d5674d403290c6e5dde0d49ee3c28952ba8508",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "We've onboarded 50 million people to the world's leading apps. We're trusted by over 200,000 developers. We're Magic.",
+  "quote": "We've onboarded 50 million people to the world's leading apps. We're trusted by over 200,000 developers. We're Magic.",
+  "source": 0
+ },
+ "audience": {
+  "value": "We're trusted by over 200,000 developers.",
+  "quote": "We're trusted by over 200,000 developers.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://magic.link/",
+   "https://magic.link/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://magic.link/",
+   "https://magic.link/llms.txt",
+   "https://magic.link/legal/privacy-policy",
+   "https://trust.magic.link/",
+   "https://magic.link/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.magic.link/"
+ }
+}

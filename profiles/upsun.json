@@ -80,6 +80,7 @@
   },
   {
    "name": "Zendesk 181 Fremont St. San Francisco, CA 94105",
+   "catalog": "zendesk",
    "purpose": "CRM/Support/Communication.",
    "location": "EU",
    "from": "list",

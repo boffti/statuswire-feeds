@@ -1,0 +1,38 @@
+{
+ "id": "cluely",
+ "domain": "cluely.com",
+ "sources": [
+  {
+   "url": "https://cluely.com/",
+   "read": "2026-12-22",
+   "sha256": "a2658d7dd95edb163ef264629bb1070e311dee4e3e97e12cdf8158ac8ba7c2d9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Undetectable AI notetaker and meeting assistant with live notes and instant answers during calls. Unlike Otter or Granola, Cluely helps you during meetings, not just after.",
+  "quote": "Undetectable AI notetaker and meeting assistant with live notes and instant answers during calls. Unlike Otter or Granola, Cluely helps you during meetings, not just after.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Unlike Otter or Granola, Cluely helps you during meetings, not just after.",
+  "quote": "Unlike Otter or Granola, Cluely helps you during meetings, not just after.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cluely.com/",
+   "https://cluely.com/llms.txt",
+   "https://cluely.com/privacy-policy",
+   "https://cluely.com/sitemap.xml",
+   "https://cluely.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

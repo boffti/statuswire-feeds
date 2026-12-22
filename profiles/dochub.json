@@ -1,0 +1,40 @@
+{
+ "id": "dochub",
+ "domain": "dochub.com",
+ "sources": [
+  {
+   "url": "https://dochub.com/",
+   "read": "2026-12-22",
+   "sha256": "7ee0da527b74aafc0756d9a15acc443142b3fae9b6fa927108ff2b1b1c874e71",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Sign PDF documents online, request eSignatures, and send reusable PDF templates. It's a PDF editor in your browser that integrates with Google and Gmail. Sign up instantly and for free.",
+  "quote": "Sign PDF documents online, request eSignatures, and send reusable PDF templates. It's a PDF editor in your browser that integrates with Google and Gmail. Sign up instantly and for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dochub.com/",
+   "https://dochub.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dochub.com/",
+   "https://dochub.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dochub.com/",
+   "https://dochub.com/llms.txt",
+   "https://dochub.com/sitemap.xml.gz"
+  ]
+ },
+ "lists": {}
+}

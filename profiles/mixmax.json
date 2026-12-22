@@ -1,0 +1,232 @@
+{
+ "id": "mixmax",
+ "domain": "mixmax.com",
+ "sources": [
+  {
+   "url": "https://www.mixmax.com/",
+   "read": "2026-12-22",
+   "sha256": "6b98ed27684d9f944cb96a6c253e26e967d3ec452da082873ea7961d48e41154",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mixmax.com/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "dd88f35e1e3ec03a89eabd0582804b8f701d3c6bb18bb3274ba25ac8c5f9c657",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.mixmax.com/legal/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "9723df09e91a2d004d1c5823bf88a966b06e50e91a73c334248025f2586dd352",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Follow up and follow through from your Gmail: personalized sequences, per-person tracking, tasks, and one-click booking. Free to start — no credit card.",
+  "quote": "Follow up and follow through from your Gmail: personalized sequences, per-person tracking, tasks, and one-click booking. Free to start — no credit card.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Mixmax helps you follow up and follow through, which are the hardest parts of outreach.",
+  "quote": "Mixmax helps you follow up and follow through, which are the hardest parts of outreach.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Hosting provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services Hosting provider USA",
+   "source": 2
+  },
+  {
+   "name": "Amplitude",
+   "catalog": "amplitude",
+   "purpose": "Product Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amplitude Product Analytics USA",
+   "source": 2
+  },
+  {
+   "name": "Appcues",
+   "catalog": "appcues",
+   "purpose": "Customer Messaging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Appcues Customer Messaging USA",
+   "source": 2
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Support Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Atlassian Support Services USA",
+   "source": 2
+  },
+  {
+   "name": "Cloudinary",
+   "catalog": "cloudinary",
+   "purpose": "Content Hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudinary Content Hosting USA",
+   "source": 2
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Customer Messaging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Customer.io Customer Messaging USA",
+   "source": 2
+  },
+  {
+   "name": "DataDog",
+   "catalog": "datadog",
+   "purpose": "Loggining & Monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "DataDog Loggining & Monitoring USA",
+   "source": 2
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Product Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran Product Analytics USA",
+   "source": 2
+  },
+  {
+   "name": "Formstack",
+   "purpose": "Webforms",
+   "location": "USA",
+   "from": "list",
+   "quote": "Formstack Webforms USA",
+   "source": 2
+  },
+  {
+   "name": "Help Scout",
+   "catalog": "helpscout",
+   "purpose": "Support Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Help Scout Support Services USA",
+   "source": 2
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Marketing Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hubspot Marketing Services USA",
+   "source": 2
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Support Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Intercom Support Services USA",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Email Messaging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailgun Email Messaging USA",
+   "source": 2
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Hosting Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "MongoDB Hosting Provider USA",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI AI Functionality USA",
+   "source": 2
+  },
+  {
+   "name": "Productboard",
+   "catalog": "productboard",
+   "purpose": "Product Feedback",
+   "location": "USA",
+   "from": "list",
+   "quote": "Productboard Product Feedback USA",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "CRM",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce CRM USA",
+   "source": 2
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Product Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Segment Product Analytics USA",
+   "source": 2
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Support Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Support Services USA",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Product Anayltics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Product Anayltics USA",
+   "source": 2
+  },
+  {
+   "name": "Typeform",
+   "catalog": "typeform",
+   "purpose": "Webforms",
+   "location": "USA",
+   "from": "list",
+   "quote": "Typeform Webforms USA",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.mixmax.com/legal/subprocessors"
+ }
+}

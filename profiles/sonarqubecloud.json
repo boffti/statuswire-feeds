@@ -83,6 +83,7 @@
   },
   {
    "name": "Zendesk, Inc. 181 Fremont St 17 th Floor, San Francisco, CA 94105, United States",
+   "catalog": "zendesk",
    "purpose": "Customer commercial support via ticket system",
    "location": "Europe",
    "from": "list",
@@ -152,6 +153,7 @@
   },
   {
    "name": "TypeSafe AI, Inc. 255 California St, Suite 1300, San Francisco, CA 94117, USA",
+   "catalog": "typesafeai",
    "purpose": "AI models and inference services for software functionality and automated code analysis",
    "location": "USA",
    "from": "list",

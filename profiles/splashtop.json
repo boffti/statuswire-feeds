@@ -1,0 +1,114 @@
+{
+ "id": "splashtop",
+ "domain": "splashtop.com",
+ "sources": [
+  {
+   "url": "https://www.splashtop.com/",
+   "read": "2026-12-22",
+   "sha256": "86139536d82cc06ffbb089e4382c108bc12e2a221b7b71445eb6731ebde2bda8",
+   "how": "home"
+  },
+  {
+   "url": "https://www.splashtop.com/legal/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "38ec0784e404eea36e38773649e22ea24108f8cf58fe25b21dd629752f08d8bc",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Fast and secure solutions for remote work, remote support, remote learning & more at the best value. Splashtop remote access is #1 in user satisfaction.",
+  "quote": "Fast and secure solutions for remote work, remote support, remote learning & more at the best value. Splashtop remote access is #1 in user satisfaction.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://splashtop.com/",
+   "https://www.splashtop.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://splashtop.com/",
+   "https://www.splashtop.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Database (hosting) and infrastructure.",
+   "location": "USA (Global) Germany (EU) Australia (Oceanic)",
+   "from": "list",
+   "quote": "Amazon Web Services USA (Global) Germany (EU) Australia (Oceanic) Database (hosting) and infrastructure. Data Privacy Framework (DPF)",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Infrastructure (Relay servers). Does not store customer data.",
+   "location": "Global (regionally based)",
+   "from": "list",
+   "quote": "Google Cloud Platform Global (regionally based) Infrastructure (Relay servers). Does not store customer data. DPF",
+   "source": 1
+  },
+  {
+   "name": "Oracle Cloud Infrastructure",
+   "catalog": "oraclecloud",
+   "purpose": "Infrastructure (Relay servers). Does not store customer data.",
+   "location": "Global (regionally based)",
+   "from": "list",
+   "quote": "Oracle Cloud Infrastructure Global (regionally based) Infrastructure (Relay servers). Does not store customer data. DPF",
+   "source": 1
+  },
+  {
+   "name": "Osano",
+   "catalog": "osano",
+   "purpose": "Cookie Consent",
+   "location": "USA",
+   "from": "list",
+   "quote": "Osano USA Cookie Consent DPF",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "catalog": "zendesk",
+   "purpose": "Service support platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk USA Service support platform DPF",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Splashtop Assist, in application AI product support prompt.",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI USA Splashtop Assist, in application AI product support prompt. Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Front",
+   "catalog": "front",
+   "purpose": "Support Platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Front USA Support Platform SCCs",
+   "source": 1
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "purpose": "Database (Hosting) and Infrastructure",
+   "location": "USA and EU (Germany)",
+   "from": "list",
+   "quote": "Azure USA and EU (Germany) Database (Hosting) and Infrastructure DPF",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.splashtop.com/legal/subprocessors"
+ }
+}

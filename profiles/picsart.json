@@ -1,0 +1,326 @@
+{
+ "id": "picsart",
+ "domain": "picsart.com",
+ "sources": [
+  {
+   "url": "https://picsart.com/",
+   "read": "2026-12-22",
+   "sha256": "b762ab08a9c33edf5c9c8e1e7d1778d709b73240a2dff916c3900d5878c7b8d8",
+   "how": "home"
+  },
+  {
+   "url": "https://picsart.com/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "708bdeef3d1e30c0ada1654323a197b4033125de99f56f84021587b954615dce",
+   "how": "llms"
+  },
+  {
+   "url": "https://picsart.com/api-platform/trust/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "f5bb7e247d45f8a1f5be22a430a83642419bdc0f882883b2be1dfedc824d5f32",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Make videos, images, and designs with Picsart. Edit and share what you make, and explore ways to earn from it.",
+  "quote": "Make videos, images, and designs with Picsart. Edit and share what you make, and explore ways to earn from it.",
+  "source": 0
+ },
+ "audience": {
+  "value": "It helps creators, solopreneurs, and businesses produce videos, images, and audio using AI models, creative tools, reusable workflows, and AI agents.",
+  "quote": "It helps creators, solopreneurs, and businesses produce videos, images, and audio using AI models, creative tools, reusable workflows, and AI agents.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://picsart.com/",
+   "https://picsart.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network; platform security as a service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Content delivery network; platform security as a service Customer data and Customer’s users’ data United States",
+   "source": 2
+  },
+  {
+   "name": "Deft / ServerCentral (ServerCentral, LLC dba Deft.com)",
+   "purpose": "Cloud infrastructure as a service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Deft / ServerCentral (ServerCentral, LLC dba Deft.com) Cloud infrastructure as a service Logs that contain Customer data and Customer’s users’ data United States",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud service provider Logs that contain Customer data and Customer’s users’ data United States",
+   "source": 2
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Cloud infrastructure monitoring and security as a service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc. Cloud infrastructure monitoring and security as a service Logs that contain Customer data and Customer’s users’ data United States",
+   "source": 2
+  },
+  {
+   "name": "Google Cloud Platform (Google LLC)",
+   "catalog": "gcp",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Platform (Google LLC) Cloud service provider Customer data and Customer’s users’ data United States",
+   "source": 2
+  },
+  {
+   "name": "Google Kubernetes Engine (Google Cloud Platform; Google LLC)",
+   "catalog": "gcp",
+   "purpose": "Cloud service provider; application management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Kubernetes Engine (Google Cloud Platform; Google LLC) Cloud service provider; application management Customer data and Customer’s users’ data United States",
+   "source": 2
+  },
+  {
+   "name": "Atlassian PTY Ltd.",
+   "catalog": "atlassian",
+   "purpose": "Customer support (Jira, Confluence)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian PTY Ltd. Customer support (Jira, Confluence) Customer contact and other information (e.g., name, email address, phone number, and any other information that may be included based on the nature of the relationship) United States",
+   "source": 2
+  },
+  {
+   "name": "HubSpot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "Cloud customer relationship management platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "HubSpot, Inc. Cloud customer relationship management platform Customer contact and other information (e.g., name, email addresses, phone numbers, and other information that may United States",
+   "source": 2
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
+   "purpose": "Customer service platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer service platform Information provided by the Customer reaching out to Picsart (e.g., name, email address, phone number and any other information that may be included based on the nature of the communication, including if applicable, Customer’s users’ data) United States",
+   "source": 2
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Communication platform as a service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Communication platform as a service Customer data and inputs United States",
+   "source": 2
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, LLC AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Cloud service provider; data management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Databricks, Inc. Cloud service provider; data management Logs that contain Customer data and Customer’s users’ data United States",
+   "source": 2
+  },
+  {
+   "name": "Google Workspace (Google LLC)",
+   "catalog": "googleworkspace",
+   "purpose": "Communication and collaboration platform as a service (e.g., email)",
+   "location": "United States & Armenia",
+   "from": "list",
+   "quote": "Google Workspace (Google LLC) Communication and collaboration platform as a service (e.g., email) Customer data and Customer’s users’ data United States & Armenia",
+   "source": 2
+  },
+  {
+   "name": "Adyen N.V.",
+   "purpose": "Payment processing * When you purchase paid products or services, we use Adyen to process your payment. Picsart does not collect or store your payment card details. That information is provided by you directly to Adyen. However, Picsart exchanges certain non-credit card information with Adyen for the purpose of connecting your payment with your Picsart account.",
+   "location": "United States & Armenia",
+   "from": "list",
+   "quote": "Adyen N.V. Payment processing * When you purchase paid products or services, we use Adyen to process your payment. Picsart does not collect or store your payment card details. That information is provided by you directly to Adyen. However, Picsart exchanges certain non-credit card information with Adyen for the purpose of connecting your payment with your Picsart account. Email, Location data, Log",
+   "source": 2
+  },
+  {
+   "name": "Google Gemini",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Gemini AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic PBC AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Async, Inc",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Async, Inc AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Black Forest Labs Inc.",
+   "purpose": "AI Service",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Black Forest Labs Inc. AI Service Customer inputs Germany",
+   "source": 2
+  },
+  {
+   "name": "Eleven Labs Inc.",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Eleven Labs Inc. AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Shenzhen Tencent Computer Systems Co., Ltd.",
+   "purpose": "AI Service",
+   "location": "China",
+   "from": "list",
+   "quote": "Shenzhen Tencent Computer Systems Co., Ltd. AI Service Customer inputs China",
+   "source": 2
+  },
+  {
+   "name": "Ideogram AI",
+   "catalog": "ideogram",
+   "purpose": "AI Service",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Ideogram AI AI Service Customer inputs Canada",
+   "source": 2
+  },
+  {
+   "name": "fal – Features & Labels, Inc.",
+   "purpose": "Cloud service provider; AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "fal – Features & Labels, Inc. Cloud service provider; AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "LOHAS GAMES PTE LTD.",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "LOHAS GAMES PTE LTD. AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "LTX Video",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "LTX Video AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Luma AI, Inc.",
+   "catalog": "lumaai",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Luma AI, Inc. AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Nanonoble Pte Ltd.",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Nanonoble Pte Ltd. AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Bytedance Seed",
+   "purpose": "AI Service",
+   "location": "Singapore",
+   "from": "list",
+   "quote": "Bytedance Seed AI Service Customer inputs Singapore",
+   "source": 2
+  },
+  {
+   "name": "Mellis, Inc.",
+   "purpose": "AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mellis, Inc. AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Alibaba Cloud Platform",
+   "purpose": "Cloud service provider; AI Service",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Alibaba Cloud Platform Cloud service provider; AI Service Customer inputs Netherlands",
+   "source": 2
+  },
+  {
+   "name": "Qwen Cloud",
+   "purpose": "Cloud service provider; AI Service",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Qwen Cloud Cloud service provider; AI Service Customer inputs Netherlands",
+   "source": 2
+  },
+  {
+   "name": "X.AI LLC",
+   "purpose": "Cloud service provider; AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "X.AI LLC Cloud service provider; AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Runway AI, Inc.",
+   "catalog": "runway",
+   "purpose": "Cloud service provider; AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Runway AI, Inc. Cloud service provider; AI Service Customer inputs United States",
+   "source": 2
+  },
+  {
+   "name": "Reve AI Inc.",
+   "purpose": "Cloud service provider; AI Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Reve AI Inc. Cloud service provider; AI Service Customer inputs United States",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://picsart.com/api-platform/trust/subprocessors"
+ }
+}

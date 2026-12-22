@@ -306,6 +306,7 @@
   },
   {
    "name": "Docusign, Inc.",
+   "catalog": "docusign",
    "purpose": "Signature management (B2B only)",
    "location": "United States",
    "from": "list",
@@ -340,6 +341,7 @@
   },
   {
    "name": "Netsuite, Inc.",
+   "catalog": "netsuite",
    "purpose": "Accounting system",
    "location": "United States",
    "from": "list",

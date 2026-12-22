@@ -198,6 +198,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "from": "list",
    "quote": "Zendesk, Inc. Customer Support",
    "source": 0

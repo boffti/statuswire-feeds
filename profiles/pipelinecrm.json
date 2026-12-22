@@ -1,0 +1,48 @@
+{
+ "id": "pipelinecrm",
+ "domain": "pipelinecrm.com",
+ "sources": [
+  {
+   "url": "https://pipelinecrm.com/",
+   "read": "2026-12-22",
+   "sha256": "2b4b1e01dd06c189addd180a1eb00c9e2fb1dce1548bbb7b8226899cee4fc2a3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Pipeline CRM is sales pipeline software for B2B teams, from $25 per user (billed annually). Now with Copilot: run your CRM in plain English",
+  "quote": "Pipeline CRM is sales pipeline software for B2B teams, from $25 per user (billed annually). Now with Copilot: run your CRM in plain English",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pipelinecrm.com/",
+   "https://pipelinecrm.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "Sales &amp; CRM Software",
+  "quote": "Sales &amp; CRM Software",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pipelinecrm.com/",
+   "https://pipelinecrm.com/llms.txt",
+   "https://pipelinecrm.com/privacy-policy/",
+   "https://trust.pipelinecrm.com/",
+   "https://pipelinecrm.com/security/",
+   "https://pipelinecrm.com/about/",
+   "https://pipelinecrm.com/sitemap_index.xml",
+   "https://pipelinecrm.com/docs/ai/sitemap-ai.xml",
+   "https://pipelinecrm.com/page-sitemap.xml",
+   "https://pipelinecrm.com/post-sitemap.xml",
+   "https://pipelinecrm.com/category-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.pipelinecrm.com/"
+ }
+}

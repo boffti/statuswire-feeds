@@ -1,0 +1,39 @@
+{
+ "id": "padlet",
+ "domain": "padlet.com",
+ "sources": [
+  {
+   "url": "https://padlet.com/",
+   "read": "2026-12-22",
+   "sha256": "52787b71fd23bac670028deb9ec266d6d6b8a40e118ea9e08b14e94899e20d18",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Beautiful boards and canvases for visual thinkers and learners. Used by 40 million people worldwide. Get started for free.",
+  "quote": "Beautiful boards and canvases for visual thinkers and learners. Used by 40 million people worldwide. Get started for free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Used by 40 million people worldwide.",
+  "quote": "Used by 40 million people worldwide.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://padlet.com/",
+   "https://padlet.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://padlet.com/",
+   "https://padlet.com/llms.txt",
+   "https://legal.padlet.com/privacy",
+   "https://legal.padlet.com/subprocessors"
+  ]
+ },
+ "lists": {}
+}

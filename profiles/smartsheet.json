@@ -135,6 +135,7 @@
   },
   {
    "name": "Amplitude Inc.",
+   "catalog": "amplitude",
    "purpose": "Customer support and application onboarding services",
    "location": "United States",
    "from": "list",

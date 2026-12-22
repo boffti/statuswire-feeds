@@ -51,6 +51,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "from": "list",
    "quote": "Entity Name: Zendesk, Inc. Subprocessing Activities: Cloud-based Customer Support Services",
    "source": 1

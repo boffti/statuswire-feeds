@@ -119,6 +119,7 @@
   },
   {
    "name": "Chili Piper",
+   "catalog": "chilipiper",
    "location": "U.S.",
    "from": "list",
    "quote": "Chili Piper U.S.",
@@ -170,6 +171,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "location": "U.S.",
    "from": "list",
    "quote": "Zendesk U.S.",
@@ -215,6 +217,7 @@
   },
   {
    "name": "Hightouch",
+   "catalog": "hightouch",
    "location": "U.S.",
    "from": "list",
    "quote": "Hightouch U.S.",

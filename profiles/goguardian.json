@@ -1,0 +1,41 @@
+{
+ "id": "goguardian",
+ "domain": "goguardian.com",
+ "sources": [
+  {
+   "url": "https://www.goguardian.com/",
+   "read": "2026-12-22",
+   "sha256": "4ecfa9749f48d11ae11b1afebda93491550b9294bc036169907f1396356fa963",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "GoGuardian empowers K-12 leaders with effective tools to create safe and engaging learning for every student.",
+  "quote": "GoGuardian empowers K-12 leaders with effective tools to create safe and engaging learning for every student.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goguardian.com/",
+   "https://www.goguardian.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goguardian.com/",
+   "https://www.goguardian.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goguardian.com/",
+   "https://www.goguardian.com/llms.txt",
+   "https://www.goguardian.com/privacy-and-trust",
+   "https://www.goguardian.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

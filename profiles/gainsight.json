@@ -37,6 +37,7 @@
  "providers": [
   {
    "name": "Algolia",
+   "catalog": "algolia",
    "purpose": "Data Host for Search Capabilities",
    "location": "For Non-EU Inquiries: 301 Howard Street, 3rd Floor San Francisco, CA 94105 For EU Inquiries: 55 Rue d’Amsterdam 75008 Paris, France",
    "from": "list",
@@ -329,6 +330,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Customer Service Software",
    "location": "989 Market Street San Francisco, CA 94103",
    "from": "list",

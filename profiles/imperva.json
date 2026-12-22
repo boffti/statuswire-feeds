@@ -151,6 +151,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer support management services",
    "from": "list",
    "quote": "Zendesk Customer support management services 989 Market St. San Francisco, CA 94103 United States",

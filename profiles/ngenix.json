@@ -1,0 +1,34 @@
+{
+ "id": "ngenix",
+ "domain": "ngenix.net",
+ "sources": [],
+ "does": {
+  "unknown": "error",
+  "tried": [
+   "https://ngenix.net/",
+   "https://www.ngenix.net/"
+  ]
+ },
+ "audience": {
+  "unknown": "error",
+  "tried": [
+   "https://ngenix.net/",
+   "https://www.ngenix.net/"
+  ]
+ },
+ "kind": {
+  "unknown": "error",
+  "tried": [
+   "https://ngenix.net/",
+   "https://www.ngenix.net/"
+  ]
+ },
+ "providers": {
+  "unknown": "error",
+  "tried": [
+   "https://ngenix.net/",
+   "https://www.ngenix.net/"
+  ]
+ },
+ "lists": {}
+}

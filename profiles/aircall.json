@@ -108,6 +108,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "location": "USA/Ireland The Personal Data is hosted in Ireland in accordance with Zendesk’s Regional Data Hosting Policy. Zendesk and its Sub-processors may process Personal Data in countries that are outside of the EEA, United Kingdom, and Switzerland if such non-European Countries processing is necessary to provide support-related or other requested services.",
    "from": "list",
    "quote": "Zendesk Zendesk, Inc. [email] USA/Ireland The Personal Data is hosted in Ireland in accordance with Zendesk’s Regional Data Hosting Policy. Zendesk and its Sub-processors may process Personal Data in countries that are outside of the EEA, United Kingdom, and Switzerland if such non-European Countries processing is necessary to provide support-related or other requested services.",

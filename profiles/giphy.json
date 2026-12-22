@@ -1,0 +1,40 @@
+{
+ "id": "giphy",
+ "domain": "giphy.com",
+ "sources": [
+  {
+   "url": "https://giphy.com/",
+   "read": "2026-12-22",
+   "sha256": "95640043733b3fd03f8a23d4b69c51b79141fad19ee6ac8b1d4a8d3dde4a0c7e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "GIPHY is the platform that animates your world. Find the GIFs, Clips, and Stickers that make your conversations more positive, more expressive, and more you.",
+  "quote": "GIPHY is the platform that animates your world. Find the GIFs, Clips, and Stickers that make your conversations more positive, more expressive, and more you.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://giphy.com/",
+   "https://giphy.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://giphy.com/",
+   "https://giphy.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://giphy.com/",
+   "https://giphy.com/llms.txt",
+   "https://giphy.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,42 @@
+{
+ "id": "candidhealth",
+ "domain": "joincandidhealth.com",
+ "sources": [
+  {
+   "url": "https://www.joincandidhealth.com/",
+   "read": "2026-12-22",
+   "sha256": "1888a25729311115fa96f20d5c22460bb0b271544e40916087f4686627ae8ba9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Candid Health is your source of truth for revenue cycle management—track claims end-to-end, automate fixes, unlock insights, and scale digital health payments.",
+  "quote": "Candid Health is your source of truth for revenue cycle management—track claims end-to-end, automate fixes, unlock insights, and scale digital health payments.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://joincandidhealth.com/",
+   "https://www.joincandidhealth.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://joincandidhealth.com/",
+   "https://www.joincandidhealth.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://joincandidhealth.com/",
+   "https://www.joincandidhealth.com/llms.txt",
+   "https://www.joincandidhealth.com/privacy-policy",
+   "https://www.joincandidhealth.com/company",
+   "https://www.joincandidhealth.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

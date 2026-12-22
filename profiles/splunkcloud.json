@@ -1,0 +1,34 @@
+{
+ "id": "splunkcloud",
+ "domain": "splunkcloud.com",
+ "sources": [],
+ "does": {
+  "unknown": "error",
+  "tried": [
+   "https://splunkcloud.com/",
+   "https://www.splunkcloud.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "error",
+  "tried": [
+   "https://splunkcloud.com/",
+   "https://www.splunkcloud.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "error",
+  "tried": [
+   "https://splunkcloud.com/",
+   "https://www.splunkcloud.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "error",
+  "tried": [
+   "https://splunkcloud.com/",
+   "https://www.splunkcloud.com/"
+  ]
+ },
+ "lists": {}
+}

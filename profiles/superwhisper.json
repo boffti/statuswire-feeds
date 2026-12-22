@@ -1,0 +1,174 @@
+{
+ "id": "superwhisper",
+ "domain": "superwhisper.com",
+ "sources": [
+  {
+   "url": "https://superwhisper.com/",
+   "read": "2026-12-22",
+   "sha256": "3e82996ec784a3530266a72700e7435fc6178e833a94551f75e153f06eb022ad",
+   "how": "home"
+  },
+  {
+   "url": "https://trust.superwhisper.com/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "39630f1380b64f69356cccd96f7b2452a111f2e9842506a9886107c025c54ae7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "AI voice to text for macOS, Windows, iOS and Android. Dictate in any app, offline or in the cloud, in 100+ languages. SOC 2 Type II certified, HIPAA compliant.",
+  "quote": "AI voice to text for macOS, Windows, iOS and Android. Dictate in any app, offline or in the cloud, in 100+ languages. SOC 2 Type II certified, HIPAA compliant.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://superwhisper.com/",
+   "https://superwhisper.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "UtilitiesApplication",
+  "quote": "UtilitiesApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic Cloud language model processing through Claude for text transformation and formatting.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare API hosting, databases, file storage, content delivery, DNS, and network security.",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS Cloud infrastructure, storage, and hosting for speech and language model inference.",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI Cloud AI model processing for supported transcription and text-processing features.",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "from": "list",
+   "quote": "Deepgram Cloud speech-to-text processing for audio transcription.",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "GitHub Source code hosting, version control, and software development workflows.",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs",
+   "catalog": "elevenlabs",
+   "from": "list",
+   "quote": "ElevenLabs Cloud speech-to-text processing through its Scribe models.",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel Hosting and deployment of web applications.",
+   "source": 1
+  },
+  {
+   "name": "Gemini",
+   "catalog": "gemini",
+   "from": "list",
+   "quote": "Google (Gemini) Cloud language model processing for text transformation and formatting.",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Payment processing, subscription management, and billing.",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "from": "list",
+   "quote": "Google Workspace Company email, document storage, collaboration, and identity administration.",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Internal messaging and team collaboration.",
+   "source": 1
+  },
+  {
+   "name": "xAI",
+   "catalog": "xai",
+   "from": "list",
+   "quote": "xAI (Grok) Cloud language model processing for text transformation and formatting.",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "from": "list",
+   "quote": "Linear Internal issue tracking, project management, and software development planning.",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry Application error monitoring and diagnostic reporting.",
+   "source": 1
+  },
+  {
+   "name": "Resend",
+   "catalog": "resend",
+   "from": "list",
+   "quote": "Resend Transactional email delivery.",
+   "source": 1
+  },
+  {
+   "name": "Apollo",
+   "catalog": "apollo",
+   "from": "list",
+   "quote": "Apollo Business contact discovery, data enrichment",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom Customer support messaging and support conversation management.",
+   "source": 1
+  },
+  {
+   "name": "Dub",
+   "catalog": "dub",
+   "from": "list",
+   "quote": "Dub.co Referral link tracking and affiliate partner program management.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.superwhisper.com/",
+  "subprocessors": "https://trust.superwhisper.com/subprocessors"
+ }
+}

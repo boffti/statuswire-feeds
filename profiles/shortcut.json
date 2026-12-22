@@ -41,6 +41,7 @@
   },
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "location": "United States of America",
    "from": "list",
    "quote": "Amplitude Shortcut, Korey Customer Management United States of America",
@@ -145,6 +146,7 @@
   },
   {
    "name": "Hightouch",
+   "catalog": "hightouch",
    "location": "United States of America",
    "from": "list",
    "quote": "Hightouch Shortcut, Korey Data Analytics United States of America",
@@ -270,6 +272,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "location": "United States of America",
    "from": "list",
    "quote": "Zendesk Shortcut Customer Support United States of America",

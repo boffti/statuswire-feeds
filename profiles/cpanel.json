@@ -1,0 +1,42 @@
+{
+ "id": "cpanel",
+ "domain": "cpanel.net",
+ "sources": [
+  {
+   "url": "https://www.cpanel.net/",
+   "read": "2026-12-22",
+   "sha256": "5a7ea39907a247c48a8939323627a299a6d46b1c51c03acc887b84afa1883268",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Powerful, reliable web hosting with cPanel & WHM. 20+ years of trust, top-tier support, and key partners like WordPress, CloudLinux, and more.",
+  "quote": "Powerful, reliable web hosting with cPanel & WHM. 20+ years of trust, top-tier support, and key partners like WordPress, CloudLinux, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cpanel.net/",
+   "https://www.cpanel.net/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cpanel.net/",
+   "https://www.cpanel.net/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cpanel.net/",
+   "https://www.cpanel.net/llms.txt",
+   "https://www.cpanel.net/legal-notices/",
+   "https://www.cpanel.net/company/",
+   "https://www.cpanel.net/sitemap_index.xml"
+  ]
+ },
+ "lists": {}
+}

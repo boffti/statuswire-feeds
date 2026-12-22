@@ -33,6 +33,7 @@
  "providers": [
   {
    "name": "Algolia",
+   "catalog": "algolia",
    "purpose": "Search functionality for Zapier content, including templates, blog posts, and apps",
    "location": "USA",
    "from": "list",
@@ -223,6 +224,7 @@
   },
   {
    "name": "TypeSafe AI",
+   "catalog": "typesafeai",
    "purpose": "Artificial intelligence provider",
    "location": "USA",
    "from": "list",
@@ -282,6 +284,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Technical support ticket management",
    "location": "USA",
    "from": "list",

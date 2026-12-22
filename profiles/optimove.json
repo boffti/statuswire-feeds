@@ -1,0 +1,35 @@
+{
+ "id": "optimove",
+ "domain": "optimove.net",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://optimove.net/",
+   "https://optimove.net/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://optimove.net/",
+   "https://optimove.net/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://optimove.net/",
+   "https://optimove.net/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://optimove.net/",
+   "https://optimove.net/llms.txt",
+   "https://optimove.net/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

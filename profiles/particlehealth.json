@@ -1,0 +1,43 @@
+{
+ "id": "particlehealth",
+ "domain": "particlehealth.com",
+ "sources": [
+  {
+   "url": "https://particlehealth.com/",
+   "read": "2026-12-22",
+   "sha256": "333c2652cd4bdb77cb65a9e25f7f3ecf49aaa01a1384f515cfe21f22f0d8bb5c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Fuel next-gen healthcare solutions with clean, actionable data from 270 million+ patient records.",
+  "quote": "Fuel next-gen healthcare solutions with clean, actionable data from 270 million+ patient records.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://particlehealth.com/",
+   "https://particlehealth.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://particlehealth.com/",
+   "https://particlehealth.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://particlehealth.com/",
+   "https://particlehealth.com/llms.txt",
+   "https://particlehealth.com/privacy-policy",
+   "https://particlehealth.com/security",
+   "https://particlehealth.com/about-us",
+   "https://particlehealth.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

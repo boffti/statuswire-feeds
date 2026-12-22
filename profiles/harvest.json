@@ -42,6 +42,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Communications",
    "from": "list",
    "quote": "Zendesk Customer Communications",

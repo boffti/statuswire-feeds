@@ -1,0 +1,43 @@
+{
+ "id": "concord",
+ "domain": "concord.app",
+ "sources": [
+  {
+   "url": "https://concord.app/",
+   "read": "2026-12-22",
+   "sha256": "268c2e2474b206386524cbcf970b94ef3739d687050b2f258219a8e389491c3d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AI-native contract management: draft on your Word file, route approvals, sign and track every renewal, with every contract read for you.",
+  "quote": "AI-native contract management: draft on your Word file, route approvals, sign and track every renewal, with every contract read for you.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://concord.app/",
+   "https://concord.app/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://concord.app/",
+   "https://concord.app/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://concord.app/",
+   "https://concord.app/llms.txt",
+   "https://concord.app/features/security/",
+   "https://concord.app/legal/privacy/",
+   "https://concord.app/trust/",
+   "https://concord.app/company/"
+  ]
+ },
+ "lists": {}
+}

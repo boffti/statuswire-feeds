@@ -96,6 +96,7 @@
   },
   {
    "name": "Nebius Inc.",
+   "catalog": "nebius",
    "purpose": "AI Compute",
    "location": "United States",
    "from": "list",

@@ -135,6 +135,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Customer support - Data from customer workflows may be processed whilst workflows are debugged with or on behalf of the customer",
    "location": "United States",
    "from": "list",

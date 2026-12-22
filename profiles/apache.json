@@ -1,0 +1,56 @@
+{
+ "id": "apache",
+ "domain": "apache.org",
+ "sources": [
+  {
+   "url": "https://privacy.apache.org/policies/privacy-policy-public.html",
+   "read": "2026-12-22",
+   "sha256": "a9946b3ad37309be3b076d8ffa26ef5e7340c93db280a68e4207d4df581974f3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apache.org/",
+   "https://apache.org/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apache.org/",
+   "https://apache.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apache.org/",
+   "https://apache.org/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Corporation",
+   "from": "prose",
+   "quote": "AWS data centers are certified to ISO 27001, 27017 and 2018 as well as PCI DSS Level 1. (d) Microsoft Azure: Hosting The Apache Software Foundation uses the Microsoft Azure Data Centers (Microsoft Corporation, One Microsoft Way, Redmond, Washington 98052 USA) to maintain our servers.",
+   "source": 0
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "AWS data centers are certified to ISO 27001, 27017 and 2018 as well as PCI DSS Level 1. (d) Microsoft Azure: Hosting The Apache Software Foundation uses the Microsoft Azure Data Centers (Microsoft Corporation, One Microsoft Way, Redmond, Washington 98052 USA) to maintain our servers.",
+   "source": 0
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "AWS data centers are certified to ISO 27001, 27017 and 2018 as well as PCI DSS Level 1. (d) Microsoft Azure: Hosting The Apache Software Foundation uses the Microsoft Azure Data Centers (Microsoft Corporation, One Microsoft Way, Redmond, Washington 98052 USA) to maintain our servers.",
+   "source": 0
+  }
+ ],
+ "lists": {}
+}

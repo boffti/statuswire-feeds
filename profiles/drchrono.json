@@ -1,0 +1,53 @@
+{
+ "id": "drchrono",
+ "domain": "drchrono.com",
+ "sources": [
+  {
+   "url": "https://www.drchrono.com/",
+   "read": "2026-12-22",
+   "sha256": "2d26091f433722eb7c9eb2e91c9469845c0ca3d4428d1b635d8d3d68c18f02d0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Streamline your practice with DrChrono’s AI-powered cloud-based EHR platform. Unite scheduling, documentation, and billing in one system. Schedule a demo.",
+  "quote": "Streamline your practice with DrChrono’s AI-powered cloud-based EHR platform. Unite scheduling, documentation, and billing in one system. Schedule a demo.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://drchrono.com/",
+   "https://www.drchrono.com/",
+   "https://www.drchrono.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://drchrono.com/",
+   "https://www.drchrono.com/",
+   "https://www.drchrono.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://drchrono.com/",
+   "https://www.drchrono.com/",
+   "https://www.drchrono.com/llms.txt",
+   "https://www.drchrono.com/privacy-policy/",
+   "https://www.drchrono.com/about-us/",
+   "https://www.drchrono.com/sitemap_index.xml",
+   "https://www.drchrono.com/page-sitemap.xml",
+   "https://www.drchrono.com/post-sitemap.xml",
+   "https://www.drchrono.com/ebooks-sitemap.xml",
+   "https://www.drchrono.com/events-sitemap.xml",
+   "https://www.drchrono.com/buyers-guides-sitemap.xml",
+   "https://www.drchrono.com/team-sitemap.xml",
+   "https://www.drchrono.com/case-studies-sitemap.xml",
+   "https://www.drchrono.com/local-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

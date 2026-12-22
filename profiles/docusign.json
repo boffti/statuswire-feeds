@@ -1,0 +1,45 @@
+{
+ "id": "docusign",
+ "domain": "docusign.com",
+ "sources": [
+  {
+   "url": "https://www.docusign.com/",
+   "read": "2026-12-22",
+   "sha256": "ce5136d6bca7ec884efd5de66694f74541e3b98ef174bc366d4dfcf0a3c17c3f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Create, commit to, and manage your agreements all in one platform with Docusign IAM. Electronically sign for free.",
+  "quote": "Create, commit to, and manage your agreements all in one platform with Docusign IAM. Electronically sign for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://docusign.com/",
+   "https://www.docusign.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://docusign.com/",
+   "https://www.docusign.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://docusign.com/",
+   "https://www.docusign.com/llms.txt",
+   "https://www.docusign.com/trust/privacy/subprocessors-list",
+   "https://www.docusign.com/solutions/departments/legal",
+   "https://www.docusign.com/privacy",
+   "https://www.docusign.com/trust"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.docusign.com/trust"
+ }
+}

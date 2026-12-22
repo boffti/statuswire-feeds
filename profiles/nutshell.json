@@ -1,0 +1,45 @@
+{
+ "id": "nutshell",
+ "domain": "nutshell.com",
+ "sources": [
+  {
+   "url": "https://www.nutshell.com/",
+   "read": "2026-12-22",
+   "sha256": "3856c34cfd76391fa2782c4c9b9382bb19c59bb273a1eba419a276f4e7903276",
+   "how": "home"
+  },
+  {
+   "url": "https://www.nutshell.com/security",
+   "read": "2026-12-22",
+   "sha256": "7416d95c90e76ceb9b858eded889714256340e8822dc4ae8aa693c1ee87f893e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Nutshell provides an all-in-one growth software featuring CRM, email marketing, and contact management to help sales teams close more deals. Learn more.",
+  "quote": "Nutshell provides an all-in-one growth software featuring CRM, email marketing, and contact management to help sales teams close more deals. Learn more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nutshell.com/",
+   "https://www.nutshell.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "We partner with the industry’s most trusted infrastructure provider, Amazon Web Services (AWS), to store and secure your CRM data.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

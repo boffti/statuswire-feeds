@@ -54,6 +54,7 @@
   },
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "purpose": "Analytics",
    "location": "United States",
    "from": "list",
@@ -269,6 +270,7 @@
   },
   {
    "name": "Socure",
+   "catalog": "socure",
    "purpose": "Identity Checks",
    "location": "United States",
    "from": "list",
@@ -353,6 +355,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Support",
    "location": "United States",
    "from": "list",

@@ -1,0 +1,42 @@
+{
+ "id": "fyxer",
+ "domain": "fyxer.com",
+ "sources": [
+  {
+   "url": "https://www.fyxer.com/",
+   "read": "2026-12-22",
+   "sha256": "5f74c64471af9d54217e6877fdb9fcb3561887e8b8419af04bd581a84bad96e9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Fyxer sits across your email, chat, calendar and meetings, so you can stay on top of what matters. Briefings, client Spaces and meeting prep, done for you.",
+  "quote": "Fyxer sits across your email, chat, calendar and meetings, so you can stay on top of what matters. Briefings, client Spaces and meeting prep, done for you.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fyxer.com/",
+   "https://www.fyxer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fyxer.com/",
+   "https://www.fyxer.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fyxer.com/",
+   "https://www.fyxer.com/llms.txt",
+   "https://app.fyxer.com/terms/privacy?device_id=6c542db4-f2f7-4079-ba2a-7662ca9e3f6f",
+   "https://www.fyxer.com/security",
+   "https://www.fyxer.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

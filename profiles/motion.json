@@ -37,6 +37,7 @@
  "providers": [
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "purpose": "Experimentation platform",
    "location": "United States",
    "from": "list",

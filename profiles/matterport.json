@@ -1,0 +1,155 @@
+{
+ "id": "matterport",
+ "domain": "matterport.com",
+ "sources": [
+  {
+   "url": "https://matterport.com/",
+   "read": "2026-12-22",
+   "sha256": "0ebedbd7c194dd4d8c4b40010478e68ca7b11cc9fd937feab7a21fd44031930f",
+   "how": "home"
+  },
+  {
+   "url": "https://matterport.com/legal/matterport-subprocessors",
+   "read": "2026-12-22",
+   "sha256": "a361f2ac3be75314b8ddac5db37afe94ca08f3c006a1a3714f4c313093980d63",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Our 3D cameras and virtual tour software platform help you digitize your building, automatically create 3D tours, 4K print quality photos, schematic floor plans, OBJ files, point clouds, videos, and more.",
+  "quote": "Our 3D cameras and virtual tour software platform help you digitize your building, automatically create 3D tours, 4K print quality photos, schematic floor plans, OBJ files, point clouds, videos, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://matterport.com/",
+   "https://matterport.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://matterport.com/",
+   "https://matterport.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider USA",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Jira",
+   "catalog": "atlassian",
+   "purpose": "Software Project Mgt",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Atlassian Jira Software Project Mgt Australia",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "WAF, CDN and DDoS Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare WAF, CDN and DDoS Services USA",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Infrastructure Monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog, Inc. Infrastructure Monitoring USA",
+   "source": 1
+  },
+  {
+   "name": "Looker",
+   "purpose": "Business Data Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Looker Business Data Analytics USA",
+   "source": 1
+  },
+  {
+   "name": "Mailchimp",
+   "purpose": "Mail aggregation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailchimp Mail aggregation USA",
+   "source": 1
+  },
+  {
+   "name": "Marketo",
+   "purpose": "Marketing Automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Marketo Marketing Automation USA",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Teams",
+   "purpose": "Collaboration and Communication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Teams Collaboration and Communication USA",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "CRM & Customer Service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. CRM & Customer Service USA",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Application Monitoring Platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sentry Application Monitoring Platform USA",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Data pipeline",
+   "location": "USA",
+   "from": "list",
+   "quote": "Segment Data pipeline USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Analysis",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Data Analysis USA",
+   "source": 1
+  },
+  {
+   "name": "Telus International",
+   "purpose": "World Wide Customer Support",
+   "location": "Bulgaria and Philippines",
+   "from": "list",
+   "quote": "Telus International World Wide Customer Support Bulgaria and Philippines",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://matterport.com/trust",
+  "subprocessors": "https://matterport.com/legal/matterport-subprocessors"
+ }
+}

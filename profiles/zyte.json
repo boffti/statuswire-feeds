@@ -106,6 +106,7 @@
   },
   {
    "name": "Docusign",
+   "catalog": "docusign",
    "purpose": "Contract signature platform",
    "from": "list",
    "quote": "Docusign 5 Hanover Quay, Grand Canal Dock, Dublin, Ireland Contract signature platform",

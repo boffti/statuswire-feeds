@@ -1,0 +1,39 @@
+{
+ "id": "sardine",
+ "domain": "sardine.ai",
+ "sources": [
+  {
+   "url": "https://www.sardine.ai/",
+   "read": "2026-12-22",
+   "sha256": "2f2c94c69accd478e6ebce0b96b4854c3f63d3bbdfeb6284531efd68c03cc5c5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The top agentic risk platform used by leading banks and merchants worldwide to stop fraud in real-time, prevent AI-driven attacks, automate fraud & AML operations",
+  "quote": "The top agentic risk platform used by leading banks and merchants worldwide to stop fraud in real-time, prevent AI-driven attacks, automate fraud & AML operations",
+  "source": 0
+ },
+ "audience": {
+  "value": "The top agentic risk platform used by leading banks and merchants worldwide to stop fraud in real-time, prevent AI-driven attacks, automate fraud & AML operations",
+  "quote": "The top agentic risk platform used by leading banks and merchants worldwide to stop fraud in real-time, prevent AI-driven attacks, automate fraud & AML operations",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sardine.ai/",
+   "https://www.sardine.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sardine.ai/",
+   "https://www.sardine.ai/llms.txt",
+   "https://www.sardine.ai/privacy-policy",
+   "https://www.sardine.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

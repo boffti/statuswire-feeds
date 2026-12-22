@@ -60,6 +60,7 @@
   },
   {
    "name": "Amplitude, Inc.",
+   "catalog": "amplitude",
    "purpose": "Data analysis for Services performance",
    "location": "European Union / United States / Canada",
    "from": "list",

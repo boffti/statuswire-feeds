@@ -1,0 +1,163 @@
+{
+ "id": "standuply",
+ "domain": "standuply.com",
+ "sources": [
+  {
+   "url": "https://standuply.com/",
+   "read": "2026-12-22",
+   "sha256": "52ee4aab0d51c3342095447faf050e72f99f0544d4ef75004dda0dd4a4462e46",
+   "how": "home"
+  },
+  {
+   "url": "https://standuply.com/security-subprocessors",
+   "read": "2026-12-22",
+   "sha256": "d636e2acf34a12c0846eab2cc1a1fbc2f2367327f10b6c52de1d751067803b30",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Standuply automates standup meetings, retrospectives, 20+ Agile and HR processes in Slack & MS Teams to increase productivity of hybrid work.",
+  "quote": "Standuply automates standup meetings, retrospectives, 20+ Agile and HR processes in Slack & MS Teams to increase productivity of hybrid work.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://standuply.com/",
+   "https://standuply.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://standuply.com/",
+   "https://standuply.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Slack Technologies",
+   "catalog": "slack",
+   "purpose": "Communications Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies Communications Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Teams",
+   "purpose": "Communications Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Teams Communications Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Communications and Customer Support Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom Communications and Customer Support Services United States",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc",
+   "purpose": "Analytics Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, Inc Analytics Services United States",
+   "source": 1
+  },
+  {
+   "name": "Hetzner Online GmbH",
+   "catalog": "hetzner",
+   "purpose": "Servers Hosting Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hetzner Online GmbH Servers Hosting Services United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon AWS",
+   "purpose": "Servers Hosting Services, Object Storage, Content Delivery",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon AWS Servers Hosting Services, Object Storage, Content Delivery United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payments Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payments Services United States",
+   "source": 1
+  },
+  {
+   "name": "Mongo Atlas",
+   "purpose": "PaaS MongoDB as database",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mongo Atlas PaaS MongoDB as database United States",
+   "source": 1
+  },
+  {
+   "name": "CloudAMQP",
+   "catalog": "cloudamqp",
+   "purpose": "PaaS RabbitMQ for internal services interactions",
+   "location": "United States",
+   "from": "list",
+   "quote": "CloudAMQP PaaS RabbitMQ for internal services interactions United States",
+   "source": 1
+  },
+  {
+   "name": "Sparkpost",
+   "catalog": "sparkpost",
+   "purpose": "Email notifications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sparkpost Email notifications United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Web infrastructure and security provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Web infrastructure and security provider United States",
+   "source": 1
+  },
+  {
+   "name": "Mercury Technologies, Inc.",
+   "catalog": "mercury",
+   "purpose": "Accounting and billing Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mercury Technologies, Inc. Accounting and billing Services United States",
+   "source": 1
+  },
+  {
+   "name": "OneTrust",
+   "purpose": "Privacy Management Software",
+   "location": "United States",
+   "from": "list",
+   "quote": "OneTrust Privacy Management Software United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Monitoring and logs processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog Monitoring and logs processing United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://standuply.com/security-subprocessors"
+ }
+}

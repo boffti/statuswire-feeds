@@ -1,0 +1,52 @@
+{
+ "id": "gofundmepro",
+ "domain": "gofundme.com",
+ "sources": [
+  {
+   "url": "https://www.gofundme.com/",
+   "read": "2026-12-22",
+   "sha256": "0d3174d864d4dbbc8202db0f694edbb28f119063c9795790d4349f81e13fa388",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Start your fundraiser in minutes with tools to help you succeed. GoFundMe is the global leader in crowdfunding, trusted by 100+ million people.",
+  "quote": "Start your fundraiser in minutes with tools to help you succeed. GoFundMe is the global leader in crowdfunding, trusted by 100+ million people.",
+  "source": 0
+ },
+ "audience": {
+  "value": "GoFundMe is the global leader in crowdfunding, trusted by 100+ million people.",
+  "quote": "GoFundMe is the global leader in crowdfunding, trusted by 100+ million people.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gofundme.com/",
+   "https://www.gofundme.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gofundme.com/",
+   "https://www.gofundme.com/llms.txt",
+   "https://www.gofundme.com/c/legal",
+   "https://www.gofundme.com/c/privacy",
+   "https://www.gofundme.com/c/about-us",
+   "https://www.gofundme.com/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/i18n/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/de-at/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/de-ch/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/de-de/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/en-au/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/en-ca/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/en-dk/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/en-fi/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/en-gb/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/en-ie/sitemap.xml",
+   "https://www.gofundme.com/sitemaps/en-no/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

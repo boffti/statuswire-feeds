@@ -1,0 +1,45 @@
+{
+ "id": "documenso",
+ "domain": "documenso.com",
+ "sources": [
+  {
+   "url": "https://documenso.com/",
+   "read": "2026-12-22",
+   "sha256": "ea492e8a4afdad9245246519bf04f4f8e71300ae3febb5d27eda7674c34b1000",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Sign everywhere with Documenso. Build workflows, create templates, and integrate seamlessly with tools you love—modern, secure, and customizable for any scale.",
+  "quote": "Sign everywhere with Documenso. Build workflows, create templates, and integrate seamlessly with tools you love—modern, secure, and customizable for any scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://documenso.com/",
+   "https://documenso.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://documenso.com/",
+   "https://documenso.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://documenso.com/",
+   "https://documenso.com/llms.txt",
+   "https://documenso.com/privacy",
+   "https://documenso.com/sitemap.xml",
+   "https://documenso.com/sitemap_en.xml",
+   "https://documenso.com/sitemap_fr-FR.xml",
+   "https://documenso.com/sitemap_es-ES.xml",
+   "https://documenso.com/sitemap_de-DE.xml"
+  ]
+ },
+ "lists": {}
+}

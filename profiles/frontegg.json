@@ -73,6 +73,7 @@
   },
   {
    "name": "Coralogix Ltd.",
+   "catalog": "coralogix",
    "purpose": "Description Logs",
    "location": "Data Processing Location EU / US / CA / AU / UK (per customer choice)",
    "from": "list",
@@ -193,6 +194,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Description Support",
    "location": "Data Processing Location US",
    "from": "list",

@@ -1,0 +1,40 @@
+{
+ "id": "anthology",
+ "domain": "anthology.com",
+ "sources": [
+  {
+   "url": "https://www.anthology.com/",
+   "read": "2026-12-22",
+   "sha256": "2a788ee40d3fb9bcd46f0ca7db66e13d80ae1689a63c2c5f7ca4bee28232e95b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "For products and services previously provided by Anthology, please see information and support links below.",
+  "quote": "For products and services previously provided by Anthology, please see information and support links below.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anthology.com/",
+   "https://www.anthology.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anthology.com/",
+   "https://www.anthology.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anthology.com/",
+   "https://www.anthology.com/llms.txt",
+   "https://www.anthology.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

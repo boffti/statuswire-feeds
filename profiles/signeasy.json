@@ -1,0 +1,42 @@
+{
+ "id": "signeasy",
+ "domain": "signeasy.com",
+ "sources": [
+  {
+   "url": "https://signeasy.com/",
+   "read": "2026-12-22",
+   "sha256": "e08adb648dbca410746f52fb6d4736cc1404a8d7eb3a4f40921954b7f01d43e7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Sign, send, and manage contracts with Signeasy. Get electronic signatures, contract management, workspaces, and AI-powered insights. Try our free eSignature software.",
+  "quote": "Sign, send, and manage contracts with Signeasy. Get electronic signatures, contract management, workspaces, and AI-powered insights. Try our free eSignature software.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://signeasy.com/",
+   "https://signeasy.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://signeasy.com/",
+   "https://signeasy.com/llms.txt",
+   "https://signeasy.com/contract-management/legal",
+   "https://signeasy.com/privacy",
+   "https://signeasy.com/security",
+   "https://signeasy.com/about",
+   "https://signeasy.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

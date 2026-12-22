@@ -1,0 +1,198 @@
+{
+ "id": "auvik",
+ "domain": "auvik.com",
+ "sources": [
+  {
+   "url": "https://www.auvik.com/",
+   "read": "2026-12-22",
+   "sha256": "b758a38ac3efbc1c66144976038a86956213e22bb8b677a74822b052ca0dd88c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.auvik.com/sub-processors/",
+   "read": "2026-12-22",
+   "sha256": "b02f142e89a565186a270e61e2a84d62a305618136e431e98e05c9ad4925f55c",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Auvik is cloud-based network management software for today’s changing workforce. Gain true network visibility and control. Use Auvik free for 14 days.",
+  "quote": "Auvik is cloud-based network management software for today’s changing workforce. Gain true network visibility and control. Use Auvik free for 14 days.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://auvik.com/",
+   "https://www.auvik.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://auvik.com/",
+   "https://www.auvik.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services Inc.",
+   "catalog": "aws",
+   "location": "Australia, Canada, Germany, Ireland, United States",
+   "from": "list",
+   "quote": "Amazon Web Services Inc. Infrastructure services Australia, Canada, Germany, Ireland, United States",
+   "source": 1
+  },
+  {
+   "name": "Ada CX",
+   "purpose": "Customer support platform",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Ada CX Customer support platform Auvik Support Canada",
+   "source": 1
+  },
+  {
+   "name": "Heap Inc.",
+   "catalog": "heap",
+   "purpose": "Product analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Heap Inc. Product analytics Auvik Support United States",
+   "source": 1
+  },
+  {
+   "name": "Okta Inc.",
+   "purpose": "Identity and access management tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Okta Inc. Identity and access management tool Auvik Service United States",
+   "source": 1
+  },
+  {
+   "name": "Open AI, LLC",
+   "purpose": "Provisioning of Auvik support, and AI services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Open AI, LLC Provisioning of Auvik support, and AI services Auvik Service United States",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io",
+   "catalog": "pendo",
+   "purpose": "Product analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo.io Product analytics Auvik Support United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support platform, communication services, and billing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer support platform, communication services, and billing Auvik Service United States",
+   "source": 1
+  },
+  {
+   "name": "Snaplogic",
+   "purpose": "Data pipeline and replication services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snaplogic Data pipeline and replication services Auvik Support United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake, Inc. Data warehouse services Auvik Service United States",
+   "source": 1
+  },
+  {
+   "name": "Stitch",
+   "catalog": "stitch",
+   "purpose": "Integration and workflow automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stitch Integration and workflow automation Auvik Service United States",
+   "source": 1
+  },
+  {
+   "name": "TGT Global",
+   "purpose": "Customer support",
+   "location": "Philippines",
+   "from": "list",
+   "quote": "TGT Global Customer support Auvik Support Philippines",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Communication services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. Communication services Auvik Service United States",
+   "source": 1
+  },
+  {
+   "name": "We Are Jam, Inc.",
+   "purpose": "Customer support platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "We Are Jam, Inc. Customer support platform Auvik Support United States",
+   "source": 1
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "Workflow automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Workato, Inc. Workflow automation Auvik SaaS Management United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
+   "purpose": "Customer support platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer support platform Auvik Support United States",
+   "source": 1
+  },
+  {
+   "name": "Zoom Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Communication services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom Communications, Inc. Communication services Auvik Sales, Support and Customer Success United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services Inc.",
+   "catalog": "aws",
+   "purpose": "Auvik Service",
+   "location": "Global",
+   "from": "list",
+   "quote": "Amazon Web Services Inc. Auvik Service Global Public website content served to website visitors may be stored with Amazon Web Services, Inc., and transmitted by Amazon Web Services, Inc., to website visitors, to expedite transmission.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Auvik.com",
+   "location": "Global",
+   "from": "list",
+   "quote": "Cloudflare Inc. Auvik.com Global Public website content served to website visitors may be stored with Cloudflare, Inc., and transmitted by Cloudflare, Inc., to website visitors, to expedite transmission.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.auvik.com/",
+  "subprocessors": "https://www.auvik.com/sub-processors/"
+ }
+}

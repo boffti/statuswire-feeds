@@ -46,6 +46,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Cloud-based customer support services. Personal data may be contained in the customer support tickets.",
    "location": "United States",
    "from": "list",

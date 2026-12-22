@@ -1,0 +1,42 @@
+{
+ "id": "namecom",
+ "domain": "name.com",
+ "sources": [
+  {
+   "url": "https://www.name.com/",
+   "read": "2026-12-22",
+   "sha256": "e89e51e5b813f96fa23e0f9109431fa91ddfad21cf31255efe199267097970b6",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "name.com is your complete source for domain names, hosting and other online presence solutions.",
+  "quote": "name.com is your complete source for domain names, hosting and other online presence solutions.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://name.com/",
+   "https://www.name.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://name.com/",
+   "https://www.name.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://name.com/",
+   "https://www.name.com/llms.txt",
+   "https://www.name.com/policies/legal",
+   "https://www.name.com/privacy-policy",
+   "https://www.name.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

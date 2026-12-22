@@ -1,0 +1,45 @@
+{
+ "id": "ubiquiti",
+ "domain": "ui.com",
+ "sources": [
+  {
+   "url": "https://ui.com/",
+   "read": "2026-12-22",
+   "sha256": "3321e33dc93cd7d72892001dff123b0d591199e9aacab710d0948d349724d2e7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "UniFi is rethinking IT with industry-leading products for enterprise networking, security, and more unified in an incredible software interface.",
+  "quote": "UniFi is rethinking IT with industry-leading products for enterprise networking, security, and more unified in an incredible software interface.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ui.com/",
+   "https://ui.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ui.com/",
+   "https://ui.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ui.com/",
+   "https://ui.com/llms.txt",
+   "https://www.ui.com/legal/",
+   "https://www.ui.com/legal/privacypolicy/",
+   "https://ui.com/us/en/trust-center",
+   "https://ui.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://ui.com/us/en/trust-center"
+ }
+}

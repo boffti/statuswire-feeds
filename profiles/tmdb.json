@@ -1,0 +1,46 @@
+{
+ "id": "tmdb",
+ "domain": "themoviedb.org",
+ "sources": [
+  {
+   "url": "https://www.themoviedb.org/",
+   "read": "2026-12-22",
+   "sha256": "51d098d74e890b2c6ac711f6c61d7caacae083b7add9993cc765ef3540c7139e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The Movie Database (TMDB) is a popular, user editable database for movies and TV shows.",
+  "quote": "The Movie Database (TMDB) is a popular, user editable database for movies and TV shows.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://themoviedb.org/",
+   "https://www.themoviedb.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://themoviedb.org/",
+   "https://www.themoviedb.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://themoviedb.org/",
+   "https://www.themoviedb.org/llms.txt",
+   "https://www.themoviedb.org/privacy-policy",
+   "https://www.themoviedb.org/about",
+   "https://files.tmdb.org/p/exports/sitemaps/sitemap_movies.xml",
+   "https://files.tmdb.org/p/exports/sitemaps/sitemap_tv_series.xml",
+   "https://files.tmdb.org/p/exports/sitemaps/sitemap_tv_seasons.xml",
+   "https://files.tmdb.org/p/exports/sitemaps/sitemap_tv_episodes.xml",
+   "https://files.tmdb.org/p/exports/sitemaps/sitemap_people.xml"
+  ]
+ },
+ "lists": {}
+}

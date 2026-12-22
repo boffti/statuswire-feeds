@@ -1,0 +1,34 @@
+{
+ "id": "kickstarter",
+ "domain": "kickstarter.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://kickstarter.com/",
+   "https://www.kickstarter.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://kickstarter.com/",
+   "https://www.kickstarter.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://kickstarter.com/",
+   "https://www.kickstarter.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://kickstarter.com/",
+   "https://www.kickstarter.com/"
+  ]
+ },
+ "lists": {}
+}

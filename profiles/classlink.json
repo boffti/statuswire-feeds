@@ -1,0 +1,43 @@
+{
+ "id": "classlink",
+ "domain": "classlink.com",
+ "sources": [
+  {
+   "url": "https://www.classlink.com/",
+   "read": "2026-12-22",
+   "sha256": "9b0f081c4bb9478df0ef629ae223b4575f7ea189bb5960223c4785b4fdba9887",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "ClassLink is a provider of identity and access management products offering instant access to apps and files with SSO, class rostering, account provisioning, and analytics.",
+  "quote": "ClassLink is a provider of identity and access management products offering instant access to apps and files with SSO, class rostering, account provisioning, and analytics.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://classlink.com/",
+   "https://www.classlink.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://classlink.com/",
+   "https://www.classlink.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://classlink.com/",
+   "https://www.classlink.com/llms.txt",
+   "https://www.classlink.com/company/privacy",
+   "https://www.classlink.com/company/security",
+   "https://www.classlink.com/company/about",
+   "https://www.classlink.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

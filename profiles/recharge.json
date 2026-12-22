@@ -76,6 +76,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Support ticket management",
    "location": "United States",
    "from": "list",
@@ -186,6 +187,7 @@
   },
   {
    "name": "Chili Piper, Inc.",
+   "catalog": "chilipiper",
    "purpose": "Sales process improvement and automation",
    "location": "United States",
    "from": "list",
@@ -246,6 +248,7 @@
   },
   {
    "name": "Klaus (Zendesk QA)",
+   "catalog": "zendesk",
    "purpose": "Support quality assurance",
    "location": "Germany",
    "from": "list",

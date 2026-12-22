@@ -1,0 +1,198 @@
+{
+ "id": "algolia",
+ "domain": "algolia.com",
+ "sources": [
+  {
+   "url": "https://www.algolia.com/",
+   "read": "2026-12-22",
+   "sha256": "78f5252f4688981544a9f29413804c37e499ccf537f0deb2a71fa1c94a2e7318",
+   "how": "home"
+  },
+  {
+   "url": "https://www.algolia.com/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "32d0cbfdbca49f6d2480f3d75edb7e8ec7502cebd97b14bde27e2473d6b6c440",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.algolia.com/policies/infrastructure-and-sub-processors",
+   "read": "2026-12-22",
+   "sha256": "d1b45b4ba267ce8e75d42136f11e4aa7d714c4bb0b068238912361997b91c9f7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "18,000+ organizations trust Algolia to build intuitive, adaptive, high-performing experiences with a unified AI search & retrieval platform spanning agentic, generative, and search.",
+  "quote": "18,000+ organizations trust Algolia to build intuitive, adaptive, high-performing experiences with a unified AI search & retrieval platform spanning agentic, generative, and search.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Used by 17,000+ companies across e-commerce, media, and SaaS.",
+  "quote": "Used by 17,000+ companies across e-commerce, media, and SaaS.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://algolia.com/",
+   "https://www.algolia.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider United States",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Cloud Service Provider United States",
+   "source": 2
+  },
+  {
+   "name": "LeaseWeb Global B.V.",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "LeaseWeb Global B.V. Server Provider Netherlands",
+   "source": 2
+  },
+  {
+   "name": "OVH SAS",
+   "location": "France",
+   "from": "list",
+   "quote": "OVH SAS Server Provider France",
+   "source": 2
+  },
+  {
+   "name": "HorizonIQ",
+   "location": "United States",
+   "from": "list",
+   "quote": "HorizonIQ Server Provider United States",
+   "source": 2
+  },
+  {
+   "name": "Latitude.sh.",
+   "catalog": "latitudesh",
+   "location": "Brazil",
+   "from": "list",
+   "quote": "Latitude.sh. Server Provider Brazil",
+   "source": 2
+  },
+  {
+   "name": "Equinix, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Equinix, Inc. Server Provider and Data Center United States",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Cloud Service Provider United States",
+   "source": 2
+  },
+  {
+   "name": "The Constant Company, LLC (Vultr)",
+   "location": "United States",
+   "from": "list",
+   "quote": "The Constant Company, LLC (Vultr) Server Provider United States",
+   "source": 2
+  },
+  {
+   "name": "OVH US LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "OVH US LLC Server Provider United States",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare, Inc",
+   "catalog": "cloudflare",
+   "purpose": "Cloudflare provides content distribution (CDN), security and DNS services for web traffic to and from the services. The primary information Cloudflare has access to is information in and associated with the Algolia website URL that the end-user is interacting with (which includes end-user IP address).",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc Cloudflare provides content distribution (CDN), security and DNS services for web traffic to and from the services. The primary information Cloudflare has access to is information in and associated with the Algolia website URL that the end-user is interacting with (which includes end-user IP address). United States",
+   "source": 2
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Datadog provides log management for Algolia Services. The primary information Datadog has access to is indexing operations, end-user queries, end-user IP addresses.",
+   "location": "USA (Delaware)",
+   "from": "list",
+   "quote": "Datadog, Inc. Datadog provides log management for Algolia Services. The primary information Datadog has access to is indexing operations, end-user queries, end-user IP addresses. USA (Delaware)",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "OpenAI provides generative AI capabilities supporting Algolia’s AI services and during pre-sales motions.",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI OpenAI provides generative AI capabilities supporting Algolia’s AI services and during pre-sales motions. USA",
+   "source": 2
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Anthropic provides generative AI capabilities supporting Algolia’s AI services and during pre-sales motions.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic, PBC Anthropic provides generative AI capabilities supporting Algolia’s AI services and during pre-sales motions. USA",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google provides generative AI capabilities supporting Algolia’s AI services and during pre-sales motions.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Google provides generative AI capabilities supporting Algolia’s AI services and during pre-sales motions. USA",
+   "source": 2
+  },
+  {
+   "name": "MorphL R&D SRL",
+   "location": "Romania",
+   "from": "list",
+   "quote": "MorphL R&D SRL Romania",
+   "source": 2
+  },
+  {
+   "name": "Sajari Corp Pty Limited (a/k/a Search.io)",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Sajari Corp Pty Limited (a/k/a Search.io) Australia",
+   "source": 2
+  },
+  {
+   "name": "Sajari Pty Limited",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Sajari Pty Limited Australia",
+   "source": 2
+  },
+  {
+   "name": "Sajari USA Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sajari USA Inc. United States",
+   "source": 2
+  },
+  {
+   "name": "Velou, LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "Velou, LLC United States",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.algolia.com/",
+  "subprocessors": "https://www.algolia.com/policies/infrastructure-and-sub-processors"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "typesafeai",
+ "domain": "typesafe.ai",
+ "sources": [
+  {
+   "url": "https://typesafe.ai/",
+   "read": "2026-12-22",
+   "sha256": "71bd8d5828ff641ccffa89adfba3bc4ead9dee0b3b2fb9b74bdf942731104fae",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.",
+  "quote": "TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://typesafe.ai/",
+   "https://typesafe.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://typesafe.ai/",
+   "https://typesafe.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://typesafe.ai/",
+   "https://typesafe.ai/llms.txt",
+   "https://typesafe.ai/legal/privacy-policy",
+   "https://typesafe.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

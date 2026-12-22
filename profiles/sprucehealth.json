@@ -1,0 +1,43 @@
+{
+ "id": "sprucehealth",
+ "domain": "sprucehealth.com",
+ "sources": [
+  {
+   "url": "https://sprucehealth.com/",
+   "read": "2026-12-22",
+   "sha256": "cdebcf3aa2c89fe9887b22d0a0560c5d392f736f8943855e84f5d799227a39ff",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Phone, Video, E-Fax, Secure Messaging, Team Messaging and Notes for modern clinics. Trusted by 50,000+ healthcare professionals and millions of patients.",
+  "quote": "Phone, Video, E-Fax, Secure Messaging, Team Messaging and Notes for modern clinics. Trusted by 50,000+ healthcare professionals and millions of patients.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 50,000+ healthcare professionals and millions of patients.",
+  "quote": "Trusted by 50,000+ healthcare professionals and millions of patients.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sprucehealth.com/",
+   "https://sprucehealth.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sprucehealth.com/",
+   "https://sprucehealth.com/llms.txt",
+   "https://sprucehealth.com/privacy",
+   "https://sprucehealth.com/about",
+   "https://sprucehealth.com/sitemap.xml",
+   "https://sprucehealth.com/blog/sitemap.xml",
+   "https://sprucehealth.com/whats-new/sitemap.xml",
+   "https://help.sprucehealth.com/hc/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

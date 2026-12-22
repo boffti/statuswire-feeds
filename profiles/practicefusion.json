@@ -1,0 +1,41 @@
+{
+ "id": "practicefusion",
+ "domain": "practicefusion.com",
+ "sources": [
+  {
+   "url": "https://practicefusion.com/",
+   "read": "2026-12-22",
+   "sha256": "2dd9cf70258602085d20df1e8bf890f7f2b93e95cbb0b432c6fb989c5be260ff",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Discover how Practice Fusion's intuitive EHR solutions enhance healthcare delivery. Join thousands of practices improving patient care with our expertise.",
+  "quote": "Discover how Practice Fusion's intuitive EHR solutions enhance healthcare delivery. Join thousands of practices improving patient care with our expertise.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://practicefusion.com/",
+   "https://practicefusion.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://practicefusion.com/",
+   "https://practicefusion.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://practicefusion.com/",
+   "https://practicefusion.com/llms.txt",
+   "https://practicefusion.com/pages/privacy-policy.html",
+   "https://www.practicefusion.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

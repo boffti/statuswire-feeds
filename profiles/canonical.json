@@ -1,0 +1,57 @@
+{
+ "id": "canonical",
+ "domain": "canonical.com",
+ "sources": [
+  {
+   "url": "https://canonical.com/",
+   "read": "2026-12-22",
+   "sha256": "83eaa924dd082f1d490da43117305addd535f7c32a347d44eeb46d827f660439",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Drive innovation with trusted enterprise open source from Canonical — simple, cost-effective, and supported.",
+  "quote": "Drive innovation with trusted enterprise open source from Canonical — simple, cost-effective, and supported.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://canonical.com/",
+   "https://canonical.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://canonical.com/",
+   "https://canonical.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://canonical.com/",
+   "https://canonical.com/llms.txt",
+   "https://canonical.com/careers/legal",
+   "https://canonical.com/legal/data-privacy/contact",
+   "https://trust.canonical.com/",
+   "https://canonical.com/company",
+   "https://canonical.com/sitemap.xml",
+   "https://canonical.com/sitemap_tree.xml",
+   "https://canonical.com/blog/sitemap.xml",
+   "https://canonical.com/microk8s/docs/sitemap.xml",
+   "https://canonical.com/partners/sitemap.xml",
+   "https://canonical.com/knowledge/sitemap.xml",
+   "https://canonical.com/juju/docs/vault-charms/en/latest/doc-sitemap.xml",
+   "https://canonical.com/juju/docs/notary/en/latest/doc-sitemap.xml",
+   "https://canonical.com/juju/docs/openbao/en/latest/doc-sitemap.xml",
+   "https://canonical.com/careers/sitemap.xml",
+   "https://canonical.com/juju/docs/juju-cli/latest/doc-sitemap.xml",
+   "https://canonical.com/juju/docs/terraform-provider-juju/latest/doc-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.canonical.com/"
+ }
+}

@@ -54,6 +54,7 @@
   },
   {
    "name": "Zendesk Inc.",
+   "catalog": "zendesk",
    "purpose": "Support Services Portal",
    "location": "United States",
    "from": "list",

@@ -1,0 +1,43 @@
+{
+ "id": "invideoai",
+ "domain": "invideo.io",
+ "sources": [
+  {
+   "url": "https://invideo.io/",
+   "read": "2026-12-22",
+   "sha256": "d60dfb3e1bc3ebc1c9e4c723d0600916110d37503e8fd65653f0cb9d8f39624d",
+   "how": "home"
+  },
+  {
+   "url": "https://invideo.io/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "8596d8a4ded7a50628810b61fa34e8cda02937f7d29842ff7112b62f49d5619d",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Create & edit AI videos with Agent Two",
+  "quote": "Create & edit AI videos with Agent Two",
+  "source": 0
+ },
+ "audience": {
+  "value": "Invideo agent helps filmmakers, directors, advertisers, production teams, and brands create, edit, and finish video projects with text instructions.",
+  "quote": "Invideo agent helps filmmakers, directors, advertisers, production teams, and brands create, edit, and finish video projects with text instructions.",
+  "source": 1
+ },
+ "kind": {
+  "value": "MultimediaApplication",
+  "quote": "MultimediaApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://invideo.io/",
+   "https://invideo.io/llms.txt",
+   "https://invideo.io/privacy-policy/",
+   "https://trust.invideo.io/subprocessors"
+  ]
+ },
+ "lists": {}
+}

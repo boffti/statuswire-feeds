@@ -88,6 +88,7 @@
   },
   {
    "name": "Coralogix, Inc.",
+   "catalog": "coralogix",
    "purpose": "Platform services, WorkCanvas",
    "location": "E U",
    "from": "list",
@@ -147,6 +148,7 @@
   },
   {
    "name": "Nebius Inc.",
+   "catalog": "nebius",
    "purpose": "Platform services",
    "location": "Data is processed temporarily and deleted",
    "from": "list",
@@ -247,6 +249,7 @@
   },
   {
    "name": "Nebius, Inc.",
+   "catalog": "nebius",
    "from": "list",
    "quote": "Nebius, Inc. AI Work Platform AI functionalities Boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
    "source": 1
@@ -267,6 +270,7 @@
   },
   {
    "name": "TypeSafe AI, Inc.",
+   "catalog": "typesafeai",
    "from": "list",
    "quote": "TypeSafe AI, Inc. AI Work Platform AI functionalities Input and output data that may contain boards data Data is processed temporarily and deleted Applicable to all monday.com data regions; Not applicable to HIPAA accounts",
    "source": 1

@@ -1,0 +1,42 @@
+{
+ "id": "modrinth",
+ "domain": "modrinth.com",
+ "sources": [
+  {
+   "url": "https://modrinth.com/",
+   "read": "2026-12-22",
+   "sha256": "f465d6dd7d7cdba7ef205fb542547d90f6561f007ad1f45d8f2068a8fa2cdbfd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Download Minecraft mods, plugins, datapacks, shaders, resourcepacks, and modpacks on Modrinth. Discover and publish projects on Modrinth with a modern, easy to use interface and API.",
+  "quote": "Download Minecraft mods, plugins, datapacks, shaders, resourcepacks, and modpacks on Modrinth. Discover and publish projects on Modrinth with a modern, easy to use interface and API.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://modrinth.com/",
+   "https://modrinth.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://modrinth.com/",
+   "https://modrinth.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://modrinth.com/",
+   "https://modrinth.com/llms.txt",
+   "https://modrinth.com/legal/privacy",
+   "https://modrinth.com/legal/security",
+   "https://modrinth.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

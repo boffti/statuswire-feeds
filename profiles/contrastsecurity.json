@@ -1,0 +1,42 @@
+{
+ "id": "contrastsecurity",
+ "domain": "contrastsecurity.com",
+ "sources": [
+  {
+   "url": "https://www.contrastsecurity.com/",
+   "read": "2026-12-22",
+   "sha256": "3031710c61a3d16707633e1c078993ab948a4ad7d33db2f7f721aa66b86b020d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Secure AI-generated code with Contrast. Our runtime application security platform observes real behavior to block attacks in real time.",
+  "quote": "Secure AI-generated code with Contrast. Our runtime application security platform observes real behavior to block attacks in real time.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://contrastsecurity.com/",
+   "https://www.contrastsecurity.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://contrastsecurity.com/",
+   "https://www.contrastsecurity.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://contrastsecurity.com/",
+   "https://www.contrastsecurity.com/llms.txt",
+   "https://www.contrastsecurity.com/privacy-matters",
+   "https://www.contrastsecurity.com/privacy-sub-processors-listing",
+   "https://www.contrastsecurity.com/about-us"
+  ]
+ },
+ "lists": {}
+}

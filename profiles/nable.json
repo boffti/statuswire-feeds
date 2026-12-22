@@ -1,0 +1,34 @@
+{
+ "id": "nable",
+ "domain": "n-able.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://n-able.com/",
+   "https://www.n-able.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://n-able.com/",
+   "https://www.n-able.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://n-able.com/",
+   "https://www.n-able.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://n-able.com/",
+   "https://www.n-able.com/"
+  ]
+ },
+ "lists": {}
+}

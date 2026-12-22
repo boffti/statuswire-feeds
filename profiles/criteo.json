@@ -1,0 +1,57 @@
+{
+ "id": "criteo",
+ "domain": "criteo.com",
+ "sources": [
+  {
+   "url": "https://www.criteo.com/",
+   "read": "2026-12-22",
+   "sha256": "8d42653ead6339dceaf55cf15b12f2f78634e6d89a1a06df8cc404b99e74bb8f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Make every shopping moment smarter with ads powered by commerce AI fueled by the world’s largest set of commerce data",
+  "quote": "Make every shopping moment smarter with ads powered by commerce AI fueled by the world’s largest set of commerce data",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://criteo.com/",
+   "https://www.criteo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://criteo.com/",
+   "https://www.criteo.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://criteo.com/",
+   "https://www.criteo.com/llms.txt",
+   "https://www.criteo.com/legal/",
+   "https://www.criteo.com/trust-center/",
+   "https://www.criteo.com/security/",
+   "https://www.criteo.com/company/",
+   "https://www.criteo.com/sitemap_index.xml",
+   "https://www.criteo.com/de/sitemap_index.xml",
+   "https://www.criteo.com/fr/sitemap_index.xml",
+   "https://www.criteo.com/br/sitemap_index.xml",
+   "https://www.criteo.com/jp/sitemap_index.xml",
+   "https://www.criteo.com/kr/sitemap_index.xml",
+   "https://www.criteo.com/es/sitemap_index.xml",
+   "https://www.criteo.com/it/sitemap_index.xml",
+   "https://www.criteo.com/ru/sitemap_index.xml",
+   "https://www.criteo.com/cn/sitemap_index.xml",
+   "https://www.criteo.com/page-sitemap.xml",
+   "https://www.criteo.com/post-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.criteo.com/trust-center/"
+ }
+}

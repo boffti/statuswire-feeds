@@ -1,0 +1,50 @@
+{
+ "id": "xsolla",
+ "domain": "xsolla.com",
+ "sources": [
+  {
+   "url": "https://xsolla.com/",
+   "read": "2026-12-22",
+   "sha256": "2e298cd2ff14a75c68ebb83346e7cdd04bd878a9a3464dd8bbce532ebf635e7e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Find out how you can launch, monetize and scale your video games worldwide, with no upfront costs, using Xsolla's comprehensive suite of tools and services.",
+  "quote": "Find out how you can launch, monetize and scale your video games worldwide, with no upfront costs, using Xsolla's comprehensive suite of tools and services.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xsolla.com/",
+   "https://xsolla.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xsolla.com/",
+   "https://xsolla.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xsolla.com/",
+   "https://xsolla.com/llms.txt",
+   "https://xsolla.com/privacypolicy",
+   "https://xsolla.com/security",
+   "https://xsolla.com/about-us",
+   "https://xsolla.com/sitemap.xml",
+   "https://xsolla.com/sitemap/pages.xml",
+   "https://xsolla.com/sitemap/newsroom.xml",
+   "https://xsolla.com/sitemap/blogs.xml",
+   "https://xsolla.com/sitemap/events.xml",
+   "https://xsolla.com/sitemap/ebooks.xml",
+   "https://xsolla.com/sitemap/faqs.xml",
+   "https://xsolla.com/sitemap/partner-spotlights.xml"
+  ]
+ },
+ "lists": {}
+}

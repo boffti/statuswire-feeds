@@ -1,0 +1,47 @@
+{
+ "id": "doodle",
+ "domain": "doodle.com",
+ "sources": [
+  {
+   "url": "https://doodle.com/en/",
+   "read": "2026-12-22",
+   "sha256": "c88cb87e3426dc482b211acc9631aef19522b010c0cbc1b446bd33e9b8ebf0a4",
+   "how": "home"
+  },
+  {
+   "url": "https://doodle.com/en/features/security/",
+   "read": "2026-12-22",
+   "sha256": "efb18f2c411ad195642e591e8a774c6bea229d21fb4d611611616663201014c9",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Doodle is the fastest and easiest way to schedule anything — from meetings to the next great collaboration.",
+  "quote": "Doodle is the fastest and easiest way to schedule anything — from meetings to the next great collaboration.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://doodle.com/",
+   "https://doodle.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://doodle.com/",
+   "https://doodle.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Architecture We host our services on Amazon Web Services (AWS) and MongoDB Atlas in Dublin, Ireland.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

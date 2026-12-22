@@ -1,0 +1,42 @@
+{
+ "id": "bazaarvoice",
+ "domain": "bazaarvoice.com",
+ "sources": [
+  {
+   "url": "https://www.bazaarvoice.com/",
+   "read": "2026-12-22",
+   "sha256": "0e19af1a6fcda514353cd0965667c6cd700eac5732ae09424dcd21be79d505e5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Bazaarvoice helps source, display, and amplify UGC. Turn authentic reviews, ratings, and photos into sales across websites, retail channels, and AI search.",
+  "quote": "Bazaarvoice helps source, display, and amplify UGC. Turn authentic reviews, ratings, and photos into sales across websites, retail channels, and AI search.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Bazaarvoice helps source, display, and amplify UGC.",
+  "quote": "Bazaarvoice helps source, display, and amplify UGC.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bazaarvoice.com/",
+   "https://www.bazaarvoice.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bazaarvoice.com/",
+   "https://www.bazaarvoice.com/llms.txt",
+   "https://www.bazaarvoice.com/legal",
+   "https://www.bazaarvoice.com/legal/privacy-policy",
+   "https://www.bazaarvoice.com/company/trust",
+   "https://www.bazaarvoice.com/company",
+   "https://www.bazaarvoice.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -390,6 +390,7 @@
   },
   {
    "name": "Typesafe AI, Inc.",
+   "catalog": "typesafeai",
    "purpose": "Generative AI services provider for Generative AI features",
    "location": "USA",
    "from": "list",

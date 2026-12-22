@@ -165,6 +165,7 @@
   },
   {
    "name": "Nebius B.V.",
+   "catalog": "nebius",
    "purpose": "GPU infrastructure provider for Aiven AI Gateway",
    "location": "France, Estonia, United Kingdom, Germany",
    "from": "list",
@@ -245,6 +246,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer support ticketing system",
    "location": "United States",
    "from": "list",

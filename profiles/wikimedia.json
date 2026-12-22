@@ -1,0 +1,41 @@
+{
+ "id": "wikimedia",
+ "domain": "wikimedia.org",
+ "sources": [
+  {
+   "url": "https://www.wikimedia.org/",
+   "read": "2026-12-22",
+   "sha256": "4c94f55043d42505e54f9e55c699ce4f506d9e1c4e020ccdde06fe30a732b908",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The Wikimedia movement is a global community of people, projects, and activities working together to create and share knowledge freely.",
+  "quote": "The Wikimedia movement is a global community of people, projects, and activities working together to create and share knowledge freely.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wikimedia.org/",
+   "https://www.wikimedia.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wikimedia.org/",
+   "https://www.wikimedia.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wikimedia.org/",
+   "https://www.wikimedia.org/llms.txt",
+   "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+   "https://www.wikimedia.org/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

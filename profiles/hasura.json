@@ -35,6 +35,7 @@
  "providers": [
   {
    "name": "6sense Insights, Inc.",
+   "catalog": "6sense",
    "purpose": "CRM & Sales",
    "location": "USA",
    "from": "list",
@@ -156,6 +157,7 @@
   },
   {
    "name": "Maxio, Inc.",
+   "catalog": "maxio",
    "purpose": "Payments & Billing",
    "location": "USA",
    "from": "list",
@@ -250,6 +252,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Customer Support",
    "location": "USA",
    "from": "list",

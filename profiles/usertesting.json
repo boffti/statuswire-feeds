@@ -71,6 +71,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Ticketing tool used for support",
    "location": "North America/Europe",
    "from": "list",

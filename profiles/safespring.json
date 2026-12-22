@@ -1,0 +1,40 @@
+{
+ "id": "safespring",
+ "domain": "safespring.com",
+ "sources": [
+  {
+   "url": "https://www.safespring.com/",
+   "read": "2026-12-22",
+   "sha256": "2dc2c7cbbea571fb6d6ec1bd78d7eb3000cae24e296ab61a5c56d749df434c57",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Digital infrastruktur per timme, från svenska datacenter.",
+  "quote": "Digital infrastruktur per timme, från svenska datacenter.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://safespring.com/",
+   "https://www.safespring.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://safespring.com/",
+   "https://www.safespring.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://safespring.com/",
+   "https://www.safespring.com/llms.txt",
+   "https://www.safespring.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -111,6 +111,7 @@
   },
   {
    "name": "Docusign, Inc.",
+   "catalog": "docusign",
    "purpose": "Software used for digitally signing documents; personal data processed could include names, email addresses, signatures, and content of documents requiring signature.",
    "from": "list",
    "quote": "DocuSign Business Operations Docusign, Inc. 221 Main Street Suite 1550 San Francisco, CA 94105 Software used for digitally signing documents; personal data processed could include names, email addresses, signatures, and content of documents requiring signature.",

@@ -1,0 +1,40 @@
+{
+ "id": "disqus",
+ "domain": "disqus.com",
+ "sources": [
+  {
+   "url": "https://disqus.com/",
+   "read": "2026-12-22",
+   "sha256": "b6e7e610798a156ba6c69fa70fc16ff82ab28076c325be4c7956d9aad4241ebd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "More publishers trust us to engage, grow, and understand their audiences than any other. Build your on-site community with Disqus.",
+  "quote": "More publishers trust us to engage, grow, and understand their audiences than any other. Build your on-site community with Disqus.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://disqus.com/",
+   "https://disqus.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://disqus.com/",
+   "https://disqus.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://disqus.com/",
+   "https://disqus.com/llms.txt",
+   "https://disqus.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

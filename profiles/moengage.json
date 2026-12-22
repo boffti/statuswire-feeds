@@ -1,0 +1,42 @@
+{
+ "id": "moengage",
+ "domain": "moengage.com",
+ "sources": [
+  {
+   "url": "https://www.moengage.com/",
+   "read": "2026-12-22",
+   "sha256": "ab0a7edaaedc54c1e748c2b3330986ce737d032e6651e98838e33a729739d274",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Execute your cross channel marketing strategy with MoEngage’s insights-led customer engagement platform. Leverage the power of personalization with MoEngage.",
+  "quote": "Execute your cross channel marketing strategy with MoEngage’s insights-led customer engagement platform. Leverage the power of personalization with MoEngage.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://moengage.com/",
+   "https://www.moengage.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://moengage.com/",
+   "https://www.moengage.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://moengage.com/",
+   "https://www.moengage.com/llms.txt",
+   "https://www.moengage.com/privacy-policy/",
+   "https://www.moengage.com/moengage-list-of-sub-processors/",
+   "https://www.moengage.com/about-us/"
+  ]
+ },
+ "lists": {}
+}

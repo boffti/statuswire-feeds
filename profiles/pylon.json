@@ -229,6 +229,7 @@
   },
   {
    "name": "Typesafe AI",
+   "catalog": "typesafeai",
    "purpose": "AI Inference",
    "location": "USA",
    "from": "list",

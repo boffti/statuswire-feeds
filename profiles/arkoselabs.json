@@ -156,6 +156,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Support Ticketing Software",
    "location": "USA",
    "from": "list",

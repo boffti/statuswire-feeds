@@ -46,6 +46,7 @@
   },
   {
    "name": "Adobe/Marketo",
+   "catalog": "adobe",
    "purpose": "Marketing Automation",
    "location": "United States",
    "from": "list",
@@ -63,6 +64,7 @@
   },
   {
    "name": "Amplitude, Inc.",
+   "catalog": "amplitude",
    "purpose": "Product Analytics; Communication",
    "location": "United States",
    "from": "list",
@@ -167,6 +169,7 @@
   },
   {
    "name": "Highspot, Inc.",
+   "catalog": "highspot",
    "purpose": "Sales Enablement",
    "location": "Ireland, United States",
    "from": "list",

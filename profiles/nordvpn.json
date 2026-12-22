@@ -1,0 +1,34 @@
+{
+ "id": "nordvpn",
+ "domain": "nordvpn.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://nordvpn.com/",
+   "https://www.nordvpn.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://nordvpn.com/",
+   "https://www.nordvpn.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://nordvpn.com/",
+   "https://www.nordvpn.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://nordvpn.com/",
+   "https://www.nordvpn.com/"
+  ]
+ },
+ "lists": {}
+}

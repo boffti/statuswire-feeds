@@ -1,0 +1,47 @@
+{
+ "id": "lumahealth",
+ "domain": "lumahealth.io",
+ "sources": [
+  {
+   "url": "https://www.lumahealth.io/",
+   "read": "2026-12-22",
+   "sha256": "8183ce7dab4a405a93bc2767715fe430019964b5a0f677c9c3e5fc99ce87d73d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.lumahealth.io/platform/how-it-works/security-trust",
+   "read": "2026-12-22",
+   "sha256": "33047d36c03a057ac275d12c4543948dab9d0c537e8ef789df73658c3aff46ae",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Transform patient journeys with Luma's AI, enhancing scheduling, communication, and revenue collection while seamlessly integrating with your EHR.",
+  "quote": "Transform patient journeys with Luma's AI, enhancing scheduling, communication, and revenue collection while seamlessly integrating with your EHR.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lumahealth.io/",
+   "https://www.lumahealth.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lumahealth.io/",
+   "https://www.lumahealth.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Our code-based microservices architecture allows us to quickly deploy a production instance into any AWS data center should the need arise.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

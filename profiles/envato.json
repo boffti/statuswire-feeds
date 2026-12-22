@@ -1,0 +1,53 @@
+{
+ "id": "envato",
+ "domain": "envato.com",
+ "sources": [
+  {
+   "url": "https://elements.envato.com/",
+   "read": "2026-12-22",
+   "sha256": "bcb164124ad3f0feef2e53ce6e2b8af4e73a9c6d5c8f54f2abd97bb7ce67dfac",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Create and customize content with AI tools and unlimited creative assets for professional and commercial use.",
+  "quote": "Create and customize content with AI tools and unlimited creative assets for professional and commercial use.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://envato.com/",
+   "https://elements.envato.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://envato.com/",
+   "https://elements.envato.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://envato.com/",
+   "https://elements.envato.com/llms.txt",
+   "https://www.envato.com/privacy/",
+   "https://elements.envato.com/about",
+   "https://elements.envato.com/sitemaps/sitemap.xml",
+   "https://elements.envato.com/sitemaps/sitemap--useful-searches.de.xml",
+   "https://elements.envato.com/sitemaps/sitemap--useful-searches.en.xml",
+   "https://elements.envato.com/sitemaps/sitemap--useful-searches.es.xml",
+   "https://elements.envato.com/sitemaps/sitemap--useful-searches.fr.xml",
+   "https://elements.envato.com/sitemaps/sitemap--useful-searches.pt-BR.xml",
+   "https://elements.envato.com/sitemaps/sitemap--items-index.xml",
+   "https://elements.envato.com/learn/sitemap.xml",
+   "https://elements.envato.com/aw/sitemap.xml",
+   "https://elements.envato.com/custom-sitemaps/curated-collections-sitemap.xml",
+   "https://elements.envato.com/sitemaps/sitemap--evergreen-pages.01.xml",
+   "https://elements.envato.com/sitemaps/sitemap--listings-pages.01.xml"
+  ]
+ },
+ "lists": {}
+}

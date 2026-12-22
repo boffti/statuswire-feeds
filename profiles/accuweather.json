@@ -1,0 +1,54 @@
+{
+ "id": "accuweather",
+ "domain": "accuweather.com",
+ "sources": [
+  {
+   "url": "https://www.accuweather.com/",
+   "read": "2026-12-22",
+   "sha256": "0374997e075287e5c98be1798cc2bbedcdf78c5cf9731de46c79bd6f532636d8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AccuWeather has local and international weather forecasts from the most accurate weather forecasting technology featuring up to the minute weather reports",
+  "quote": "AccuWeather has local and international weather forecasts from the most accurate weather forecasting technology featuring up to the minute weather reports",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://accuweather.com/",
+   "https://www.accuweather.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://accuweather.com/",
+   "https://www.accuweather.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://accuweather.com/",
+   "https://www.accuweather.com/llms.txt",
+   "https://www.accuweather.com/en/legal",
+   "https://www.accuweather.com/en/privacy",
+   "https://corporate.accuweather.com/company/about-us/",
+   "https://www.accuweather.com/sitemaps_v2/special/index_index.xml",
+   "https://www.accuweather.com/sitemaps_v2/index/all-admin_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/us-airqual_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/us-daily_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/us-details_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/us-fcst-other_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/us-hourly_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/us-lightning_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/us-smoke_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/world-airqual_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/world-daily_en.xml.gz",
+   "https://www.accuweather.com/sitemaps_v2/index/world-details_en.xml.gz"
+  ]
+ },
+ "lists": {}
+}

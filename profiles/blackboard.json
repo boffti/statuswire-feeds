@@ -175,6 +175,7 @@
   },
   {
    "name": "Check Point Software Technologies",
+   "catalog": "checkpoint",
    "purpose": "Check Point Software Technologies",
    "location": "United States",
    "from": "list",
@@ -831,6 +832,7 @@
   },
   {
    "name": "Check Point",
+   "catalog": "checkpoint",
    "purpose": "Information security monitoring services",
    "location": "United States",
    "from": "list",
@@ -872,6 +874,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Client support issue and change management",
    "location": "United States",
    "from": "list",

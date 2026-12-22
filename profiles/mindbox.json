@@ -1,0 +1,42 @@
+{
+ "id": "mindbox",
+ "domain": "mindbox.ru",
+ "sources": [
+  {
+   "url": "https://mindbox.ru/",
+   "read": "2026-12-22",
+   "sha256": "c3f18a3d37f68df02df941fb614fa746154358dd55d68c9acc2326bec9cb867a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Экосистема Mindbox: платформа автоматизации прямого маркетинга и инструменты для рекламы. Помогаем привлекать клиентов, удерживать их и повышать маржинальность.",
+  "quote": "Экосистема Mindbox: платформа автоматизации прямого маркетинга и инструменты для рекламы. Помогаем привлекать клиентов, удерживать их и повышать маржинальность.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mindbox.ru/",
+   "https://mindbox.ru/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mindbox.ru/",
+   "https://mindbox.ru/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mindbox.ru/",
+   "https://mindbox.ru/llms.txt",
+   "https://mindbox.ru/security/",
+   "https://mindbox.ru/company/",
+   "https://mindbox.ru/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

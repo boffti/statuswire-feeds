@@ -108,6 +108,7 @@
   },
   {
    "name": "Docusign",
+   "catalog": "docusign",
    "purpose": "Docusign",
    "location": "United States",
    "from": "list",

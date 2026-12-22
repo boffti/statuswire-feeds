@@ -1,0 +1,304 @@
+{
+ "id": "maxio",
+ "domain": "maxio.com",
+ "sources": [
+  {
+   "url": "https://www.maxio.com/",
+   "read": "2026-12-22",
+   "sha256": "6e8d74059057ff7eb6cca2ffc24e7deca415a1489e73f513fd2a70a49f219266",
+   "how": "home"
+  },
+  {
+   "url": "https://www.maxio.com/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "41e610774832e57ec6a6780e67c4f32c0a6015b6cc2d64bf71891891c56a92eb",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Maxio is the all-in-one billing and financial reporting platform trusted by over 2,000 SaaS, AI, and subscription businesses. Drive revenue growth with simplified billing, revenue recognition and reporting.",
+  "quote": "Maxio is the all-in-one billing and financial reporting platform trusted by over 2,000 SaaS, AI, and subscription businesses. Drive revenue growth with simplified billing, revenue recognition and reporting.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Maxio is the all-in-one billing and financial reporting platform trusted by over 2,000 SaaS, AI, and subscription businesses.",
+  "quote": "Maxio is the all-in-one billing and financial reporting platform trusted by over 2,000 SaaS, AI, and subscription businesses.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://maxio.com/",
+   "https://www.maxio.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "ChurnZero",
+   "location": "Washington, DC",
+   "from": "list",
+   "quote": "ChurnZero Washington, DC Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "Forethought",
+   "catalog": "forethought",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Forethought San Francisco, CA Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "Fullstory, Inc.",
+   "catalog": "fullstory",
+   "location": "Atlanta, GA",
+   "from": "list",
+   "quote": "Fullstory, Inc. Atlanta, GA Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "Gong.io, Inc.",
+   "catalog": "gong",
+   "location": "Palo Alto, CA",
+   "from": "list",
+   "quote": "Gong.io, Inc. Palo Alto, CA Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "GuideCX",
+   "location": "Lehi, UT",
+   "from": "list",
+   "quote": "GuideCX Lehi, UT Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Zendesk, Inc. San Francisco, CA Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "Clearbit",
+   "catalog": "clearbit",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Clearbit San Francisco, CA Company Data Enrichment Core Service",
+   "source": 1
+  },
+  {
+   "name": "PandaDoc, Inc.",
+   "catalog": "pandadoc",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "PandaDoc, Inc. San Francisco, CA Sales and Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, inc.",
+   "catalog": "salesforce",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Salesforce.com, inc. San Francisco, CA Sales and Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "location": "Seattle, WA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Seattle, WA Hosting Services Core Service",
+   "source": 1
+  },
+  {
+   "name": "84codes AB",
+   "location": "Stockholm, Stockholms Lan, Sweden",
+   "from": "list",
+   "quote": "84codes AB Stockholm, Stockholms Lan, Sweden Task Queues Core Service",
+   "source": 1
+  },
+  {
+   "name": "Eviden",
+   "location": "Bezons, France",
+   "from": "list",
+   "quote": "Eviden Bezons, France Hosting Services Core Service",
+   "source": 1
+  },
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Heroku San Francisco, CA PaaS for programming languages Core Service",
+   "source": 1
+  },
+  {
+   "name": "Parabola Labs, Inc.",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Parabola Labs, Inc. San Francisco, CA Data & Workflow Automation Core Service",
+   "source": 1
+  },
+  {
+   "name": "Honeybadger Industries, LLC",
+   "catalog": "honeybadger",
+   "location": "Kirkland, WA",
+   "from": "list",
+   "quote": "Honeybadger Industries, LLC Kirkland, WA Logging and Monitoring Core Service",
+   "source": 1
+  },
+  {
+   "name": "Sumo Logic",
+   "catalog": "sumologic",
+   "location": "Redwood City, CA",
+   "from": "list",
+   "quote": "Sumo Logic Redwood City, CA Logging and Monitoring Core Service",
+   "source": 1
+  },
+  {
+   "name": "Okta Auth0",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Okta Auth0 San Francisco, CA Secure Authentication Core Service",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Twilio San Francisco, CA Secure Authentication Core Service",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Anthropic, PBC San Francisco, CA AI-Assisted Business operations Core Service",
+   "source": 1
+  },
+  {
+   "name": "DropBox, Inc.",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "DropBox, Inc. San Francisco, CA File storage and collaboration Core Service Google, LLC Mountain View, CA Communications and Customer Support Core Service",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Slack San Francisco, CA Communication and collaboration Core Service",
+   "source": 1
+  },
+  {
+   "name": "Vercel, Inc.",
+   "catalog": "vercel",
+   "location": "Covina, CA",
+   "from": "list",
+   "quote": "Vercel, Inc. Covina, CA Hosting & Deployment Services Core Service",
+   "source": 1
+  },
+  {
+   "name": "Avalara",
+   "catalog": "avalara",
+   "location": "Durham, NC",
+   "from": "list",
+   "quote": "Avalara Durham, NC Automated Sales Tax Core Service",
+   "source": 1
+  },
+  {
+   "name": "Anrok",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Anrok San Francisco, CA Automated tax compliance Optional Feature",
+   "source": 1
+  },
+  {
+   "name": "Domo",
+   "catalog": "domo",
+   "location": "American Fork, UT",
+   "from": "list",
+   "quote": "Domo American Fork, UT Business Intelligence & Analytics Optional Feature",
+   "source": 1
+  },
+  {
+   "name": "DropBox, Inc.",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "DropBox, Inc. San Francisco, CA File storage integration Optional Feature",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "location": "Mountain View, CA",
+   "from": "list",
+   "quote": "Google, LLC Mountain View, CA AI-Powered Product Features Optional Feature",
+   "source": 1
+  },
+  {
+   "name": "Harness, Inc.",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Harness, Inc. San Francisco, CA Feature Flagging / Feature Management Core Service",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "location": "San Antonio, TX",
+   "from": "list",
+   "quote": "Mailgun San Antonio, TX Message Delivery Core Service",
+   "source": 1
+  },
+  {
+   "name": "Rocket Science Group LLC d/b/a Mailchimp",
+   "location": "Atlanta, GA",
+   "from": "list",
+   "quote": "Rocket Science Group LLC d/b/a Mailchimp Atlanta, GA Message Delivery Core Service",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "OpenAI, LLC San Francisco, CA AI-Powered Product Features Optional Feature",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "location": "Denver, CO",
+   "from": "list",
+   "quote": "SendGrid Denver, CO Transactional & Marketing email Core Service",
+   "source": 1
+  },
+  {
+   "name": "Unlayer",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Unlayer San Francisco, CA Content Theming Core Service",
+   "source": 1
+  },
+  {
+   "name": "Armanino Advisory, LLC",
+   "location": "San Ramon, CA",
+   "from": "list",
+   "quote": "Armanino Advisory, LLC San Ramon, CA Implementation and Customer Support Optional Service",
+   "source": 1
+  },
+  {
+   "name": "Echo Park Consulting, LLC",
+   "location": "Los Angeles, CA",
+   "from": "list",
+   "quote": "Echo Park Consulting, LLC Los Angeles, CA Implementation and Customer Support Optional Service",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.maxio.com/subprocessors"
+ }
+}

@@ -168,6 +168,7 @@
   },
   {
    "name": "Docusign",
+   "catalog": "docusign",
    "purpose": "Offers electronic signature and agreement cloud services.",
    "from": "list",
    "quote": "Docusign Offers electronic signature and agreement cloud services. Signup View Policy",

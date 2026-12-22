@@ -1,0 +1,40 @@
+{
+ "id": "rocketreach",
+ "domain": "rocketreach.co",
+ "sources": [
+  {
+   "url": "https://rocketreach.co/",
+   "read": "2026-12-22",
+   "sha256": "6e056e1438cac6c1d91a6cd5af3a3ea0690a0279ef17a16c02b942a4725e1b9d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "RocketReach finds email, phone & social media for 700M+ professionals. Try for free at rocketreach.co. Automate lead intelligence and streamline your outreach!",
+  "quote": "RocketReach finds email, phone & social media for 700M+ professionals. Try for free at rocketreach.co. Automate lead intelligence and streamline your outreach!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rocketreach.co/",
+   "https://rocketreach.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rocketreach.co/",
+   "https://rocketreach.co/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rocketreach.co/",
+   "https://rocketreach.co/llms.txt",
+   "https://rocketreach.co/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

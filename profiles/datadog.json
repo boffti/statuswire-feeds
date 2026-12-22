@@ -105,6 +105,7 @@
   },
   {
    "name": "Nebius, Inc.",
+   "catalog": "nebius",
    "purpose": "AI services",
    "location": "United States",
    "from": "list",
@@ -164,6 +165,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Customer support platform",
    "location": "United States",
    "from": "list",

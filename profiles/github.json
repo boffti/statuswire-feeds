@@ -245,6 +245,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer support ticketing system",
    "location": "United States",
    "from": "list",

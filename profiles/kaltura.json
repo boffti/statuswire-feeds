@@ -83,6 +83,7 @@
   },
   {
    "name": "Coralogix",
+   "catalog": "coralogix",
    "purpose": "Logs and monitoring",
    "location": "U.S., E.U",
    "from": "list",
@@ -288,6 +289,7 @@
   },
   {
    "name": "6sense",
+   "catalog": "6sense",
    "purpose": "For Pathfactory product support infrastructure",
    "location": "U.S",
    "from": "list",

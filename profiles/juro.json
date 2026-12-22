@@ -1,0 +1,49 @@
+{
+ "id": "juro",
+ "domain": "juro.com",
+ "sources": [
+  {
+   "url": "https://juro.com/",
+   "read": "2026-12-22",
+   "sha256": "5aef520d11616747c08e120e98a1364e2407b91d577f6402c8fcd0d657463ff9",
+   "how": "home"
+  },
+  {
+   "url": "https://juro.com/privacy",
+   "read": "2026-12-22",
+   "sha256": "b60562142f1368179bed2c6ef2a623e9abac24bdca8254285f7e36ead94cdddf",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Intelligent contracting is here. Juro empowers your team to agree and manage contracts end-to-end with flexible AI automation that lives where you live.",
+  "quote": "Intelligent contracting is here. Juro empowers your team to agree and manage contracts end-to-end with flexible AI automation that lives where you live.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://juro.com/",
+   "https://juro.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://juro.com/",
+   "https://juro.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "US Microsoft Privacy Policy Data in AI inputs and outputs Data contained in PDF documents in Juro We use Microsoft Azure servers to provide generative AI functionality.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://juro.com/trust"
+ }
+}

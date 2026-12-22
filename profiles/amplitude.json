@@ -1,0 +1,199 @@
+{
+ "id": "amplitude",
+ "domain": "amplitude.com",
+ "sources": [
+  {
+   "url": "https://amplitude.com/",
+   "read": "2026-12-22",
+   "sha256": "1a8fef50bd0341e703c58f859b106ab1f5c99a6ebe21458f5b385a094621e3dd",
+   "how": "home"
+  },
+  {
+   "url": "https://amplitude.com/subprocessor-list",
+   "read": "2026-12-22",
+   "sha256": "b0ba06108214ef02a2c87fdecc085c00ec7a7abd8e959f30bab047f4f34e7440",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "From analytics to feedback to code, Amplitude brings AI into every step of building self-improving products. Start free with 2M events per month.",
+  "quote": "From analytics to feedback to code, Amplitude brings AI into every step of building self-improving products. Start free with 2M events per month.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://amplitude.com/",
+   "https://amplitude.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and infrastructure provider; generative AI technology used to enhance AI features (AWS Bedrock)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud hosting and infrastructure provider; generative AI technology used to enhance AI features (AWS Bedrock) United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and infrastructure provider; generative AI technology used to enhance AI features (AWS Bedrock)",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud hosting and infrastructure provider; generative AI technology used to enhance AI features (AWS Bedrock) EU Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Logging and operational monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc. Logging and operational monitoring United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Generative AI technology, delivered via Google Vertex AI, used to enhance AI features Cloud hosting and infrastructure provider (US only)",
+   "location": "United States, Global (for models hosted on Vertex with global endpoints only)",
+   "from": "list",
+   "quote": "Google, LLC Generative AI technology, delivered via Google Vertex AI, used to enhance AI features Cloud hosting and infrastructure provider (US only) United States United States, Global (for models hosted on Vertex with global endpoints only) SCCs",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Generative AI technology, delivered via Google Vertex AI, used to enhance AI features",
+   "location": "EU",
+   "from": "list",
+   "quote": "Google, LLC Generative AI technology, delivered via Google Vertex AI, used to enhance AI features EU EU N/A",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "Generative AI technology used to enhance AI features",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, LLC Generative AI technology used to enhance AI features United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "Generative AI technology used to enhance AI features",
+   "location": "EU",
+   "from": "list",
+   "quote": "OpenAI, LLC Generative AI technology used to enhance AI features EU EU N/A",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Computing, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data warehousing services (if Customer has purchased an applicable add-on service or is using AI Feedback)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Computing, Inc. Data warehousing services (if Customer has purchased an applicable add-on service or is using AI Feedback) United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Computing, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data warehousing services (if Customer has purchased an applicable add-on service or is using AI Feedback)",
+   "location": "Germany (for AI Feedback only)",
+   "from": "list",
+   "quote": "Snowflake Computing, Inc. Data warehousing services (if Customer has purchased an applicable add-on service or is using AI Feedback) EU (for AI Feedback only) Germany (for AI Feedback only) N/A",
+   "source": 1
+  },
+  {
+   "name": "Wiz, Inc.",
+   "catalog": "wiz",
+   "purpose": "Security vulnerability management and detection",
+   "location": "United States",
+   "from": "list",
+   "quote": "Wiz, Inc. Security vulnerability management and detection United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "Wiz, Inc.",
+   "catalog": "wiz",
+   "purpose": "Security vulnerability management and detection",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Wiz, Inc. Security vulnerability management and detection EU Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Fivetran Inc.",
+   "catalog": "fivetran",
+   "purpose": "Cloud-based data movement platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran Inc. Cloud-based data movement platform United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "Fivetran Inc.",
+   "catalog": "fivetran",
+   "purpose": "Cloud-based data movement platform",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Fivetran Inc. Cloud-based data movement platform EU Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Database provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB, Inc. Database provider United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud service Provider United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "purpose": "Generative AI technology used to enhance AI features",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fireworks.ai, Inc. Generative AI technology used to enhance AI features United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean, LLC",
+   "catalog": "digitalocean",
+   "purpose": "Generative AI technology used to enhance AI features",
+   "location": "United States",
+   "from": "list",
+   "quote": "DigitalOcean, LLC Generative AI technology used to enhance AI features United States United States SCCs",
+   "source": 1
+  },
+  {
+   "name": "Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "Generative AI technology used to enhance AI features",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vercel Inc. Generative AI technology used to enhance AI features United States United States SCCs",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://amplitude.com/subprocessor-list"
+ }
+}

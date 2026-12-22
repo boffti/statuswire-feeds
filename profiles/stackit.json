@@ -1,0 +1,45 @@
+{
+ "id": "stackit",
+ "domain": "stackit.de",
+ "moved": "stackit.com",
+ "sources": [
+  {
+   "url": "https://stackit.com/de",
+   "read": "2026-12-22",
+   "sha256": "478002099e42961795110a424240607d38ada74ff7dd3211d8b471fb73502e2e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Digitale Souveränität für Ihr Unternehmen. Entdecken Sie die skalierbaren, sicheren Cloud-Services von STACKIT – DSGVO-konform, gehostet in Europa.",
+  "quote": "Digitale Souveränität für Ihr Unternehmen. Entdecken Sie die skalierbaren, sicheren Cloud-Services von STACKIT – DSGVO-konform, gehostet in Europa.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stackit.de/",
+   "https://stackit.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stackit.de/",
+   "https://stackit.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stackit.de/",
+   "https://stackit.com/llms.txt",
+   "https://stackit.com/de/produkte/security",
+   "https://stackit.com/sitemap.xml",
+   "https://stackit.com/en/sitemap/default.xml",
+   "https://stackit.com/de/sitemap/default.xml",
+   "https://stackit.com/nl/sitemap/default.xml"
+  ]
+ },
+ "lists": {}
+}

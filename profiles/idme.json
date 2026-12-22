@@ -1,0 +1,34 @@
+{
+ "id": "idme",
+ "domain": "id.me",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://id.me/",
+   "https://www.id.me/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://id.me/",
+   "https://www.id.me/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://id.me/",
+   "https://www.id.me/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://id.me/",
+   "https://www.id.me/"
+  ]
+ },
+ "lists": {}
+}

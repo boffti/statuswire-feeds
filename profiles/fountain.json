@@ -1,0 +1,57 @@
+{
+ "id": "fountain",
+ "domain": "fountain.com",
+ "sources": [
+  {
+   "url": "https://www.fountain.com/",
+   "read": "2026-12-22",
+   "sha256": "2d36844bf71c1ecb38cf0f3c97036da2ba44e55ba4f2f91380e9a22406ac46f4",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Frontline Superintelligence. The #1 agent that runs your frontline operations",
+  "quote": "Frontline Superintelligence. The #1 agent that runs your frontline operations",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fountain.com/",
+   "https://www.fountain.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fountain.com/",
+   "https://www.fountain.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fountain.com/",
+   "https://www.fountain.com/llms.txt",
+   "https://privacy.fountain.com/policies/en/",
+   "https://trust.fountain.com/",
+   "https://www.fountain.com/security",
+   "https://www.fountain.com/about-us",
+   "https://www.fountain.com/sitemap.xml",
+   "https://www.fountain.com/page-sitemap.xml",
+   "https://www.fountain.com/post-sitemap.xml",
+   "https://www.fountain.com/webinars-sitemap.xml",
+   "https://www.fountain.com/videos-sitemap.xml",
+   "https://www.fountain.com/press-sitemap.xml",
+   "https://www.fountain.com/case_studies-sitemap.xml",
+   "https://www.fountain.com/integrations-sitemap.xml",
+   "https://www.fountain.com/industry-sitemap.xml",
+   "https://www.fountain.com/role-sitemap.xml",
+   "https://www.fountain.com/india-sitemap.xml",
+   "https://www.fountain.com/quiz-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.fountain.com/"
+ }
+}

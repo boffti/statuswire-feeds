@@ -1,0 +1,108 @@
+{
+ "id": "timely",
+ "domain": "timelyapp.com",
+ "moved": "timely.com",
+ "sources": [
+  {
+   "url": "https://www.timely.com/",
+   "read": "2026-12-22",
+   "sha256": "281567c05506ef46d8da801cff3709019110a5423001cfb0e4b167576b4b4c9f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.timely.com/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "0d25dcdd02c0ba03f8b64c253b36b82b96f40f0966e309d5957d944aa67aacc3",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.timely.com/subprocessors/",
+   "read": "2026-12-22",
+   "sha256": "df08c0dafa636dad5589d86fdf71bd6e7fb7d9d9ddb524c30255a5259c205bd2",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Timely captures every hour, allocates it to the right project and drafts the timesheet for approval in one click. No timers, no chasing, no surveillance.",
+  "quote": "Timely captures every hour, allocates it to the right project and drafts the timesheet for approval in one click. No timers, no chasing, no surveillance.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Timely is an AI-powered automatic time tracking and timesheet platform for teams.",
+  "quote": "Timely is an AI-powered automatic time tracking and timesheet platform for teams.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Hosting and cloud computing",
+   "location": "Amazon Web Services EMEA SARL, Luxembourg",
+   "from": "list",
+   "quote": "Amazon Web Services Amazon Web Services EMEA SARL, Luxembourg https://www.amazon.com EU Hosting and cloud computing Name, email, applications worked on, geolocation, integrations used N/A",
+   "source": 2
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Geolocation",
+   "location": "Google Cloud EMEA Limited, Dublin, Ireland",
+   "from": "list",
+   "quote": "Google Cloud Google Cloud EMEA Limited, Dublin, Ireland https://cloud.google.com EU Geolocation Geolocation N/A",
+   "source": 2
+  },
+  {
+   "name": "Twilio Sendgrid",
+   "catalog": "twilio",
+   "purpose": "Notification services",
+   "location": "Twilio Ireland Ltd (SendGrid), Dublin, Ireland",
+   "from": "list",
+   "quote": "Twilio Sendgrid Twilio Ireland Ltd (SendGrid), Dublin, Ireland https://sendgrid.com USA Notification services Name and email EU-US Data Privacy Framework (adequacy decision); SCCs as fallback",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Provides edge network security and content delivery.",
+   "location": "Cloudflare, Inc, San Francisco, CA, USA",
+   "from": "list",
+   "quote": "Cloudflare Cloudflare, Inc, San Francisco, CA, USA https://www.cloudflare.com USA Provides edge network security and content delivery. Processes source IP addresses and HTTP connection metadata from end-user traffic for the purpose of threat detection, traffic filtering, and request routing. EU-US Data Privacy Framework (adequacy decision); SCCs as fallback",
+   "source": 2
+  },
+  {
+   "name": "Pusher Channels",
+   "catalog": "pusher",
+   "purpose": "Notification services",
+   "location": "Pusher Ltd, London, England",
+   "from": "list",
+   "quote": "Pusher Channels Pusher Ltd, London, England https://www.pusher.com EU Notification services Name and Email N/A",
+   "source": 2
+  },
+  {
+   "name": "Supabase",
+   "catalog": "supabase",
+   "purpose": "Storage and processing of activities recorded by the Memory Tracker for Timely, configurations, and data imported from 3rd parties via Integrations",
+   "location": "Supabase, Inc., Delaware, USA/Singapore",
+   "from": "list",
+   "quote": "Supabase Supabase, Inc., Delaware, USA/Singapore https://supabase.com/ Ireland Storage and processing of activities recorded by the Memory Tracker for Timely, configurations, and data imported from 3rd parties via Integrations User ID, IP, email address, and other identifying information required to associate user to uploads, activities recorded by the Memory Tracker for Timely, and",
+   "source": 2
+  },
+  {
+   "name": "OpenAI Developer Platform",
+   "catalog": "openai",
+   "purpose": "AI processing and language model services",
+   "location": "OpenAI OpCo LLC",
+   "from": "list",
+   "quote": "OpenAI Developer Platform OpenAI OpCo LLC https://platform.openai.com/ USA AI processing and language model services Data as submitted by users through the Service, which may include name, email, and user-generated content Standard Contractual Clauses",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.timely.com/subprocessors/"
+ }
+}

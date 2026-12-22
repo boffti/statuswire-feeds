@@ -1,0 +1,46 @@
+{
+ "id": "simplepractice",
+ "domain": "simplepractice.com",
+ "sources": [
+  {
+   "url": "https://www.simplepractice.com/",
+   "read": "2026-12-22",
+   "sha256": "7a0715a89947d7b72e37469543a52f7b51c1254b6dceec272e284922c83b576e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Get the #1 HIPAA-compliant EHR and practice management software. Join 275,000+ therapists, health & wellness professionals. Start your free trial today.",
+  "quote": "Get the #1 HIPAA-compliant EHR and practice management software. Join 275,000+ therapists, health & wellness professionals. Start your free trial today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://simplepractice.com/",
+   "https://www.simplepractice.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://simplepractice.com/",
+   "https://www.simplepractice.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://simplepractice.com/",
+   "https://www.simplepractice.com/llms.txt",
+   "https://www.simplepractice.com/privacy/",
+   "https://www.simplepractice.com/trust-center/",
+   "https://www.simplepractice.com/trust-center/security/",
+   "https://www.simplepractice.com/about-us/",
+   "https://www.simplepractice.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.simplepractice.com/trust-center/"
+ }
+}

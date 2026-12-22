@@ -43,6 +43,7 @@
   },
   {
    "name": "Adobe Extract API",
+   "catalog": "adobe",
    "purpose": "Content processing & search",
    "location": "US",
    "from": "list",
@@ -51,6 +52,7 @@
   },
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "purpose": "Analytics & reporting",
    "location": "US",
    "from": "list",
@@ -173,6 +175,7 @@
   },
   {
    "name": "Hightouch",
+   "catalog": "hightouch",
    "purpose": "Data integration & management",
    "location": "US",
    "from": "list",
@@ -331,6 +334,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer support",
    "location": "US",
    "from": "list",

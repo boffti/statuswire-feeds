@@ -1,0 +1,289 @@
+{
+ "id": "clockworkrecruiting",
+ "domain": "clockworkrecruiting.com",
+ "sources": [
+  {
+   "url": "https://www.clockworkrecruiting.com/",
+   "read": "2026-12-22",
+   "sha256": "271cf66074c8143d821705459c9dd2e964b59e42d6544e328701a8f4cc40d68e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.clockworkrecruiting.com/subprocessor-list",
+   "read": "2026-12-22",
+   "sha256": "25fee00f26c20bc662d8c0fa17355d082efadc883afe98ceb3af5cc90672252e",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "A complete set of software and services for Executive Search that helps retained search firms, in-house executive recruiting, and institutional investors.",
+  "quote": "A complete set of software and services for Executive Search that helps retained search firms, in-house executive recruiting, and institutional investors.",
+  "source": 0
+ },
+ "audience": {
+  "value": "A complete set of software and services for Executive Search that helps retained search firms, in-house executive recruiting, and institutional investors.",
+  "quote": "A complete set of software and services for Executive Search that helps retained search firms, in-house executive recruiting, and institutional investors.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clockworkrecruiting.com/",
+   "https://www.clockworkrecruiting.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Hosting Infrastructure",
+   "location": "US-WEST",
+   "from": "list",
+   "quote": "1 AWS Hosting Infrastructure https://aws.amazon.com/ US-WEST",
+   "source": 1
+  },
+  {
+   "name": "Gsuite",
+   "purpose": "Mail provider, document storage, and web conference provider.",
+   "location": "US",
+   "from": "list",
+   "quote": "2 Gsuite Mail provider, document storage, and web conference provider. https://gsuite.google.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Github",
+   "catalog": "github",
+   "purpose": "Code repository",
+   "location": "US",
+   "from": "list",
+   "quote": "3 Github Code repository https://github.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Team Communication Platform",
+   "location": "US",
+   "from": "list",
+   "quote": "4 Slack Team Communication Platform https://slack.com/intl/en-np/ US",
+   "source": 1
+  },
+  {
+   "name": "Atlassian (Jira)",
+   "catalog": "atlassian",
+   "purpose": "Development Documentation",
+   "location": "AUS",
+   "from": "list",
+   "quote": "5 Atlassian (Jira) Development Documentation https://www.atlassian.com/ AUS",
+   "source": 1
+  },
+  {
+   "name": "Detectify",
+   "purpose": "Vulnerability Scanner",
+   "location": "SWEDEN",
+   "from": "list",
+   "quote": "6 Detectify Vulnerability Scanner https://detectify.com/ SWEDEN",
+   "source": 1
+  },
+  {
+   "name": "GoDaddy",
+   "catalog": "godaddy",
+   "purpose": "Domain registrar",
+   "location": "US",
+   "from": "list",
+   "quote": "7 GoDaddy Domain registrar https://godaddy.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error Monitoring Service",
+   "location": "US",
+   "from": "list",
+   "quote": "8 Sentry Error Monitoring Service https://sentry.io/ US",
+   "source": 1
+  },
+  {
+   "name": "Sovren",
+   "purpose": "Document parsing service",
+   "location": "US",
+   "from": "list",
+   "quote": "9 Sovren Document parsing service https://www.sovren.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Pusher",
+   "catalog": "pusher",
+   "purpose": "Real time communication",
+   "location": "UK",
+   "from": "list",
+   "quote": "10 Pusher Real time communication https://pusher.com/ UK",
+   "source": 1
+  },
+  {
+   "name": "DocHub",
+   "catalog": "dochub",
+   "purpose": "Contract and service agreements",
+   "location": "US",
+   "from": "list",
+   "quote": "11 DocHub Contract and service agreements https://dochub.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Intuit - Quickbooks",
+   "purpose": "Accounting and Payroll",
+   "location": "US",
+   "from": "list",
+   "quote": "12 Intuit - Quickbooks Accounting and Payroll https://quickbooks.intuit.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing software",
+   "location": "US",
+   "from": "list",
+   "quote": "13 Stripe Payment processing software https://stripe.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Aha labs",
+   "purpose": "Product Management software",
+   "location": "US",
+   "from": "list",
+   "quote": "14 Aha labs Product Management software https://www.aha.io/ US",
+   "source": 1
+  },
+  {
+   "name": "Help Scout",
+   "catalog": "helpscout",
+   "purpose": "Helpdesk software",
+   "location": "US",
+   "from": "list",
+   "quote": "15 Help Scout Helpdesk software https://www.helpscout.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Invision",
+   "purpose": "Product design software",
+   "location": "US",
+   "from": "list",
+   "quote": "16 Invision Product design software https://www.invisionapp.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Office365",
+   "purpose": "Office administration",
+   "location": "US",
+   "from": "list",
+   "quote": "17 Office365 Office administration https://www.office.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "Product Adoption software",
+   "location": "US",
+   "from": "list",
+   "quote": "18 Pendo Product Adoption software https://www.pendo.io/ US",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Email Delivery service",
+   "location": "US",
+   "from": "list",
+   "quote": "19 Sendgrid Email Delivery service https://sendgrid.com/ US",
+   "source": 1
+  },
+  {
+   "name": "SurveyMonkey",
+   "catalog": "surveymonkey",
+   "purpose": "Customer Survey software",
+   "location": "US",
+   "from": "list",
+   "quote": "20 SurveyMonkey Customer Survey software https://www.surveymonkey.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Billflow",
+   "purpose": "Billing software",
+   "location": "US",
+   "from": "list",
+   "quote": "21 Billflow Billing software https://www.billflow.io/ US",
+   "source": 1
+  },
+  {
+   "name": "Solarwinds",
+   "purpose": "Network monitoring",
+   "location": "US",
+   "from": "list",
+   "quote": "22 Solarwinds Network monitoring https://www.solarwinds.com US",
+   "source": 1
+  },
+  {
+   "name": "ADOBE ID CREATIVE CLD",
+   "purpose": "Design software",
+   "location": "US",
+   "from": "list",
+   "quote": "23 ADOBE ID CREATIVE CLD Design software https://www.adobe.com/creativecloud.html US",
+   "source": 1
+  },
+  {
+   "name": "ADOBE STOCK",
+   "purpose": "Stock images",
+   "location": "US",
+   "from": "list",
+   "quote": "24 ADOBE STOCK Stock images https://stock.adobe.com/ US",
+   "source": 1
+  },
+  {
+   "name": "Google Ads",
+   "purpose": "Internet marketing",
+   "location": "US",
+   "from": "list",
+   "quote": "25 Google Ads Internet marketing https://ads.google.com/ US",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "Sales CRM",
+   "location": "US",
+   "from": "list",
+   "quote": "26 HubSpot Sales CRM https://www.hubspot.com US",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn Ads",
+   "catalog": "linkedin",
+   "purpose": "Internet marketing",
+   "location": "US",
+   "from": "list",
+   "quote": "27 LinkedIn Ads Internet marketing https://business.linkedin.com/marketing-solutions/ads US",
+   "source": 1
+  },
+  {
+   "name": "Elastic Search Service",
+   "catalog": "elastic",
+   "purpose": "Search and Analytics",
+   "location": "US",
+   "from": "list",
+   "quote": "28 Elastic Search Service Search and Analytics https://www.elastic.co/ US",
+   "source": 1
+  },
+  {
+   "name": "OneSignal",
+   "catalog": "onesignal",
+   "purpose": "Real time communication",
+   "location": "US",
+   "from": "list",
+   "quote": "29 OneSignal Real time communication https://onesignal.com/ US",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust-center.clockworkrecruiting.com/",
+  "subprocessors": "https://www.clockworkrecruiting.com/subprocessor-list"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "fedora",
+ "domain": "fedoraproject.org",
+ "sources": [
+  {
+   "url": "https://fedoraproject.org/",
+   "read": "2026-12-22",
+   "sha256": "7bfbfbf1a028d1100adaa61b13e71f60628cbd0c38e99b23d31d3ea2f97e10e2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "An innovative platform for hardware, clouds, and containers, built with love by you.",
+  "quote": "An innovative platform for hardware, clouds, and containers, built with love by you.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fedoraproject.org/",
+   "https://fedoraproject.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fedoraproject.org/",
+   "https://fedoraproject.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fedoraproject.org/",
+   "https://fedoraproject.org/llms.txt",
+   "https://docs.fedoraproject.org/en-US/legal/",
+   "https://docs.fedoraproject.org/en-US/legal/privacy/",
+   "https://fedoraproject.org/labs/security",
+   "https://fedoraproject.org/sitemap.xml",
+   "https://fedoraproject.org/__sitemap__/en.xml",
+   "https://fedoraproject.org/__sitemap__/ar.xml",
+   "https://fedoraproject.org/__sitemap__/be.xml",
+   "https://fedoraproject.org/__sitemap__/bg.xml",
+   "https://fedoraproject.org/__sitemap__/ca.xml",
+   "https://fedoraproject.org/__sitemap__/cs.xml",
+   "https://fedoraproject.org/__sitemap__/de.xml",
+   "https://fedoraproject.org/__sitemap__/el.xml",
+   "https://fedoraproject.org/__sitemap__/es.xml",
+   "https://fedoraproject.org/__sitemap__/fa.xml",
+   "https://fedoraproject.org/__sitemap__/fi.xml"
+  ]
+ },
+ "lists": {}
+}
