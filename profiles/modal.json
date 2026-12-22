@@ -1,0 +1,40 @@
+{
+ "id": "modal",
+ "domain": "modal.com",
+ "sources": [
+  {
+   "url": "https://modal.com/",
+   "read": "2026-12-21",
+   "sha256": "47d1a733a75b0e8fab5d699e4f3322a7e1e3813543b952b63f6cc0dbe2a494cc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cloud infrastructure for teams that train models, build agents, and serve AI applications at scale.",
+  "quote": "Cloud infrastructure for teams that train models, build agents, and serve AI applications at scale.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Cloud infrastructure for teams that train models, build agents, and serve AI applications at scale.",
+  "quote": "Cloud infrastructure for teams that train models, build agents, and serve AI applications at scale.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://modal.com/",
+   "https://modal.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://modal.com/",
+   "https://modal.com/llms.txt",
+   "https://modal.com/legal/privacy-policy",
+   "https://modal.com/company",
+   "https://modal.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,49 @@
+{
+ "id": "prisma",
+ "domain": "prisma.io",
+ "sources": [
+  {
+   "url": "https://www.prisma.io/",
+   "read": "2026-12-21",
+   "sha256": "9a6cf9f71a9c8fbe387246d04e1465f1374b18e677a36d9d98687c8fad5675c7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Prisma Compute hosts TypeScript apps (Node.js, Bun or Next.js) next to Prisma Postgres in one project. Generally available since August 2026. Free plan, no credit card. Any Postgres client works; Prisma ORM is optional. Prisma makes Prisma ORM, Prisma Postgres and Prisma Compute.",
+  "quote": "Prisma Compute hosts TypeScript apps (Node.js, Bun or Next.js) next to Prisma Postgres in one project. Generally available since August 2026. Free plan, no credit card. Any Postgres client works; Prisma ORM is optional. Prisma makes Prisma ORM, Prisma Postgres and Prisma Compute.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://prisma.io/",
+   "https://www.prisma.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://prisma.io/",
+   "https://www.prisma.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://prisma.io/",
+   "https://www.prisma.io/llms.txt",
+   "https://www.prisma.io/legal",
+   "https://trust.prisma.io/",
+   "https://www.prisma.io/company",
+   "https://www.prisma.io/sitemap.xml",
+   "https://www.prisma.io/sitemap-site.xml",
+   "https://www.prisma.io/docs/sitemap.xml",
+   "https://www.prisma.io/blog/sitemap.xml",
+   "https://www.prisma.io/dataguide/sitemap/sitemap-0.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.prisma.io/"
+ }
+}

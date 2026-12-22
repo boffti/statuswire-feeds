@@ -1,0 +1,47 @@
+{
+ "id": "optimizely",
+ "domain": "optimizely.com",
+ "sources": [
+  {
+   "url": "https://www.optimizely.com/",
+   "read": "2026-12-21",
+   "sha256": "c772169ddda444fc9fcb419df23daf3bdf92ca3963f4a09f0693513a64e38c8b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Create and optimize every digital experience.",
+  "quote": "Create and optimize every digital experience.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://optimizely.com/",
+   "https://www.optimizely.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://optimizely.com/",
+   "https://www.optimizely.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://optimizely.com/",
+   "https://www.optimizely.com/llms.txt",
+   "https://www.optimizely.com/legal/privacy-notice",
+   "https://www.optimizely.com/trust-center",
+   "https://www.optimizely.com/company",
+   "https://www.optimizely.com/sitemap.xml",
+   "https://www.optimizely.com/en/sitemap.xml",
+   "https://www.optimizely.com/legal/sub-processors"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.optimizely.com/trust-center"
+ }
+}

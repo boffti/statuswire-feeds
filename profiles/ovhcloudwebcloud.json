@@ -1,0 +1,39 @@
+{
+ "id": "ovhcloudwebcloud",
+ "domain": "ovhcloud.com",
+ "sources": [
+  {
+   "url": "https://us.ovhcloud.com/",
+   "read": "2026-12-21",
+   "sha256": "ec9876a3d7d1d79330b056d6934c4d11b1774366bc5d4564eb6e66379b117d0f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "OVHcloud is a global, cloud provider delivering hosted private cloud, public cloud, and dedicated server solutions trusted by over 1.5 million developers.",
+  "quote": "OVHcloud is a global, cloud provider delivering hosted private cloud, public cloud, and dedicated server solutions trusted by over 1.5 million developers.",
+  "source": 0
+ },
+ "audience": {
+  "value": "OVHcloud is a global, cloud provider delivering hosted private cloud, public cloud, and dedicated server solutions trusted by over 1.5 million developers.",
+  "quote": "OVHcloud is a global, cloud provider delivering hosted private cloud, public cloud, and dedicated server solutions trusted by over 1.5 million developers.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ovhcloud.com/",
+   "https://us.ovhcloud.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ovhcloud.com/",
+   "https://us.ovhcloud.com/llms.txt",
+   "https://us.ovhcloud.com/security/",
+   "https://us.ovhcloud.com/us.ovhcloud.com_en-us_sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

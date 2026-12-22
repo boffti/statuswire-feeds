@@ -1,0 +1,181 @@
+{
+ "id": "bynder",
+ "domain": "bynder.com",
+ "sources": [
+  {
+   "url": "https://www.bynder.com/en/",
+   "read": "2026-12-21",
+   "sha256": "8c96ff8054abbebf940fbf4b11361a394cfaa7444b5b31161853ecf909c088e0",
+   "how": "home"
+  },
+  {
+   "url": "https://www.bynder.com/en/legal/sub-processors-bynder/",
+   "read": "2026-12-22",
+   "sha256": "7f2c82cb72e0d353f94f3b22e9b486a92c166b5720a9ccc78ab7c3d936194654",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Create, manage, and distribute content at scale with the world's most interconnected digital asset management platform.",
+  "quote": "Create, manage, and distribute content at scale with the world's most interconnected digital asset management platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bynder.com/",
+   "https://www.bynder.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bynder.com/",
+   "https://www.bynder.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "location": "Luxembourg",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Cloud Service Provider Luxembourg",
+   "source": 1
+  },
+  {
+   "name": "Pricon BV",
+   "purpose": "Pricon is a call center that assists Bynder with the provision of customer phone support outside office hours.",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Pricon BV Pricon is a call center that assists Bynder with the provision of customer phone support outside office hours. Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Computing Netherlands BV",
+   "catalog": "snowflake",
+   "purpose": "Snowflake provides storage for Bynder’s Analytics module.",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Snowflake Computing Netherlands BV Snowflake provides storage for Bynder’s Analytics module. Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Google's Looker provides an interface for Bynder’s Analytics module.",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited Google's Looker provides an interface for Bynder’s Analytics module. Ireland",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Zendesk provides a cloud-based system for tracking and solving customer support tickets.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk, Inc. Zendesk provides a cloud-based system for tracking and solving customer support tickets. United States",
+   "source": 1
+  },
+  {
+   "name": "Appcues, Inc.",
+   "catalog": "appcues",
+   "purpose": "Appcues enables Bynder to provide in-app notifications and/or training.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Appcues, Inc. Appcues enables Bynder to provide in-app notifications and/or training. United States",
+   "source": 1
+  },
+  {
+   "name": "Courier, Inc.",
+   "catalog": "courier",
+   "purpose": "Courier provides notification delivery service for the Bynder platform.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Courier, Inc. Courier provides notification delivery service for the Bynder platform. United States",
+   "source": 1
+  },
+  {
+   "name": "Tray.ai, Inc.",
+   "purpose": "Tray provides an integration middleware platform facilitating selected third party integrations.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tray.ai, Inc. Tray provides an integration middleware platform facilitating selected third party integrations. United States",
+   "source": 1
+  },
+  {
+   "name": "Birdie by Philo Labs",
+   "purpose": "Birdie provides browser-based screen recording tool to improve customer support efficiency and collaboration.",
+   "location": "France",
+   "from": "list",
+   "quote": "Birdie by Philo Labs Birdie provides browser-based screen recording tool to improve customer support efficiency and collaboration. France",
+   "source": 1
+  },
+  {
+   "name": "Maven AGI",
+   "purpose": "Maven AGI provides a self-service chat solution to help Bynder customers find answers to common questions using Bynder's public knowledge resources.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Maven AGI Maven AGI provides a self-service chat solution to help Bynder customers find answers to common questions using Bynder's public knowledge resources. United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Cloud Service Provider",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited Cloud Service Provider Ireland",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "location": "Luxembourg",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Luxembourg",
+   "source": 1
+  },
+  {
+   "name": "Anthropic (via AWS Bedrock)",
+   "catalog": "anthropic",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Anthropic (via AWS Bedrock) Ireland",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Google Ireland",
+   "source": 1
+  },
+  {
+   "name": "Photoroom",
+   "location": "France",
+   "from": "list",
+   "quote": "Photoroom France",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "location": "Global",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Global",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.bynder.com/en/legal/sub-processors-bynder/"
+ }
+}

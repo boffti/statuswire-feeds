@@ -1,0 +1,215 @@
+{
+ "id": "launchdarkly",
+ "domain": "launchdarkly.com",
+ "sources": [
+  {
+   "url": "https://launchdarkly.com/",
+   "read": "2026-12-21",
+   "sha256": "19a00fdfd1d03616fd6bf633354f3150b7eece6cbdce22c958b9aefcbbf09c2c",
+   "how": "home"
+  },
+  {
+   "url": "https://launchdarkly.com/policies/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "61e17b5d65fb0b3b2392371d7fc4490ffd6da54aa8d1172c619f7f663aefac6b",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "LaunchDarkly helps teams safely manage code and AI agents in production with feature flags, progressive delivery, automated rollback, and runtime control.",
+  "quote": "LaunchDarkly helps teams safely manage code and AI agents in production with feature flags, progressive delivery, automated rollback, and runtime control.",
+  "source": 0
+ },
+ "audience": {
+  "value": "LaunchDarkly helps teams safely manage code and AI agents in production with feature flags, progressive delivery, automated rollback, and runtime control.",
+  "quote": "LaunchDarkly helps teams safely manage code and AI agents in production with feature flags, progressive delivery, automated rollback, and runtime control.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://launchdarkly.com/",
+   "https://launchdarkly.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS Cloud Security",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS Data Privacy",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "from": "list",
+   "quote": "Fastly Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "from": "list",
+   "quote": "Heroku Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "PubNub",
+   "catalog": "pubnub",
+   "from": "list",
+   "quote": "PubNub Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "from": "list",
+   "quote": "Pendo Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "from": "list",
+   "quote": "Segment Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "from": "list",
+   "quote": "Hex Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "from": "list",
+   "quote": "Hex Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "from": "list",
+   "quote": "Orb Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Honeycomb",
+   "catalog": "honeycomb",
+   "from": "list",
+   "quote": "Honeycomb Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "ClickHouse Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Courier",
+   "catalog": "courier",
+   "from": "list",
+   "quote": "Courier Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (Amazon Bedrock)",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "from": "list",
+   "quote": "Fireworks.ai, Inc. Security",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Speakeasy",
+   "catalog": "speakeasy",
+   "from": "list",
+   "quote": "Speakeasy Development ****",
+   "source": 1
+  },
+  {
+   "name": "Speakeasy",
+   "catalog": "speakeasy",
+   "from": "list",
+   "quote": "Speakeasy Privacy USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.launchdarkly.com/",
+  "subprocessors": "https://launchdarkly.com/policies/subprocessors/"
+ }
+}

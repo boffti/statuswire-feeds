@@ -1,0 +1,42 @@
+{
+ "id": "ironclad",
+ "domain": "ironcladapp.com",
+ "sources": [
+  {
+   "url": "https://ironcladapp.com/",
+   "read": "2026-12-21",
+   "sha256": "76eaa7d9d9ff3d44b50ab78588d1f308398d4a87118d3f586bdc21bff1d9021a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Design and deploy any type of contract in minutes. Instantly surface insights from legal agreements; manage risk. Get a custom demo.",
+  "quote": "Design and deploy any type of contract in minutes. Instantly surface insights from legal agreements; manage risk. Get a custom demo.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ironcladapp.com/",
+   "https://ironcladapp.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ironcladapp.com/",
+   "https://ironcladapp.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ironcladapp.com/",
+   "https://ironcladapp.com/llms.txt",
+   "https://legal.ironcladapp.com/privacy-policy",
+   "https://ironcladapp.com/about-us",
+   "https://ironcladapp.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

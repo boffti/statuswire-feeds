@@ -1,0 +1,35 @@
+{
+ "id": "datadogeu",
+ "domain": "datadoghq.eu",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datadoghq.eu/",
+   "https://app.datadoghq.eu/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datadoghq.eu/",
+   "https://app.datadoghq.eu/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datadoghq.eu/",
+   "https://app.datadoghq.eu/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datadoghq.eu/",
+   "https://app.datadoghq.eu/llms.txt",
+   "https://app.datadoghq.eu/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

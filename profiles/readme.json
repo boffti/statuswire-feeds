@@ -1,0 +1,40 @@
+{
+ "id": "readme",
+ "domain": "readme.com",
+ "sources": [
+  {
+   "url": "https://readme.com/",
+   "read": "2026-12-21",
+   "sha256": "813ed9f567496b4b0149a5b9722c67399b9c85c374e766021e3c684e6794e4d5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "ReadMe helps you create beautiful, interactive API documentation that developers love.",
+  "quote": "ReadMe helps you create beautiful, interactive API documentation that developers love.",
+  "source": 0
+ },
+ "audience": {
+  "value": "ReadMe helps you create beautiful, interactive API documentation that developers love.",
+  "quote": "ReadMe helps you create beautiful, interactive API documentation that developers love.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://readme.com/",
+   "https://readme.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://readme.com/",
+   "https://readme.com/llms.txt",
+   "https://readme.com/privacy",
+   "https://trust.readme.com/subprocessors",
+   "https://readme.com/about"
+  ]
+ },
+ "lists": {}
+}

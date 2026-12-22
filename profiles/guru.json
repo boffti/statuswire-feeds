@@ -1,0 +1,44 @@
+{
+ "id": "guru",
+ "domain": "getguru.com",
+ "sources": [
+  {
+   "url": "https://www.getguru.com/",
+   "read": "2026-12-21",
+   "sha256": "6d71d01198fc2a6ce19698915c94562885935d7471ff86bc4d32a978e3daf375",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Stop running your business on confidently wrong AI. Guru structures, governs, and continuously improves your knowledge, so every AI answer can be trusted.",
+  "quote": "Stop running your business on confidently wrong AI. Guru structures, governs, and continuously improves your knowledge, so every AI answer can be trusted.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getguru.com/",
+   "https://www.getguru.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getguru.com/",
+   "https://www.getguru.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getguru.com/",
+   "https://www.getguru.com/llms.txt",
+   "https://www.getguru.com/privacy",
+   "https://www.getguru.com/security",
+   "https://www.getguru.com/about",
+   "https://www.getguru.com/sitemap.xml",
+   "https://www.getguru.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

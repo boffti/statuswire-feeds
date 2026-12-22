@@ -1,0 +1,398 @@
+{
+ "id": "segment",
+ "domain": "segment.com",
+ "moved": "twilio.com",
+ "sources": [
+  {
+   "url": "https://www.twilio.com/en-us/segment",
+   "read": "2026-12-21",
+   "sha256": "90fbafac0da3256c46a9476a21d9b0f61fc7d69b081e27357ea4ffadf60d5ef0",
+   "how": "home"
+  },
+  {
+   "url": "https://www.twilio.com/en-us/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "8797ac458d7b989c57046b7daeeff34f5a528eba5d9413589e0b33994c7b440c",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Collect, unify, and enrich customer data across any app or device with the Twilio Segment CDP, now available on Twilio.com.",
+  "quote": "Collect, unify, and enrich customer data across any app or device with the Twilio Segment CDP, now available on Twilio.com.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://segment.com/",
+   "https://www.twilio.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://segment.com/",
+   "https://www.twilio.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Adaptive Mobile (ENEA)",
+   "purpose": "Programmable Messaging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Adaptive Mobile (ENEA) Programmable Messaging Adaptive Mobile (ENEA) enforces message safety, spam filtering, threat detection and abuse prevention for specific Twilio Products and Services USA ENEA Data Privacy",
+   "source": 1
+  },
+  {
+   "name": "Amazon Bedrock",
+   "purpose": "All AI Products",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Bedrock All AI Products Amazon Bedrock provide AI functionality including LLM models for specific Twilio Products and Services USA Amazon Bedrock",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "All AI Products",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic All AI Products Anthropic provides AI functionality including LLM models for specific Twilio Products and Services USA Anthropic Transparency Hub",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "All Services & Products",
+   "location": "USA*, EU, AU",
+   "from": "list",
+   "quote": "AWS All Services & Products AWS Provide core cloud hosting and data storage infrastructure for specific Twilio Products and Services USA*, EU, AU AWS Compliance Program ; AWS GDPR Centre ; AWS Supplementary Measures Addendum ; Blog",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Email (SendGrid)",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "AWS Email (SendGrid) AWS route and transmit emails for specific Twilio Products and Services USA, EU AWS Compliance Program ; AWS GDPR Centre ; AWS Supplementary Measures Addendum ; Blog",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Marketing Campaigns (SendGrid)",
+   "location": "USA",
+   "from": "list",
+   "quote": "AWS Marketing Campaigns (SendGrid) AWS provides automation and storage services for marketing campaigns for specific Twilio Products and Services USA AWS Compliance Program ; AWS GDPR Centre ; AWS Supplementary Measures Addendum ; Blog",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Programmable Video",
+   "location": "USA*",
+   "from": "list",
+   "quote": "AWS Programmable Video AWS provides streaming and interactive video functionality for Twilio Products and Services USA* AWS Compliance Program ; AWS GDPR Centre ; AWS Supplementary Measures Addendum ; Blog",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Programmable Voice",
+   "location": "USA*",
+   "from": "list",
+   "quote": "AWS Programmable Voice AWS executes automated text-to-speech conversion, speech recognition, and natural language text processing for specific Twilio Products and Services USA* AWS Compliance Program ; AWS GDPR Centre ; AWS Supplementary Measures Addendum ; Blog",
+   "source": 1
+  },
+  {
+   "name": "Clickhouse",
+   "catalog": "clickhouse",
+   "purpose": "All Products",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Clickhouse All Products Clickhouse provide hosting and data storage infrastructure for specific Twilio Products and Services USA, EU Clickhouse Security , Clickhouse Privacy",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Segment Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog Segment Stytch by Twilio Datadog monitors of platform security and system health for specific Twilio Products and Services USA Datadog Data Protection ; Datadog Security Policies ; Datadog Compliance Program",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "Programmable Voice",
+   "location": "USA",
+   "from": "list",
+   "quote": "Deepgram Programmable Voice Deepgram transcribes voice media into text via automated speech recognition for specific Twilio Products and Services USA Deepgram Data Protection Privacy and Security",
+   "source": 1
+  },
+  {
+   "name": "DVELP/Sabio",
+   "purpose": "Twilio Flex",
+   "location": "UK (provision of the services), Belgium, Finland, Germany, Netherlands, and Poland (data persistence/backups)",
+   "from": "list",
+   "quote": "DVELP/Sabio Twilio Flex DVELP/Sabio provides integration connectivity to customer Google CCAI instances for specific Twilio Products and Services UK (provision of the services), Belgium, Finland, Germany, Netherlands, and Poland (data persistence/backups) Data Privacy ; Data Security ;",
+   "source": 1
+  },
+  {
+   "name": "Elastic",
+   "catalog": "elastic",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Elastic Stytch by Twilio Elastic provides support system indexing, search query optimisation, and operational log analytics for specific Twilio Products and Services USA Elastic Trust Center",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs",
+   "catalog": "elevenlabs",
+   "purpose": "Conversation Intelligence",
+   "location": "USA EU",
+   "from": "list",
+   "quote": "ElevenLabs Conversation Intelligence ElevenLabs executes automated speech summarisation, audio synthesis, and sentiment detection, as enabled by customers for specific Twilio Products and Services USA EU Google Security & Compliance Reports",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran Stytch by Twilio Fivetran automates data synchronisation between operational systems for internal business reporting for specific Twilio Products and Services USA Google Trust Center",
+   "source": 1
+  },
+  {
+   "name": "GoodData Corporation",
+   "purpose": "Twilio Flex",
+   "location": "USA",
+   "from": "list",
+   "quote": "GoodData Corporation Twilio Flex GoodData Corporation delivers data analytics, custom reporting dashboards, and business intelligence visualisation as enabled by customers for specific Twilio Products and Services USA Google Data Privacy ; Google Data Security & Cloud Security",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Programmable Voice; Twilio Flex",
+   "location": "USA*",
+   "from": "list",
+   "quote": "Google Programmable Voice; Twilio Flex Google transcribes voice media into text via automated speech recognition as enabled by customers for specific Twilio Products and Services USA* Google Data Privacy ; Google Trust & Security; Blog",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Segment; Twilio Engage",
+   "location": "USA or EU (Zurich & London) as selected by Customers",
+   "from": "list",
+   "quote": "Google Segment; Twilio Engage Google provides database storage, compute resources, and query processing for specific Twilio Products and Services USA or EU (Zurich & London) as selected by Customers Google Data Privacy ; Google Trust & Security; Blog",
+   "source": 1
+  },
+  {
+   "name": "Google RCS",
+   "purpose": "Verify",
+   "location": "USA, South America: Chile, Europe: Ireland, Netherlands, Denmark, Finland, Belgium, Asia: Taiwan, Japan, Singapore",
+   "from": "list",
+   "quote": "Google RCS Verify Google RCS delivers inbound and outbound authentication messages for specific Twilio Products and Services USA, South America: Chile, Europe: Ireland, Netherlands, Denmark, Finland, Belgium, Asia: Taiwan, Japan, Singapore Google RCS Safety Centre",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hex Stytch by Twilio Hex provides internal business intelligence, data visualization, and collaborative analytics for specific Twilio Products and Services USA Hex Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Honeycomb",
+   "catalog": "honeycomb",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Honeycomb Stytch by Twilio Honeycomb provides real-time system observability, application debugging, and performance tracing for specific Twilio Products and Services USA Honeycomb Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Lakera",
+   "purpose": "All AI Products",
+   "location": "USA",
+   "from": "list",
+   "quote": "Lakera All AI Products Lakera AI provides security monitoring, data leakage prevention, and real-time threat detection within automated workflows for specific Twilio Products and Services USA Lakera Ai Security Lakera Trust Centre",
+   "source": 1
+  },
+  {
+   "name": "Meta",
+   "purpose": "Whatsapp Channel Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Meta Whatsapp Channel Stytch by Twilio Meta Routes, transmits and delivers messages for specific Twilio Products and Services USA Meta Data Privacy and Security Overview",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Conversation Intelligence",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Microsoft Azure Conversation Intelligence Microsoft Azure Transcribes voice media into text via automated speech recognition as enabled by customers for specific Twilio Products and Services USA, EU Microsoft Compliance Microsoft Azure Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "All AI Products",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Azure All AI Products Microsoft Azure provides AI functionality including Large Language Models for specific Twilio Products and Services USA Microsoft Compliance Microsoft Azure Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Mintlify",
+   "catalog": "mintlify",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mintlify Stytch by Twilio Mintlify provides service documentation management for specific Twilio Products and Services USA Mintlify Security Portal",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "All AI Products",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI All AI Products OpenAI Provides AI functionality including Large Language Models for specific Twilio Products and Services USA OpenAI Security & Privacy",
+   "source": 1
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "purpose": "Stytch by Twilio",
+   "location": "UK",
+   "from": "list",
+   "quote": "Plain Stytch by Twilio Plain Manages multi-channel customer support communication and service ticket resolution for specific Twilio Products and Services UK Plain Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Postmark Stytch by Twilio Postmark Routes, transmits, and delivers of outbound email communications for specific Twilio Products and Services USA Security and Privacy",
+   "source": 1
+  },
+  {
+   "name": "Sinch",
+   "catalog": "sinch",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sinch Stytch by Twilio Sinch routes, transmits, and delivers of outbound SMS communications for specific Twilio Products and Services USA Sinch Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Stytch by Twilio Slack provides customer Support chat/messaging solutions for specific Twilio Products and Services USA Slack Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Marketing Campaigns (SendGrid)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Marketing Campaigns (SendGrid) Snowflake Manages campaign data storage and executes email marketing automation for specific Twilio Products and Services USA Security Addendum ; DPIA Fact Sheet ;",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Stytch by Twilio Snowflake provides data warehousing and data storage services for specific Twilio Products and Services USA Security Addendum ; DPIA Fact Sheet ;",
+   "source": 1
+  },
+  {
+   "name": "Svix",
+   "catalog": "svix",
+   "purpose": "Stytch by Twilio",
+   "location": "USA",
+   "from": "list",
+   "quote": "Svix Stytch by Twilio Svix delivers real-time system alerts and notifications for specific Twilio Products and Services USA Svix Security",
+   "source": 1
+  },
+  {
+   "name": "Temporal Cloud",
+   "catalog": "temporal",
+   "purpose": "Flex",
+   "location": "USA",
+   "from": "list",
+   "quote": "Temporal Cloud Flex Temporal Cloud schedules and executes the customer defined workflows for specific Twilio Products and Services USA Temporal Cloud Data Security",
+   "source": 1
+  },
+  {
+   "name": "VoiceBase",
+   "purpose": "Programmable Voice; Flex",
+   "location": "USA",
+   "from": "list",
+   "quote": "VoiceBase Programmable Voice; Flex VoiceBase transcribes voice media into text via automated speech recognition as enabled by customers for specific Twilio Products and Services USA Trust Center VoiceBase Help Center",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "All Twilio Products",
+   "location": "United States The European Economic Area The United Kingdom Japan Australia",
+   "from": "list",
+   "quote": "Zendesk All Twilio Products Zedesk provides customer Support chat/messaging solutions for Twilio Products and Services United States The European Economic Area The United Kingdom Japan Australia Zendesk Privacy Zendesk Trust Centre",
+   "source": 1
+  },
+  {
+   "name": "DataBank",
+   "purpose": "Sendgrid Services",
+   "location": "North America",
+   "from": "list",
+   "quote": "DataBank Sendgrid Services Hosting services and storage. North America Databank Trust Centre",
+   "source": 1
+  },
+  {
+   "name": "Lumen",
+   "purpose": "Sendgrid Services",
+   "location": "North America",
+   "from": "list",
+   "quote": "Lumen Sendgrid Services Hosting services and storage. North America Lumen Privacy Center",
+   "source": 1
+  },
+  {
+   "name": "Digital Realty",
+   "purpose": "Sendgrid Services",
+   "location": "North America / EU",
+   "from": "list",
+   "quote": "Digital Realty Sendgrid Services Hosting services and storage. North America / EU Digital Realty Privacy Centre",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "All Services",
+   "location": "USA*",
+   "from": "list",
+   "quote": "Twilio Inc. All Services If Twilio Inc. is not the Twilio party to the agreement, then Twilio Inc. is acting as a sub-processor for that Twilio party. (For example. If you are contracting with Twilio Ireland Ltd, then Twilio Inc. is acting as a sub-processor for the provision of the services.) Provision of the Twilio Services USA* Data Privacy ; Data Security",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.twilio.com/en-us/trust-center",
+  "subprocessors": "https://www.twilio.com/en-us/legal/sub-processors"
+ }
+}

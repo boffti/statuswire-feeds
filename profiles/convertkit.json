@@ -1,0 +1,47 @@
+{
+ "id": "convertkit",
+ "domain": "kit.com",
+ "sources": [
+  {
+   "url": "https://kit.com/",
+   "read": "2026-12-21",
+   "sha256": "c9c5df2018d2e253ac668621e06191da716441fbf62f9f42ba0ab2d684b16bfd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Kit (formerly ConvertKit) is the creator-first email marketing and newsletter platform. Grow your audience, automate campaigns, and sell without burnout.",
+  "quote": "Kit (formerly ConvertKit) is the creator-first email marketing and newsletter platform. Grow your audience, automate campaigns, and sell without burnout.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kit.com/",
+   "https://kit.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kit.com/",
+   "https://kit.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kit.com/",
+   "https://kit.com/llms.txt",
+   "https://kit.com/privacy",
+   "https://kit.com/about",
+   "https://kit.com/sitemap_index.xml",
+   "https://kit.com/sitemap/page-sitemap.xml",
+   "https://kit.com/sitemap/post-sitemap-1.xml",
+   "https://kit.com/sitemap/post-sitemap-2.xml",
+   "https://kit.com/sitemap/stories-sitemap.xml",
+   "https://kit.com/sitemap/press-release-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

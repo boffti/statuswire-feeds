@@ -1,0 +1,34 @@
+{
+ "id": "nxcloud",
+ "domain": "nx.app",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://nx.app/",
+   "https://www.nx.app/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://nx.app/",
+   "https://www.nx.app/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://nx.app/",
+   "https://www.nx.app/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://nx.app/",
+   "https://www.nx.app/"
+  ]
+ },
+ "lists": {}
+}

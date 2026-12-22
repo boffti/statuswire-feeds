@@ -1,0 +1,625 @@
+{
+ "id": "aws",
+ "domain": "aws.amazon.com",
+ "sources": [
+  {
+   "url": "https://aws.amazon.com/",
+   "read": "2026-12-21",
+   "sha256": "a2cb7058b45947459f2eff96e0966b50ddae3ade8e2ab6aa2310c8c40691f0db",
+   "how": "home"
+  },
+  {
+   "url": "https://aws.amazon.com/compliance/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "8b3428b80029ceb1f496c7c508db4889b3ef7d17af8aa49df442441dc66f3de7",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Amazon Web Services offers reliable, scalable, and inexpensive cloud computing services. Free to join, pay only for what you use.",
+  "quote": "Amazon Web Services offers reliable, scalable, and inexpensive cloud computing services. Free to join, pay only for what you use.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://aws.amazon.com/",
+   "https://aws.amazon.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://aws.amazon.com/",
+   "https://aws.amazon.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "A100 ROW GmbH",
+   "location": "Germany AWS Region: Europe (Frankfurt)",
+   "from": "list",
+   "quote": "A100 ROW GmbH Germany AWS Region: Europe (Frankfurt)",
+   "source": 1
+  },
+  {
+   "name": "A100 ROW Servicos De Dados Brasil Ltda.",
+   "location": "Brazil AWS Region: South America (Sao Paulo)",
+   "from": "list",
+   "quote": "A100 ROW Servicos De Dados Brasil Ltda. Brazil AWS Region: South America (Sao Paulo)",
+   "source": 1
+  },
+  {
+   "name": "A100 ROW, Inc.",
+   "location": "USA",
+   "from": "list",
+   "quote": "A100 ROW, Inc. USA",
+   "source": 1
+  },
+  {
+   "name": "ADS Turkey Veritabanı Hizmetleri Limited Şirketi",
+   "location": "Turkey",
+   "from": "list",
+   "quote": "ADS Turkey Veritabanı Hizmetleri Limited Şirketi Turkey",
+   "source": 1
+  },
+  {
+   "name": "Amazon Asia-Pacific Resources Private Limited",
+   "location": "Singapore AWS Region: Asia Pacific (Singapore)",
+   "from": "list",
+   "quote": "Amazon Asia-Pacific Resources Private Limited Singapore AWS Region: Asia Pacific (Singapore)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Corporate Services Korea LLC",
+   "location": "Korea AWS Region: Asia Pacific (Seoul)",
+   "from": "list",
+   "quote": "Amazon Corporate Services Korea LLC Korea AWS Region: Asia Pacific (Seoul)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Corporate Services Pty, Ltd",
+   "location": "Australia AWS Region: Asia Pacific (Sydney)",
+   "from": "list",
+   "quote": "Amazon Corporate Services Pty, Ltd Australia AWS Region: Asia Pacific (Sydney)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Argentina S.R.L.",
+   "location": "Argentina",
+   "from": "list",
+   "quote": "Amazon Data Services Argentina S.R.L. Argentina",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Austria GmbH",
+   "location": "Austria",
+   "from": "list",
+   "quote": "Amazon Data Services Austria GmbH Austria",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Bahrain W.L.L.",
+   "location": "Bahrain AWS Region: Middle East (Bahrain)",
+   "from": "list",
+   "quote": "Amazon Data Services Bahrain W.L.L. Bahrain AWS Region: Middle East (Bahrain)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Belgium SRL",
+   "location": "Belgium",
+   "from": "list",
+   "quote": "Amazon Data Services Belgium SRL Belgium",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Bulgaria LLC",
+   "location": "Bulgaria",
+   "from": "list",
+   "quote": "Amazon Data Services Bulgaria LLC Bulgaria",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Canada, Inc.",
+   "location": "Canada AWS Region: Canada (Central)",
+   "from": "list",
+   "quote": "Amazon Data Services Canada, Inc. Canada AWS Region: Canada (Central)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Colombia S.A.S.",
+   "location": "Colombia",
+   "from": "list",
+   "quote": "Amazon Data Services Colombia S.A.S. Colombia",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Costa Rica S.R.L.",
+   "location": "Costa Rica",
+   "from": "list",
+   "quote": "Amazon Data Services Costa Rica S.R.L. Costa Rica",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Czech Republic s.r.o.",
+   "location": "Czech Republic",
+   "from": "list",
+   "quote": "Amazon Data Services Czech Republic s.r.o. Czech Republic",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Denmark ApS",
+   "location": "Denmark",
+   "from": "list",
+   "quote": "Amazon Data Services Denmark ApS Denmark",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Ecuador AMZNECU Cia. Ltda.",
+   "location": "Ecuador",
+   "from": "list",
+   "quote": "Amazon Data Services Ecuador AMZNECU Cia. Ltda. Ecuador",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Egypt LLC",
+   "location": "Egypt",
+   "from": "list",
+   "quote": "Amazon Data Services Egypt LLC Egypt",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Emirates LLC",
+   "location": "United Arab Emirates AWS Region: Middle East (UAE)",
+   "from": "list",
+   "quote": "Amazon Data Services Emirates LLC United Arab Emirates AWS Region: Middle East (UAE)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Estonia OÜ",
+   "location": "Estonia",
+   "from": "list",
+   "quote": "Amazon Data Services Estonia OÜ Estonia",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Finland Oy",
+   "location": "Finland",
+   "from": "list",
+   "quote": "Amazon Data Services Finland Oy Finland",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services France SAS",
+   "location": "France AWS Region: Europe (Paris)",
+   "from": "list",
+   "quote": "Amazon Data Services France SAS France AWS Region: Europe (Paris)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Greece Single-Member AE",
+   "location": "Greece",
+   "from": "list",
+   "quote": "Amazon Data Services Greece Single-Member AE Greece",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Hong Kong Limited",
+   "location": "Hong Kong AWS Region: Asia Pacific (Hong Kong)",
+   "from": "list",
+   "quote": "Amazon Data Services Hong Kong Limited Hong Kong AWS Region: Asia Pacific (Hong Kong)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Hungary Korlátolt Felelősségű Társaság",
+   "location": "Hungary",
+   "from": "list",
+   "quote": "Amazon Data Services Hungary Korlátolt Felelősségű Társaság Hungary",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services, Inc.",
+   "location": "USA AWS Region: US East (Northern Virginia) / US East (Ohio) / US West (Northern California) / US West (Oregon)",
+   "from": "list",
+   "quote": "Amazon Data Services, Inc. USA AWS Region: US East (Northern Virginia) / US East (Ohio) / US West (Northern California) / US West (Oregon)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services India Private Limited",
+   "location": "India AWS Region: Asia Pacific (Mumbai)",
+   "from": "list",
+   "quote": "Amazon Data Services India Private Limited India AWS Region: Asia Pacific (Mumbai)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Ireland Limited",
+   "location": "Ireland AWS Region: Europe (Ireland)",
+   "from": "list",
+   "quote": "Amazon Data Services Ireland Limited Ireland AWS Region: Europe (Ireland)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Israel Ltd",
+   "location": "Israel",
+   "from": "list",
+   "quote": "Amazon Data Services Israel Ltd Israel",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Italy S.R.L",
+   "location": "Italy AWS Region: Europe (Milan)",
+   "from": "list",
+   "quote": "Amazon Data Services Italy S.R.L Italy AWS Region: Europe (Milan)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Japan G.K.",
+   "location": "Japan AWS Region: Asia Pacific (Osaka) / Asia Pacific (Tokyo)",
+   "from": "list",
+   "quote": "Amazon Data Services Japan G.K. Japan AWS Region: Asia Pacific (Osaka) / Asia Pacific (Tokyo)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Kenya Limited",
+   "location": "Kenya",
+   "from": "list",
+   "quote": "Amazon Data Services Kenya Limited Kenya",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Malaysia Sdn. Bhd.",
+   "location": "Malaysia",
+   "from": "list",
+   "quote": "Amazon Data Services Malaysia Sdn. Bhd. Malaysia",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Morocco S.A.R.L.",
+   "location": "Morocco",
+   "from": "list",
+   "quote": "Amazon Data Services Morocco S.A.R.L. Morocco",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Muscat LLC",
+   "location": "Oman",
+   "from": "list",
+   "quote": "Amazon Data Services Muscat LLC Oman",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services MX, S. de R.L. de C.V.",
+   "location": "Mexico",
+   "from": "list",
+   "quote": "Amazon Data Services MX, S. de R.L. de C.V. Mexico",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Netherlands N.V.",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Amazon Data Services Netherlands N.V. Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services New Zealand Limited",
+   "location": "New Zealand",
+   "from": "list",
+   "quote": "Amazon Data Services New Zealand Limited New Zealand",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Nigeria Limited",
+   "location": "Nigeria",
+   "from": "list",
+   "quote": "Amazon Data Services Nigeria Limited Nigeria",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Norway AS",
+   "location": "Norway",
+   "from": "list",
+   "quote": "Amazon Data Services Norway AS Norway",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Panama, S. de R.L.",
+   "location": "Panama",
+   "from": "list",
+   "quote": "Amazon Data Services Panama, S. de R.L. Panama",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Philippines, Inc.",
+   "location": "Philippines",
+   "from": "list",
+   "quote": "Amazon Data Services Philippines, Inc. Philippines",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Portugal, Lda",
+   "location": "Portugal",
+   "from": "list",
+   "quote": "Amazon Data Services Portugal, Lda Portugal",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Doha SPC LLC",
+   "location": "Qatar",
+   "from": "list",
+   "quote": "Amazon Data Services Doha SPC LLC Qatar",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Romania S.R.L.",
+   "location": "Romania",
+   "from": "list",
+   "quote": "Amazon Data Services Romania S.R.L. Romania",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Rwanda Limited",
+   "location": "Rwanda",
+   "from": "list",
+   "quote": "Amazon Data Services Rwanda Limited Rwanda",
+   "source": 1
+  },
+  {
+   "name": "Data Services Saudi Arabia Limited One Person Company",
+   "location": "Saudi Arabia",
+   "from": "list",
+   "quote": "Data Services Saudi Arabia Limited One Person Company Saudi Arabia",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services South Africa (Pty) Ltd",
+   "location": "South Africa AWS Region: South Africa (Cape Town)",
+   "from": "list",
+   "quote": "Amazon Data Services South Africa (Pty) Ltd South Africa AWS Region: South Africa (Cape Town)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Lanka (Private) Limited",
+   "location": "Sri Lanka",
+   "from": "list",
+   "quote": "Amazon Data Services Lanka (Private) Limited Sri Lanka",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Spain, S.L.U.",
+   "location": "Spain AWS Region: Europe (Spain)",
+   "from": "list",
+   "quote": "Amazon Data Services Spain, S.L.U. Spain AWS Region: Europe (Spain)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Sweden AB",
+   "location": "Sweden AWS Region: Europe (Stockholm)",
+   "from": "list",
+   "quote": "Amazon Data Services Sweden AB Sweden AWS Region: Europe (Stockholm)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Switzerland GmbH",
+   "location": "Switzerland AWS Region: Europe (Zurich)",
+   "from": "list",
+   "quote": "Amazon Data Services Switzerland GmbH Switzerland AWS Region: Europe (Zurich)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Taiwan Limited",
+   "location": "Taiwan",
+   "from": "list",
+   "quote": "Amazon Data Services Taiwan Limited Taiwan",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services (Thailand) Limited",
+   "location": "Thailand",
+   "from": "list",
+   "quote": "Amazon Data Services (Thailand) Limited Thailand",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services UK Limited",
+   "location": "UK AWS Region: Europe (London)",
+   "from": "list",
+   "quote": "Amazon Data Services UK Limited UK AWS Region: Europe (London)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Vietnam Company Limited",
+   "location": "Vietnam",
+   "from": "list",
+   "quote": "Amazon Data Services Vietnam Company Limited Vietnam",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services Zagreb d.o.o.",
+   "location": "Croatia",
+   "from": "list",
+   "quote": "Amazon Data Services Zagreb d.o.o. Croatia",
+   "source": 1
+  },
+  {
+   "name": "Amazon Technological Services SAS",
+   "location": "France AWS Region: Europe (Paris)",
+   "from": "list",
+   "quote": "Amazon Technological Services SAS France AWS Region: Europe (Paris)",
+   "source": 1
+  },
+  {
+   "name": "PT Amazon Data Services Indonesia",
+   "location": "Indonesia",
+   "from": "list",
+   "quote": "PT Amazon Data Services Indonesia Indonesia",
+   "source": 1
+  },
+  {
+   "name": "Servicios Amazon Data Services Chile SpA.",
+   "location": "Chile",
+   "from": "list",
+   "quote": "Servicios Amazon Data Services Chile SpA. Chile",
+   "source": 1
+  },
+  {
+   "name": "Servicios Amazon Data Services Peru SRL",
+   "location": "Peru",
+   "from": "list",
+   "quote": "Servicios Amazon Data Services Peru SRL Peru",
+   "source": 1
+  },
+  {
+   "name": "Twitch Interactive, Inc. (for Amazon Interactive Video Service only)",
+   "catalog": "twitch",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twitch Interactive, Inc. (for Amazon Interactive Video Service only) USA",
+   "source": 1
+  },
+  {
+   "name": "AMCS LLC (USA)",
+   "purpose": "Alexa Communication Amazon Chime PSTN Amazon Connect PSTN",
+   "from": "list",
+   "quote": "AMCS LLC (USA) Alexa Communication Amazon Chime PSTN Amazon Connect PSTN Seller and provider of the AWS service listed to the left for all customers (except for customers based in Singapore)",
+   "source": 1
+  },
+  {
+   "name": "AMCS SG Private Limited (Singapore)",
+   "purpose": "Amazon Connect PSTN AWS End User Messaging Amazon Pinpoint Amazon Simple Email Service Amazon Simple Notification Service",
+   "from": "list",
+   "quote": "AMCS SG Private Limited (Singapore) Amazon Connect PSTN AWS End User Messaging Amazon Pinpoint Amazon Simple Email Service Amazon Simple Notification Service Seller and provider of the AWS services listed to the left for customers based in Singapore",
+   "source": 1
+  },
+  {
+   "name": "Amazon.com Services LLC",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon.com Services LLC USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services SA (Pty) Ltd",
+   "location": "South Africa",
+   "from": "list",
+   "quote": "Amazon Data Services SA (Pty) Ltd South Africa",
+   "source": 1
+  },
+  {
+   "name": "Amazon Development Centre (India) Private Limited",
+   "location": "India",
+   "from": "list",
+   "quote": "Amazon Development Centre (India) Private Limited India",
+   "source": 1
+  },
+  {
+   "name": "Amazon Development Centre Ireland Limited",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Amazon Development Centre Ireland Limited Ireland",
+   "source": 1
+  },
+  {
+   "name": "Amazon Development Centre (South Africa) (Proprietary) Limited",
+   "location": "South Africa",
+   "from": "list",
+   "quote": "Amazon Development Centre (South Africa) (Proprietary) Limited South Africa",
+   "source": 1
+  },
+  {
+   "name": "Amazon Internet Services Private Limited",
+   "location": "India",
+   "from": "list",
+   "quote": "Amazon Internet Services Private Limited India",
+   "source": 1
+  },
+  {
+   "name": "Amazon Support Services Costa Rica, SRL",
+   "location": "Costa Rica",
+   "from": "list",
+   "quote": "Amazon Support Services Costa Rica, SRL Costa Rica",
+   "source": 1
+  },
+  {
+   "name": "Elemental Technologies LLC",
+   "location": "USA",
+   "from": "list",
+   "quote": "Elemental Technologies LLC USA",
+   "source": 1
+  },
+  {
+   "name": "Souq.com for E-Commerce LLC",
+   "location": "Egypt",
+   "from": "list",
+   "quote": "Souq.com for E-Commerce LLC Egypt",
+   "source": 1
+  },
+  {
+   "name": "250ok Inc. ——————————————— Email Data Source, Inc.",
+   "purpose": "Amazon Pinpoint",
+   "location": "Brazil United Kingdom USA",
+   "from": "list",
+   "quote": "Amazon Pinpoint Brazil United Kingdom USA 250ok Inc. ——————————————— Email Data Source, Inc. Email deliverability metrics",
+   "source": 1
+  },
+  {
+   "name": "Meta Platforms, Inc. ——————————————— Meta Platforms Ireland Ltd.",
+   "purpose": "AWS End User Messaging**",
+   "location": "USA",
+   "from": "list",
+   "quote": "AWS End User Messaging** USA Meta Platforms, Inc. ——————————————— Meta Platforms Ireland Ltd. WhatsApp messaging ——————————————— WhatsApp messaging",
+   "source": 1
+  },
+  {
+   "name": "Environmental Systems Research Institute, Inc.",
+   "purpose": "Amazon Location Service",
+   "location": "Australia Germany USA",
+   "from": "list",
+   "quote": "Amazon Location Service Australia Germany USA Environmental Systems Research Institute, Inc. Geolocation (maps and points of interest)",
+   "source": 1
+  },
+  {
+   "name": "Grabtaxi Holdings Pte Ltd ——————————————— HERE North America, LLC",
+   "purpose": "Amazon Location Service AWS IoT Core*",
+   "location": "Ireland Japan Singapore USA",
+   "from": "list",
+   "quote": "Amazon Location Service AWS IoT Core* Ireland Japan Singapore USA Grabtaxi Holdings Pte Ltd ——————————————— HERE North America, LLC Geolocation (maps and places) ——————————————— Geolocation (maps and places)",
+   "source": 1
+  },
+  {
+   "name": "Key-Systems GmbH",
+   "purpose": "Amazon Route 53",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Amazon Route 53 Germany Key-Systems GmbH Domain registration",
+   "source": 1
+  },
+  {
+   "name": "Amazon Data Services European Sovereign Cloud GmbH",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Amazon Data Services European Sovereign Cloud GmbH Germany",
+   "source": 1
+  },
+  {
+   "name": "Nexmo Inc. (now Vonage Holdings Corp.) Sinch Americas Inc. TeleSign Corporation Twilio, Inc.",
+   "purpose": "AWS End User Messaging* Amazon Simple Notification Service*",
+   "location": "Belgium Germany Ireland Sweden",
+   "from": "list",
+   "quote": "AWS End User Messaging* Amazon Simple Notification Service* Belgium Germany Ireland Sweden Nexmo Inc. (now Vonage Holdings Corp.) Sinch Americas Inc. TeleSign Corporation Twilio, Inc. A2P messaging",
+   "source": 1
+  },
+  {
+   "name": "Environmental Systems Research Institute, Inc. HERE North America, LLC",
+   "purpose": "Amazon Location Service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Location Service USA Environmental Systems Research Institute, Inc. HERE North America, LLC Geolocation (maps and points of interest) Geolocation (maps and places)",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://aws.amazon.com/trust-center/?nc2=h_dsc_aa_trc",
+  "subprocessors": "https://aws.amazon.com/compliance/sub-processors/"
+ }
+}

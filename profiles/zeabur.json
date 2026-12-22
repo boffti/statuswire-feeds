@@ -1,0 +1,47 @@
+{
+ "id": "zeabur",
+ "domain": "zeabur.com",
+ "sources": [
+  {
+   "url": "https://zeabur.com/",
+   "read": "2026-12-21",
+   "sha256": "0fccd8a99f6941783c1511b8a989fa88d0ae96136187d65fb96e85072927ef4e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AI writes your code. Zeabur Agent runs your infra.",
+  "quote": "AI writes your code. Zeabur Agent runs your infra.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zeabur.com/",
+   "https://zeabur.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zeabur.com/",
+   "https://zeabur.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zeabur.com/",
+   "https://zeabur.com/llms.txt",
+   "https://zeabur.com/docs/legal/privacy",
+   "https://zeabur.com/about",
+   "https://zeabur.com/sitemap_index.xml",
+   "https://zeabur.com/sitemap.xml",
+   "https://zeabur.com/blogs/sitemap.xml",
+   "https://zeabur.com/changelogs/sitemap.xml",
+   "https://zeabur.com/providers/sitemap.xml",
+   "https://zeabur.com/templates/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

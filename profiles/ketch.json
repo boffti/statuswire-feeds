@@ -1,0 +1,48 @@
+{
+ "id": "ketch",
+ "domain": "ketch.com",
+ "sources": [
+  {
+   "url": "https://www.ketch.com/",
+   "read": "2026-12-21",
+   "sha256": "0480da8144ee4d6f2d38f49ad2bd7ab071a6cac7c1626e9786bd3d2317a39467",
+   "how": "home"
+  },
+  {
+   "url": "https://www.ketch.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "86a1dbf87223188ad88785c814424cbb3e31009a9d1c3c4e2b5a40b69250c819",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Ketch is enterprise data privacy management software for consent, DSARs, data mapping, AI and assessments—built for GDPR, CCPA, and US state laws. Start free.",
+  "quote": "Ketch is enterprise data privacy management software for consent, DSARs, data mapping, AI and assessments—built for GDPR, CCPA, and US state laws. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Ketch permissioning infrastructure helps businesses collect and use people's data responsibly and keep it AI-ready.",
+  "quote": "Ketch permissioning infrastructure helps businesses collect and use people's data responsibly and keep it AI-ready.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ketch.com/",
+   "https://www.ketch.com/llms.txt",
+   "https://www.ketch.com/resources/gartner-magic-quadrant-for-privacy-ux-2026-report",
+   "https://trust.ketch.com/",
+   "https://www.ketch.com/solutions/security",
+   "https://www.ketch.com/about",
+   "https://www.ketch.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.ketch.com/"
+ }
+}

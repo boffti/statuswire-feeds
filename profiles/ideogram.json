@@ -1,0 +1,41 @@
+{
+ "id": "ideogram",
+ "domain": "ideogram.ai",
+ "sources": [
+  {
+   "url": "https://ideogram.ai/",
+   "read": "2026-12-21",
+   "sha256": "720099856a3f0842924a63af76b6a04aad863370aeb1b04dd0aa433923e594d4",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Ideogram is a generative media platform for AI image generation and editing. Use its AI image generator, editing apps and video models in the app or through one API.",
+  "quote": "Ideogram is a generative media platform for AI image generation and editing. Use its AI image generator, editing apps and video models in the app or through one API.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ideogram.ai/",
+   "https://ideogram.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DesignApplication",
+  "quote": "DesignApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ideogram.ai/",
+   "https://ideogram.ai/llms.txt",
+   "https://ideogram.ai/legal/privacy/",
+   "https://ideogram.ai/features/about/",
+   "https://ideogram.ai/sitemap-index.xml",
+   "https://ideogram.ai/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

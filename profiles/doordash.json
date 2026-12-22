@@ -1,0 +1,34 @@
+{
+ "id": "doordash",
+ "domain": "doordash.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://doordash.com/",
+   "https://www.doordash.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://doordash.com/",
+   "https://www.doordash.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://doordash.com/",
+   "https://www.doordash.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://doordash.com/",
+   "https://www.doordash.com/"
+  ]
+ },
+ "lists": {}
+}

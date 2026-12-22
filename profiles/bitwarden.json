@@ -1,0 +1,211 @@
+{
+ "id": "bitwarden",
+ "domain": "bitwarden.com",
+ "sources": [
+  {
+   "url": "https://bitwarden.com/",
+   "read": "2026-12-21",
+   "sha256": "bcb56f2c7d070d85c3189e3b9a80e680f646e6fc0135560abffaad1e43601355",
+   "how": "home"
+  },
+  {
+   "url": "https://bitwarden.com/help/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "c8509c9b2a9580f7a635c671ce1ed0f9eab9ddcf6fed13f7ccaf1a5dd37bc7a7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Bitwarden is the trusted, open source password manager for individuals, teams, and enterprises. Securely store, share, and manage passwords, passkeys, and secrets. Free to start.",
+  "quote": "Bitwarden is the trusted, open source password manager for individuals, teams, and enterprises. Securely store, share, and manage passwords, passkeys, and secrets. Free to start.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Bitwarden is the trusted, open source password manager for individuals, teams, and enterprises.",
+  "quote": "Bitwarden is the trusted, open source password manager for individuals, teams, and enterprises.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bitwarden.com/",
+   "https://bitwarden.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Hosting infrastructure",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Microsoft Corporation Hosting infrastructure USA, EU",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting infrastructure USA",
+   "source": 1
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "purpose": "Hosting infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fastly, Inc. Hosting infrastructure USA",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Communication tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google, LLC Communication tools USA",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Collaboration tool",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Collaboration tool USA",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc. (SendGrid)",
+   "catalog": "twilio",
+   "purpose": "Email service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio, Inc. (SendGrid) Email service provider USA",
+   "source": 1
+  },
+  {
+   "name": "Freshworks, Inc.",
+   "purpose": "Customer relationship management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Freshworks, Inc. Customer relationship management USA",
+   "source": 1
+  },
+  {
+   "name": "ChartMogul CMTDE GmbH & Co. KG",
+   "purpose": "Sales analytics",
+   "location": "Germany",
+   "from": "list",
+   "quote": "ChartMogul CMTDE GmbH & Co. KG Sales analytics Germany",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment processing USA",
+   "source": 1
+  },
+  {
+   "name": "Paypal, Inc. including Braintree division",
+   "catalog": "paypal",
+   "purpose": "Payment processing, Payment gateway",
+   "location": "USA",
+   "from": "list",
+   "quote": "Paypal, Inc. including Braintree division Payment processing, Payment gateway USA",
+   "source": 1
+  },
+  {
+   "name": "BitPay, Inc.",
+   "purpose": "Payment processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "BitPay, Inc. Payment processing USA",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Infrastructure monitoring",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Datadog, Inc. Infrastructure monitoring USA, EU",
+   "source": 1
+  },
+  {
+   "name": "Hubspot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "Communication tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hubspot, Inc. Communication tools USA",
+   "source": 1
+  },
+  {
+   "name": "Outreach Corporation",
+   "purpose": "Communication tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Outreach Corporation Communication tools USA",
+   "source": 1
+  },
+  {
+   "name": "Nooks Communications, Inc.",
+   "purpose": "Communication tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Nooks Communications, Inc. Communication tools USA",
+   "source": 1
+  },
+  {
+   "name": "6Sense Insights, Inc.",
+   "purpose": "Account-based marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "6Sense Insights, Inc. Account-based marketing USA",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn Corporation",
+   "catalog": "linkedin",
+   "purpose": "Business development/Communication tool",
+   "location": "USA",
+   "from": "list",
+   "quote": "LinkedIn Corporation Business development/Communication tool USA",
+   "source": 1
+  },
+  {
+   "name": "Zapier, Inc.",
+   "catalog": "zapier",
+   "purpose": "Workflow automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zapier, Inc. Workflow automation USA",
+   "source": 1
+  },
+  {
+   "name": "Lusha Systems Inc.",
+   "catalog": "lusha",
+   "purpose": "Sales intelligence",
+   "location": "USA",
+   "from": "list",
+   "quote": "Lusha Systems Inc. Sales intelligence USA",
+   "source": 1
+  },
+  {
+   "name": "GNAU, Inc. d/b/a Rillet",
+   "purpose": "Finance analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "GNAU, Inc. d/b/a Rillet Finance analytics USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://bitwarden.com/help/subprocessors/"
+ }
+}

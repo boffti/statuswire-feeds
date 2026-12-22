@@ -1,0 +1,53 @@
+{
+ "id": "buffer",
+ "domain": "buffer.com",
+ "sources": [
+  {
+   "url": "https://buffer.com/",
+   "read": "2026-12-21",
+   "sha256": "9a50a2b5dc779a744b8e1ac13e4b00e7e615b5b0b98b0d09747c92c122fc97e9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Use Buffer to manage your social media so that you can create and share your content everywhere, consistently. Try our forever free plan or upgrade for more.",
+  "quote": "Use Buffer to manage your social media so that you can create and share your content everywhere, consistently. Try our forever free plan or upgrade for more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buffer.com/",
+   "https://buffer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buffer.com/",
+   "https://buffer.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buffer.com/",
+   "https://buffer.com/llms.txt",
+   "https://buffer.com/legal",
+   "https://buffer.com/legal#privacy-policy",
+   "https://buffer.com/about",
+   "https://buffer.com/sitemap.xml",
+   "https://buffer.com/es/sitemap.xml",
+   "https://buffer.com/fr/sitemap.xml",
+   "https://buffer.com/de/sitemap.xml",
+   "https://buffer.com/it/sitemap.xml",
+   "https://buffer.com/nl/sitemap.xml",
+   "https://buffer.com/pt/sitemap.xml",
+   "https://buffer.com/resources/sitemap.xml",
+   "https://buffer.com/resources/sitemap-posts.xml",
+   "https://buffer.com/resources/sitemap-authors.xml",
+   "https://buffer.com/resources/sitemap-tags.xml"
+  ]
+ },
+ "lists": {}
+}

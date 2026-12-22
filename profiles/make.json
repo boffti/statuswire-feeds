@@ -1,0 +1,49 @@
+{
+ "id": "make",
+ "domain": "make.com",
+ "sources": [
+  {
+   "url": "https://www.make.com/",
+   "read": "2026-12-21",
+   "sha256": "9f1d4d2ba04b047b315096a7a344e06f7028866d205dc8355309492c23470722",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Automate your work. Make allows you to visually build, scale and automate AI and agentic workflows. User friendly no-code integration tool. Try it now for free!",
+  "quote": "Automate your work. Make allows you to visually build, scale and automate AI and agentic workflows. User friendly no-code integration tool. Try it now for free!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://make.com/",
+   "https://www.make.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://make.com/",
+   "https://www.make.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://make.com/",
+   "https://www.make.com/llms.txt",
+   "https://www.make.com/privacy-notice",
+   "https://www.make.com/security",
+   "https://www.make.com/about",
+   "https://www.make.com/sitemaps/index.xml",
+   "https://www.make.com/sitemaps/static.xml",
+   "https://www.make.com/sitemaps/ab-pages.xml",
+   "https://www.make.com/sitemaps/templates.xml",
+   "https://www.make.com/sitemaps/integrations.xml",
+   "https://www.make.com/sitemaps/integration-categories.xml",
+   "https://www.make.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

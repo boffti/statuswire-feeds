@@ -1,0 +1,97 @@
+{
+ "id": "coda",
+ "domain": "coda.io",
+ "sources": [
+  {
+   "url": "https://coda.io/",
+   "read": "2026-12-21",
+   "sha256": "f932cb84865a6e02423a6c77ea39de542be368d166b779c8afa8aa3dd1e530a6",
+   "how": "home"
+  },
+  {
+   "url": "https://superhuman.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "34a1322d28b4513ef021346cd6b596982c7d03dfcb39c67177626e0b168934c5",
+   "via": "https://coda.io/trust",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Coda is an all-in-one platform that blends the flexibility of docs, structure of spreadsheets, power of applications, and intelligence of AI.",
+  "quote": "Coda is an all-in-one platform that blends the flexibility of docs, structure of spreadsheets, power of applications, and intelligence of AI.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coda.io/",
+   "https://coda.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coda.io/",
+   "https://coda.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Superhuman",
+   "catalog": "superhuman",
+   "from": "list",
+   "quote": "Superhuman Platform Inc. Country: USA",
+   "source": 1
+  },
+  {
+   "name": "Grammarly",
+   "catalog": "grammarly",
+   "from": "list",
+   "quote": "Grammarly Germany GmbH Country: Germany",
+   "source": 1
+  },
+  {
+   "name": "Grammarly",
+   "catalog": "grammarly",
+   "from": "list",
+   "quote": "Grammarly Poland Sp z.o.o. Country: Poland",
+   "source": 1
+  },
+  {
+   "name": "Limited",
+   "from": "list",
+   "quote": "Limited Liability Company “Grammarly Ukraine” Country: Ukraine",
+   "source": 1
+  },
+  {
+   "name": "Grammarly",
+   "catalog": "grammarly",
+   "from": "list",
+   "quote": "Grammarly Canada LLC Country: Canada",
+   "source": 1
+  },
+  {
+   "name": "Grammarly",
+   "catalog": "grammarly",
+   "from": "list",
+   "quote": "Grammarly Inc. Country: USA",
+   "source": 1
+  },
+  {
+   "name": "Superhuman",
+   "catalog": "superhuman",
+   "from": "list",
+   "quote": "Superhuman Labs LLC Country: USA",
+   "source": 1
+  },
+  {
+   "name": "GPTZero, LLC",
+   "from": "list",
+   "quote": "GPTZero, LLC Country: USA, Canada",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://superhuman.com/legal/subprocessors"
+ }
+}

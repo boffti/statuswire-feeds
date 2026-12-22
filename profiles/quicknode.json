@@ -1,0 +1,54 @@
+{
+ "id": "quicknode",
+ "domain": "quicknode.com",
+ "sources": [
+  {
+   "url": "https://www.quicknode.com/",
+   "read": "2026-12-21",
+   "sha256": "8c6f185f7195361b55ecc805232b04091abcf11668c9ac1e1e68083615b57854",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The fastest RPC is now the whole stack: nodes, real-time streams, indexed data, and trading execution from one Quicknode account. Measured, not claimed.",
+  "quote": "The fastest RPC is now the whole stack: nodes, real-time streams, indexed data, and trading execution from one Quicknode account. Measured, not claimed.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://quicknode.com/",
+   "https://www.quicknode.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://quicknode.com/",
+   "https://www.quicknode.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://quicknode.com/",
+   "https://www.quicknode.com/llms.txt",
+   "https://www.quicknode.com/privacy",
+   "https://www.quicknode.com/security",
+   "https://www.quicknode.com/about",
+   "https://www.quicknode.com/sitemap.xml",
+   "https://www.quicknode.com/toolkit/smart-contracts/sitemap.xml",
+   "https://www.quicknode.com/docs/sitemap.xml",
+   "https://www.quicknode.com/guides/sitemap.xml",
+   "https://www.quicknode.com/blog/sitemap.xml",
+   "https://www.quicknode.com/en/sitemap.xml",
+   "https://www.quicknode.com/zh/sitemap.xml",
+   "https://www.quicknode.com/ko/sitemap.xml",
+   "https://www.quicknode.com/es/sitemap.xml",
+   "https://www.quicknode.com/zh-tw/sitemap.xml",
+   "https://www.quicknode.com/ja/sitemap.xml",
+   "https://www.quicknode.com/de/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

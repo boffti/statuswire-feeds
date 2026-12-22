@@ -1,0 +1,232 @@
+{
+ "id": "chargebee",
+ "domain": "chargebee.com",
+ "sources": [
+  {
+   "url": "https://www.chargebee.com/",
+   "read": "2026-12-21",
+   "sha256": "57b78f1db5b8fb25f7982e6180bb51f09c1f68d9aceb11c4a46a53846e728a6f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.chargebee.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "65f47929ae1d1ed544a08fa87f685b76ef9007b73b3d92e8465af793b3ba9980",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.chargebee.com/privacy/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "5cba5284864fbeff80573d4400e8ca98e6d7dadd9fb9cbd1eab96f08ae4837dd",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Chargebee powers billing, pricing, and revenue operations for thousands of businesses. From recurring subscriptions to usage-based AI monetization - every model, one platform.",
+  "quote": "Chargebee powers billing, pricing, and revenue operations for thousands of businesses. From recurring subscriptions to usage-based AI monetization - every model, one platform.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 6,500+ businesses globally.",
+  "quote": "Trusted by 6,500+ businesses globally.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure provider: Utilized for hosting, database management, storage, analytics, and security operations that support and strengthen the Chargebee platform. Additionally, Amazon's AI service, AWS Bedrock, is integrated to power artificial intelligence features within the application.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud infrastructure provider: Utilized for hosting, database management, storage, analytics, and security operations that support and strengthen the Chargebee platform. Additionally, Amazon's AI service, AWS Bedrock, is integrated to power artificial intelligence features within the application. USA Billing, Retention/Growth, RevRec, Receivables, Reveal",
+   "source": 2
+  },
+  {
+   "name": "Twilio Inc. (SendGrid)",
+   "catalog": "twilio",
+   "purpose": "Email delivery service provider: It is used for sending email communications from within the product.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Inc. (SendGrid) Email delivery service provider: It is used for sending email communications from within the product. USA Billing, Receivables",
+   "source": 2
+  },
+  {
+   "name": "Spreedly, Inc.",
+   "purpose": "Payment gateway aggregator and vaulting provider: It is used for connecting with selected payment gateways and processing payments through such gateways. It also securely stores and tokenizes payment card information for gateways connected through Spreedly.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Spreedly, Inc. Payment gateway aggregator and vaulting provider: It is used for connecting with selected payment gateways and processing payments through such gateways. It also securely stores and tokenizes payment card information for gateways connected through Spreedly. USA Billing",
+   "source": 2
+  },
+  {
+   "name": "Basis Theory, Inc.",
+   "purpose": "Provider of card tokenization and vaulting services: Employed to ensure the safe storage, encryption, and tokenization of sensitive data.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Basis Theory, Inc. Provider of card tokenization and vaulting services: Employed to ensure the safe storage, encryption, and tokenization of sensitive data. USA Billing",
+   "source": 2
+  },
+  {
+   "name": "NexForge ANZ Pty Ltd (payFURL)",
+   "purpose": "Payment gateway aggregator: Used to connect with chosen payment gateways and facilitate transaction processing through them.",
+   "location": "Australia",
+   "from": "list",
+   "quote": "NexForge ANZ Pty Ltd (payFURL) Payment gateway aggregator: Used to connect with chosen payment gateways and facilitate transaction processing through them. Australia Billing",
+   "source": 2
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "Integration platform as a service (iPaaS) provider: It is used for building, enabling and managing workflows within Chargebee Billing and between Chargebee Billing and third-party services used by the customers.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Workato, Inc. Integration platform as a service (iPaaS) provider: It is used for building, enabling and managing workflows within Chargebee Billing and between Chargebee Billing and third-party services used by the customers. USA Billing",
+   "source": 2
+  },
+  {
+   "name": "Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "Frontend cloud platform provider: Used to build and deploy web applications and frontend services, including performance optimization and caching. It supports capabilities such as Pricing Pages / Atomic Pricing.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Vercel Inc. Frontend cloud platform provider: Used to build and deploy web applications and frontend services, including performance optimization and caching. It supports capabilities such as Pricing Pages / Atomic Pricing. USA Billing, Retention/Growth",
+   "source": 2
+  },
+  {
+   "name": "MaxMind, Inc.",
+   "purpose": "IP based geolocation provider: It is used for obtaining location information.",
+   "location": "USA",
+   "from": "list",
+   "quote": "MaxMind, Inc. IP based geolocation provider: It is used for obtaining location information. USA Billing",
+   "source": 2
+  },
+  {
+   "name": "Intuition Machines, Inc. (hCaptcha)",
+   "catalog": "hcaptcha",
+   "purpose": "Captcha service provider: It is used as protection against automated bot detection and spam.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Intuition Machines, Inc. (hCaptcha) Captcha service provider: It is used as protection against automated bot detection and spam. USA Billing",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Location service provider (Google Maps API): It is used for auto-completing addresses.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Location service provider (Google Maps API): It is used for auto-completing addresses. USA Billing",
+   "source": 2
+  },
+  {
+   "name": "Freshworks Inc.",
+   "purpose": "Email support and communication platform (Freshdesk): It is used to track and manage customer support interactions through emails.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Freshworks Inc. Email support and communication platform (Freshdesk): It is used to track and manage customer support interactions through emails. USA Billing, Retention/Growth, RevRec, Receivables, Reveal",
+   "source": 2
+  },
+  {
+   "name": "Chat support and communication platform (Freshchat): It is used to track and manage customer support interactions through in-app chat.",
+   "catalog": "freshchat",
+   "purpose": "USA",
+   "location": "Billing, Reveal",
+   "from": "list",
+   "quote": "Chat support and communication platform (Freshchat): It is used to track and manage customer support interactions through in-app chat. USA Billing, Reveal",
+   "source": 2
+  },
+  {
+   "name": "Datajust B.V. (Storecove)",
+   "purpose": "E-invoicing service provider: It is used for generating, transmitting, and managing electronic invoices in compliance with applicable regulations in supported countries.",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Datajust B.V. (Storecove) E-invoicing service provider: It is used for generating, transmitting, and managing electronic invoices in compliance with applicable regulations in supported countries. Ireland Billing",
+   "source": 2
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI service provider: Enables artificial intelligence functionalities directly within the product platform.",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI, LLC AI service provider: Enables artificial intelligence functionalities directly within the product platform. USA Billing, Retention/Growth, Receivables",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "AI service provider (Microsoft Azure OpenAI): Utilized to power integrated artificial intelligence capabilities across the product platform.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Corporation AI service provider (Microsoft Azure OpenAI): Utilized to power integrated artificial intelligence capabilities across the product platform. USA Billing, Retention/Growth, Receivables",
+   "source": 2
+  },
+  {
+   "name": "ClickHouse Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Database analytics provider: It is used for tracking product consumption information and serving as a storage layer and aggregator of usage events. It is used in the delivery of the usage-based billing (UBB) capability.",
+   "location": "USA",
+   "from": "list",
+   "quote": "ClickHouse Inc. Database analytics provider: It is used for tracking product consumption information and serving as a storage layer and aggregator of usage events. It is used in the delivery of the usage-based billing (UBB) capability. USA Billing",
+   "source": 2
+  },
+  {
+   "name": "Functional Softwares, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Error monitoring and performance monitoring service provider: It is used for detecting, tracking, and prioritizing application errors in real time.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Functional Softwares, Inc. (Sentry) Error monitoring and performance monitoring service provider: It is used for detecting, tracking, and prioritizing application errors in real time. USA Billing, Reveal",
+   "source": 2
+  },
+  {
+   "name": "Rollbar, Inc.",
+   "catalog": "rollbar",
+   "purpose": "Error monitoring and performance monitoring service provider: It is used for detecting, tracking, and prioritizing application errors in real time.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Rollbar, Inc. Error monitoring and performance monitoring service provider: It is used for detecting, tracking, and prioritizing application errors in real time. USA Retention/Growth",
+   "source": 2
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Database as a service provider: It is used for storing application and activity logs, including engagement-related information such as emails and internal communications.",
+   "location": "USA",
+   "from": "list",
+   "quote": "MongoDB, Inc. Database as a service provider: It is used for storing application and activity logs, including engagement-related information such as emails and internal communications. USA Receivables",
+   "source": 2
+  },
+  {
+   "name": "Mailgun Technologies Inc.",
+   "catalog": "mailgun",
+   "purpose": "Email delivery service provider: It is used for receiving and forwarding emails to Chargebee Receivables product.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailgun Technologies Inc. Email delivery service provider: It is used for receiving and forwarding emails to Chargebee Receivables product. USA Receivables",
+   "source": 2
+  },
+  {
+   "name": "Hotglue, Inc.",
+   "purpose": "Integration platform as a service (iPaaS) provider: It is used for transforming and transferring data from Chargebee Billing to Chargebee Receivables.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hotglue, Inc. Integration platform as a service (iPaaS) provider: It is used for transforming and transferring data from Chargebee Billing to Chargebee Receivables. USA Receivables",
+   "source": 2
+  },
+  {
+   "name": "Yousign SAS",
+   "purpose": "Electronic signature service provider: It is used for managing electronic signatures on documents.",
+   "location": "EU",
+   "from": "list",
+   "quote": "Yousign SAS Electronic signature service provider: It is used for managing electronic signatures on documents. EU Billing",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.chargebee.com/privacy/sub-processors/"
+ }
+}

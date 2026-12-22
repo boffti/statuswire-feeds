@@ -1,0 +1,158 @@
+{
+ "id": "xero",
+ "domain": "xero.com",
+ "sources": [
+  {
+   "url": "https://www.xero.com/us/",
+   "read": "2026-12-21",
+   "sha256": "55ebb1e3b056986a77cde36047e22ab1b5e27fbef5f663983642a8d247bd9d8c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.xero.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "5dec64ce0886a964492c729de72221ef185a009749509710541646ab6e7b21d4",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.xero.com/au/legal/xero-subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "1e25938374306a28dbf6b1992cf4d9eb88524d1b74e4561cc7b1d92c915e6367",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Xero online accounting software for your business connects you to your bank, accountant, bookkeeper, and other business apps. Start a free trial today.",
+  "quote": "Xero online accounting software for your business connects you to your bank, accountant, bookkeeper, and other business apps. Start a free trial today.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Xero is the all-in-one business management platform for small businesses with 1 to 20 employees, trusted by over 4.6 million subscribers across 12 countries.",
+  "quote": "Xero is the all-in-one business management platform for small businesses with 1 to 20 employees, trusted by over 4.6 million subscribers across 12 countries.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xero.com/",
+   "https://www.xero.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Cloud infrastructure service provider, United States",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, Conversational artificial intelligence services, United States",
+   "source": 2
+  },
+  {
+   "name": "Avalara",
+   "catalog": "avalara",
+   "from": "list",
+   "quote": "Avalara, United States, Sales tax look-up (United States), United States",
+   "source": 2
+  },
+  {
+   "name": "Confluent",
+   "catalog": "confluent",
+   "from": "list",
+   "quote": "Confluent, Cloud infrastructure service provider, United States",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog, Cloud monitoring service provider, United States",
+   "source": 2
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran, Cloud infrastructure services provider, United States",
+   "source": 2
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud Platform, Cloud infrastructure service provider, United States",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "from": "list",
+   "quote": "Mailgun Technologies, Transactional email processing, United States",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Azure, Cloud infrastructure service provider, United States",
+   "source": 2
+  },
+  {
+   "name": "Mixpanel",
+   "catalog": "mixpanel",
+   "from": "list",
+   "quote": "Mixpanel, Platform instrumentation, United States",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, Conversational artificial intelligence services, United States",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake, Cloud infrastructure service provider, United States",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe, Online payment processing, United States",
+   "source": 2
+  },
+  {
+   "name": "Sumo Logic",
+   "catalog": "sumologic",
+   "from": "list",
+   "quote": "Sumo Logic, Cloud monitoring service provider, United States",
+   "source": 2
+  },
+  {
+   "name": "Tink",
+   "catalog": "tink",
+   "from": "list",
+   "quote": "Tink, Bank feed aggregator (UK), United Kingdom",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio Inc, cloud communications provider, United States",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.xero.com/au/legal/xero-subprocessors/"
+ }
+}

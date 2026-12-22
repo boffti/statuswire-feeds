@@ -1,0 +1,52 @@
+{
+ "id": "semaphore",
+ "domain": "semaphoreci.com",
+ "moved": "semaphore.io",
+ "sources": [
+  {
+   "url": "https://semaphore.io/",
+   "read": "2026-12-21",
+   "sha256": "9908f2545fcb6e19d170913b5a347447b64b2e7ba5e9fcea259dc5474e32814f",
+   "how": "home"
+  },
+  {
+   "url": "https://semaphore.io/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "c551c11991038b3a163cfd0feaed43a317bb65c5943953d56619e0946b96627a",
+   "how": "llms"
+  },
+  {
+   "url": "https://semaphore.io/security",
+   "read": "2026-12-21",
+   "sha256": "392b20c8b9f7a4c60751ced759f77517dbc33054598115d55d8dd6c42bd15b31",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Semaphore is an open-source, AI-driven CI/CD platform for building, testing and deploying software, available as cloud, hybrid or self-hosted. Start free.",
+  "quote": "Semaphore is an open-source, AI-driven CI/CD platform for building, testing and deploying software, available as cloud, hybrid or self-hosted. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Semaphore is an open source CI/CD platform for building, testing and deploying software, with interfaces for developers and AI coding agents.",
+  "quote": "Semaphore is an open source CI/CD platform for building, testing and deploying software, with interfaces for developers and AI coding agents.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://semaphoreci.com/",
+   "https://semaphore.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Hetzner",
+   "catalog": "hetzner",
+   "from": "prose",
+   "quote": "Our agents are hosted on Hetzner , one of the largest data center operators in Europe that’s accredited under ISO 27001:2013. 🗄️ Data Security ✔️ Data storage Semaphore data stores are accessible only by servers that require access.",
+   "source": 2
+  }
+ ],
+ "lists": {}
+}

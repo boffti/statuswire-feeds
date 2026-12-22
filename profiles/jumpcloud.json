@@ -1,0 +1,56 @@
+{
+ "id": "jumpcloud",
+ "domain": "jumpcloud.com",
+ "sources": [
+  {
+   "url": "https://jumpcloud.com/",
+   "read": "2026-12-21",
+   "sha256": "82389a6d4c6df98b61d88f3b12de0f628d87e248addc6589bf65532ece0e8e13",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "JumpCloud makes it simple to manage Windows, Apple, Linux, and Android devices and to deliver secure access with SSO, MFA, Zero Trust, RADIUS, and more.",
+  "quote": "JumpCloud makes it simple to manage Windows, Apple, Linux, and Android devices and to deliver secure access with SSO, MFA, Zero Trust, RADIUS, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jumpcloud.com/",
+   "https://jumpcloud.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jumpcloud.com/",
+   "https://jumpcloud.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jumpcloud.com/",
+   "https://jumpcloud.com/llms.txt",
+   "https://jumpcloud.com/legal",
+   "https://jumpcloud.com/privacy",
+   "https://jumpcloud.com/trust",
+   "https://jumpcloud.com/security",
+   "https://jumpcloud.com/about-us",
+   "https://jumpcloud.com/sitemap_index.xml",
+   "https://jumpcloud.com/page-sitemap.xml",
+   "https://jumpcloud.com/post-sitemap.xml",
+   "https://jumpcloud.com/post-sitemap2.xml",
+   "https://jumpcloud.com/resource-sitemap.xml",
+   "https://jumpcloud.com/press-release-sitemap.xml",
+   "https://jumpcloud.com/interactive-demo-sitemap.xml",
+   "https://jumpcloud.com/events-sitemap.xml",
+   "https://jumpcloud.com/integrations-sitemap.xml",
+   "https://jumpcloud.com/support-sitemap.xml",
+   "https://jumpcloud.com/support-sitemap2.xml",
+   "https://jumpcloud.com/podcasts-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

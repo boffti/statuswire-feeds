@@ -1,0 +1,42 @@
+{
+ "id": "wheniwork",
+ "domain": "wheniwork.com",
+ "sources": [
+  {
+   "url": "https://wheniwork.com/",
+   "read": "2026-12-21",
+   "sha256": "e0db28ca9041ec22f16d2c7535794920fd403825ffa8bda451e993d7fd37498e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Schedule shifts, track time, and message your team in one app. Trusted by 200,000+ workplaces and over 1.2 million active users. Start your free 14-day trial today to see When I Work in action.",
+  "quote": "Schedule shifts, track time, and message your team in one app. Trusted by 200,000+ workplaces and over 1.2 million active users. Start your free 14-day trial today to see When I Work in action.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 200,000+ workplaces and over 1.2 million active users.",
+  "quote": "Trusted by 200,000+ workplaces and over 1.2 million active users.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wheniwork.com/",
+   "https://wheniwork.com/llms.txt",
+   "https://wheniwork.com/privacy",
+   "https://wheniwork.com/security",
+   "https://wheniwork.com/about",
+   "https://wheniwork.com/sitemap.xml",
+   "https://wheniwork.com/sitemap-pages.xml",
+   "https://wheniwork.com/sitemap-blog-category-pages.xml",
+   "https://wheniwork.com/sitemap-posts.xml"
+  ]
+ },
+ "lists": {}
+}

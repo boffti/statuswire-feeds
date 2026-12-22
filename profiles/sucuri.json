@@ -1,0 +1,57 @@
+{
+ "id": "sucuri",
+ "domain": "sucuri.net",
+ "sources": [
+  {
+   "url": "https://sucuri.net/",
+   "read": "2026-12-21",
+   "sha256": "60457ae01dc5e98e3d2114ba4a248cd015a818e7a39c30075c0fa49a771bebb9",
+   "how": "home"
+  },
+  {
+   "url": "https://sucuri.net/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "5ce50c8c6b3e6fee02327c03674ea949e8df852cb9d122cd56734a51f075bd09",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Website security made simple—Sucuri offers fast malware cleanup, reliable monitoring, and powerful protection for any CMS.",
+  "quote": "Website security made simple—Sucuri offers fast malware cleanup, reliable monitoring, and powerful protection for any CMS.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Sucuri is a website security platform that helps website owners, businesses, developers, and agencies detect, clean, protect, and monitor websites for malware, hacks, malicious traffic, vulnerabilities, blocklisting, and other website security threats.",
+  "quote": "Sucuri is a website security platform that helps website owners, businesses, developers, and agencies detect, clean, protect, and monitor websites for malware, hacks, malicious traffic, vulnerabilities, blocklisting, and other website security threats.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sucuri.net/",
+   "https://sucuri.net/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sucuri.net/",
+   "https://sucuri.net/llms.txt",
+   "https://sucuri.net/privacy/",
+   "https://sucuri.net/company/",
+   "https://sucuri.net/sitemap.xml",
+   "https://sucuri.net/page-sitemap.xml",
+   "https://sucuri.net/partner-sitemap.xml",
+   "https://sucuri.net/webinars-sitemap.xml",
+   "https://sucuri.net/ebooks-sitemap.xml",
+   "https://sucuri.net/customers-sitemap.xml",
+   "https://sucuri.net/definitions-sitemap.xml",
+   "https://sucuri.net/guides-sitemap.xml",
+   "https://sucuri.net/reports-sitemap.xml",
+   "https://sucuri.net/infographics-sitemap.xml",
+   "https://sucuri.net/category-sitemap.xml",
+   "https://sucuri.net/post_tag-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

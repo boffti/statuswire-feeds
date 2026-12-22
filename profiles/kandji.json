@@ -1,0 +1,167 @@
+{
+ "id": "kandji",
+ "domain": "kandji.io",
+ "moved": "iru.com",
+ "sources": [
+  {
+   "url": "https://www.iru.com/kandji-mdm",
+   "read": "2026-12-21",
+   "sha256": "a53c2eadcb084ba3607b4873748eb9d80b1b46381cc307b169e37493f5d88509",
+   "how": "home"
+  },
+  {
+   "url": "https://www.iru.com/legal/service-providers",
+   "read": "2026-12-21",
+   "sha256": "a70a92746ac0d8be7c0c8e9a3ee5ab06ee53601e5f3bbb87457545f843fcd683",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Kandji is now Iru. The same team behind Kandji's Apple device management now brings devices, identity, and compliance together in one platform.",
+  "quote": "Kandji is now Iru. The same team behind Kandji's Apple device management now brings devices, identity, and compliance together in one platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kandji.io/",
+   "https://www.iru.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kandji.io/",
+   "https://www.iru.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Third-party hosting provider",
+   "location": "United States, Germany",
+   "from": "list",
+   "quote": "Amazon Web Services United States, Germany Third-party hosting provider",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "Customer Relationship and Marketing Platform provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "HubSpot United States Customer Relationship and Marketing Platform provider",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "Content Distribution Network",
+   "location": "Global",
+   "from": "list",
+   "quote": "Fastly Global Content Distribution Network",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Email Marketing Tool / Notifications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun United States Email Marketing Tool / Notifications",
+   "source": 1
+  },
+  {
+   "name": "Maze",
+   "catalog": "maze",
+   "purpose": "Cloud-based software for testing prototypes, marketing campaigns, user feedback, and design ideas via a unified portal",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Maze United Kingdom Cloud-based software for testing prototypes, marketing campaigns, user feedback, and design ideas via a unified portal",
+   "source": 1
+  },
+  {
+   "name": "DataDog",
+   "catalog": "datadog",
+   "purpose": "Application Performance Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "DataDog United States Application Performance Management",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Business Intelligence",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake United States Business Intelligence",
+   "source": 1
+  },
+  {
+   "name": "Okta",
+   "purpose": "Cloud Identity Provider / Authorization services",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Okta United States, Europe Cloud Identity Provider / Authorization services",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Service provider for AI-enabled functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI United States Service provider for AI-enabled functionality",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Service provider for AI-enabled functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic United States Service provider for AI-enabled functionality",
+   "source": 1
+  },
+  {
+   "name": "xAI",
+   "catalog": "xai",
+   "purpose": "Service provider for AI-enabled functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "xAI United States Service provider for AI-enabled functionality",
+   "source": 1
+  },
+  {
+   "name": "Arize",
+   "catalog": "arize",
+   "purpose": "AI Application Performance Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Arize United States AI Application Performance Management",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Service provider for payment processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe United States Service provider for payment processing",
+   "source": 1
+  },
+  {
+   "name": "Iru UK Limited",
+   "location": "Affiliate",
+   "from": "list",
+   "quote": "Iru UK Limited Affiliate",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.iru.com/products/compliance/trust-center",
+  "subprocessors": "https://www.iru.com/legal/service-providers"
+ }
+}

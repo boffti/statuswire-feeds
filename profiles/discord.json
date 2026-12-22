@@ -1,0 +1,53 @@
+{
+ "id": "discord",
+ "domain": "discord.com",
+ "sources": [
+  {
+   "url": "https://discord.com/",
+   "read": "2026-12-21",
+   "sha256": "f8ad3c5682db1c9f29c81885beba457f5dbb25592afcbef2e2e1ac832142d5aa",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
+  "quote": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://discord.com/",
+   "https://discord.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://discord.com/",
+   "https://discord.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://discord.com/",
+   "https://discord.com/llms.txt",
+   "https://discord.com/safety-privacy",
+   "https://discord.com/category/company",
+   "https://discord.com/servers/servers-sitemap-index.xml",
+   "https://discord.com/servers/servers-parent-search-sitemap-index.xml",
+   "https://discord.com/application-directory-seo/sitemap-index.xml",
+   "https://discord.com/announcements/announcements-sitemap-index.xml",
+   "https://discord.com/trending-games/trending-games-sitemap-index.xml",
+   "https://discord.com/game/game-sitemap-index.xml",
+   "https://discord.com/popular-games/popular-games-sitemap-index.xml",
+   "https://discord.com/topics/topics-sitemap-index.xml",
+   "https://discord.com/blog/rss.xml",
+   "https://discord.com/servers/servers-sitemap0-20261221-163521.xml",
+   "https://discord.com/servers/servers-parent-search-sitemap0-20261221-163029.xml",
+   "https://discord.com/application-directory-seo/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

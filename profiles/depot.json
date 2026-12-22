@@ -1,0 +1,175 @@
+{
+ "id": "depot",
+ "domain": "depot.dev",
+ "sources": [
+  {
+   "url": "https://depot.dev/",
+   "read": "2026-12-21",
+   "sha256": "a7f56ebeca835865fd6f68c87f390978774f4e406d259905d28a98a1063289c2",
+   "how": "home"
+  },
+  {
+   "url": "https://depot.dev/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "10bb32fe0d1126ce2a20efe6f57ff643ce931d091085280f663ba396831cad03",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Depot provides fast source control, builds, CI runners, sandboxes, caches, and registries to ship reliable software at machine scale.",
+  "quote": "Depot provides fast source control, builds, CI runners, sandboxes, caches, and registries to ship reliable software at machine scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://depot.dev/",
+   "https://depot.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://depot.dev/",
+   "https://depot.dev/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud Infrastructure United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic AI United States",
+   "source": 1
+  },
+  {
+   "name": "Cursor",
+   "purpose": "AI",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cursor AI United States",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "purpose": "Code Repository",
+   "location": "United States",
+   "from": "list",
+   "quote": "GitHub Code Repository United States",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Workspace Email United States",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hex Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "purpose": "Project Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Linear Project Management United States",
+   "source": 1
+  },
+  {
+   "name": "Loops",
+   "catalog": "loops",
+   "purpose": "Email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Loops Email United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI United States",
+   "source": 1
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Plain Customer Support United States",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error Tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Error Tracking United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer",
+   "purpose": "Search",
+   "location": "United States",
+   "from": "list",
+   "quote": "Turbopuffer Search United States",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "Identity Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS Identity Management United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://depot.dev/legal/subprocessors"
+ }
+}

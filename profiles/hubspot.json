@@ -1,0 +1,206 @@
+{
+ "id": "hubspot",
+ "domain": "hubspot.com",
+ "sources": [
+  {
+   "url": "https://www.hubspot.com/",
+   "read": "2026-12-21",
+   "sha256": "9fb68b5022dc3896b89aeed1e8378a268b8e5d46be510a15e39365b984f5e985",
+   "how": "home"
+  },
+  {
+   "url": "https://legal.hubspot.com/sub-processors-page",
+   "read": "2026-12-21",
+   "sha256": "e04b426ed9499b9e8c4eaaa50c9bf8832b4db5e0f1374bc12690cf77a3b1d8c5",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "HubSpot's customer platform includes all the marketing, sales, customer service, and CRM software you need to grow your business.",
+  "quote": "HubSpot's customer platform includes all the marketing, sales, customer service, and CRM software you need to grow your business.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hubspot.com/",
+   "https://www.hubspot.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hubspot.com/",
+   "https://www.hubspot.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting & Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting & Infrastructure Used as a on-demand cloud computing platforms and APIs United States Germany Australia Canada",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content Delivery Network",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Content Delivery Network Used as a web infrastructure and website security, providing content delivery network services, DDoS mitigation, internet security, and distributed domain name server services United States Local **Data Centers located all around the world. Traffic will be automatically routed to the nearest data center. Local **Data Centers located all around the world.",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Infrastructure - Regional Data Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Infrastructure - Regional Data Processing Data hosting provider United States Germany United States United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Inc. Infrastructure Data warehouse solution which serves as the repository of data United States Germany Australia Canada",
+   "source": 1
+  },
+  {
+   "name": "Ably Realtime Ltd.",
+   "catalog": "ably",
+   "purpose": "Conversation & Chat Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ably Realtime Ltd. Conversation & Chat Functionality Support conversations/chat features in the HubSpot product United States Ireland and Germany Australia Canada",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "AI Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. AI Service Provider HubSpot AI United States European Economic Area regions United States United States",
+   "source": 1
+  },
+  {
+   "name": "Baseten Labs, Inc. ( Effective October 16, 2026 )",
+   "catalog": "baseten",
+   "purpose": "AI Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. ( Effective October 16, 2026 ) AI Service Provider HubSpot AI United States European Economic Area regions United States United States",
+   "source": 1
+  },
+  {
+   "name": "Bright Data Ltd. ( Effective October 16, 2026 )",
+   "purpose": "Web Search Results",
+   "location": "United States",
+   "from": "list",
+   "quote": "Bright Data Ltd. ( Effective October 16, 2026 ) Web Search Results HubSpot AI United States United States United States United States",
+   "source": 1
+  },
+  {
+   "name": "ConvertAPI, UAB",
+   "purpose": "File Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "ConvertAPI, UAB File Functionality Files and documents conversion for websites and web/desktop applications United States The Netherlands and Germany Australia Canada",
+   "source": 1
+  },
+  {
+   "name": "Exa Labs, Inc. ( Effective October 16, 2026 )",
+   "purpose": "Web Search Results",
+   "location": "United States",
+   "from": "list",
+   "quote": "Exa Labs, Inc. ( Effective October 16, 2026 ) Web Search Results HubSpot AI United States United States United States United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "reCAPTCHA",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC reCAPTCHA Spam prevention United States United States United States United States",
+   "source": 1
+  },
+  {
+   "name": "Dropbox, Inc.",
+   "catalog": "dropbox",
+   "purpose": "E-Signature Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Dropbox, Inc. E-Signature Functionality HubSpot product E-signature solution for deals and quotes United States Germany United States United States",
+   "source": 1
+  },
+  {
+   "name": "Hyperdoc, Inc.",
+   "purpose": "Meeting recordings and transcripts",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hyperdoc, Inc. Meeting recordings and transcripts HubSpot AI United States Germany United States United States",
+   "source": 1
+  },
+  {
+   "name": "Litmus Software, Inc.",
+   "catalog": "litmus",
+   "purpose": "Email Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Litmus Software, Inc. Email Functionality Email previews United States United States United States United States",
+   "source": 1
+  },
+  {
+   "name": "Meta Platforms, Inc.",
+   "purpose": "Conversation Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Meta Platforms, Inc. Conversation Functionality Support the connection of your WhatsApp Business account to the conversations inbox United States United States United States United States",
+   "source": 1
+  },
+  {
+   "name": "Mux, Inc.",
+   "catalog": "mux",
+   "purpose": "Video Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mux, Inc. Video Functionality HubSpot video service provider United States United States United States United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "AI Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. AI Service Provider HubSpot AI United States European Economic Area and Switzerland United States United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment Processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment Processor Support Revenue Hub products and services United States United States United States United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Calling and SMS Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. Calling and SMS Functionality Support HubSpot calling and SMS functionality United States United States United States United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://legal.hubspot.com/sub-processors-page"
+ }
+}

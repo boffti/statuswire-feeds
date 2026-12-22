@@ -1,0 +1,152 @@
+{
+ "id": "aptible",
+ "domain": "aptible.com",
+ "sources": [
+  {
+   "url": "https://www.aptible.com/",
+   "read": "2026-12-21",
+   "sha256": "ec714f07a3f42d0bdc4bc23d166e346745822097a06119fed4d5d617f729e37b",
+   "how": "home"
+  },
+  {
+   "url": "https://trust.aptible.com/",
+   "read": "2026-12-21",
+   "sha256": "35dc84fce1be5f189309089a473b9893a6b0b06196ac6aa931b0867c500a1003",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Deploy apps, databases, and AI on isolated AWS infrastructure with security and compliance enforced by default. HITRUST R2 certified. BAA included.",
+  "quote": "Deploy apps, databases, and AI on isolated AWS infrastructure with security and compliance enforced by default. HITRUST R2 certified. BAA included.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://aptible.com/",
+   "https://www.aptible.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS United States",
+   "source": 1
+  },
+  {
+   "name": "Conveyor Inc.",
+   "from": "list",
+   "quote": "Conveyor Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud United States",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "HubSpot United States",
+   "source": 1
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "from": "list",
+   "quote": "Metabase United States",
+   "source": 1
+  },
+  {
+   "name": "Productboard",
+   "catalog": "productboard",
+   "from": "list",
+   "quote": "Productboard United States",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "from": "list",
+   "quote": "Pylon United States",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "from": "list",
+   "quote": "Segment United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio United States",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "from": "list",
+   "quote": "Zapier United States",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "from": "list",
+   "quote": "Zoom United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.aptible.com/",
+  "subprocessors": "https://trust.aptible.com/"
+ }
+}

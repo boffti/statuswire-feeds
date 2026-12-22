@@ -1,0 +1,42 @@
+{
+ "id": "pusher",
+ "domain": "pusher.com",
+ "sources": [
+  {
+   "url": "https://pusher.com/",
+   "read": "2026-12-21",
+   "sha256": "6c7ac0693733d66ae819863fdfec20e2a3b87a7e10ac2e6377d6dd0ea8e773df",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Simple, scalable and reliable. Hosted realtime APIs loved by developers and trusted by giants. Build live dashboards, notifications, geotracking, chat and more.",
+  "quote": "Simple, scalable and reliable. Hosted realtime APIs loved by developers and trusted by giants. Build live dashboards, notifications, geotracking, chat and more.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Hosted realtime APIs loved by developers and trusted by giants.",
+  "quote": "Hosted realtime APIs loved by developers and trusted by giants.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pusher.com/",
+   "https://pusher.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pusher.com/",
+   "https://pusher.com/llms.txt",
+   "https://pusher.com/security/",
+   "https://pusher.com/sitemap_index.xml",
+   "https://pusher.com/sitemap.xml",
+   "https://pusher.com/docs/sitemap.xml",
+   "https://pusher.com/tutorials/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

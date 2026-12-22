@@ -1,0 +1,142 @@
+{
+ "id": "dub",
+ "domain": "dub.co",
+ "sources": [
+  {
+   "url": "https://dub.co/",
+   "read": "2026-12-21",
+   "sha256": "74ea4fd2039887f172857dc7a7bb3209dffb95c16e8a63d6deebf055188ded77",
+   "how": "home"
+  },
+  {
+   "url": "https://dub.co/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "170638d39e252f16fa6e943f07ddc03795a38ac3f427391bb79acb900b0b11e3",
+   "how": "llms"
+  },
+  {
+   "url": "https://dub.co/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "9119938445df95f6db979e61d1c1d62f997d4ca66d727c04620c1572e3086703",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
+  "quote": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Dub is a link attribution platform that helps teams understand which links, campaigns, and partners drive revenue.",
+  "quote": "Dub is a link attribution platform that helps teams understand which links, campaigns, and partners drive revenue.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel Purpose: Server hosting",
+   "source": 2
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "PlanetScale Purpose: Relational database (MySQL)",
+   "source": 2
+  },
+  {
+   "name": "Tinybird",
+   "catalog": "tinybird",
+   "from": "list",
+   "quote": "Tinybird Purpose: Analytical database (ClickhouseSQL)",
+   "source": 2
+  },
+  {
+   "name": "Upstash",
+   "catalog": "upstash",
+   "from": "list",
+   "quote": "Upstash Purpose: Redis caching & queuing infrastructure",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare Purpose: Image hosting and CDN",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Purpose: Payment processing",
+   "source": 2
+  },
+  {
+   "name": "PayPal",
+   "catalog": "paypal",
+   "from": "list",
+   "quote": "PayPal Purpose: Payment processing",
+   "source": 2
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "from": "list",
+   "quote": "Plain Purpose: Customer support",
+   "source": 2
+  },
+  {
+   "name": "Resend",
+   "catalog": "resend",
+   "from": "list",
+   "quote": "Resend Purpose: Email sending",
+   "source": 2
+  },
+  {
+   "name": "Axiom",
+   "catalog": "axiom",
+   "from": "list",
+   "quote": "Axiom Purpose: Logging",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic Purpose: AI & LLM",
+   "source": 2
+  },
+  {
+   "name": "Veriff",
+   "catalog": "veriff",
+   "from": "list",
+   "quote": "Veriff Purpose: Partner identity verification",
+   "source": 2
+  },
+  {
+   "name": "Upstash",
+   "catalog": "upstash",
+   "from": "list",
+   "quote": "Upstash Turbopuffer",
+   "source": 2
+  },
+  {
+   "name": "Veriff",
+   "catalog": "veriff",
+   "from": "list",
+   "quote": "Veriff Last updated: April 6, 2026",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://dub.co/legal/subprocessors"
+ }
+}

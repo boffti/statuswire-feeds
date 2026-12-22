@@ -1,0 +1,39 @@
+{
+ "id": "logrocket",
+ "domain": "logrocket.com",
+ "sources": [
+  {
+   "url": "https://logrocket.com/",
+   "read": "2026-12-21",
+   "sha256": "d79fbefd588f47e9c02dcce1254f8166d83c0a975068905cd9e1ae514bc8bab3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "LogRocket helps you understand problems affecting your users, so that you can get back to building great software.",
+  "quote": "LogRocket helps you understand problems affecting your users, so that you can get back to building great software.",
+  "source": 0
+ },
+ "audience": {
+  "value": "LogRocket helps you understand problems affecting your users, so that you can get back to building great software.",
+  "quote": "LogRocket helps you understand problems affecting your users, so that you can get back to building great software.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://logrocket.com/",
+   "https://logrocket.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://logrocket.com/",
+   "https://logrocket.com/llms.txt",
+   "https://logrocket.com/privacy",
+   "https://logrocket.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

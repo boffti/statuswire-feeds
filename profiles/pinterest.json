@@ -1,0 +1,34 @@
+{
+ "id": "pinterest",
+ "domain": "pinterest.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://pinterest.com/",
+   "https://www.pinterest.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://pinterest.com/",
+   "https://www.pinterest.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://pinterest.com/",
+   "https://www.pinterest.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://pinterest.com/",
+   "https://www.pinterest.com/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,101 @@
+{
+ "id": "bandwidth",
+ "domain": "bandwidth.com",
+ "sources": [
+  {
+   "url": "https://www.bandwidth.com/",
+   "read": "2026-12-21",
+   "sha256": "9633b90258c1bbc7ca8746686970f6cf581702da4c01ddc0069837df5e85ccf9",
+   "how": "home"
+  },
+  {
+   "url": "https://www.bandwidth.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "42be86af80fa6a34f80d8cb924969fe3fe285b1aa20e062660afad886619c108",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.bandwidth.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "82ac4abde7faa626d27760ca8513573ac65d49414753bfa6b4ed5c8575d2a8b2",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Bandwidth is an enterprise communications platform with voice, messaging, and emergency APIs for your communications stack.",
+  "quote": "Bandwidth is an enterprise communications platform with voice, messaging, and emergency APIs for your communications stack.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Bandwidth is a global cloud communications software company that helps enterprises deliver exceptional experiences through voice calling, text messaging and emergency services.",
+  "quote": "Bandwidth is a global cloud communications software company that helps enterprises deliver exceptional experiences through voice calling, text messaging and emergency services.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bandwidth.com/",
+   "https://www.bandwidth.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc. (AWS)",
+   "catalog": "aws",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS) Hosted software infrastructure for all Processor Services USA, EU",
+   "source": 2
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "AWS Programmable Voice API – Call Recording USA, EU",
+   "source": 2
+  },
+  {
+   "name": "AWS (Amazon Polly)",
+   "catalog": "aws",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "AWS (Amazon Polly) Programmable Voice API – Text to Speech (TTS) USA, EU",
+   "source": 2
+  },
+  {
+   "name": "AWS (Amazon Transcribe)",
+   "catalog": "aws",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "AWS (Amazon Transcribe) Programmable Voice API – Call Transcription (STT) USA, EU",
+   "source": 2
+  },
+  {
+   "name": "Pindrop Security Inc.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pindrop Security Inc. Call Verification USA",
+   "source": 2
+  },
+  {
+   "name": "AWS Bedrock",
+   "catalog": "aws",
+   "purpose": "Activation Agent",
+   "from": "list",
+   "quote": "Activation Agent AWS Bedrock",
+   "source": 2
+  },
+  {
+   "name": "Anthropic (via AWS Bedrock)",
+   "catalog": "anthropic",
+   "purpose": "Activation Agent",
+   "from": "list",
+   "quote": "Activation Agent Anthropic (via AWS Bedrock)",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.bandwidth.com/legal/subprocessors/"
+ }
+}

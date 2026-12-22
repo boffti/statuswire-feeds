@@ -1,0 +1,189 @@
+{
+ "id": "newrelic",
+ "domain": "newrelic.com",
+ "sources": [
+  {
+   "url": "https://newrelic.com/",
+   "read": "2026-12-21",
+   "sha256": "c568f425cdb64a90fc5b36419729fef872ad533dbfaa7718c372d944a29eedd9",
+   "how": "home"
+  },
+  {
+   "url": "https://newrelic.com/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "0fb96fe861e44f9f3af48795c93f4a0ea9cc48c4f8c6d776398659dc21cc6b21",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "New Relic is an AI-powered observability platform that correlates your telemetry across your entire stack, so you can isolate the root cause and reduce MTTR.",
+  "quote": "New Relic is an AI-powered observability platform that correlates your telemetry across your entire stack, so you can isolate the root cause and reduce MTTR.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://newrelic.com/",
+   "https://newrelic.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://newrelic.com/",
+   "https://newrelic.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Atlassian/Jira",
+   "catalog": "atlassian",
+   "purpose": "Management of customer support tickets",
+   "location": "AWS region in the USA",
+   "from": "list",
+   "quote": "Atlassian/Jira Management of customer support tickets AWS region in the USA",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Infrastructure, Cloud service provider, including AI services for intelligence features",
+   "location": "Multiple worldwide",
+   "from": "list",
+   "quote": "AWS Infrastructure, Cloud service provider, including AI services for intelligence features Multiple worldwide",
+   "source": 1
+  },
+  {
+   "name": "CloudFlare",
+   "purpose": "Traffic routing, TLS Termination and security services",
+   "location": "Global - See https://www.cloudflare.com/network/",
+   "from": "list",
+   "quote": "CloudFlare Traffic routing, TLS Termination and security services Global - See https://www.cloudflare.com/network/",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Infrastructure; Cloud service provider; including AI services for intelligence features; Email and office applications",
+   "location": "For more information on GCP and its sub-processors, including locations, please see https://cloud.google.com/terms/subprocessors",
+   "from": "list",
+   "quote": "Google Infrastructure; Cloud service provider; including AI services for intelligence features; Email and office applications For more information on GCP and its sub-processors, including locations, please see https://cloud.google.com/terms/subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Connector and extract, transform and load (ETL) services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran Connector and extract, transform and load (ETL) services USA",
+   "source": 1
+  },
+  {
+   "name": "Salesforce Service Cloud and Agentforce",
+   "catalog": "salesforce",
+   "purpose": "Management of customer support tickets",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce Service Cloud and Agentforce Management of customer support tickets USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic Claude",
+   "catalog": "anthropic",
+   "purpose": "Support",
+   "location": "Multiple Worldwide",
+   "from": "list",
+   "quote": "Anthropic Claude Support Multiple Worldwide",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Data warehouse services USA",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "Traffic routing & TLS Termination",
+   "location": "Global - See https://www.fastly.com/network-map/",
+   "from": "list",
+   "quote": "Fastly Traffic routing & TLS Termination Global - See https://www.fastly.com/network-map/",
+   "source": 1
+  },
+  {
+   "name": "Kentik",
+   "purpose": "Network Synthetic monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Kentik Network Synthetic monitoring USA",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Infrastructure, Cloud service provider, including AI services for intelligence features",
+   "location": "Multiple Worldwide",
+   "from": "list",
+   "quote": "Microsoft Azure Infrastructure, Cloud service provider, including AI services for intelligence features Multiple Worldwide",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Email messaging services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sendgrid Email messaging services USA",
+   "source": 1
+  },
+  {
+   "name": "EzProtect (Adaptus)",
+   "purpose": "Cybersecurity solution which will scan any content, including files, that a New Relic user may upload or send to New Relic in order to ensure that content is not malicious",
+   "location": "USA",
+   "from": "list",
+   "quote": "EzProtect (Adaptus) Cybersecurity solution which will scan any content, including files, that a New Relic user may upload or send to New Relic in order to ensure that content is not malicious USA",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Data storage and diagnostics",
+   "location": "For more information on GCP and its sub-processors, including locations, please see https://cloud.google.com/terms/subprocessors",
+   "from": "list",
+   "quote": "Google Cloud Platform Data storage and diagnostics For more information on GCP and its sub-processors, including locations, please see https://cloud.google.com/terms/subprocessors",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Data storage and diagnostics",
+   "location": "USA",
+   "from": "list",
+   "quote": "AWS Data storage and diagnostics USA",
+   "source": 1
+  },
+  {
+   "name": "PubNub",
+   "catalog": "pubnub",
+   "purpose": "Real-time messaging between the CodeStream client extensions and Cloudstream’s API service in the cloud",
+   "location": "USA",
+   "from": "list",
+   "quote": "PubNub Real-time messaging between the CodeStream client extensions and Cloudstream’s API service in the cloud USA",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Emails messaging services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sendgrid Emails messaging services USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://newrelic.com/sub-processors"
+ }
+}

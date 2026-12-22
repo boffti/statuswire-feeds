@@ -1,0 +1,45 @@
+{
+ "id": "shippo",
+ "domain": "goshippo.com",
+ "sources": [
+  {
+   "url": "https://goshippo.com/",
+   "read": "2026-12-21",
+   "sha256": "d28706b83cfc6012831714c3e5bf92e2883e7ba6cf28801d5ced0d3cd2790c5d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Shippo is the best multi-carrier shipping software for e-commerce businesses. Find the best shipping rates, integrate with e-commerce platforms, print shipping labels, track package delivery, and verify addresses with either our shipping API or web app.",
+  "quote": "Shippo is the best multi-carrier shipping software for e-commerce businesses. Find the best shipping rates, integrate with e-commerce platforms, print shipping labels, track package delivery, and verify addresses with either our shipping API or web app.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goshippo.com/",
+   "https://goshippo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goshippo.com/",
+   "https://goshippo.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goshippo.com/",
+   "https://goshippo.com/llms.txt",
+   "https://privacy.goshippo.com/policies?name=terms-of-use",
+   "https://trust.goshippo.com/",
+   "https://goshippo.com/about",
+   "https://goshippo.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.goshippo.com/"
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "id": "hex",
+ "domain": "hex.tech",
+ "sources": [
+  {
+   "url": "https://hex.tech/",
+   "read": "2026-12-21",
+   "sha256": "41d1129d32984727bc1b69a7859819ffe390a72679673bbdb23bb75de1f95339",
+   "how": "home"
+  },
+  {
+   "url": "https://learn.hex.tech/docs/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "1cab41bfa8004775e91bcca6ad855c225a1a674ee7a36e7db495d6b30493b84d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Rethinking BI Conversational analytics and Context management for the agentic era.",
+  "quote": "Rethinking BI Conversational analytics and Context management for the agentic era.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hex.tech/",
+   "https://hex.tech/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud hosted infrastructure and data hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloud hosted infrastructure and data hosting Amazon Web Services AWS Cloud Security USA Deployment Region",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Content delivery network provider Cloudflare Cloudflare Trust Hub USA Global",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Monitoring Datadog Datadog Trust Hub USA Deployment Region",
+   "source": 1
+  },
+  {
+   "name": "Wiz",
+   "catalog": "wiz",
+   "purpose": "Security monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Security monitoring Wiz Wiz Trust Center USA USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse",
+   "location": "USA",
+   "from": "list",
+   "quote": "Data warehouse Snowflake Snowflake Security Hub USA USA",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data connector",
+   "location": "USA",
+   "from": "list",
+   "quote": "Data connector Fivetran Fivetran Security USA USA",
+   "source": 1
+  },
+  {
+   "name": "Hightouch",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hightouch Hightouch Security USA USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic *",
+   "catalog": "anthropic",
+   "purpose": "AI services",
+   "location": "USA",
+   "from": "list",
+   "quote": "AI services Anthropic * Anthropic Trust USA USA",
+   "source": 1
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "location": "USA",
+   "from": "list",
+   "quote": "Baseten Baseten Trust USA Deployment Region",
+   "source": 1
+  },
+  {
+   "name": "Google *",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google * Google Cloud Security USA Deployment Region",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "location": "USA",
+   "from": "list",
+   "quote": "Modal Modal Security USA Deployment Region",
+   "source": 1
+  },
+  {
+   "name": "OpenAI *",
+   "catalog": "openai",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI * OpenAI Security USA Deployment Region",
+   "source": 1
+  },
+  {
+   "name": "Parallel *",
+   "location": "USA",
+   "from": "list",
+   "quote": "Parallel * Parallel Trust Center USA USA",
+   "source": 1
+  },
+  {
+   "name": "Browserbase",
+   "catalog": "browserbase",
+   "purpose": "Browser automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Browser automation Browserbase Browserbase Security USA USA",
+   "source": 1
+  },
+  {
+   "name": "RudderStack",
+   "catalog": "rudderstack",
+   "purpose": "Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Analytics RudderStack RudderStack Security USA USA",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "purpose": "Feature gating",
+   "location": "USA",
+   "from": "list",
+   "quote": "Feature gating LaunchDarkly LaunchDarkly Security USA USA",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "User management and audit logs",
+   "location": "USA",
+   "from": "list",
+   "quote": "User management and audit logs WorkOS WorkOS Security USA USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Billing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Billing Stripe Stripe Security USA Global",
+   "source": 1
+  },
+  {
+   "name": "Salesforce (including Slack )",
+   "catalog": "salesforce",
+   "purpose": "Customer engagement",
+   "location": "USA",
+   "from": "list",
+   "quote": "Customer engagement Salesforce (including Slack ) Salesforce Security USA USA",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "location": "USA",
+   "from": "list",
+   "quote": "HubSpot HubSpot Security USA USA",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Customer support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Customer support Pylon Pylon Trust & Security USA USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.hex.tech/",
+  "subprocessors": "https://learn.hex.tech/docs/legal/subprocessors"
+ }
+}

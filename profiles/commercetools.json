@@ -1,0 +1,129 @@
+{
+ "id": "commercetools",
+ "domain": "commercetools.com",
+ "sources": [
+  {
+   "url": "https://commercetools.com/",
+   "read": "2026-12-21",
+   "sha256": "a65e491b95d988ddb53dc5ed800b017b654de9b5e39a9c3ea2dbf2224a646dd0",
+   "how": "home"
+  },
+  {
+   "url": "https://commercetools.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "bebfc8550b07163e1d68e3cddba45c1a9383e6b279c2a3b4bd2943caed3267ba",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Enterprise commerce infrastructure for AI agents. Build and operate commerce experiences across online, in-store, in-chat and agent-to-agent channels from one unified engine.",
+  "quote": "Enterprise commerce infrastructure for AI agents. Build and operate commerce experiences across online, in-store, in-chat and agent-to-agent channels from one unified engine.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://commercetools.com/",
+   "https://commercetools.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://commercetools.com/",
+   "https://commercetools.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Ireland Limited Gordon House, Barrow Street, Dublin 4, Ireland",
+   "purpose": "Cloud Hosting of the Service",
+   "location": "Determined by Customer EU (Data Center Belgium), USA or Australia",
+   "from": "list",
+   "quote": "Google Ireland Limited Gordon House, Barrow Street, Dublin 4, Ireland Cloud Hosting of the Service Determined by Customer EU (Data Center Belgium), USA or Australia Composable Commerce, Frontend, Checkout, Connect",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL 31-33 Rives de Clausen, 2165 Luxembourg",
+   "catalog": "aws",
+   "purpose": "Cloud Hosting of the Service",
+   "location": "Determined by Customer EU (Data Center Germany), USA or Australia",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL 31-33 Rives de Clausen, 2165 Luxembourg Cloud Hosting of the Service Determined by Customer EU (Data Center Germany), USA or Australia Composable Commerce, Checkout, Connect",
+   "source": 1
+  },
+  {
+   "name": "MongoDB Ltd. Building Two, Number One Ballsbridge, Dublin 4, Ireland",
+   "catalog": "mongodb",
+   "purpose": "Database infrastructure (MongoDB Atlas)",
+   "location": "Determined by Customer’s Selection of Cloud Hosting of the Service",
+   "from": "list",
+   "quote": "MongoDB Ltd. Building Two, Number One Ballsbridge, Dublin 4, Ireland Database infrastructure (MongoDB Atlas) Determined by Customer’s Selection of Cloud Hosting of the Service Composable Commerce",
+   "source": 1
+  },
+  {
+   "name": "CrowdStrike Inc. 150 Mathilda Place, Suite 300, Sunnyvale, California 94086, USA",
+   "purpose": "Log Management Platform (Falcon LogScale formerly Humio)",
+   "location": "Google EU Data Center Belgium",
+   "from": "list",
+   "quote": "CrowdStrike Inc. 150 Mathilda Place, Suite 300, Sunnyvale, California 94086, USA Log Management Platform (Falcon LogScale formerly Humio) Google EU Data Center Belgium Composable Commerce",
+   "source": 1
+  },
+  {
+   "name": "Atlassian. Pty Ltd Level 6, 341 George Street Sydney NSW 2000 Australia",
+   "catalog": "atlassian",
+   "purpose": "Administration of Support Tickets",
+   "location": "EU",
+   "from": "list",
+   "quote": "Atlassian. Pty Ltd Level 6, 341 George Street Sydney NSW 2000 Australia Administration of Support Tickets EU Composable Commerce, Frontend, Checkout, Connect",
+   "source": 1
+  },
+  {
+   "name": "Netlify, Inc. 44 Montgomery Street, Suite 300, San Francisco, CA 94104 USA",
+   "catalog": "netlify",
+   "purpose": "Web development management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Netlify, Inc. 44 Montgomery Street, Suite 300, San Francisco, CA 94104 USA Web development management USA Frontend",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (dba Sentry) 45 Fremont St San Francisco, CA, 94105 USA",
+   "catalog": "sentry",
+   "purpose": "Application monitoring management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Functional Software, Inc. (dba Sentry) 45 Fremont St San Francisco, CA, 94105 USA Application monitoring management USA Checkout",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland Limited Gordon House, Barrow Street, Dublin 4, Ireland",
+   "purpose": "Provision of generative artificial intelligence services",
+   "location": "EU / USA",
+   "from": "list",
+   "quote": "Google Ireland Limited Gordon House, Barrow Street, Dublin 4, Ireland Provision of generative artificial intelligence services EU / USA Promotions Agent, Intake Agent, Product Enrichment Agent, AI Hub",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL 31-33 Rives de Clausen, 2165 Luxembourg",
+   "catalog": "aws",
+   "purpose": "Provision of generative artificial intelligence services",
+   "location": "EU / USA",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL 31-33 Rives de Clausen, 2165 Luxembourg Provision of generative artificial intelligence services EU / USA Promotions Agent, Intake Agent",
+   "source": 1
+  },
+  {
+   "name": "Langfuse GmbH Oranienburgerstraße 91, 10178 Berlin, Germany",
+   "catalog": "langfuse",
+   "purpose": "LLM datastream monitoring and production support for optional AI-powered features.",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Langfuse GmbH Oranienburgerstraße 91, 10178 Berlin, Germany LLM datastream monitoring and production support for optional AI-powered features. Germany Smart Data Modeler, Product Enrichment Agent, Promotions Agent, Intake Agent",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://commercetools.com/subprocessors"
+ }
+}

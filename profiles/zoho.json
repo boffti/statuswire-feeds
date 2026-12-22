@@ -1,0 +1,50 @@
+{
+ "id": "zoho",
+ "domain": "zoho.com",
+ "sources": [
+  {
+   "url": "https://www.zoho.com/",
+   "read": "2026-12-21",
+   "sha256": "db8e6b06afb953be85016bbf3476f306c5813a0e68ddfea176655626ab7ad6f9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "A unique and powerful software suite trusted by millions of businesses worldwide. Zoho covers your end-to-end business needs, from sales and marketing to finance, HR, and beyond.",
+  "quote": "A unique and powerful software suite trusted by millions of businesses worldwide. Zoho covers your end-to-end business needs, from sales and marketing to finance, HR, and beyond.",
+  "source": 0
+ },
+ "audience": {
+  "value": "A unique and powerful software suite trusted by millions of businesses worldwide.",
+  "quote": "A unique and powerful software suite trusted by millions of businesses worldwide.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zoho.com/",
+   "https://www.zoho.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://zoho.com/",
+   "https://www.zoho.com/llms.txt",
+   "https://www.zoho.com/privacy-commitment.html?ireft=zindex",
+   "https://www.zoho.com/sitemap-index.xml",
+   "https://www.zoho.com/en-ae/payroll/sitemap.xml",
+   "https://www.zoho.com/pagesense/sitemap.xml",
+   "https://www.zoho.com/landingpage/sitemap.xml",
+   "https://www.zoho.com/pagesense/conversion-playbook/sitemap.xml",
+   "https://www.zoho.com/en-au/tech-talk/sitemap.xml",
+   "https://www.zoho.com/sitemap_static.xml",
+   "https://www.zoho.com/en-sa/payroll/sitemap.xml",
+   "https://www.zoho.com/en-sg/books/sitemap.xml",
+   "https://www.zoho.com/en-sg/books/help/sitemap.xml",
+   "https://www.zoho.com/en-sg/books/kb/sitemap.xml",
+   "https://www.zoho.com/en-sg/books/kb/gdpr/gdpr-subprocessors.html"
+  ]
+ },
+ "lists": {}
+}

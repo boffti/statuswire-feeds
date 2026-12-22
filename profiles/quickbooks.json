@@ -1,0 +1,51 @@
+{
+ "id": "quickbooks",
+ "domain": "intuit.com",
+ "sources": [
+  {
+   "url": "https://www.intuit.com/",
+   "read": "2026-12-21",
+   "sha256": "f7a5041c32d852f63a29c46d3b7e927b343b1285ce31d07441d1ab8626babe6d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The Intuit platform puts a team of AI agents and trusted experts by your side.",
+  "quote": "The Intuit platform puts a team of AI agents and trusted experts by your side.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://intuit.com/",
+   "https://www.intuit.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://intuit.com/",
+   "https://www.intuit.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://intuit.com/",
+   "https://www.intuit.com/llms.txt",
+   "https://www.intuit.com/legal/",
+   "https://www.intuit.com/privacy/responsible-ai/",
+   "https://www.intuit.com/company/",
+   "https://www.intuit.com/sitemap.xml",
+   "https://www.intuit.com/ca/sitemap.xml",
+   "https://www.intuit.com/fr-ca/sitemap.xml",
+   "https://www.intuit.com/in/sitemap.xml",
+   "https://www.intuit.com/blog/sitemap.xml",
+   "https://www.intuit.com/blog/page-sitemap.xml",
+   "https://www.intuit.com/blog/post-sitemap.xml",
+   "https://www.intuit.com/blog/intuit_category_hub-sitemap.xml",
+   "https://www.intuit.com/blog/author-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

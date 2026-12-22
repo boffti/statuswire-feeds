@@ -1,0 +1,49 @@
+{
+ "id": "teamviewer",
+ "domain": "teamviewer.com",
+ "sources": [
+  {
+   "url": "https://www.teamviewer.com/en-us/",
+   "read": "2026-12-21",
+   "sha256": "87a7f1db5cb2ff6c0baa9fb18f0cb9f23c2408f10b1c2c15314d839954b21c4d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.teamviewer.com/en-us/legal/privacy-and-cookies/",
+   "read": "2026-12-21",
+   "sha256": "65f43ad432d98fcc4968a643ef6caa30ca89388cae4d8e61290ad0c821828381",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Remote desktop access solutions by TeamViewer: connect to remote computers, provide remote support, and collaborate online ➤ Free for personal use!",
+  "quote": "Remote desktop access solutions by TeamViewer: connect to remote computers, provide remote support, and collaborate online ➤ Free for personal use!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://teamviewer.com/",
+   "https://www.teamviewer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://teamviewer.com/",
+   "https://www.teamviewer.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "In connection with hosting and processing your data on your behalf, we may use certain subprocessors, e.g., Anexia Internetdienstleistungs GmbH, Amazon Web Services, Google Ireland Ltd., TeamViewer Austria GmbH, Stack IT KG, etc.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.teamviewer.com/en-us/resources/trust-center/"
+ }
+}

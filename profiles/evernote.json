@@ -1,0 +1,52 @@
+{
+ "id": "evernote",
+ "domain": "evernote.com",
+ "sources": [
+  {
+   "url": "https://evernote.com/",
+   "read": "2026-12-21",
+   "sha256": "ecd082a69df14647870fe1d00a0d6d08699b347504fc6e12bd48d8be5b3fccd1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Our note taking app helps you capture and prioritize ideas, projects and to-do lists, so nothing falls through the cracks. Start your free trial today!",
+  "quote": "Our note taking app helps you capture and prioritize ideas, projects and to-do lists, so nothing falls through the cracks. Start your free trial today!",
+  "source": 0
+ },
+ "audience": {
+  "value": "Our note taking app helps you capture and prioritize ideas, projects and to-do lists, so nothing falls through the cracks.",
+  "quote": "Our note taking app helps you capture and prioritize ideas, projects and to-do lists, so nothing falls through the cracks.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://evernote.com/",
+   "https://evernote.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://evernote.com/",
+   "https://evernote.com/llms.txt",
+   "https://evernote.com/en-us/legal",
+   "https://evernote.com/en-us/privacy/policy",
+   "https://evernote.com/en-us/security",
+   "https://evernote.com/sitemap.xml",
+   "https://evernote.com/sitemaps/core-en-us.xml",
+   "https://evernote.com/sitemaps/ai-detector-en-us.xml",
+   "https://evernote.com/sitemaps/ai-diagrams-en-us.xml",
+   "https://evernote.com/sitemaps/ai-note-taker-en-us.xml",
+   "https://evernote.com/sitemaps/ai-rewrite-en-us.xml",
+   "https://evernote.com/sitemaps/ai-text-to-voice-en-us.xml",
+   "https://evernote.com/sitemaps/ai-transcribe-audio-to-text-en-us.xml",
+   "https://evernote.com/sitemaps/ai-transcribe-image-to-text-en-us.xml",
+   "https://evernote.com/sitemaps/ai-transcribe-link-to-text-en-us.xml",
+   "https://evernote.com/sitemaps/ai-transcribe-video-to-text-en-us.xml",
+   "https://evernote.com/sitemaps/chat-with-ai-assistant-en-us.xml"
+  ]
+ },
+ "lists": {}
+}

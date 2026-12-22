@@ -1,0 +1,56 @@
+{
+ "id": "gem",
+ "domain": "gem.com",
+ "sources": [
+  {
+   "url": "https://www.gem.com/?i=1",
+   "read": "2026-12-21",
+   "sha256": "7fdfc413714c7bd5602da780404f05d070b6d43cf2fe5c3a3561687b1eb180cf",
+   "how": "home"
+  },
+  {
+   "url": "https://www.gem.com/compliance/security",
+   "read": "2026-12-21",
+   "sha256": "e11abb2b842695f40c0f311fa4b2b29220031d9fdd57acff9de42d87d5f49d6c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Gem is the AI-first recruiting platform for talent teams. Source, review, schedule, and hire in one place, or add Gem's AI agents to your existing ATS.",
+  "quote": "Gem is the AI-first recruiting platform for talent teams. Source, review, schedule, and hire in one place, or add Gem's AI agents to your existing ATS.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gem.com/",
+   "https://www.gem.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gem.com/",
+   "https://www.gem.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "from": "prose",
+   "quote": "We use Heroku for our application servers and AWS for our databases, along with a few other AWS services without significant customer data or permissions.",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "We use Heroku for our application servers and AWS for our databases, along with a few other AWS services without significant customer data or permissions.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.gem.com/"
+ }
+}

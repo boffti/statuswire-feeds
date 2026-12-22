@@ -1,0 +1,44 @@
+{
+ "id": "tinybird",
+ "domain": "tinybird.co",
+ "sources": [
+  {
+   "url": "https://www.tinybird.co/",
+   "read": "2026-12-21",
+   "sha256": "6a2339749d5e24ba9f2dca2666ad875a425618f1633c8875834db7046e0ea010",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The data infrastructure and tooling to ship enterprise grade analytical features faster and at a fraction of the cost",
+  "quote": "The data infrastructure and tooling to ship enterprise grade analytical features faster and at a fraction of the cost",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tinybird.co/",
+   "https://www.tinybird.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://tinybird.co/",
+   "https://www.tinybird.co/llms.txt",
+   "https://www.tinybird.co/privacy#cookies",
+   "https://trust.tinybird.co/",
+   "https://www.tinybird.co/security",
+   "https://www.tinybird.co/tinybird-subprocessors.pdf",
+   "https://www.tinybird.co/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.tinybird.co/"
+ }
+}

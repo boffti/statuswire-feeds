@@ -1,0 +1,38 @@
+{
+ "id": "wix",
+ "domain": "wix.com",
+ "sources": [
+  {
+   "url": "https://www.wix.com/",
+   "read": "2026-12-21",
+   "sha256": "e99e7144cdb1a1a01c1de7e5bc4134165534fc5703152e5fef88960668f5618b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build the business you have in mind on a platform trusted by millions. Hosting, business tools, domains and marketing built in. Try it for free.",
+  "quote": "Build the business you have in mind on a platform trusted by millions. Hosting, business tools, domains and marketing built in. Try it for free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Build the business you have in mind on a platform trusted by millions.",
+  "quote": "Build the business you have in mind on a platform trusted by millions.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wix.com/",
+   "https://www.wix.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wix.com/",
+   "https://www.wix.com/llms.txt",
+   "https://www.wix.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

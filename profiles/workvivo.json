@@ -1,0 +1,77 @@
+{
+ "id": "workvivo",
+ "domain": "workvivo.com",
+ "sources": [
+  {
+   "url": "https://www.workvivo.com/",
+   "read": "2026-12-21",
+   "sha256": "fe186d188870cd395cb3d0549fccf09acccd2a10973946baa9346ecfef1ea8df",
+   "how": "home"
+  },
+  {
+   "url": "https://www.workvivo.com/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "6c9ba54f4bd62abf5253ff2fecd3d602d94bc4f829ece16d0ecab7cdec750199",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Empower your people, unlock knowledge, and deepen understanding. The AI-native employee experience platform bringing it all together.",
+  "quote": "Empower your people, unlock knowledge, and deepen understanding. The AI-native employee experience platform bringing it all together.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workvivo.com/",
+   "https://www.workvivo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workvivo.com/",
+   "https://www.workvivo.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud Services Provider Intelligent Features Service Provider (Optional)",
+   "location": "Ireland (or USA or UAE if selected by Customer)",
+   "from": "list",
+   "quote": "Amazon Web Services 38 avenue John F. Kennedy, L-1855 Luxembourg Cloud Services Provider Intelligent Features Service Provider (Optional) Ireland (or USA or UAE if selected by Customer)",
+   "source": 1
+  },
+  {
+   "name": "Sendbird Inc.",
+   "purpose": "Chat Functionality (Optional)",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Sendbird Inc. 400 1st Ave, San Mateo, CA 94401, USA [email] Chat Functionality (Optional) USA, EU",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Intelligent Features Service Provider (Optional)",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Anthropic 548 Market Street, PMB 90375, San Francisco, CA 94104-5401 Intelligent Features Service Provider (Optional) USA, EU",
+   "source": 1
+  },
+  {
+   "name": "Zoom Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Chat Functionality (Optional) Intelligent Features Service Provider (Optional)",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Zoom Communications, Inc. 55 Almaden Blvd, 6th Floor, San Jose, CA 95113 Chat Functionality (Optional) Intelligent Features Service Provider (Optional) USA, EU",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.workvivo.com/subprocessors/"
+ }
+}

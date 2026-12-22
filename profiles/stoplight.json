@@ -1,0 +1,34 @@
+{
+ "id": "stoplight",
+ "domain": "stoplight.io",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://stoplight.io/",
+   "https://www.stoplight.io/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://stoplight.io/",
+   "https://www.stoplight.io/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://stoplight.io/",
+   "https://www.stoplight.io/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://stoplight.io/",
+   "https://www.stoplight.io/"
+  ]
+ },
+ "lists": {}
+}

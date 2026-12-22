@@ -1,0 +1,301 @@
+{
+ "id": "warp",
+ "domain": "warp.dev",
+ "sources": [
+  {
+   "url": "https://www.warp.dev/",
+   "read": "2026-12-21",
+   "sha256": "96f4920135531e27e69ffcdf0338df443c20743490dda50140ade67b54cc9d2c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.warp.dev/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "78fb8d4272f4e686d3908358ab8405396f3fba873e714c54a17a31e5617cac39",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Build your software factory on Warp: factories as code, any model or harness, with evals, benchmarks, and self-improvement built in.",
+  "quote": "Build your software factory on Warp: factories as code, any model or harness, with evals, benchmarks, and self-improvement built in.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://warp.dev/",
+   "https://www.warp.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI-enabled functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "AI-enabled functionality Anthropic, PBC United States",
+   "source": 1
+  },
+  {
+   "name": "AutoInfra, Inc. (Morph LLM)",
+   "purpose": "AI-enabled functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "AI-enabled functionality AutoInfra, Inc. (Morph LLM) United States",
+   "source": 1
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "purpose": "AI-enabled functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "AI-enabled functionality Fireworks.ai, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "AI-enabled functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "AI-enabled functionality OpenAI, L.L.C. United States",
+   "source": 1
+  },
+  {
+   "name": "SpaceX Super Intelligence LLC (xAI / Grok)",
+   "catalog": "xai",
+   "purpose": "AI-enabled functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "AI-enabled functionality SpaceX Super Intelligence LLC (xAI / Grok) United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "AI-enabled functionality; Customer data",
+   "location": "United States",
+   "from": "list",
+   "quote": "AI-enabled functionality; Customer data Google LLC United States",
+   "source": 1
+  },
+  {
+   "name": "Raintank, Inc. (dba Grafana Labs)",
+   "purpose": "Anonymized event logs",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anonymized event logs Raintank, Inc. (dba Grafana Labs) United States",
+   "source": 1
+  },
+  {
+   "name": "WorkOS, Inc.",
+   "catalog": "workos",
+   "purpose": "Authentication / identity infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Authentication / identity infrastructure WorkOS, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure / hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloud infrastructure / hosting Amazon Web Services, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure)",
+   "catalog": "azure",
+   "purpose": "Cloud infrastructure / hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloud infrastructure / hosting Microsoft Corporation (Azure) United States",
+   "source": 1
+  },
+  {
+   "name": "Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "Cloud infrastructure / hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloud infrastructure / hosting Vercel Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Pierre Computer Company, Inc. (code.storage)",
+   "purpose": "Code storage / infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Code storage / infrastructure Pierre Computer Company, Inc. (code.storage) United States",
+   "source": 1
+  },
+  {
+   "name": "Cohere Inc.",
+   "catalog": "cohere",
+   "purpose": "Codebase search",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Codebase search Cohere Inc. Canada",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer Inc.",
+   "purpose": "Codebase search",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Codebase search Turbopuffer Inc. Canada",
+   "source": 1
+  },
+  {
+   "name": "Voyage AI Innovations, Inc.",
+   "catalog": "voyageai",
+   "purpose": "Codebase search",
+   "location": "United States",
+   "from": "list",
+   "quote": "Codebase search Voyage AI Innovations, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (dba Sentry)",
+   "catalog": "sentry",
+   "purpose": "Crash and error logs",
+   "location": "United States",
+   "from": "list",
+   "quote": "Crash and error logs Functional Software, Inc. (dba Sentry) United States",
+   "source": 1
+  },
+  {
+   "name": "Docker, Inc.",
+   "catalog": "docker",
+   "purpose": "Customer compute hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer compute hosting Docker, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Namespace Labs Inc.",
+   "catalog": "namespace",
+   "purpose": "Customer compute hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer compute hosting Namespace Labs Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Peaberry Software, Inc. (d/b/a Customer.io)",
+   "purpose": "Customer data (messaging platform)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer data (messaging platform) Peaberry Software, Inc. (d/b/a Customer.io) United States",
+   "source": 1
+  },
+  {
+   "name": "RudderStack, Inc.",
+   "catalog": "rudderstack",
+   "purpose": "Customer data platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer data platform RudderStack, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "FrontApp, Inc.",
+   "purpose": "Customer feedback",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer feedback FrontApp, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "HubSpot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "Customer feedback",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer feedback HubSpot, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Data analytics and warehousing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Data analytics and warehousing ClickHouse, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Airbyte, Inc.",
+   "catalog": "airbyte",
+   "purpose": "Data integration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Data integration Airbyte, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "dbt Labs, Inc.",
+   "purpose": "Data transformation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Data transformation dbt Labs, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Metabase, Inc.",
+   "catalog": "metabase",
+   "purpose": "Data visualization and processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Data visualization and processing Metabase, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment processing services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Payment processing services Stripe, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Salesloft, Inc.",
+   "catalog": "salesloft",
+   "purpose": "Sales / customer engagement",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sales / customer engagement Salesloft, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Wispr AI, Inc.",
+   "purpose": "Voice transcription",
+   "location": "United States",
+   "from": "list",
+   "quote": "Voice transcription Wispr AI, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Temporal Technologies, Inc.",
+   "catalog": "temporal",
+   "purpose": "Workflow orchestration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Workflow orchestration Temporal Technologies, Inc. United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://docs.warp.dev/enterprise/security-and-compliance/trust-center/",
+  "subprocessors": "https://www.warp.dev/legal/subprocessors"
+ }
+}

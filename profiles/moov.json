@@ -1,0 +1,38 @@
+{
+ "id": "moov",
+ "domain": "moov.io",
+ "sources": [
+  {
+   "url": "https://moov.io/",
+   "read": "2026-12-21",
+   "sha256": "55146821f00bebd0e56669ec66f9ce782a6062166374778b5807209581e5da26",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Moov is the payments platform powering choice. Whether you’re accepting, storing, or sending money—the best user experiences are built with Moov.",
+  "quote": "Moov is the payments platform powering choice. Whether you’re accepting, storing, or sending money—the best user experiences are built with Moov.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Moov is the payments platform powering choice.",
+  "quote": "Moov is the payments platform powering choice.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://moov.io/",
+   "https://moov.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://moov.io/",
+   "https://moov.io/llms.txt",
+   "https://moov.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

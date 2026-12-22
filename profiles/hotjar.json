@@ -1,0 +1,500 @@
+{
+ "id": "hotjar",
+ "domain": "hotjar.com",
+ "moved": "contentsquare.com",
+ "sources": [
+  {
+   "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection",
+   "read": "2026-12-21",
+   "sha256": "efe8d8a35f9d344b252161ee86248fce392b1d3ee689866eb8f1d46d7752d28d",
+   "how": "home"
+  },
+  {
+   "url": "https://contentsquare.com/privacy-center/subprocessors/",
+   "read": "2026-12-22",
+   "sha256": "9a5c217300b574215eb1780eb14030ad58567b2593b18e2f851053743267700d",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Contentsquare, the global leader in experience intelligence, has joined forces with Hotjar, the leading behavior insights platform in the midsize and SMB market.",
+  "quote": "Contentsquare, the global leader in experience intelligence, has joined forces with Hotjar, the leading behavior insights platform in the midsize and SMB market.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hotjar.com/",
+   "https://contentsquare.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Content Square SAS",
+   "purpose": "Support, Maintenance, Professional Services",
+   "location": "Paris, France",
+   "from": "list",
+   "quote": "Content Square SAS Support, Maintenance, Professional Services Visitor, Usage Paris, France Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Content Square, Inc.",
+   "purpose": "Support, Maintenance, Professional Services",
+   "location": "New York, USA",
+   "from": "list",
+   "quote": "Content Square, Inc. Support, Maintenance, Professional Services Visitor, Usage New York, USA Intercompany SCCs DPF",
+   "source": 1
+  },
+  {
+   "name": "Content Square Ltd.",
+   "purpose": "Support, Maintenance, Professional Services",
+   "location": "London, UK",
+   "from": "list",
+   "quote": "Content Square Ltd. Support, Maintenance, Professional Services Visitor, Usage London, UK Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Content Square Israel Ltd.",
+   "purpose": "Support, Maintenance, Professional Services",
+   "location": "Tel Aviv, Israel",
+   "from": "list",
+   "quote": "Content Square Israel Ltd. Support, Maintenance, Professional Services Visitor, Usage Tel Aviv, Israel Adequacy decision Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Content Square Singapore PTE",
+   "purpose": "Support, Professional Services",
+   "location": "Singapore",
+   "from": "list",
+   "quote": "Content Square Singapore PTE Support, Professional Services Visitor, Usage Singapore Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Content Square Spain, S.L.",
+   "purpose": "Professional Services",
+   "location": "Madrid, Spain",
+   "from": "list",
+   "quote": "Content Square Spain, S.L. Professional Services Visitor, Usage Madrid, Spain Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Content Square GmbH",
+   "purpose": "Professional Services",
+   "location": "Frankfurt, Germany",
+   "from": "list",
+   "quote": "Content Square GmbH Professional Services Visitor, Usage Frankfurt, Germany Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Contentsquare Japan G.K.",
+   "catalog": "contentsquare",
+   "purpose": "Professional Services",
+   "location": "Tokyo, Japan",
+   "from": "list",
+   "quote": "Contentsquare Japan G.K. Professional Services Visitor, Usage Tokyo, Japan Adequacy decision Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "ContentSquare DXA SAAS Solutions LLC",
+   "purpose": "Professional Services",
+   "location": "Dubai, UAE",
+   "from": "list",
+   "quote": "ContentSquare DXA SAAS Solutions LLC Professional Services Visitor, Usage Dubai, UAE Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "ContentSquare Italy S.r.l.",
+   "purpose": "Support, Professional Services",
+   "location": "Milan, Italy",
+   "from": "list",
+   "quote": "ContentSquare Italy S.r.l. Support, Professional Services Visitor, Usage Milan, Italy Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "ContentSquare Egypt",
+   "purpose": "Support, Professional Services",
+   "location": "Cairo, Egypt",
+   "from": "list",
+   "quote": "ContentSquare Egypt Support, Professional Services Visitor, Usage Cairo, Egypt Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Content Square Canada",
+   "purpose": "Professional Services",
+   "location": "Toronto, Canada",
+   "from": "list",
+   "quote": "Content Square Canada Professional Services Visitor, Usage Toronto, Canada Adequacy decision Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Loris Technologies, Ltd.",
+   "purpose": "Support, Maintenance, Professional Services and conversational intelligence services",
+   "location": "Tel Aviv, Israel",
+   "from": "list",
+   "quote": "Loris Technologies, Ltd. Support, Maintenance, Professional Services and conversational intelligence services Service Agent, End-User Tel Aviv, Israel Adequacy decision Intercompany SCCs",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Pty Ltd (Jira)",
+   "catalog": "atlassian",
+   "purpose": "Customer support and ticketing services",
+   "location": "Sydney, Australia",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd (Jira) Customer support and ticketing services Visitor, Usage, Participants Sydney, Australia SCCs DPF",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Customer support and ticketing services",
+   "location": "San Francisco, USA",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer support and ticketing services Visitor, Usage, Participants San Francisco, USA SCCs DPF",
+   "source": 1
+  },
+  {
+   "name": "Ada Support, Inc.",
+   "purpose": "Customer support and ticketing services",
+   "location": "Toronto, Canada",
+   "from": "list",
+   "quote": "Ada Support, Inc. Customer support and ticketing services Visitor, Usage, Participants Toronto, Canada Adequacy decision SCCs",
+   "source": 1
+  },
+  {
+   "name": "Atoms - Retex",
+   "location": "Milan, Italy",
+   "from": "list",
+   "quote": "Atoms - Retex Visitor Milan, Italy N/A",
+   "source": 1
+  },
+  {
+   "name": "Cardinal Path LLC",
+   "location": "Illinois, USA",
+   "from": "list",
+   "quote": "Cardinal Path LLC Visitor Illinois, USA SCCs",
+   "source": 1
+  },
+  {
+   "name": "Converteo SAS",
+   "location": "Paris, France",
+   "from": "list",
+   "quote": "Converteo SAS Visitor Paris, France N/A",
+   "source": 1
+  },
+  {
+   "name": "Dentsu Manchester Limited",
+   "location": "Manchester, UK",
+   "from": "list",
+   "quote": "Dentsu Manchester Limited Visitor Manchester, UK UK SCCs",
+   "source": 1
+  },
+  {
+   "name": "Group Onepoint SAS",
+   "location": "Paris, France",
+   "from": "list",
+   "quote": "Group Onepoint SAS Visitor Paris, France N/A",
+   "source": 1
+  },
+  {
+   "name": "Level Access, Inc.",
+   "location": "Virginia, USA",
+   "from": "list",
+   "quote": "Level Access, Inc. Visitor Virginia, USA SCCs",
+   "source": 1
+  },
+  {
+   "name": "Scaletrix.AI (Alabs AI Privacy Limited)",
+   "location": "Gurgaon, India",
+   "from": "list",
+   "quote": "Scaletrix.AI (Alabs AI Privacy Limited) Visitor Gurgaon, India SCCs",
+   "source": 1
+  },
+  {
+   "name": "Temesis SAS",
+   "location": "Paris, France",
+   "from": "list",
+   "quote": "Temesis SAS Visitor Paris, France N/A",
+   "source": 1
+  },
+  {
+   "name": "Up Reply GmbH",
+   "location": "Munich, Germany",
+   "from": "list",
+   "quote": "Up Reply GmbH Visitor Munich, Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Zilker Trail Consulting",
+   "location": "Texas, USA",
+   "from": "list",
+   "quote": "Zilker Trail Consulting Visitor Texas, USA SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting for the following plans: Pro & Enterprise and Experience Analytics Extension to Product Analytics (“DXA Extension”)",
+   "location": "Customer may select* either: Europe: Ireland (AWS-EU-West-1) or USA: Virginia, USA (AWS-US-East-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting for the following plans: Pro & Enterprise and Experience Analytics Extension to Product Analytics (“DXA Extension”) Visitor Customer may select* either: Europe: Ireland (AWS-EU-West-1) or USA: Virginia, USA (AWS-US-East-1) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Data hosting for the following plans: Pro & Enterprise and Experience Analytics Extension to Product Analytics (“DXA Extension”)",
+   "location": "Customer may select* either: Europe: Ireland (Azure-North Europe) or USA: Virginia, USA (Azure-East US)",
+   "from": "list",
+   "quote": "Microsoft Azure Data hosting for the following plans: Pro & Enterprise and Experience Analytics Extension to Product Analytics (“DXA Extension”) Visitor Customer may select* either: Europe: Ireland (Azure-North Europe) or USA: Virginia, USA (Azure-East US)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting",
+   "location": "Data is hosted in the same region selected by Customer under Section 1 above: Europe: Ireland (AWS-EU-West-1) or USA: Virginia, USA (AWS-US-East-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting Visitor Data is hosted in the same region selected by Customer under Section 1 above: Europe: Ireland (AWS-EU-West-1) or USA: Virginia, USA (AWS-US-East-1) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting for Data Connect",
+   "location": "Based on the location of the Customer: Europe: Frankfurt, Germany (AWS-EU-Central-1) or USA: Virginia, USA (AWS-US-East-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting for Data Connect Visitor Based on the location of the Customer: Europe: Frankfurt, Germany (AWS-EU-Central-1) or USA: Virginia, USA (AWS-US-East-1) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services Bedrock",
+   "catalog": "aws",
+   "purpose": "Provides Large Language Model (LLM) for the following plans: Growth, Pro, and Enterprise",
+   "location": "Based on the location of the Customer, LLM is served from: Europe: Ireland (AWS-EU-West-1), United Kingdom (AWS-EU-West-2), France (AWS-EU-West-3), Germany (AWS-EU-Central-1), Sweden (AWS-EU-North-1), Italy (AWS-EU-South-1), or Spain (AWS-EU-South-2), or USA: Virginia, USA (AWS-US-East-1), Ohio, USA (AWS-US-East-2), or Oregon, USA (AWS-US-West-2)",
+   "from": "list",
+   "quote": "Amazon Web Services Bedrock Provides Large Language Model (LLM) for the following plans: Growth, Pro, and Enterprise Visitor Based on the location of the Customer, LLM is served from: Europe: Ireland (AWS-EU-West-1), United Kingdom (AWS-EU-West-2), France (AWS-EU-West-3), Germany (AWS-EU-Central-1), Sweden (AWS-EU-North-1), Italy (AWS-EU-South-1), or Spain (AWS-EU-South-2), or USA: Virginia, USA",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure)",
+   "catalog": "azure",
+   "purpose": "Provides Large Language Model (LLM) for the following plans: Growth, Pro, and Enterprise",
+   "location": "Based on the location of the Customer, LLM is served from: Europe or USA",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure) Provides Large Language Model (LLM) for the following plans: Growth, Pro, and Enterprise Visitor Based on the location of the Customer, LLM is served from: Europe or USA DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting",
+   "location": "Customer may select either: Europe: Ireland (AWS-EU-West-1), Frankfurt, Germany (AWS EU-Central-1) (at-rest only),, or USA: Virginia, USA (AWS-US-East-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting Visitor Customer may select either: Europe: Ireland (AWS-EU-West-1), Frankfurt, Germany (AWS EU-Central-1) (at-rest only),, or USA: Virginia, USA (AWS-US-East-1) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting for Data Connect",
+   "location": "Data is hosted in the same region selected by Customer under Section 1 above: Europe: Ireland (AWS-EU-West-1), Frankfurt, Germany (AWS EU-Central-1) (at-rest only), or USA: Virginia, USA (AWS-US-East-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting for Data Connect Visitor Data is hosted in the same region selected by Customer under Section 1 above: Europe: Ireland (AWS-EU-West-1), Frankfurt, Germany (AWS EU-Central-1) (at-rest only), or USA: Virginia, USA (AWS-US-East-1) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Hosting of Sense Chat and Customer Data and backups",
+   "location": "Data is hosted in the same region selected by Customer under Section 1 above: Europe: Ireland (AWS-EU-West-1), or USA: Virginia, USA (AWS-US-East-1)",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Hosting of Sense Chat and Customer Data and backups Visitor Data is hosted in the same region selected by Customer under Section 1 above: Europe: Ireland (AWS-EU-West-1), or USA: Virginia, USA (AWS-US-East-1) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "Provides Large Language Model (LLM)",
+   "location": "LLM is served in the same region selected by Customer under Section 1 above: Europe or USA",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC Provides Large Language Model (LLM) Visitor LLM is served in the same region selected by Customer under Section 1 above: Europe or USA SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting",
+   "location": "Europe: Ireland (AWS-EU-West-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting Visitor Europe: Ireland (AWS-EU-West-1) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Daily.co",
+   "catalog": "daily",
+   "purpose": "Hosting of recordings*",
+   "location": "Europe: Ireland (AWS-EU-West-1) *",
+   "from": "list",
+   "quote": "Daily.co User Tests feature Hosting of recordings* Participants Europe: Ireland (AWS-EU-West-1) * DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Data hosting",
+   "location": "Dublin, Ireland",
+   "from": "list",
+   "quote": "Twilio Inc. User Interviews feature Data hosting Participants Dublin, Ireland N/A",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Email delivery service",
+   "location": "Chicago, USA",
+   "from": "list",
+   "quote": "Postmark User Tests and User Interviews features Email delivery service Participants Chicago, USA DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Tremendous, LLC",
+   "purpose": "Participant rewards provider",
+   "location": "New York, USA",
+   "from": "list",
+   "quote": "Tremendous, LLC User Tests and User Interviews features Participant rewards provider Participants New York, USA DPF",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation, (Azure OpenAI Service)",
+   "catalog": "azure",
+   "purpose": "Provides Large Language Model (LLM)",
+   "location": "France",
+   "from": "list",
+   "quote": "Microsoft Corporation, (Azure OpenAI Service) Provides Large Language Model (LLM) Visitor France DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting",
+   "location": "Customer may select either: USA: Ohio, USA (AWS-US-East-2) EU: Ireland (AWS-EU-West-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting Agent, Requestor Customer may select either: USA: Ohio, USA (AWS-US-East-2) EU: Ireland (AWS-EU-West-1) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure)",
+   "catalog": "azure",
+   "purpose": "Provides Large Language Model (LLM)",
+   "location": "Based on capacity, LLM is served from: Australia : New South Wales (Azure-Australia East) or Europe : France (Azure- France Central), Germany (Azure-Germany West Central), Italy (Azure-Italy North) Netherlands (Azure-West Europe), Norway (Azure-Norway East), Sweden (Azure-Sweden Central), Switzerland (Azure-Switzerland North), or United Kingdom (Azure-UK South) or North America : Arizona, USA (Azure-West US 3), California, USA (Azure-West US), Canada (Azure-Canada East), Illinois, USA (Azure-North Central US), Texas, USA (Azure-South Central US), Virginia, USA (Azure-East US), or Virginia, USA (Azure-East US 2) or Asia : Japan (Azure-Japan East), or India (Azure-South India)",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure) Provides Large Language Model (LLM) Agent, Requestor Based on capacity, LLM is served from: Australia : New South Wales (Azure-Australia East) or Europe : France (Azure- France Central), Germany (Azure-Germany West Central), Italy (Azure-Italy North) Netherlands (Azure-West Europe), Norway (Azure-Norway East), Sweden (Azure-Sweden Central), Switzerland",
+   "source": 1
+  },
+  {
+   "name": "Deepgram, Inc.",
+   "catalog": "deepgram",
+   "purpose": "Speech-to-text services",
+   "location": "San Francisco, USA",
+   "from": "list",
+   "quote": "Deepgram, Inc. Speech-to-text services Agent, Requestor San Francisco, USA SCCs",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse",
+   "location": "USA: Ohio, USA (AWS-US-East-2)",
+   "from": "list",
+   "quote": "Snowflake Inc. Data warehouse Agent, Requestor USA: Ohio, USA (AWS-US-East-2) DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Tableau Dashboard reporting feature",
+   "location": "San Francisco, USA",
+   "from": "list",
+   "quote": "Salesforce, Inc. Tableau Dashboard reporting feature Agent San Francisco, USA DPF SCCs",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer Inc.",
+   "purpose": "Vector database search and index service",
+   "location": "USA: Ohio, USA (AWS-US-East-2)",
+   "from": "list",
+   "quote": "Turbopuffer Inc. Vector database search and index service Agent, Requestor USA: Ohio, USA (AWS-US-East-2) SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting",
+   "location": "Customer may select* either: Europe: Ireland (AWS-EU-West-1) or USA: Virginia, USA (AWS-US-East-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting Visitor, Account, Agents, Requesters Customer may select* either: Europe: Ireland (AWS-EU-West-1) or USA: Virginia, USA (AWS-US-East-1) - DPF - SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting for Data Connect",
+   "location": "Data is hosted in the same region selected by Customer in the Cloud Storage section above: Europe: Ireland (AWS-EU-West-1), Frankfurt, Germany (AWS EU-Central-1) (at-rest only), or USA: Virginia, USA (AWS-US-East-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting for Data Connect Visitor Data is hosted in the same region selected by Customer in the Cloud Storage section above: Europe: Ireland (AWS-EU-West-1), Frankfurt, Germany (AWS EU-Central-1) (at-rest only), or USA: Virginia, USA (AWS-US-East-1) - DPF - SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.(Bedrock)",
+   "catalog": "aws",
+   "purpose": "Provides Large Language Model (LLM)",
+   "location": "Based on the location of the Customer, LLM is served from: Europe: Ireland (AWS-EU-West-1), United Kingdom (AWS-EU-West-2), France (AWS-EU-West-3), Germany (AWS-EU-Central-1), Sweden (AWS-EU-North-1), Italy (AWS-EU-South-1), or Spain (AWS-EU-South-2), or USA: Virginia, USA (AWS-US-East-1), Ohio, USA (AWS-US-East-2), or Oregon, USA (AWS-US-West-2)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc.(Bedrock) Provides Large Language Model (LLM) Visitor, Account, Agents, and Requesters Based on the location of the Customer, LLM is served from: Europe: Ireland (AWS-EU-West-1), United Kingdom (AWS-EU-West-2), France (AWS-EU-West-3), Germany (AWS-EU-Central-1), Sweden (AWS-EU-North-1), Italy (AWS-EU-South-1), or Spain (AWS-EU-South-2), or USA: Virginia, USA",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure OpenAI)",
+   "catalog": "azure",
+   "purpose": "Provides Large Language Model (LLM)",
+   "location": "Based on the location of the Customer, LLM is served from: Europe or USA",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure OpenAI) Provides Large Language Model (LLM) Visitor, Account, Agents, and Requesters Based on the location of the Customer, LLM is served from: Europe or USA - DPF - SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting",
+   "location": "Europe: Ireland (AWS-EU-West-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting Visitor Europe: Ireland (AWS-EU-West-1) - DPF - SCCs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Data hosting",
+   "location": "By default: USA: Ohio, USA (AWS-US-East-2) Upon Customer request: EU: Ireland (AWS-EU-West-1)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data hosting Agent, Requestor By default: USA: Ohio, USA (AWS-US-East-2) Upon Customer request: EU: Ireland (AWS-EU-West-1) - DPF - SCCs",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure)",
+   "catalog": "azure",
+   "purpose": "Provides Large Language Model (LLM)",
+   "location": "Based on capacity, LLM is served from: Australia : New South Wales (Azure-Australia East) or Europe : France (Azure- France Central), Germany (Azure-Germany West Central), Italy (Azure-Italy North), Netherlands (Azure-West Europe), Norway (Azure-Norway East), Sweden (Azure-Sweden Central), Switzerland (Azure-Switzerland North), or United Kingdom (Azure-UK South) or North America : Arizona, USA (Azure-West US 3), California, USA (Azure-West US), Canada (Azure-Canada East), Illinois, USA (Azure-North Central US), Texas, USA (Azure-South Central US), Virginia, USA (Azure-East US), or Virginia, USA (Azure-East US 2) or Asia : Japan (Azure-Japan East), or India (Azure-South India)",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure) Provides Large Language Model (LLM) Agent, Requestor Based on capacity, LLM is served from: Australia : New South Wales (Azure-Australia East) or Europe : France (Azure- France Central), Germany (Azure-Germany West Central), Italy (Azure-Italy North), Netherlands (Azure-West Europe), Norway (Azure-Norway East), Sweden (Azure-Sweden Central), Switzerland",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.contentsquare.com/",
+  "subprocessors": "https://contentsquare.com/privacy-center/subprocessors/"
+ }
+}

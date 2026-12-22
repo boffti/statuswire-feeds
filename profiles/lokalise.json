@@ -1,0 +1,449 @@
+{
+ "id": "lokalise",
+ "domain": "lokalise.com",
+ "sources": [
+  {
+   "url": "https://lokalise.com/",
+   "read": "2026-12-21",
+   "sha256": "6c27e07bc6bb9501e533d5a7485411bb113b8ce14d663c091c9d2843d74cc7d9",
+   "how": "home"
+  },
+  {
+   "url": "https://lokalise.com/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "2fcddc8816c0412bca92ccb74fe1751aea5af873f79d7aaf4e2789342e0647fa",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Lokalise is a continuous localization and translation management platform. It integrates into your development workflow so you can ship localized products, faster.",
+  "quote": "Lokalise is a continuous localization and translation management platform. It integrates into your development workflow so you can ship localized products, faster.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lokalise.com/",
+   "https://lokalise.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lokalise.com/",
+   "https://lokalise.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Fivetran, Inc.",
+   "catalog": "fivetran",
+   "purpose": "Data integration service",
+   "location": "EU",
+   "from": "list",
+   "quote": "Fivetran, Inc. Data integration service EU",
+   "source": 1
+  },
+  {
+   "name": "SIA Lokalise",
+   "purpose": "Software development and customer success services",
+   "location": "Latvia, EU",
+   "from": "list",
+   "quote": "SIA Lokalise Software development and customer success services Latvia, EU",
+   "source": 1
+  },
+  {
+   "name": "Intercom Inc.",
+   "catalog": "intercom",
+   "purpose": "In-web and email client messaging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Intercom Inc. In-web and email client messaging USA",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Internal messenger",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Internal messenger USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data analytics",
+   "location": "EU",
+   "from": "list",
+   "quote": "Snowflake Inc. Data analytics EU",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Credit card payment processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe, Inc. Credit card payment processing USA",
+   "source": 1
+  },
+  {
+   "name": "ChartMogul Ltd.",
+   "purpose": "Analytical tool for Stripe",
+   "location": "USA",
+   "from": "list",
+   "quote": "ChartMogul Ltd. Analytical tool for Stripe USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc",
+   "catalog": "aws",
+   "purpose": "Cloud hosting infrastructure and services. Machine translation services (Lokalise Messages) AI services",
+   "location": "Germany, EU",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc Cloud hosting infrastructure and services. Machine translation services (Lokalise Messages) AI services Germany, EU",
+   "source": 1
+  },
+  {
+   "name": "SendGrid (Twilio Inc./ SendGrid, Inc.)",
+   "catalog": "twilio",
+   "purpose": "Emails",
+   "location": "USA",
+   "from": "list",
+   "quote": "SendGrid (Twilio Inc./ SendGrid, Inc.) Emails USA",
+   "source": 1
+  },
+  {
+   "name": "Google, Gmail (Alphabet, Inc.)",
+   "purpose": "Emails",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google, Gmail (Alphabet, Inc.) Emails USA",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Analytics, Cloud & Workspace services AI Services Machine translation services",
+   "location": "EU, USA",
+   "from": "list",
+   "quote": "Google LLC Analytics, Cloud & Workspace services AI Services Machine translation services EU, USA",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Translate (Microsoft Corporation)",
+   "purpose": "Machine translation services",
+   "location": "EU",
+   "from": "list",
+   "quote": "Microsoft Translate (Microsoft Corporation) Machine translation services EU",
+   "source": 1
+  },
+  {
+   "name": "DeepL GmbH",
+   "catalog": "deepl",
+   "purpose": "Machine translation services",
+   "location": "Germany, EU",
+   "from": "list",
+   "quote": "DeepL GmbH Machine translation services Germany, EU",
+   "source": 1
+  },
+  {
+   "name": "Gengo, Inc.",
+   "purpose": "Human translation services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Gengo, Inc. Human translation services USA",
+   "source": 1
+  },
+  {
+   "name": "SIA “Language inspired”",
+   "purpose": "Human translation services",
+   "location": "Latvia, EU",
+   "from": "list",
+   "quote": "SIA “Language inspired” Human translation services Latvia, EU",
+   "source": 1
+  },
+  {
+   "name": "Facebook, Inc.",
+   "purpose": "Marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Facebook, Inc. Marketing USA",
+   "source": 1
+  },
+  {
+   "name": "Bugsnag Inc.",
+   "catalog": "bugsnag",
+   "purpose": "Error monitoring and error Reporting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Bugsnag Inc. Error monitoring and error Reporting USA",
+   "source": 1
+  },
+  {
+   "name": "Gong.io Inc.",
+   "catalog": "gong",
+   "purpose": "Conversation intelligence software",
+   "location": "USA",
+   "from": "list",
+   "quote": "Gong.io Inc. Conversation intelligence software USA",
+   "source": 1
+  },
+  {
+   "name": "Salesforce Inc.",
+   "catalog": "salesforce",
+   "purpose": "CRM Software",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce Inc. CRM Software USA",
+   "source": 1
+  },
+  {
+   "name": "PandaDoc Inc.",
+   "catalog": "pandadoc",
+   "purpose": "Document management",
+   "location": "USA",
+   "from": "list",
+   "quote": "PandaDoc Inc. Document management USA",
+   "source": 1
+  },
+  {
+   "name": "Mixmax, Inc.",
+   "purpose": "Sales engagement platform for Gmail",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mixmax, Inc. Sales engagement platform for Gmail USA",
+   "source": 1
+  },
+  {
+   "name": "Metadata, Inc.",
+   "purpose": "Marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Metadata, Inc. Marketing USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI LLC",
+   "catalog": "openai",
+   "purpose": "AI services",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI LLC AI services USA",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Online meeting provider",
+   "location": "EU",
+   "from": "list",
+   "quote": "Zoom Online meeting provider EU",
+   "source": 1
+  },
+  {
+   "name": "Hightouch",
+   "purpose": "Data activation platform",
+   "location": "EU",
+   "from": "list",
+   "quote": "Hightouch Data activation platform EU",
+   "source": 1
+  },
+  {
+   "name": "MAZE.DESIGN INC.",
+   "purpose": "User research platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "MAZE.DESIGN INC. User research platform USA",
+   "source": 1
+  },
+  {
+   "name": "Gearset",
+   "purpose": "Backup services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Gearset Backup services USA",
+   "source": 1
+  },
+  {
+   "name": "Lusha",
+   "catalog": "lusha",
+   "purpose": "B2B sales and marketing",
+   "location": "EU",
+   "from": "list",
+   "quote": "Lusha B2B sales and marketing EU",
+   "source": 1
+  },
+  {
+   "name": "Claude LLM / Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Claude LLM / Anthropic AI services USA",
+   "source": 1
+  },
+  {
+   "name": "Airtable",
+   "catalog": "airtable",
+   "purpose": "Database collaboration platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Airtable Database collaboration platform USA",
+   "source": 1
+  },
+  {
+   "name": "Velaris",
+   "purpose": "Customer Success Platform",
+   "location": "UK",
+   "from": "list",
+   "quote": "Velaris Customer Success Platform UK",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "purpose": "Collaborative analytics workspace",
+   "location": "EU",
+   "from": "list",
+   "quote": "Hex Collaborative analytics workspace EU",
+   "source": 1
+  },
+  {
+   "name": "Knock-ai",
+   "catalog": "knock",
+   "purpose": "Instant conversational sales platform",
+   "location": "EU, USA",
+   "from": "list",
+   "quote": "Knock-ai Instant conversational sales platform EU, USA",
+   "source": 1
+  },
+  {
+   "name": "ZoomInfo",
+   "catalog": "zoominfo",
+   "purpose": "B2B intelligence",
+   "location": "USA",
+   "from": "list",
+   "quote": "ZoomInfo B2B intelligence USA",
+   "source": 1
+  },
+  {
+   "name": "DataDog Inc.",
+   "catalog": "datadog",
+   "purpose": "Cloud monitoring & observability services",
+   "location": "USA",
+   "from": "list",
+   "quote": "DataDog Inc. Cloud monitoring & observability services USA",
+   "source": 1
+  },
+  {
+   "name": "sanctions.io Inc.",
+   "purpose": "AML and Watchlist screening API",
+   "location": "EU",
+   "from": "list",
+   "quote": "sanctions.io Inc. AML and Watchlist screening API EU",
+   "source": 1
+  },
+  {
+   "name": "GC AI",
+   "purpose": "Legal AI assistance",
+   "location": "USA, Canada",
+   "from": "list",
+   "quote": "GC AI Legal AI assistance USA, Canada",
+   "source": 1
+  },
+  {
+   "name": "Crayon",
+   "purpose": "Competitive intelligence Software",
+   "location": "USA",
+   "from": "list",
+   "quote": "Crayon Competitive intelligence Software USA",
+   "source": 1
+  },
+  {
+   "name": "Demandbase, Inc.",
+   "catalog": "demandbase",
+   "purpose": "ABM, B2B advertising (including CTV), and sales intelligence",
+   "location": "USA",
+   "from": "list",
+   "quote": "Demandbase, Inc. ABM, B2B advertising (including CTV), and sales intelligence USA",
+   "source": 1
+  },
+  {
+   "name": "Cockroach labs",
+   "purpose": "Cloud database services",
+   "location": "EU",
+   "from": "list",
+   "quote": "Cockroach labs Cloud database services EU",
+   "source": 1
+  },
+  {
+   "name": "Scratchpad",
+   "purpose": "CRM tool",
+   "location": "USA",
+   "from": "list",
+   "quote": "Scratchpad CRM tool USA",
+   "source": 1
+  },
+  {
+   "name": "Rillet",
+   "purpose": "ERP platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Rillet ERP platform USA",
+   "source": 1
+  },
+  {
+   "name": "Avalara Inc.",
+   "catalog": "avalara",
+   "purpose": "Automated tax compliance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Avalara Inc. Automated tax compliance USA",
+   "source": 1
+  },
+  {
+   "name": "Dust",
+   "purpose": "Agentic AI platform",
+   "location": "EU",
+   "from": "list",
+   "quote": "Dust Agentic AI platform EU",
+   "source": 1
+  },
+  {
+   "name": "Ramp",
+   "purpose": "Financial operations platform",
+   "location": "EU and USA",
+   "from": "list",
+   "quote": "Ramp Financial operations platform EU and USA",
+   "source": 1
+  },
+  {
+   "name": "Dtech",
+   "purpose": "Marketing outreach",
+   "location": "EU",
+   "from": "list",
+   "quote": "Dtech Marketing outreach EU",
+   "source": 1
+  },
+  {
+   "name": "Handle Technologies Ltd / Replicate Labs",
+   "purpose": "AI-powered \"AI Managers\" for GTM teams",
+   "location": "UK",
+   "from": "list",
+   "quote": "Handle Technologies Ltd / Replicate Labs AI-powered \"AI Managers\" for GTM teams UK",
+   "source": 1
+  },
+  {
+   "name": "DocuSign",
+   "purpose": "eSignature services and contract management platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "DocuSign eSignature services and contract management platform USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://lokalise.com/sub-processors/"
+ }
+}

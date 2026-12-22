@@ -1,0 +1,49 @@
+{
+ "id": "hootsuite",
+ "domain": "hootsuite.com",
+ "sources": [
+  {
+   "url": "https://www.hootsuite.com/",
+   "read": "2026-12-21",
+   "sha256": "873d3ec0f5e713089a2bb27b49f3be595f7b247b01a9cd6a8f2a5c693e1e49ee",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Hootsuite is a social media management tool that brings scheduling, content creation, analytics, and social listening to one place.",
+  "quote": "Hootsuite is a social media management tool that brings scheduling, content creation, analytics, and social listening to one place.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hootsuite.com/",
+   "https://www.hootsuite.com/",
+   "https://www.hootsuite.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hootsuite.com/",
+   "https://www.hootsuite.com/",
+   "https://www.hootsuite.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://hootsuite.com/",
+   "https://www.hootsuite.com/",
+   "https://www.hootsuite.com/llms.txt",
+   "https://www.hootsuite.com/legal",
+   "https://hootsuite.com/legal/subprocessor-list",
+   "https://www.hootsuite.com/legal/privacy",
+   "https://trustcenter.hootsuite.com/",
+   "https://www.hootsuite.com/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trustcenter.hootsuite.com/"
+ }
+}

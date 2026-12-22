@@ -1,0 +1,41 @@
+{
+ "id": "revai",
+ "domain": "rev.ai",
+ "sources": [
+  {
+   "url": "https://www.rev.ai/",
+   "read": "2026-12-21",
+   "sha256": "62cfd60d56aefd7b45ad38adf6ed3fd02708ecec5088796c03a56f2802f57303",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Rev AI, part of the Rev family, is a developer-first API that delivers industry-leading accuracy and fast performance at global scale. Click to learn more.",
+  "quote": "Rev AI, part of the Rev family, is a developer-first API that delivers industry-leading accuracy and fast performance at global scale. Click to learn more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rev.ai/",
+   "https://www.rev.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rev.ai/",
+   "https://www.rev.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rev.ai/",
+   "https://www.rev.ai/llms.txt",
+   "https://www.rev.ai/security",
+   "https://www.rev.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

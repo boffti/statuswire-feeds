@@ -1,0 +1,41 @@
+{
+ "id": "unthread",
+ "domain": "unthread.io",
+ "sources": [
+  {
+   "url": "https://unthread.io/",
+   "read": "2026-12-21",
+   "sha256": "9ff82c661a927e5e9ef7b1fff1dc4343f942afde26e806baad27e39d2235dc02",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Unthread is an AI-native helpdesk for Slack and Microsoft Teams that automates ticketing, answers, knowledge, and workflows for IT, HR, customer support, and RevOps teams.",
+  "quote": "Unthread is an AI-native helpdesk for Slack and Microsoft Teams that automates ticketing, answers, knowledge, and workflows for IT, HR, customer support, and RevOps teams.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Unthread is an AI-native helpdesk for Slack and Microsoft Teams that automates ticketing, answers, knowledge, and workflows for IT, HR, customer support, and RevOps teams.",
+  "quote": "Unthread is an AI-native helpdesk for Slack and Microsoft Teams that automates ticketing, answers, knowledge, and workflows for IT, HR, customer support, and RevOps teams.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unthread.io/",
+   "https://unthread.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unthread.io/",
+   "https://unthread.io/llms.txt",
+   "https://unthread.io/privacy",
+   "https://unthread.io/security",
+   "https://unthread.io/sitemap-index.xml",
+   "https://unthread.io/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

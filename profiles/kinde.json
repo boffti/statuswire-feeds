@@ -1,0 +1,148 @@
+{
+ "id": "kinde",
+ "domain": "kinde.com",
+ "sources": [
+  {
+   "url": "https://www.kinde.com/",
+   "read": "2026-12-21",
+   "sha256": "000d2dcf43a6598d9f7af286fdc8442a10641ac71f4ff2b33d8ff9d98fa20457",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.kinde.com/trust-center/privacy-and-compliance/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "0467f34e9be5317485cf35ebf1651f09ed3978c83a02403f5b3b6495614692e3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Kinde is the all-in-one developer platform for authentication, access management and billing - secure and monetize your SaaS from day one.",
+  "quote": "Kinde is the all-in-one developer platform for authentication, access management and billing - secure and monetize your SaaS from day one.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kinde.com/",
+   "https://www.kinde.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kinde.com/",
+   "https://www.kinde.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "AWS",
+   "location": "Australia, Canada, Ireland, United Kingdom, United States",
+   "from": "list",
+   "quote": "AWS Public cloud hosting https://aws.amazon.com Australia, Canada, Ireland, United Kingdom, United States",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "AWS",
+   "location": "Australia, Canada, Ireland, United Kingdom, United States",
+   "from": "list",
+   "quote": "AWS SMS services https://aws.amazon.com Australia, Canada, Ireland, United Kingdom, United States",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "AWS",
+   "location": "Australia",
+   "from": "list",
+   "quote": "AWS Email services https://aws.amazon.com Australia",
+   "source": 1
+  },
+  {
+   "name": "Temporal",
+   "catalog": "temporal",
+   "purpose": "Temporal",
+   "location": "Australia, Canada, Ireland, United Kingdom, United States",
+   "from": "list",
+   "quote": "Temporal Webhooks https://temporal.io Australia, Canada, Ireland, United Kingdom, United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Cloudflare",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Cloudflare Customer support https://cloudflare.com/ Australia",
+   "source": 1
+  },
+  {
+   "name": "Discord",
+   "catalog": "discord",
+   "purpose": "Discord",
+   "location": "United States",
+   "from": "list",
+   "quote": "Discord Customer support https://discord.com/ United States",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Google",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Customer support https://workspace.google.com/ United States",
+   "source": 1
+  },
+  {
+   "name": "InKeep",
+   "purpose": "InKeep",
+   "location": "United States",
+   "from": "list",
+   "quote": "InKeep Customer support https://inkeep.com/ United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Customer support https://www.microsoft.com/ United States",
+   "source": 1
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "purpose": "Plain",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Plain Customer support https://www.plain.com/ United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Slack",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Customer support https://slack.com/ United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Stripe",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Billing and invoicing https://stripe.com United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://docs.kinde.com/trust-center/privacy-and-compliance/privacy-policy/",
+  "subprocessors": "https://docs.kinde.com/trust-center/privacy-and-compliance/sub-processors/"
+ }
+}

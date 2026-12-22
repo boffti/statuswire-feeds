@@ -1,0 +1,41 @@
+{
+ "id": "qdrant",
+ "domain": "qdrant.io",
+ "moved": "qdrant.tech",
+ "sources": [
+  {
+   "url": "https://qdrant.tech/",
+   "read": "2026-12-21",
+   "sha256": "aaefd6178a58a980a573b9f4173717b5d2bb27fe77ace25075d328913417fd48",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Qdrant is an Open-Source Vector Search Engine written in Rust. It provides fast and scalable vector similarity search service with convenient API.",
+  "quote": "Qdrant is an Open-Source Vector Search Engine written in Rust. It provides fast and scalable vector similarity search service with convenient API.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qdrant.io/",
+   "https://qdrant.tech/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qdrant.io/",
+   "https://qdrant.tech/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qdrant.io/",
+   "https://qdrant.tech/llms.txt",
+   "https://qdrant.tech/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,56 @@
+{
+ "id": "salesforce",
+ "domain": "salesforce.com",
+ "sources": [
+  {
+   "url": "https://www.salesforce.com/",
+   "read": "2026-12-21",
+   "sha256": "4f986b6d55f7e3867e5ffbe8f7f5ceb1bed00fb84cc8fdcc5fbb2fa816ee64ff",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Salesforce is the #1 AI CRM, helping companies connect with customers in a whole new way — uniting the data, apps, and agents that run the business.",
+  "quote": "Salesforce is the #1 AI CRM, helping companies connect with customers in a whole new way — uniting the data, apps, and agents that run the business.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://salesforce.com/",
+   "https://www.salesforce.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://salesforce.com/",
+   "https://www.salesforce.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://salesforce.com/",
+   "https://www.salesforce.com/llms.txt",
+   "https://www.salesforce.com/professional-services/legal/",
+   "https://www.salesforce.com/platform/cloud-data-security/",
+   "https://trust.salesforce.com/",
+   "https://www.salesforce.com/sitemap.xml",
+   "https://www.salesforce.com/ap/sitemap.xml",
+   "https://www.salesforce.com/au/sitemap.xml",
+   "https://www.salesforce.com/br/sitemap.xml",
+   "https://www.salesforce.com/ca/sitemap.xml",
+   "https://www.salesforce.com/cn/sitemap.xml",
+   "https://www.salesforce.com/de/sitemap.xml",
+   "https://www.salesforce.com/dk/sitemap.xml",
+   "https://www.salesforce.com/es/sitemap.xml",
+   "https://www.salesforce.com/fi/sitemap.xml",
+   "https://www.salesforce.com/fr/sitemap.xml",
+   "https://www.salesforce.com/fr-ca/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.salesforce.com/"
+ }
+}

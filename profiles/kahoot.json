@@ -1,0 +1,56 @@
+{
+ "id": "kahoot",
+ "domain": "kahoot.com",
+ "sources": [
+  {
+   "url": "https://kahoot.com/",
+   "read": "2026-12-21",
+   "sha256": "fc73db2f2c6956481b7bfa610314306e9f249577eb7889de19ca962d409cb962",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Kahoot! is a game-based learning platform that brings engagement and fun to 1+ billion players every year at school, at work, and at home.",
+  "quote": "Kahoot! is a game-based learning platform that brings engagement and fun to 1+ billion players every year at school, at work, and at home.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kahoot.com/",
+   "https://kahoot.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kahoot.com/",
+   "https://kahoot.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kahoot.com/",
+   "https://kahoot.com/llms.txt",
+   "https://trust.kahoot.com/privacy-policy/",
+   "https://trust.kahoot.com/terms-and-conditions/",
+   "https://kahoot.com/company/",
+   "https://kahoot.com/sitemap_index.xml",
+   "https://kahoot.com/post-sitemap.xml",
+   "https://kahoot.com/page-sitemap.xml",
+   "https://kahoot.com/jobs-sitemap.xml",
+   "https://kahoot.com/leadership-sitemap.xml",
+   "https://kahoot.com/explorecollections-sitemap.xml",
+   "https://kahoot.com/explorekahoots-sitemap.xml",
+   "https://kahoot.com/category-sitemap.xml",
+   "https://kahoot.com/post_tag-sitemap.xml",
+   "https://kahoot.com/post-sitemap2.xml",
+   "https://kahoot.com/library-sitemap.xml",
+   "https://kahoot.com/press-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.kahoot.com/terms-and-conditions/"
+ }
+}

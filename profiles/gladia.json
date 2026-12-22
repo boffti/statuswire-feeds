@@ -1,0 +1,47 @@
+{
+ "id": "gladia",
+ "domain": "gladia.io",
+ "sources": [
+  {
+   "url": "https://www.gladia.io/",
+   "read": "2026-12-21",
+   "sha256": "21953735ade6ed91cbaf26a5da558b15080d7e398127944b5e064ca82f4d7b36",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Gladia is the AI audio infrastructure that transcribes and enriches every conversation through a single API, turning audio into structured, actionable data.",
+  "quote": "Gladia is the AI audio infrastructure that transcribes and enriches every conversation through a single API, turning audio into structured, actionable data.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gladia.io/",
+   "https://www.gladia.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gladia.io/",
+   "https://www.gladia.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gladia.io/",
+   "https://www.gladia.io/llms.txt",
+   "https://www.gladia.io/privacy-notice",
+   "https://trust.gladia.io/",
+   "https://www.gladia.io/security",
+   "https://www.gladia.io/about-us",
+   "https://www.gladia.io/sitemap.xml",
+   "https://www.gladia.io/sitemap-vercel.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.gladia.io/"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "instructurecanvas",
+ "domain": "instructure.com",
+ "sources": [
+  {
+   "url": "https://www.instructure.com/",
+   "read": "2026-12-21",
+   "sha256": "8331f8725ef9a9a7359d092f4b83dc394741dd6ac8cc971a3fd2ed1490b0c1ba",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Empower learning with Instructure’s LMS and edtech solutions for K–12, higher education, and businesses. Discover Canvas, Impact, and Mastery to drive success.",
+  "quote": "Empower learning with Instructure’s LMS and edtech solutions for K–12, higher education, and businesses. Discover Canvas, Impact, and Mastery to drive success.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instructure.com/",
+   "https://www.instructure.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instructure.com/",
+   "https://www.instructure.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instructure.com/",
+   "https://www.instructure.com/llms.txt",
+   "https://www.instructure.com/trust-center/legal",
+   "https://www.instructure.com/privacy-security",
+   "https://www.instructure.com/about",
+   "https://www.instructure.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.instructure.com/trust-center/legal"
+ }
+}

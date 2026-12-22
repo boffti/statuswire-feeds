@@ -1,0 +1,117 @@
+{
+ "id": "doppler",
+ "domain": "doppler.com",
+ "sources": [
+  {
+   "url": "https://www.doppler.com/",
+   "read": "2026-12-21",
+   "sha256": "e6d5b854a78dfa35cf77b7fc750deb065d81390ca0c6ab2f76619f638afd2331",
+   "how": "home"
+  },
+  {
+   "url": "https://www.doppler.com/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "9bb8a94b7977d7b62b2a29fc96edf09b124fe4c652b525f637982a6b921e9990",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Doppler's secrets management platform helps teams secure, sync, and automate secrets across cloud and on-prem environments with security and developer-friendly workflows.",
+  "quote": "Doppler's secrets management platform helps teams secure, sync, and automate secrets across cloud and on-prem environments with security and developer-friendly workflows.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Doppler's secrets management platform helps teams secure, sync, and automate secrets across cloud and on-prem environments with security and developer-friendly workflows.",
+  "quote": "Doppler's secrets management platform helps teams secure, sync, and automate secrets across cloud and on-prem environments with security and developer-friendly workflows.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://doppler.com/",
+   "https://www.doppler.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Smartbear Insight Hub (formerly Bugsnag)",
+   "purpose": "Error Reporting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Smartbear Insight Hub (formerly Bugsnag) Error Reporting United States",
+   "source": 1
+  },
+  {
+   "name": "Supernova (formerly Canvas)",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Supernova (formerly Canvas) Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc",
+   "catalog": "cloudflare",
+   "purpose": "Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc Hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Posthog, Inc.",
+   "catalog": "posthog",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Posthog, Inc. Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio SendGrid (formerly Sendgrid, Inc.)",
+   "catalog": "twilio",
+   "purpose": "Customer Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio SendGrid (formerly Sendgrid, Inc.) Customer Communication United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Customer Support United States",
+   "source": 1
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Metabase Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Groundcover Ltd.",
+   "purpose": "Observability",
+   "location": "Israel",
+   "from": "list",
+   "quote": "Groundcover Ltd. Observability Israel",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.doppler.com/",
+  "subprocessors": "https://www.doppler.com/legal/sub-processors"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "qualified",
+ "domain": "qualified.com",
+ "sources": [
+  {
+   "url": "https://www.qualified.com/",
+   "read": "2026-12-21",
+   "sha256": "12afd54c417e038729350306a38a629743d290973f788ead60f9a8d65d391e3a",
+   "how": "home"
+  },
+  {
+   "url": "https://www.qualified.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "e8086106b1626e448c9155f8cd779c670c42c6802f4525a8426f9fb9943d341e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Convert inbound leads at scale with Piper, the #1 AI SDR Agent. Welcome to the era of agentic marketing—faster B2B pipeline generation starts here.",
+  "quote": "Convert inbound leads at scale with Piper, the #1 AI SDR Agent. Welcome to the era of agentic marketing—faster B2B pipeline generation starts here.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qualified.com/",
+   "https://www.qualified.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies",
+   "purpose": "Identifiers Commercial information California customer records",
+   "from": "list",
+   "quote": "Contact data Identifiers Commercial information California customer records Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies Advertising partners (to facilitate targeted advertising)",
+   "source": 1
+  },
+  {
+   "name": "Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies",
+   "purpose": "Identifiers Commercial information California customer records",
+   "from": "list",
+   "quote": "Profile data Identifiers Commercial information California customer records Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies None",
+   "source": 1
+  },
+  {
+   "name": "Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies",
+   "purpose": "Identifiers Commercial information California consumer records Internet or Network Information",
+   "from": "list",
+   "quote": "Communications data Identifiers Commercial information California consumer records Internet or Network Information Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies Advertising partners (to facilitate targeted advertising)",
+   "source": 1
+  },
+  {
+   "name": "Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies",
+   "purpose": "Identifiers Commercial information California customer records Internet or Network Information",
+   "from": "list",
+   "quote": "Marketing data Identifiers Commercial information California customer records Internet or Network Information Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies Advertising partners (to facilitate targeted advertising)",
+   "source": 1
+  },
+  {
+   "name": "Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies",
+   "purpose": "Identifiers Commercial information Internet or Network Information",
+   "from": "list",
+   "quote": "Online activity data Identifiers Commercial information Internet or Network Information Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies Advertising partners (to facilitate targeted advertising)",
+   "source": 1
+  },
+  {
+   "name": "Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies",
+   "purpose": "Identifiers",
+   "from": "list",
+   "quote": "Data derived from the above Identifiers Service providers Third-Party integration partners Professional advisors Authorities and others Business transferees Affiliated companies Advertising partners (to facilitate targeted advertising)",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.qualified.com/",
+  "subprocessors": "https://www.qualified.com/legal/subprocessors"
+ }
+}

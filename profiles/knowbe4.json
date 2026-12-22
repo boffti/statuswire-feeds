@@ -1,0 +1,44 @@
+{
+ "id": "knowbe4",
+ "domain": "knowbe4.com",
+ "sources": [
+  {
+   "url": "https://www.knowbe4.com/",
+   "read": "2026-12-21",
+   "sha256": "4aa5783a852ba96fc9d5e16983d71070507e768088be659067121444fa679756",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Everything you need to reduce human risk and secure your agents all in one platform: Security Awareness Training, Email Security, Agent Security.",
+  "quote": "Everything you need to reduce human risk and secure your agents all in one platform: Security Awareness Training, Email Security, Agent Security.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://knowbe4.com/",
+   "https://www.knowbe4.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://knowbe4.com/",
+   "https://www.knowbe4.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://knowbe4.com/",
+   "https://www.knowbe4.com/llms.txt",
+   "https://www.knowbe4.com/legal",
+   "https://www.knowbe4.com/legal/website-privacy-notice",
+   "https://www.knowbe4.com/legal/security",
+   "https://www.knowbe4.com/about-us",
+   "https://www.knowbe4.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,58 @@
+{
+ "id": "sumsub",
+ "domain": "sumsub.com",
+ "sources": [
+  {
+   "url": "https://sumsub.com/",
+   "read": "2026-12-21",
+   "sha256": "620c910aca9ae544669e5b6d467234de8bc64d58750b41084c0aaad3e3f74871",
+   "how": "home"
+  },
+  {
+   "url": "https://sumsub.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "e66a158bd9d940e4ef427738388d812112f327dbc5e54e8f91d30f209ef5e285",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Sumsub - Identity verification platform to secure the whole user journey ✔️Verify users, businesses or transactions, all while managing cases and deterring fraud ✔️ Highest pass rates ✔️4000+ clients ✔️Book a free demo now!",
+  "quote": "Sumsub - Identity verification platform to secure the whole user journey ✔️Verify users, businesses or transactions, all while managing cases and deterring fraud ✔️ Highest pass rates ✔️4000+ clients ✔️Book a free demo now!",
+  "source": 0
+ },
+ "audience": {
+  "value": "Sumsub helps businesses verify user identities, prevent fraud, and meet regulatory requirements across 220+ countries.",
+  "quote": "Sumsub helps businesses verify user identities, prevent fraud, and meet regulatory requirements across 220+ countries.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sumsub.com/",
+   "https://sumsub.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sumsub.com/",
+   "https://sumsub.com/llms.txt",
+   "https://sumsub.com/privacy-notice/",
+   "https://sumsub.com/sumsub-trust-center/",
+   "https://sumsub.com/about/",
+   "https://sumsub.com/sitemap.xml",
+   "https://sumsub.com/sitemap-en.xml",
+   "https://sumsub.com/sitemap-es.xml",
+   "https://sumsub.com/sitemap-pt.xml",
+   "https://sumsub.com/sitemap-fr.xml",
+   "https://sumsub.com/sitemap-de.xml",
+   "https://sumsub.com/sitemap-th.xml",
+   "https://sumsub.com/sitemap-tr.xml",
+   "https://sumsub.com/sitemap-ko.xml",
+   "https://sumsub.com/sitemap-cms.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://sumsub.com/sumsub-trust-center/"
+ }
+}

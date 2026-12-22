@@ -1,0 +1,48 @@
+{
+ "id": "filebase",
+ "domain": "filebase.com",
+ "sources": [
+  {
+   "url": "https://filebase.com/",
+   "read": "2026-12-21",
+   "sha256": "e385a3168e5a2914944c7a0e283a562687227164573c05e0dd3db04e24461ef1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Store and deliver data with fast S3-compatible object storage, free egress, and predictable pricing. Use standard AWS SDKs and a built-in CDN.",
+  "quote": "Store and deliver data with fast S3-compatible object storage, free egress, and predictable pricing. Use standard AWS SDKs and a built-in CDN.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://filebase.com/",
+   "https://filebase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://filebase.com/",
+   "https://filebase.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://filebase.com/",
+   "https://filebase.com/llms.txt",
+   "https://filebase.com/privacy-policy/",
+   "https://filebase.com/about/",
+   "https://filebase.com/sitemap-index.xml",
+   "https://filebase.com/blog/sitemap-pages.xml",
+   "https://filebase.com/sitemap-0.xml",
+   "https://filebase.com/docs/sitemap.xml",
+   "https://filebase.com/blog/sitemap-posts.xml",
+   "https://filebase.com/blog/sitemap-authors.xml",
+   "https://filebase.com/blog/sitemap-tags.xml"
+  ]
+ },
+ "lists": {}
+}

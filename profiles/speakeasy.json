@@ -1,0 +1,45 @@
+{
+ "id": "speakeasy",
+ "domain": "speakeasy.com",
+ "sources": [
+  {
+   "url": "https://speakeasy.com/",
+   "read": "2026-12-21",
+   "sha256": "e5623a1961b572f62f688458f6ba40344378819a88509e76d3c040ef318a28e4",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The AI control plane for discovering, securing, and governing AI agents, MCP servers, and AI applications across your enterprise.",
+  "quote": "The AI control plane for discovering, securing, and governing AI agents, MCP servers, and AI applications across your enterprise.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://speakeasy.com/",
+   "https://speakeasy.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://speakeasy.com/",
+   "https://speakeasy.com/llms.txt",
+   "https://speakeasy.com/privacy",
+   "https://trust.speakeasy.com/",
+   "https://speakeasy.com/security",
+   "https://speakeasy.com/about",
+   "https://speakeasy.com/sitemap.xml",
+   "https://www.speakeasy.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.speakeasy.com/"
+ }
+}

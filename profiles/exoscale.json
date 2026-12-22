@@ -1,0 +1,44 @@
+{
+ "id": "exoscale",
+ "domain": "exoscale.com",
+ "sources": [
+  {
+   "url": "https://www.exoscale.com/",
+   "read": "2026-12-21",
+   "sha256": "8b113f58b305161c9fa4489ed003387b58680e35c657d1f412d239a1f8e5a816",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Exoscale is a European cloud provider for compute, storage, networking, Kubernetes, databases and AI workloads. GDPR-compliant, with zero lock-in.",
+  "quote": "Exoscale is a European cloud provider for compute, storage, networking, Kubernetes, databases and AI workloads. GDPR-compliant, with zero lock-in.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://exoscale.com/",
+   "https://www.exoscale.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://exoscale.com/",
+   "https://www.exoscale.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://exoscale.com/",
+   "https://www.exoscale.com/llms.txt",
+   "https://www.exoscale.com/dpa/",
+   "https://www.exoscale.com/privacy/",
+   "https://community.exoscale.com/product/security/",
+   "https://www.exoscale.com/about-us/",
+   "https://www.exoscale.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

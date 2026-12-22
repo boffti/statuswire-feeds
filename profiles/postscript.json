@@ -1,0 +1,39 @@
+{
+ "id": "postscript",
+ "domain": "postscript.io",
+ "sources": [
+  {
+   "url": "https://postscript.io/",
+   "read": "2026-12-21",
+   "sha256": "8238519dba7a11a8755f75b5425392362b29427f8445cb768fca454161d89331",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Engage with customers wherever they are. Postscript helps you build strong customer relationships across the entire buying experience. Start your free trial today.",
+  "quote": "Engage with customers wherever they are. Postscript helps you build strong customer relationships across the entire buying experience. Start your free trial today.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Postscript helps you build strong customer relationships across the entire buying experience.",
+  "quote": "Postscript helps you build strong customer relationships across the entire buying experience.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "refused",
+  "tried": [
+   "https://postscript.io/",
+   "https://postscript.io/llms.txt",
+   "https://postscript.io/data-processing-agreement",
+   "https://trust.postscript.io/subprocessors",
+   "https://postscript.io/privacy",
+   "https://postscript.io/about-us"
+  ]
+ },
+ "lists": {}
+}

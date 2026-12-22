@@ -1,0 +1,40 @@
+{
+ "id": "humanloop",
+ "domain": "humanloop.com",
+ "sources": [
+  {
+   "url": "https://humanloop.com/",
+   "read": "2026-12-21",
+   "sha256": "250880458d2122dd082b866b3b6914d51d4c64a0e815adc460b8042fbe8b85d3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Humanloop is joining Anthropic to accelerate the adoption of AI, safely.",
+  "quote": "Humanloop is joining Anthropic to accelerate the adoption of AI, safely.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://humanloop.com/",
+   "https://humanloop.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://humanloop.com/",
+   "https://humanloop.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://humanloop.com/",
+   "https://humanloop.com/llms.txt",
+   "https://humanloop.com/sitemap-index.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,246 @@
+{
+ "id": "zed",
+ "domain": "zed.dev",
+ "sources": [
+  {
+   "url": "https://zed.dev/",
+   "read": "2026-12-21",
+   "sha256": "c15a13fd13514f587891b8976e9c7a4658494a05e30d4f3901cffdd4560caf4c",
+   "how": "home"
+  },
+  {
+   "url": "https://zed.dev/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "1c29daa21f79ed897d8a34a9dcdb3b6564de28a2d8058c30f4dbe816c4bf56b7",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+  "quote": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zed.dev/",
+   "https://zed.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zed.dev/",
+   "https://zed.dev/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Network services, hosting, and data storage",
+   "location": "Global",
+   "from": "list",
+   "quote": "Cloudflare Network services, hosting, and data storage Global",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Telemetry ingestion and storage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Telemetry ingestion and storage United States",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean",
+   "catalog": "digitalocean",
+   "purpose": "Application database hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "DigitalOcean Application database hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment processing United States",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "purpose": "Usage tracking, subscriptions, and metered billing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Orb Usage tracking, subscriptions, and metered billing United States",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "purpose": "Issue tracking and project management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Linear Issue tracking and project management United States",
+   "source": 1
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "purpose": "Customer support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Plain Customer support United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Internal communication and support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Internal communication and support United States",
+   "source": 1
+  },
+  {
+   "name": "Loops",
+   "catalog": "loops",
+   "purpose": "Email marketing and product communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Loops Email marketing and product communications United States",
+   "source": 1
+  },
+  {
+   "name": "Amplitude",
+   "purpose": "Product analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude Product analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Axiom",
+   "catalog": "axiom",
+   "purpose": "Logs and observability",
+   "location": "United States",
+   "from": "list",
+   "quote": "Axiom Logs and observability United States",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data pipelines",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran Data pipelines United States",
+   "source": 1
+  },
+  {
+   "name": "Hex Technologies",
+   "catalog": "hex",
+   "purpose": "Analytics and debugging",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hex Technologies Analytics and debugging United States",
+   "source": 1
+  },
+  {
+   "name": "Inth",
+   "purpose": "Cookie consent management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Inth Cookie consent management United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Error monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Data warehouse United States",
+   "source": 1
+  },
+  {
+   "name": "LiveKit",
+   "catalog": "livekit",
+   "purpose": "Real-time audio/video and collaborative session infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "LiveKit Real-time audio/video and collaborative session infrastructure United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Hosted AI models",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Hosted AI models United States",
+   "source": 1
+  },
+  {
+   "name": "Google (Vertex)",
+   "catalog": "vertex",
+   "purpose": "Hosted AI models",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google (Vertex) Hosted AI models United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Hosted AI models",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Hosted AI models United States",
+   "source": 1
+  },
+  {
+   "name": "xAI",
+   "catalog": "xai",
+   "purpose": "Hosted AI models",
+   "location": "United States",
+   "from": "list",
+   "quote": "xAI Hosted AI models United States",
+   "source": 1
+  },
+  {
+   "name": "Exa Labs",
+   "purpose": "AI web search",
+   "location": "United States",
+   "from": "list",
+   "quote": "Exa Labs AI web search United States",
+   "source": 1
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "purpose": "Inference infrastructure for edit predictions",
+   "location": "United States",
+   "from": "list",
+   "quote": "Baseten Inference infrastructure for edit predictions United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://zed.dev/subprocessors"
+ }
+}

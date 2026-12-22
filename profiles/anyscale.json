@@ -1,0 +1,41 @@
+{
+ "id": "anyscale",
+ "domain": "anyscale.com",
+ "sources": [
+  {
+   "url": "https://www.anyscale.com/",
+   "read": "2026-12-21",
+   "sha256": "f803efcb1246b06b501d9b6b7507c3b221f6e6c7a905085f835cd5e1d4a31cbd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Powered by Ray, Anyscale helps AI builders run data-intensive workloads to build and deploy Foundation Models and AI at scale on any cloud.",
+  "quote": "Powered by Ray, Anyscale helps AI builders run data-intensive workloads to build and deploy Foundation Models and AI at scale on any cloud.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Powered by Ray, Anyscale helps AI builders run data-intensive workloads to build and deploy Foundation Models and AI at scale on any cloud.",
+  "quote": "Powered by Ray, Anyscale helps AI builders run data-intensive workloads to build and deploy Foundation Models and AI at scale on any cloud.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anyscale.com/",
+   "https://www.anyscale.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anyscale.com/",
+   "https://www.anyscale.com/llms.txt",
+   "https://www.anyscale.com/multimodal-data-processing",
+   "https://www.anyscale.com/privacy-policy",
+   "https://www.anyscale.com/about",
+   "https://www.anyscale.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

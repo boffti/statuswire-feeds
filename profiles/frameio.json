@@ -1,0 +1,42 @@
+{
+ "id": "frameio",
+ "domain": "frame.io",
+ "sources": [
+  {
+   "url": "https://frame.io/",
+   "read": "2026-12-21",
+   "sha256": "bcb2ea3669eef71cb0441cbeae1527e28a7eb33e408a87dcd1029f47f3620d94",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Frame.io centralizes all of your files, feedback, and people on one secure platform, so you can deliver exceptional creative faster.",
+  "quote": "Frame.io centralizes all of your files, feedback, and people on one secure platform, so you can deliver exceptional creative faster.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://frame.io/",
+   "https://frame.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://frame.io/",
+   "https://frame.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://frame.io/",
+   "https://frame.io/llms.txt",
+   "https://frame.io/privacy",
+   "https://frame.io/security",
+   "https://frame.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

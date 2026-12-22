@@ -1,0 +1,121 @@
+{
+ "id": "turbopuffer",
+ "domain": "turbopuffer.com",
+ "sources": [
+  {
+   "url": "https://turbopuffer.com/",
+   "read": "2026-12-21",
+   "sha256": "863a55e125dfcfbae535259d179c3fa11b764f44e122704d6e4cab4ac6dbd441",
+   "how": "home"
+  },
+  {
+   "url": "https://turbopuffer.com/docs/security/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "1e2819768fb80a444e6072382bcb7fb8cf902205fd7753b1b52e71881a2446e6",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "vector and full-text search built on object storage: fast, 10x cheaper, and extremely scalable",
+  "quote": "vector and full-text search built on object storage: fast, 10x cheaper, and extremely scalable",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://turbopuffer.com/",
+   "https://turbopuffer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://turbopuffer.com/",
+   "https://turbopuffer.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services Canada, Inc. and its affiliates",
+   "catalog": "aws",
+   "purpose": "Compute and storage, model inference",
+   "location": "Customer-selected region",
+   "from": "list",
+   "quote": "Amazon Web Services Canada, Inc. and its affiliates Compute and storage, model inference Customer data Customer-selected region",
+   "source": 1
+  },
+  {
+   "name": "Baseten Labs, Inc.",
+   "catalog": "baseten",
+   "purpose": "Model inference",
+   "location": "Same geography as the customer-selected region, except where the embedding documentation shows inference in another geography for that region (for example, Canadian regions and qwen/qwen3-embedding-8b in EU regions run in the United States)",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. Model inference Customer data Same geography as the customer-selected region, except where the embedding documentation shows inference in another geography for that region (for example, Canadian regions and qwen/qwen3-embedding-8b in EU regions run in the United States)",
+   "source": 1
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "purpose": "Model inference",
+   "location": "Global",
+   "from": "list",
+   "quote": "Fireworks.ai, Inc. Model inference Customer data Global",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Canada Corporation and its affiliates",
+   "catalog": "gcp",
+   "purpose": "Compute and storage, model inference",
+   "location": "Customer-selected region; Vertex AI model inference in Google's US or EU multi-region",
+   "from": "list",
+   "quote": "Google Cloud Canada Corporation and its affiliates Compute and storage, model inference Customer data Customer-selected region; Vertex AI model inference in Google's US or EU multi-region",
+   "source": 1
+  },
+  {
+   "name": "Gravitational, Inc. (Teleport)",
+   "catalog": "teleport",
+   "purpose": "Privileged access management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gravitational, Inc. (Teleport) Privileged access management Operator access records, customer data reachable in-session United States",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc. (Voyage AI)",
+   "catalog": "mongodb",
+   "purpose": "Model inference",
+   "location": "Global",
+   "from": "list",
+   "quote": "MongoDB, Inc. (Voyage AI) Model inference Customer data Global",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "Model inference",
+   "location": "Global",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC Model inference Customer data Global",
+   "source": 1
+  },
+  {
+   "name": "TypeSafe AI, Inc.",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "TypeSafe AI, Inc. Model inference Customer data United States",
+   "source": 1
+  },
+  {
+   "name": "Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "Website and dashboard hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vercel Inc. Website and dashboard hosting Usage data, service data, account details; customer data in transit when customers enable and use the dashboard namespace feature United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://turbopuffer.com/docs/security/subprocessors"
+ }
+}

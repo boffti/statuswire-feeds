@@ -1,0 +1,46 @@
+{
+ "id": "seismic",
+ "domain": "seismic.com",
+ "sources": [
+  {
+   "url": "https://www.seismic.com/",
+   "read": "2026-12-21",
+   "sha256": "31df5880debf515cbbe74113bec3016c4128d8394907fcb1689307f11cbc3724",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Learn how Seismic’s AI-powered enablement, training, and coaching solution enables sales and marketing teams to engage buyers and grow revenue",
+  "quote": "Learn how Seismic’s AI-powered enablement, training, and coaching solution enables sales and marketing teams to engage buyers and grow revenue",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://seismic.com/",
+   "https://www.seismic.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://seismic.com/",
+   "https://www.seismic.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://seismic.com/",
+   "https://www.seismic.com/llms.txt",
+   "https://www.seismic.com/legal/",
+   "https://www.seismic.com/legal/policies/privacy-policy/",
+   "https://trust.seismic.com/",
+   "https://trust.seismic.com/?itemName=certifications&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&ref=productapp&source=click",
+   "https://www.seismic.com/company/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.seismic.com/"
+ }
+}

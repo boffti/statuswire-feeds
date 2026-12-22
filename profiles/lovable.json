@@ -1,0 +1,34 @@
+{
+ "id": "lovable",
+ "domain": "lovable.dev",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://lovable.dev/",
+   "https://www.lovable.dev/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://lovable.dev/",
+   "https://www.lovable.dev/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://lovable.dev/",
+   "https://www.lovable.dev/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://lovable.dev/",
+   "https://www.lovable.dev/"
+  ]
+ },
+ "lists": {}
+}

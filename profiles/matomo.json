@@ -1,0 +1,86 @@
+{
+ "id": "matomo",
+ "domain": "matomo.org",
+ "sources": [
+  {
+   "url": "https://matomo.org/",
+   "read": "2026-12-21",
+   "sha256": "d4a1e52364c4bf52c57a0faada8f28228bc25fb162494d657b0eae39f028eb39",
+   "how": "home"
+  },
+  {
+   "url": "https://matomo.org/matomo-cloud-dpa/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "15daf6e67cf5e6428779e07bcbbc13696a2adc363be89a66c5739ca413fdb2f4",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Popular analytics tools can miss up to 40% of traffic. Matomo delivers accurate, GDPR-compliant analytics with full data ownership in a platform teams can set up in minutes.",
+  "quote": "Popular analytics tools can miss up to 40% of traffic. Matomo delivers accurate, GDPR-compliant analytics with full data ownership in a platform teams can set up in minutes.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://matomo.org/",
+   "https://matomo.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://matomo.org/",
+   "https://matomo.org/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services EMEA SARL , Luxembourg",
+   "catalog": "aws",
+   "purpose": "Secure infrastructure for servers and databases and logs.",
+   "location": "Europe: – Frankfurt, Germany; – backups stored in Dublin, Ireland",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL , Luxembourg Secure infrastructure for servers and databases and logs. Contract Europe: – Frankfurt, Germany; – backups stored in Dublin, Ireland Account and Customer Personal Data, Activity Data Processing covered by DPA (Data Processing Agreement) While EU data is processed in the EU, we confirm that AWS US is part of the EU-US Data Privacy Framework.",
+   "source": 1
+  },
+  {
+   "name": "Oblivion Cloud Control B.V (part of Xebia Group B.V)",
+   "purpose": "AWS solution provider: secure infrastructure management IT consulting services, support services",
+   "location": "The Netherlands",
+   "from": "list",
+   "quote": "Oblivion Cloud Control B.V (part of Xebia Group B.V) AWS solution provider: secure infrastructure management IT consulting services, support services Contract The Netherlands Account Data, Customer Personal Data, Activity Data Processing covered by DPA (available on request)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL , Luxembourg",
+   "catalog": "aws",
+   "purpose": "Secure CDN (Content Delivery Network) to store and deliver JavaScript files. This service is provided by AWS Europe. The use of the CDN feature is optional and can be disabled.",
+   "location": "Worldwide; Visitors are sent to a server closest to their region (traffic from the EU stays in the EU).",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL , Luxembourg Secure CDN (Content Delivery Network) to store and deliver JavaScript files. This service is provided by AWS Europe. The use of the CDN feature is optional and can be disabled. Legitimate interest (fraud prevention and information security) Worldwide; Visitors are sent to a server closest to their region (traffic from the EU stays in the EU). Request Data",
+   "source": 1
+  },
+  {
+   "name": "Tideways GmbH",
+   "purpose": "Application Performance Monitoring (APM)",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Tideways GmbH Application Performance Monitoring (APM) Contract (improved observability, performance issue detection, and troubleshooting for Matomo Cloud) Germany Processes technical metadata which in rare cases of error logs could include pseudonymised personal data. Processing covered by DPA (available on request)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL , Luxembourg – Amazon Bedrock",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services EMEA SARL, Luxembourg – Amazon Bedrock Optional Ask Matomo AI feature: Processing user prompts and relevant Matomo Instance data to generate AI-assisted responses to user queries. Data is sent to Amazon Bedrock only when Ask Matomo is enabled for the Matomo Cloud instance and a user interacts with the feature.",
+   "location": "The current AI model uses global cross-region inference, meaning Customer Data may be processed in AWS Regions outside the EU/EEA. Where supported, Amazon Bedrock will be configured to use approved EU AWS Regions and EU inference profiles only.",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL , Luxembourg – Amazon Bedrock Amazon Web Services EMEA SARL, Luxembourg – Amazon Bedrock Optional Ask Matomo AI feature: Processing user prompts and relevant Matomo Instance data to generate AI-assisted responses to user queries. Data is sent to Amazon Bedrock only when Ask Matomo is enabled for the Matomo Cloud instance and a user interacts with the feature. Contract",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.matomo.org/",
+  "subprocessors": "https://matomo.org/matomo-cloud-dpa/subprocessors/"
+ }
+}

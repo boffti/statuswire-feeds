@@ -1,0 +1,50 @@
+{
+ "id": "webex",
+ "domain": "webex.com",
+ "sources": [
+  {
+   "url": "https://www.webex.com/",
+   "read": "2026-12-21",
+   "sha256": "1e5bf27e288ad6303ae2597dd11f0c5e994cd72249d2cb6d6e8bf666353f739b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Explore Cisco Webex AI-powered collaboration, customer experience, devices, and platform solutions trusted by leading global brands.",
+  "quote": "Explore Cisco Webex AI-powered collaboration, customer experience, devices, and platform solutions trusted by leading global brands.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Explore Cisco Webex AI-powered collaboration, customer experience, devices, and platform solutions trusted by leading global brands.",
+  "quote": "Explore Cisco Webex AI-powered collaboration, customer experience, devices, and platform solutions trusted by leading global brands.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://webex.com/",
+   "https://www.webex.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://webex.com/",
+   "https://www.webex.com/llms.txt",
+   "https://www.webex.com/us/en/solutions/cross-platform/security.html",
+   "https://www.webex.com/sitemap.xml",
+   "https://www.webex.com/de/sitemap.xml",
+   "https://www.webex.com/fr/sitemap.xml",
+   "https://www.webex.com/es/sitemap.xml",
+   "https://www.webex.com/it/sitemap.xml",
+   "https://www.webex.com/ja/sitemap.xml",
+   "https://www.webex.com/zh-tw/sitemap.xml",
+   "https://www.webex.com/zh-cn/sitemap.xml",
+   "https://www.webex.com/pt/sitemap.xml",
+   "https://www.webex.com/ko/sitemap.xml",
+   "https://www.webex.com/us/sitemap.xml",
+   "https://www.webex.com/cpass/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

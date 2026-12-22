@@ -1,0 +1,52 @@
+{
+ "id": "klarna",
+ "domain": "klarna.com",
+ "sources": [
+  {
+   "url": "https://www.klarna.com/us/?grs=%2F&grr=empty",
+   "read": "2026-12-21",
+   "sha256": "b8878d9f9eb78b081570bd13254f1c588d2460c4fbeef6fc19fd607bf343a791",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Manage everyday payments securely with Klarna - online, in store, or with the Klarna Card. Flexible and interest-free options in the United States.",
+  "quote": "Manage everyday payments securely with Klarna - online, in store, or with the Klarna Card. Flexible and interest-free options in the United States.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://klarna.com/",
+   "https://www.klarna.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://klarna.com/",
+   "https://www.klarna.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://klarna.com/",
+   "https://www.klarna.com/llms.txt",
+   "https://www.klarna.com/us/security/",
+   "https://www.klarna.com/sitemaps/sitemap-index.xml",
+   "https://www.klarna.com/ch/api/klarna-web-bff/api/sitemap/en-ch/sitemap.xml",
+   "https://www.klarna.com/us/api/klarna-web-bff/api/sitemap/us/sitemap.xml",
+   "https://www.klarna.com/uk/api/klarna-web-bff/api/sitemap/uk/sitemap.xml",
+   "https://www.klarna.com/au/api/klarna-web-bff/api/sitemap/au/sitemap.xml",
+   "https://www.klarna.com/se/api/klarna-web-bff/api/sitemap/se/sitemap.xml",
+   "https://www.klarna.com/de/api/klarna-web-bff/api/sitemap/de/sitemap.xml",
+   "https://www.klarna.com/nl/api/klarna-web-bff/api/sitemap/nl/sitemap.xml",
+   "https://www.klarna.com/at/api/klarna-web-bff/api/sitemap/at/sitemap.xml",
+   "https://www.klarna.com/fi/api/klarna-web-bff/api/sitemap/fi/sitemap.xml",
+   "https://www.klarna.com/no/api/klarna-web-bff/api/sitemap/no/sitemap.xml",
+   "https://www.klarna.com/be/api/klarna-web-bff/api/sitemap/be/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

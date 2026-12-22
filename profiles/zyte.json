@@ -1,0 +1,292 @@
+{
+ "id": "zyte",
+ "domain": "zyte.com",
+ "sources": [
+  {
+   "url": "https://www.zyte.com/",
+   "read": "2026-12-21",
+   "sha256": "c473f0cb4abe49c9c3f158027a3587cb9e880d03ed94b5584c55c6bf61f1db03",
+   "how": "home"
+  },
+  {
+   "url": "https://www.zyte.com/terms-policies/subprocessor/",
+   "read": "2026-12-21",
+   "sha256": "5b8d7054b6a25ce87f2a6211174e3e89e0103c0824243e28f0349a5f32eacbec",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Home of the all-in-one, AI-powered web scraping platform, and a world-class data delivery team. Your devs or ours?",
+  "quote": "Home of the all-in-one, AI-powered web scraping platform, and a world-class data delivery team. Your devs or ours?",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zyte.com/",
+   "https://www.zyte.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zyte.com/",
+   "https://www.zyte.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Hosting provider",
+   "from": "list",
+   "quote": "Amazon Web Services 410 Terry Avenue North, Seattle, WA USA Hosting provider",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Project management tool",
+   "from": "list",
+   "quote": "Atlassian 350 Bush Street Floor 13 San Francisco, CA 94104 USA Project management tool",
+   "source": 1
+  },
+  {
+   "name": "Braintree",
+   "purpose": "Online payment processing provider",
+   "from": "list",
+   "quote": "Braintree 222 W Merchandise Mart Plaza, Suite 800, Chicago, IL 60654 USA Online payment processing provider",
+   "source": 1
+  },
+  {
+   "name": "Breadwinner",
+   "purpose": "Financial reporting management system",
+   "from": "list",
+   "quote": "Breadwinner 8 The Green, Suite #5978, Dover, DE 19901 USA Financial reporting management system",
+   "source": 1
+  },
+  {
+   "name": "Calendly",
+   "catalog": "calendly",
+   "purpose": "Scheduling platform tool",
+   "from": "list",
+   "quote": "Calendly 228 Park Avenue South, Suite 78136, New York, NY 10003 USA Scheduling platform tool",
+   "source": 1
+  },
+  {
+   "name": "Chargebee",
+   "catalog": "chargebee",
+   "purpose": "Payment and subscription management tool",
+   "from": "list",
+   "quote": "Chargebee 340 S. Lemon Avenue, Suite #1537, Walnut, CA 91789 USA Payment and subscription management tool",
+   "source": 1
+  },
+  {
+   "name": "Common Room",
+   "purpose": "Customer relationship management tool",
+   "from": "list",
+   "quote": "Common Room 83 S King St Fl 8, Seattle, WA 98104 USA Customer relationship management tool",
+   "source": 1
+  },
+  {
+   "name": "Confluent",
+   "catalog": "confluent",
+   "purpose": "Code development and maintenance system",
+   "from": "list",
+   "quote": "Confluent 899 West Evelyn Ave. Mountain View, CA 94041 USA Code development and maintenance system",
+   "source": 1
+  },
+  {
+   "name": "Descope",
+   "catalog": "descope",
+   "purpose": "User management system",
+   "from": "list",
+   "quote": "Descope 101 1st Street, Los Altos, California 94022, USA User management system",
+   "source": 1
+  },
+  {
+   "name": "Docusign",
+   "purpose": "Contract signature platform",
+   "from": "list",
+   "quote": "Docusign 5 Hanover Quay, Grand Canal Dock, Dublin, Ireland Contract signature platform",
+   "source": 1
+  },
+  {
+   "name": "Freshworks",
+   "purpose": "Issue reporting and tracking tool",
+   "from": "list",
+   "quote": "Freshworks 2950 S. Delaware Street, Suite 201, San Mateo, CA 94403 USA Issue reporting and tracking tool",
+   "source": 1
+  },
+  {
+   "name": "Gainsight",
+   "catalog": "gainsight",
+   "purpose": "Customer relationship management tool",
+   "from": "list",
+   "quote": "Gainsight 655 Montgomery St 7th Floor, San Francisco, CA 94111 USA Customer relationship management tool",
+   "source": 1
+  },
+  {
+   "name": "Gong",
+   "catalog": "gong",
+   "purpose": "Call recording and customer relationship management tool",
+   "from": "list",
+   "quote": "Gong 201 Spear St. 13th Floor San Francisco, CA 94105 USA Call recording and customer relationship management tool",
+   "source": 1
+  },
+  {
+   "name": "Google Analytics",
+   "purpose": "Analytics service",
+   "from": "list",
+   "quote": "Google Analytics 1600 Amphitheatre Parkway Mountain View, CA 94043 USA Analytics service",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Infrastructure provider",
+   "from": "list",
+   "quote": "Google Cloud 1600 Amphitheatre Parkway Mountain View, CA 94043 USA Infrastructure provider",
+   "source": 1
+  },
+  {
+   "name": "Hetzner",
+   "catalog": "hetzner",
+   "purpose": "Hosting provider",
+   "from": "list",
+   "quote": "Hetzner Indrustriestr. 25, 91710 Gunzenhausen, Germany Hosting provider",
+   "source": 1
+  },
+  {
+   "name": "Hook",
+   "purpose": "Customer relationship management tool",
+   "from": "list",
+   "quote": "Hook 80 Cheapside, London, England, EC2V 6EE Customer relationship management tool",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Customer relationship management tool",
+   "from": "list",
+   "quote": "Hubspot 25 First Street, 2nd Floor Cambridge, MA 02141 USA Customer relationship management tool",
+   "source": 1
+  },
+  {
+   "name": "Mail Gun",
+   "purpose": "Email and communication tool",
+   "from": "list",
+   "quote": "Mail Gun 112 E Pecan St #1135, San Antonio, TX 78205 USA Email and communication tool",
+   "source": 1
+  },
+  {
+   "name": "MaxMind",
+   "purpose": "Platform security",
+   "from": "list",
+   "quote": "MaxMind 51 Pleasant Street, #1020, Malden, MA 02148, USA Platform security",
+   "source": 1
+  },
+  {
+   "name": "MixMax",
+   "purpose": "Email and communication tool",
+   "from": "list",
+   "quote": "MixMax 548 Market Street, PMB 60764 San Francisco, CA, 94104 USA Email and communication tool",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Analytics and documentation tool",
+   "from": "list",
+   "quote": "Microsoft One Microsoft Way, Redmond WA 98052 USA Analytics and documentation tool",
+   "source": 1
+  },
+  {
+   "name": "Notion Labs Inc.",
+   "catalog": "notion",
+   "purpose": "Project management tool",
+   "from": "list",
+   "quote": "Notion Labs Inc. 2300 Harrison Street San Francisco, CA 94110 USA Project management tool",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Productivity and AI tool",
+   "from": "list",
+   "quote": "OpenAI 1455 3rd Street, San Francisco, CA 94158, USA Productivity and AI tool",
+   "source": 1
+  },
+  {
+   "name": "RelevanceAI",
+   "purpose": "Productivity and AI tool",
+   "from": "list",
+   "quote": "RelevanceAI 132 Kippax Street, Surry Hills, Sydney, NSW 2010, Australia Productivity and AI tool",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management tool",
+   "from": "list",
+   "quote": "Salesforce 415 Mission Street Third Floor San Francisco, CA 94105 USA Customer relationship management tool",
+   "source": 1
+  },
+  {
+   "name": "Servers.com",
+   "purpose": "Hosting provider",
+   "from": "list",
+   "quote": "Servers.com 2777 N Stemmons Fwy. Dallas, TX 75207 USA Hosting provider",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Communication and integration tool",
+   "from": "list",
+   "quote": "Slack 500 Howard Street San Francisco, CA 94105 USA Communication and integration tool",
+   "source": 1
+  },
+  {
+   "name": "SpotDraft",
+   "purpose": "Contract management tool",
+   "from": "list",
+   "quote": "SpotDraft 99 Wall Street #3400, New York, NY 10005 USA Contract management tool",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Online payment processing provider",
+   "from": "list",
+   "quote": "Stripe 354 Oyster Point Blvd South San Francisco, CA 94080 USA Online payment processing provider",
+   "source": 1
+  },
+  {
+   "name": "Userpilot",
+   "purpose": "Customer onboarding and analytics tool",
+   "from": "list",
+   "quote": "Userpilot 2035 Sunset Lake Road Newark, Delaware 19702 USA Customer onboarding and analytics tool",
+   "source": 1
+  },
+  {
+   "name": "Xero",
+   "catalog": "xero",
+   "purpose": "Invoicing tool",
+   "from": "list",
+   "quote": "Xero 1615 Platte Street, Suite 400, Denver, CO 80202 USA Invoicing tool",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "Integration and automation tool",
+   "from": "list",
+   "quote": "Zapier 548 Market St. #62411. San Francisco, CA 94104 USA Integration and automation tool",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.zyte.com/trust-center/",
+  "subprocessors": "https://www.zyte.com/terms-policies/subprocessor/"
+ }
+}

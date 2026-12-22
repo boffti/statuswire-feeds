@@ -1,0 +1,42 @@
+{
+ "id": "sambanova",
+ "domain": "sambanova.ai",
+ "sources": [
+  {
+   "url": "https://sambanova.ai/",
+   "read": "2026-12-21",
+   "sha256": "6437604916c46fc0b5c006a7fe80a9a723c32e76b6b59f4e6d529e4ad1a80f10",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Discover sambanova - the complete AI platform delivering the fastest AI inference, fine-tuning, and scalable solutions for agentic AI easily integrated into existing data center infrastructures.",
+  "quote": "Discover sambanova - the complete AI platform delivering the fastest AI inference, fine-tuning, and scalable solutions for agentic AI easily integrated into existing data center infrastructures.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sambanova.ai/",
+   "https://sambanova.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sambanova.ai/",
+   "https://sambanova.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sambanova.ai/",
+   "https://sambanova.ai/llms.txt",
+   "https://sambanova.ai/privacy-policy",
+   "https://sambanova.ai/company/about",
+   "https://sambanova.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

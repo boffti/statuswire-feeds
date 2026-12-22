@@ -1,0 +1,235 @@
+{
+ "id": "copper",
+ "domain": "copper.com",
+ "sources": [
+  {
+   "url": "https://www.copper.com/",
+   "read": "2026-12-21",
+   "sha256": "6aa3d3a8a282ad91fb4ae9919760c11ce6f4f70e74d1dbe8e59293eacf7d86da",
+   "how": "home"
+  },
+  {
+   "url": "https://support.copper.com/en/articles/8823378-copper-sub-processors",
+   "read": "2026-12-21",
+   "sha256": "6f10f076336b0c1f1442dd939ac21013b39ad0c14319e7e7a92122c404f1ef80",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Copper is the CRM software built into Google Workspace. Manage leads, deals and projects in one CRM platform trusted by 30,000+ companies. Try it for free.",
+  "quote": "Copper is the CRM software built into Google Workspace. Manage leads, deals and projects in one CRM platform trusted by 30,000+ companies. Try it for free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Manage leads, deals and projects in one CRM platform trusted by 30,000+ companies.",
+  "quote": "Manage leads, deals and projects in one CRM platform trusted by 30,000+ companies.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "eFlexervices, Inc.",
+   "purpose": "Customer Success and Support",
+   "location": "Philippines",
+   "from": "list",
+   "quote": "eFlexervices, Inc. Philippines Customer Success and Support",
+   "source": 1
+  },
+  {
+   "name": "inSided",
+   "purpose": "Customer Success and Support",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "inSided Netherlands Customer Success and Support",
+   "source": 1
+  },
+  {
+   "name": "Intercom R&D Unlimited Company",
+   "catalog": "intercom",
+   "purpose": "Customer Success and Support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Company USA Customer Success and Support",
+   "source": 1
+  },
+  {
+   "name": "Zapier Inc.",
+   "catalog": "zapier",
+   "purpose": "Customer Success and Support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zapier Inc. USA Customer Success and Support",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Data Analytics, Marketing, Product",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC USA Data Analytics, Marketing, Product",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Finance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe, Inc. USA Finance",
+   "source": 1
+  },
+  {
+   "name": "Recurly, Inc.",
+   "catalog": "recurly",
+   "purpose": "Finance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Recurly, Inc. USA Finance",
+   "source": 1
+  },
+  {
+   "name": "Avalara",
+   "catalog": "avalara",
+   "purpose": "Finance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Avalara USA Finance",
+   "source": 1
+  },
+  {
+   "name": "GoCardless Limited",
+   "catalog": "gocardless",
+   "purpose": "Finance",
+   "location": "UK",
+   "from": "list",
+   "quote": "GoCardless Limited UK Finance",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "General",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. USA General",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "General",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. USA General",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. USA Hosting",
+   "source": 1
+  },
+  {
+   "name": "Crunchy Data Solutions, Inc.",
+   "purpose": "Hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Crunchy Data Solutions, Inc. USA Hosting",
+   "source": 1
+  },
+  {
+   "name": "Redis Labs Ltd.",
+   "purpose": "Hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Redis Labs Ltd. USA Hosting",
+   "source": 1
+  },
+  {
+   "name": "SendGrid, Inc.",
+   "purpose": "Hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "SendGrid, Inc. USA Hosting",
+   "source": 1
+  },
+  {
+   "name": "Matillion Ltd",
+   "catalog": "matillion",
+   "purpose": "Hosting",
+   "from": "list",
+   "quote": "Matillion Ltd Hosting",
+   "source": 1
+  },
+  {
+   "name": "FullContact, Inc.",
+   "purpose": "Product",
+   "location": "USA",
+   "from": "list",
+   "quote": "FullContact, Inc. USA Product",
+   "source": 1
+  },
+  {
+   "name": "Scalyr, Inc.",
+   "purpose": "Product",
+   "location": "USA",
+   "from": "list",
+   "quote": "Scalyr, Inc. USA Product",
+   "source": 1
+  },
+  {
+   "name": "Instana Inc.",
+   "purpose": "Product",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Instana Inc. Germany Product",
+   "source": 1
+  },
+  {
+   "name": "GoodData",
+   "purpose": "Product",
+   "location": "USA",
+   "from": "list",
+   "quote": "GoodData USA Product",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake USA Hosting",
+   "source": 1
+  },
+  {
+   "name": "Loggly",
+   "catalog": "loggly",
+   "purpose": "Product",
+   "location": "USA",
+   "from": "list",
+   "quote": "Loggly USA Product",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "Generative AI services",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. USA Generative AI services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.copper.com/",
+  "subprocessors": "https://support.copper.com/en/articles/8823378-copper-sub-processors"
+ }
+}

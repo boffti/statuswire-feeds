@@ -1,0 +1,42 @@
+{
+ "id": "floqast",
+ "domain": "floqast.com",
+ "sources": [
+  {
+   "url": "https://www.floqast.com/",
+   "read": "2026-12-21",
+   "sha256": "a094f393f1fe15a92068d3cfd1d89f4f29e59e699aa5599c2db8738cc72accfe",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AI agents that automate reconciliations, close workflows, and journal entries — fully auditable, human-approved every step. Trusted by 3,500+ teams worldwide.",
+  "quote": "AI agents that automate reconciliations, close workflows, and journal entries — fully auditable, human-approved every step. Trusted by 3,500+ teams worldwide.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 3,500+ teams worldwide.",
+  "quote": "Trusted by 3,500+ teams worldwide.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://floqast.com/",
+   "https://www.floqast.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://floqast.com/",
+   "https://www.floqast.com/llms.txt",
+   "https://www.floqast.com/legal/privacy-policy",
+   "https://www.floqast.com/trust-and-security",
+   "https://www.floqast.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.floqast.com/trust-and-security"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "healthie",
+ "domain": "gethealthie.com",
+ "sources": [
+  {
+   "url": "https://www.gethealthie.com/",
+   "read": "2026-12-21",
+   "sha256": "b3c6c03aaa4e76c3fc8a8a8b61570651de5b126b839b3b447e3b9f9a2b1d6057",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Streamline EHR management with Healthie's suite of tools. Experience advanced electronic health record services.",
+  "quote": "Streamline EHR management with Healthie's suite of tools. Experience advanced electronic health record services.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gethealthie.com/",
+   "https://www.gethealthie.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "HealthApplication",
+  "quote": "HealthApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gethealthie.com/",
+   "https://www.gethealthie.com/llms.txt",
+   "https://www.gethealthie.com/privacy",
+   "https://www.gethealthie.com/about",
+   "https://gethealthie.com/sitemap.xml",
+   "https://www.gethealthie.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

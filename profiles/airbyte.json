@@ -1,0 +1,44 @@
+{
+ "id": "airbyte",
+ "domain": "airbyte.com",
+ "sources": [
+  {
+   "url": "https://airbyte.com/",
+   "read": "2026-12-21",
+   "sha256": "cdf1e7d4cc9ab6677eae85b714a9f23e4423202162637d3898d4158529afd51f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Open-source data integration and ELT pipelines for 700+ sources. Run in your VPC or on Airbyte Cloud, and give your AI agents context you own.",
+  "quote": "Open-source data integration and ELT pipelines for 700+ sources. Run in your VPC or on Airbyte Cloud, and give your AI agents context you own.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airbyte.com/",
+   "https://airbyte.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airbyte.com/",
+   "https://airbyte.com/llms.txt",
+   "https://airbyte.com/company/privacy-policy",
+   "https://trust.airbyte.com/",
+   "https://airbyte.com/security",
+   "https://airbyte.com/company/about-us",
+   "https://airbyte.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.airbyte.com/"
+ }
+}

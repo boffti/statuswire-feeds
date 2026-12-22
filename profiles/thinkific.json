@@ -1,0 +1,34 @@
+{
+ "id": "thinkific",
+ "domain": "thinkific.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://thinkific.com/",
+   "https://www.thinkific.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://thinkific.com/",
+   "https://www.thinkific.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://thinkific.com/",
+   "https://www.thinkific.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://thinkific.com/",
+   "https://www.thinkific.com/"
+  ]
+ },
+ "lists": {}
+}

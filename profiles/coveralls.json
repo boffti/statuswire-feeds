@@ -1,0 +1,40 @@
+{
+ "id": "coveralls",
+ "domain": "coveralls.io",
+ "sources": [
+  {
+   "url": "https://coveralls.io/",
+   "read": "2026-12-21",
+   "sha256": "6d3532d065277dec33ff04c38b8cdda14fa9f4be425fd1d4835461e8d5882c12",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Measure, track and drive improvement in code coverage across your engineering organization. Works with any CI service. Always free for open source. COVERALLS!",
+  "quote": "Measure, track and drive improvement in code coverage across your engineering organization. Works with any CI service. Always free for open source. COVERALLS!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coveralls.io/",
+   "https://coveralls.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coveralls.io/",
+   "https://coveralls.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coveralls.io/",
+   "https://coveralls.io/llms.txt",
+   "https://coveralls.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

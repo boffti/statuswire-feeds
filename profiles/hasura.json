@@ -1,0 +1,288 @@
+{
+ "id": "hasura",
+ "domain": "hasura.io",
+ "sources": [
+  {
+   "url": "https://hasura.io/",
+   "read": "2026-12-21",
+   "sha256": "2d4df61bcc694937c7846a37684b4d41ca72036ecd1e8913961fc538ee548ab6",
+   "how": "home"
+  },
+  {
+   "url": "https://hasura.io/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "6034731d43ceae3163356cfc234e00b956696238984af03230dfc871333a9de4",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Hasura delivers accurate, fast, and secure data access for AI and digital experiences. Trusted by data leaders and developers at Fortune 100 companies and high-growth AI and digital natives.",
+  "quote": "Hasura delivers accurate, fast, and secure data access for AI and digital experiences. Trusted by data leaders and developers at Fortune 100 companies and high-growth AI and digital natives.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by data leaders and developers at Fortune 100 companies and high-growth AI and digital natives.",
+  "quote": "Trusted by data leaders and developers at Fortune 100 companies and high-growth AI and digital natives.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hasura.io/",
+   "https://hasura.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "6sense Insights, Inc.",
+   "purpose": "CRM & Sales",
+   "location": "USA",
+   "from": "list",
+   "quote": "6sense Insights, Inc. USA CRM & Sales",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. (AWS)",
+   "catalog": "aws",
+   "purpose": "AI Provider",
+   "location": "Customer selected",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS) Customer selected AI Provider",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic, PBC USA AI Provider",
+   "source": 1
+  },
+  {
+   "name": "Clari, Inc.",
+   "purpose": "CRM & Sales",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clari, Inc. USA CRM & Sales",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Data & Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "ClickHouse, Inc. USA Data & Analytics",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "CDN & Security",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare, Inc. USA CDN & Security",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Operations & Monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog, Inc. USA Operations & Monitoring",
+   "source": 1
+  },
+  {
+   "name": "Fireworks AI, Inc.",
+   "catalog": "fireworksai",
+   "purpose": "AI Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fireworks AI, Inc. USA AI Provider",
+   "source": 1
+  },
+  {
+   "name": "Fivetran, Inc.",
+   "catalog": "fivetran",
+   "purpose": "Data & Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran, Inc. USA Data & Analytics",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (dba Sentry)",
+   "catalog": "sentry",
+   "purpose": "Operations & Monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Functional Software, Inc. (dba Sentry) USA Operations & Monitoring",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "AI Provider",
+   "location": "Customer selected",
+   "from": "list",
+   "quote": "Google LLC Customer selected AI Provider",
+   "source": 1
+  },
+  {
+   "name": "Hound Technology, Inc. (dba Honeycomb)",
+   "purpose": "Operations & Monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hound Technology, Inc. (dba Honeycomb) USA Operations & Monitoring",
+   "source": 1
+  },
+  {
+   "name": "Linear Orbit, Inc.",
+   "catalog": "linear",
+   "purpose": "Business Applications",
+   "location": "USA",
+   "from": "list",
+   "quote": "Linear Orbit, Inc. USA Business Applications",
+   "source": 1
+  },
+  {
+   "name": "Marketo, Inc.",
+   "purpose": "CRM & Sales",
+   "location": "USA",
+   "from": "list",
+   "quote": "Marketo, Inc. USA CRM & Sales",
+   "source": 1
+  },
+  {
+   "name": "Maxio, Inc.",
+   "purpose": "Payments & Billing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Maxio, Inc. USA Payments & Billing",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Data Plane Cloud Provider",
+   "location": "Customer selected",
+   "from": "list",
+   "quote": "Microsoft Corporation Customer selected Data Plane Cloud Provider",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI, LLC USA AI Provider",
+   "source": 1
+  },
+  {
+   "name": "OpenRouter, Inc.",
+   "catalog": "openrouter",
+   "purpose": "AI Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenRouter, Inc. USA AI Provider",
+   "source": 1
+  },
+  {
+   "name": "Oracle America, Inc. (dba NetSuite)",
+   "purpose": "Payments & Billing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Oracle America, Inc. (dba NetSuite) USA Payments & Billing",
+   "source": 1
+  },
+  {
+   "name": "Pineapple Technology Ltd. (dba Incident.io)",
+   "purpose": "Operations & Monitoring",
+   "location": "European Regions",
+   "from": "list",
+   "quote": "Pineapple Technology Ltd. (dba Incident.io) European Regions Operations & Monitoring",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "CRM & Sales",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce, Inc. USA CRM & Sales",
+   "source": 1
+  },
+  {
+   "name": "Segment.io, Inc.",
+   "catalog": "segment",
+   "purpose": "Data & Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Segment.io, Inc. USA Data & Analytics",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies LLC",
+   "catalog": "slack",
+   "purpose": "Business Applications",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Technologies LLC USA Business Applications",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payments & Billing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe, Inc. USA Payments & Billing",
+   "source": 1
+  },
+  {
+   "name": "X.AI LLC",
+   "purpose": "AI Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "X.AI LLC USA AI Provider",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Customer Support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk, Inc. USA Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Business Applications",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. USA Business Applications",
+   "source": 1
+  },
+  {
+   "name": "ZoomInfo Technologies LLC",
+   "catalog": "zoominfo",
+   "purpose": "CRM & Sales",
+   "location": "USA",
+   "from": "list",
+   "quote": "ZoomInfo Technologies LLC USA CRM & Sales",
+   "source": 1
+  },
+  {
+   "name": "TFR Technologies India Pvt Ltd",
+   "location": "India",
+   "from": "list",
+   "quote": "TFR Technologies India Pvt Ltd India",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://hasura.io/legal/subprocessors"
+ }
+}

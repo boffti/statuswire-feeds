@@ -1,0 +1,47 @@
+{
+ "id": "tines",
+ "domain": "tines.com",
+ "sources": [
+  {
+   "url": "https://www.tines.com/",
+   "read": "2026-12-21",
+   "sha256": "155964df2c6d0effea3eb061a9fbad7054ca04e12181eaec1a463c79ef89ecca",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Apps, agents and automations, in the complete environment for enterprise AI.",
+  "quote": "Apps, agents and automations, in the complete environment for enterprise AI.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tines.com/",
+   "https://www.tines.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tines.com/",
+   "https://www.tines.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://tines.com/",
+   "https://www.tines.com/llms.txt",
+   "https://www.tines.com/solutions/legal/",
+   "https://www.tines.com/privacy/",
+   "https://trust.tines.com/",
+   "https://trust.tines.com/?itemName=infrastructure&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&scb=digbs2r56cf6w31xeu0may&source=click",
+   "https://www.tines.com/solutions/security/",
+   "https://www.tines.com/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.tines.com/"
+ }
+}

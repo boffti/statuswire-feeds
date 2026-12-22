@@ -1,0 +1,54 @@
+{
+ "id": "m365",
+ "domain": "microsoft.com",
+ "sources": [
+  {
+   "url": "https://www.microsoft.com/en-us",
+   "read": "2026-12-21",
+   "sha256": "31d3598a13d0aefdbee8f4715187e4af04e6ebcfe50fd22b93d3dbebc3020074",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+  "quote": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://microsoft.com/",
+   "https://www.microsoft.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://microsoft.com/",
+   "https://www.microsoft.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://microsoft.com/",
+   "https://www.microsoft.com/llms.txt",
+   "https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy",
+   "https://www.microsoft.com/en-us/security",
+   "https://www.microsoft.com/about",
+   "https://www.microsoft.com/store/sitemap-index.xml",
+   "https://www.microsoft.com/en-us/surface/surface.index.xml",
+   "https://www.microsoft.com/en-us/windows/windows-index.xml",
+   "https://www.microsoft.com/windows/business/sitemap.xml",
+   "https://www.microsoft.com/sitemaps/isv/sitemapindex.xml",
+   "https://www.microsoft.com/sitemaps/industry/sitemapindex.xml",
+   "https://www.microsoft.com/sitemaps/microsoft-cloud/sitemapindex.xml",
+   "https://www.microsoft.com/en-us/microsoft-365-life-hacks/sitemap.xml",
+   "https://www.microsoft.com/sitemap/software-development-companies/sitemap_index.xml",
+   "https://www.microsoft.com/sitemap/marketplace/sitemap_index.xml",
+   "https://www.microsoft.com/sitemap/sovereignty/sitemap_index.xml",
+   "https://www.microsoft.com/sitemap/startups/sitemap_index.xml"
+  ]
+ },
+ "lists": {}
+}

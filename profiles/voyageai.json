@@ -1,0 +1,41 @@
+{
+ "id": "voyageai",
+ "domain": "voyageai.com",
+ "sources": [
+  {
+   "url": "https://www.voyageai.com/",
+   "read": "2026-12-21",
+   "sha256": "aad5ac3d2b3b06c1cb9a3a407468e9094334e017122c2a4aac6b8998fef316b7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Voyage AI provides cutting-edge embedding models and rerankers for search and retrieval",
+  "quote": "Voyage AI provides cutting-edge embedding models and rerankers for search and retrieval",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://voyageai.com/",
+   "https://www.voyageai.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://voyageai.com/",
+   "https://www.voyageai.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://voyageai.com/",
+   "https://www.voyageai.com/llms.txt",
+   "https://www.voyageai.com/privacy",
+   "https://www.voyageai.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

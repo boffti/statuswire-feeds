@@ -1,0 +1,142 @@
+{
+ "id": "svix",
+ "domain": "svix.com",
+ "sources": [
+  {
+   "url": "https://www.svix.com/",
+   "read": "2026-12-21",
+   "sha256": "63104e71f9b61762cd698d0dc3d7e09a16ee20f83daec8eaa9b476c1b53f2675",
+   "how": "home"
+  },
+  {
+   "url": "https://www.svix.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "4cd14b8b88f362a4f52a60348d478cee4d92ffb541397c6927bd4ba84c1ff71f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Svix is the enterprise-ready webhook platform delivering billions of webhooks every month for fast-growth startups and Fortune 500 companies including Brex, Benchling, and Drata. Send and receive webhooks at scale with retries, signature verification, and a managed dashboard.",
+  "quote": "Svix is the enterprise-ready webhook platform delivering billions of webhooks every month for fast-growth startups and Fortune 500 companies including Brex, Benchling, and Drata. Send and receive webhooks at scale with retries, signature verification, and a managed dashboard.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://svix.com/",
+   "https://www.svix.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Svix uses AWS as its cloud service provider (CSP), that provides compute, power, storage, and other application services over the Internet. Customer Content is stored and processed only in the AWS region selected by the customer.",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Customer-selected region Svix uses AWS as its cloud service provider (CSP), that provides compute, power, storage, and other application services over the Internet. Customer Content is stored and processed only in the AWS region selected by the customer.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Unused by default. Custom URLs are powered by Cloudflare, so customers who enable that feature have Customer Content pass through Cloudflare's network in transit. Customers who have not enabled custom URLs have no Customer Content processed by Cloudflare.",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Global Unused by default. Custom URLs are powered by Cloudflare, so customers who enable that feature have Customer Content pass through Cloudflare's network in transit. Customers who have not enabled custom URLs have no Customer Content processed by Cloudflare.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Svix uses AWS as its cloud service provider (CSP), which also hosts Account Data.",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. WA, USA Svix uses AWS as its cloud service provider (CSP), which also hosts Account Data.",
+   "source": 1
+  },
+  {
+   "name": "Auth0, Inc.",
+   "catalog": "auth0",
+   "purpose": "Svix uses Auth0 to manage authentication and user management.",
+   "from": "list",
+   "quote": "Auth0, Inc. WA, USA Svix uses Auth0 to manage authentication and user management.",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. d/b/a Sentry",
+   "catalog": "sentry",
+   "purpose": "Svix uses Sentry for application error and performance monitoring. Sentry does not have access to any Svix customer data.",
+   "from": "list",
+   "quote": "Functional Software, Inc. d/b/a Sentry CA, USA Svix uses Sentry for application error and performance monitoring. Sentry does not have access to any Svix customer data.",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Svix uses Datadog for logging and monitoring of production systems. Datadog does not have access to any Svix customer data. Log information may only include internal Svix identifiers.",
+   "from": "list",
+   "quote": "Datadog, Inc. NY, USA Svix uses Datadog for logging and monitoring of production systems. Datadog does not have access to any Svix customer data. Log information may only include internal Svix identifiers.",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (G Suite)",
+   "purpose": "Svix uses this office suite to (1) communicate with customers in some cases, and (2) manage and organize customer requests.",
+   "from": "list",
+   "quote": "Google LLC (G Suite) CA, USA Svix uses this office suite to (1) communicate with customers in some cases, and (2) manage and organize customer requests.",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Svix uses this as a primary email relay to send emails to Svix customers or customer's users as part of the Svix services (including, for example, monitor alerts, reports, and account modification). Data may contain customer name, email address, and the contents of other operational email.",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. TX, USA Svix uses this as a primary email relay to send emails to Svix customers or customer's users as part of the Svix services (including, for example, monitor alerts, reports, and account modification). Data may contain customer name, email address, and the contents of other operational email.",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Svix uses this internal-collaboration tool and communication platform to manage support requests from customers.",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. CA, USA Svix uses this internal-collaboration tool and communication platform to manage support requests from customers.",
+   "source": 1
+  },
+  {
+   "name": "Github, Inc.",
+   "catalog": "github",
+   "purpose": "Svix uses this issue-tracking software to manage support requests from customers.",
+   "from": "list",
+   "quote": "Github, Inc. CA, USA Svix uses this issue-tracking software to manage support requests from customers.",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Svix uses this payment processor to manage payments and invoicing. Stripe holds billing and usage information, including customer email address, card information, and itemized payment information.",
+   "from": "list",
+   "quote": "Stripe, Inc. CA, USA Svix uses this payment processor to manage payments and invoicing. Stripe holds billing and usage information, including customer email address, card information, and itemized payment information.",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc.",
+   "catalog": "posthog",
+   "purpose": "Svix uses PostHog as a tool for managing website and product analytics, and other tools to help Svix better understand usage behavior and develop a better product.",
+   "from": "list",
+   "quote": "PostHog, Inc. CA, USA Svix uses PostHog as a tool for managing website and product analytics, and other tools to help Svix better understand usage behavior and develop a better product.",
+   "source": 1
+  },
+  {
+   "name": "Not Just Tickets Ltd d/b/a Plain",
+   "purpose": "Svix uses Plain for customer support. Plain may have access to customer name, email address, and support communication contents.",
+   "from": "list",
+   "quote": "Not Just Tickets Ltd d/b/a Plain UK Svix uses Plain for customer support. Plain may have access to customer name, email address, and support communication contents.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.svix.com/legal/subprocessors/"
+ }
+}

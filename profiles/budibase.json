@@ -1,0 +1,43 @@
+{
+ "id": "budibase",
+ "domain": "budibase.com",
+ "sources": [
+  {
+   "url": "https://budibase.com/",
+   "read": "2026-12-21",
+   "sha256": "9c06a63203ea8d5d4018b59d5813e7c5b9e74ecaa10a64375cf17cc63deeee19",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Give IT the leverage to build and run apps, automations and agents around existing systems, with enterprise governance and deployment on your terms.",
+  "quote": "Give IT the leverage to build and run apps, automations and agents around existing systems, with enterprise governance and deployment on your terms.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://budibase.com/",
+   "https://budibase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://budibase.com/",
+   "https://budibase.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://budibase.com/",
+   "https://budibase.com/llms.txt",
+   "https://budibase.com/privacy/#website-advertising-cookies",
+   "https://budibase.com/about/",
+   "https://budibase.com/sitemap.xml",
+   "https://budibase.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

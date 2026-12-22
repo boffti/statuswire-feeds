@@ -1,0 +1,275 @@
+{
+ "id": "aiven",
+ "domain": "aiven.io",
+ "sources": [
+  {
+   "url": "https://aiven.io/",
+   "read": "2026-12-21",
+   "sha256": "96280cfb2c2e1fd546c89a0b83fd00f9bdcfa13b691a15ec595f0152a62cf2cf",
+   "how": "home"
+  },
+  {
+   "url": "https://aiven.io/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "59073bc0d2feda9c44c33abd88ad47aae163e53cce19e8dd51b4252b71343132",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Aiven is an AI-ready open source data platform that combines open-source services to rapidly stream, store and serve data across major cloud providers — simply and securely.",
+  "quote": "Aiven is an AI-ready open source data platform that combines open-source services to rapidly stream, store and serve data across major cloud providers — simply and securely.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://aiven.io/",
+   "https://aiven.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://aiven.io/",
+   "https://aiven.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Management services for Aiven console, backup, API, system of record database, centralized logging and monitoring systems.",
+   "location": "Belgium / europe-west1",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited 70 Sir John Rogerson's Quay, D02 R296, Dublin 2,Dublin, Ireland. Belgium / europe-west1 Management services for Aiven console, backup, API, system of record database, centralized logging and monitoring systems.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Management services for DNS, Disaster recovery, backup, long term storage of audits logs.",
+   "location": "Sweden / eu-north-1",
+   "from": "list",
+   "quote": "Amazon Web Services 38 Avenue John F. Kennedy, L-1855, Luxembourg. Sweden / eu-north-1 Management services for DNS, Disaster recovery, backup, long term storage of audits logs.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Reverse proxy for Aiven’s web and API interfaces: content delivery, DDoS protection and web application firewall (WAF).",
+   "location": "Global (depending on the location of the customer's users and systems)",
+   "from": "list",
+   "quote": "Cloudflare, Inc. 101 Townsend Street, San Francisco, CA 94107, United States. Global (depending on the location of the customer's users and systems) Reverse proxy for Aiven’s web and API interfaces: content delivery, DDoS protection and web application firewall (WAF).",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Infrastructure for Cloud Services, Cloud Service backups.",
+   "location": "As selected by the Customer.",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited 70 Sir John Rogerson's Quay, D02 R296, Dublin 2,Dublin, Ireland. As selected by the Customer. Infrastructure for Cloud Services, Cloud Service backups.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Infrastructure for Cloud Services, Cloud Service backups.",
+   "location": "As selected by the Customer.",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy, L-1855, Luxembourg. As selected by the Customer. Infrastructure for Cloud Services, Cloud Service backups.",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Ireland Operations Limited",
+   "purpose": "Infrastructure for Cloud Services, Cloud Service backups.",
+   "location": "As selected by the Customer.",
+   "from": "list",
+   "quote": "Microsoft Ireland Operations Limited South County Business Park, One Microsoft Court, Carmanhall and Leopardstown, Dublin, D18 DH6K, Ireland. As selected by the Customer. Infrastructure for Cloud Services, Cloud Service backups.",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean LLC",
+   "catalog": "digitalocean",
+   "purpose": "Infrastructure for Cloud Services. (No object storage services available, the nearest region from another infrastructure provider is used).",
+   "location": "As selected by the Customer.",
+   "from": "list",
+   "quote": "DigitalOcean LLC 101 Avenue of the Americas, 10th Floor New York 10013, United States. As selected by the Customer. Infrastructure for Cloud Services. (No object storage services available, the nearest region from another infrastructure provider is used).",
+   "source": 1
+  },
+  {
+   "name": "Upcloud Oy",
+   "catalog": "upcloud",
+   "purpose": "Infrastructure for Cloud Services. (No object storage services available, the nearest region from another infrastructure provider is used).",
+   "location": "As selected by the Customer.",
+   "from": "list",
+   "quote": "Upcloud Oy Aleksanterinkatu 15B (7th floor), 00100, Helsinki, Finland. As selected by the Customer. Infrastructure for Cloud Services. (No object storage services available, the nearest region from another infrastructure provider is used).",
+   "source": 1
+  },
+  {
+   "name": "Oracle Finland Oy",
+   "purpose": "Infrastructure for Cloud Services, Cloud Service backups.",
+   "location": "As selected by the Customer.",
+   "from": "list",
+   "quote": "Oracle Finland Oy Oracle Finland Oy Gräsantörmä 2, P.O. Box 47 2201 Espoo, Finland As selected by the Customer. Infrastructure for Cloud Services, Cloud Service backups.",
+   "source": 1
+  },
+  {
+   "name": "Akenes SA (Exoscale)",
+   "catalog": "exoscale",
+   "purpose": "Infrastructure for Cloud Services, Cloud Service backups.",
+   "location": "As selected by the Customer.",
+   "from": "list",
+   "quote": "Akenes SA (Exoscale) Boulevard de Grancy 19A, 1006 Lausanne, Switzerland As selected by the Customer. Infrastructure for Cloud Services, Cloud Service backups.",
+   "source": 1
+  },
+  {
+   "name": "OVH SAS",
+   "purpose": "Infrastructure for Cloud Services, Cloud Service backups.",
+   "location": "As selected by the Customer",
+   "from": "list",
+   "quote": "OVH SAS 2 rue Kellermann, 59100 Roubaix, France As selected by the Customer Infrastructure for Cloud Services, Cloud Service backups.",
+   "source": 1
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "purpose": "Inference provider for Aiven AI Gateway: hosts and runs AI Models and processes customer inputs (prompts, data and content) and outputs",
+   "from": "list",
+   "quote": "Fireworks.ai, Inc. 900 Concar Drive, Floor 5, San Mateo, CA 94402, United States. Inference provider for Aiven AI Gateway: hosts and runs AI Models and processes customer inputs (prompts, data and content) and outputs",
+   "source": 1
+  },
+  {
+   "name": "Verda Cloud Oy",
+   "purpose": "Inference and GPU infrastructure provider for Aiven AI Gateway: hosts and runs AI Models; processes customer inputs (prompts, data and content) and outputs",
+   "location": "Helsinki, Finland; Hamburg, Germany",
+   "from": "list",
+   "quote": "Verda Cloud Oy Töölönlahdenkatu 2 00100 Helsinki, Finland Helsinki, Finland; Hamburg, Germany Inference and GPU infrastructure provider for Aiven AI Gateway: hosts and runs AI Models; processes customer inputs (prompts, data and content) and outputs",
+   "source": 1
+  },
+  {
+   "name": "UpCloud Oy",
+   "catalog": "upcloud",
+   "purpose": "GPU infrastructure provider for Aiven AI Gateway",
+   "location": "Sweden",
+   "from": "list",
+   "quote": "UpCloud Oy Aleksanterinkatu 15B (7th floor), 00100, Helsinki, Finland. Sweden GPU infrastructure provider for Aiven AI Gateway",
+   "source": 1
+  },
+  {
+   "name": "OVH SAS",
+   "purpose": "GPU infrastructure provider for Aiven AI Gateway",
+   "location": "France, United Kingdom",
+   "from": "list",
+   "quote": "OVH SAS 2 rue Kellermann, 59100 Roubaix, France France, United Kingdom GPU infrastructure provider for Aiven AI Gateway",
+   "source": 1
+  },
+  {
+   "name": "Nebius B.V.",
+   "purpose": "GPU infrastructure provider for Aiven AI Gateway",
+   "location": "France, Estonia, United Kingdom, Germany",
+   "from": "list",
+   "quote": "Nebius B.V. Schiphol Boulevard 165, 1118 BG Schiphol, the Netherlands France, Estonia, United Kingdom, Germany GPU infrastructure provider for Aiven AI Gateway",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "AI service provider processing customer inputs (prompts, data, and content) to generate AI-powered responses and features. Used for AI-enabled services: (i) AI editor in Aiven for PostgreSQL. (ii) Aiven Managed Agents.",
+   "location": "Belgium / europe-west1",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited 70 Sir John Rogerson's Quay, D02 R296, Dublin 2,Dublin, Ireland. Belgium / europe-west1 AI service provider processing customer inputs (prompts, data, and content) to generate AI-powered responses and features. Used for AI-enabled services: (i) AI editor in Aiven for PostgreSQL. (ii) Aiven Managed Agents.",
+   "source": 1
+  },
+  {
+   "name": "Qualified.com Inc",
+   "catalog": "qualified",
+   "purpose": "Chat function for marketing and sales purpose",
+   "location": "United States",
+   "from": "list",
+   "quote": "Qualified.com Inc 450 Mission Street, Suite 204, San Francisco, CA 94105. United States Chat function for marketing and sales purpose",
+   "source": 1
+  },
+  {
+   "name": "Stripe Inc",
+   "catalog": "stripe",
+   "purpose": "Credit card payment processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Inc 510 Townsend Street, San Francisco, CA 94103. United States Credit card payment processing",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies LLC",
+   "catalog": "slack",
+   "purpose": "Internal operational messaging",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies LLC 500 Howard Street, San Francisco, CA 94105. United States Internal operational messaging",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management system",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce.com Inc. 415 Mission Street, San Francisco, CA 94105. United States Customer relationship management system",
+   "source": 1
+  },
+  {
+   "name": "Opsgenie Inc (owned by Atlassian Pty Ltd)",
+   "catalog": "opsgenie",
+   "purpose": "Alerting and paging",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Opsgenie Inc (owned by Atlassian Pty Ltd) Level 6, 341 George Street, Sydney, NSW 2000. Australia Alerting and paging",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Pty Ltd",
+   "catalog": "atlassian",
+   "purpose": "Internal ticketing system",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd Level 6, 341 George Street, Sydney, NSW 2000. Australia Internal ticketing system",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL.",
+   "catalog": "aws",
+   "purpose": "Email delivery service",
+   "location": "Luxembourg",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL. 38 Avenue John F. Kennedy, L-1855, Luxembourg. Luxembourg Email delivery service",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support ticketing system",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk 989 Market St, San Francisco, CA 94103. United States Customer support ticketing system",
+   "source": 1
+  },
+  {
+   "name": "Pineapple Technology Ltd. (Incident.io)",
+   "purpose": "Incident management coordination",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Pineapple Technology Ltd. (Incident.io) 66 City Road, London, EC1Y 2AL, United Kingdom United Kingdom Incident management coordination",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry.io)",
+   "catalog": "sentry",
+   "purpose": "Application error monitoring and alerts",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry.io) 45 Fremont Street, 8th Floor, San Francisco, CA 94105, USA United States Application error monitoring and alerts",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://aiven.io/subprocessors"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "lucid",
+ "domain": "lucid.co",
+ "sources": [
+  {
+   "url": "https://lucid.co/",
+   "read": "2026-12-21",
+   "sha256": "80687e677f6048fd13e33755c2389ea03df11a9b35339ad9e446f0e32af6a11e",
+   "how": "home"
+  },
+  {
+   "url": "https://lucid.co/security",
+   "read": "2026-12-21",
+   "sha256": "bd9adcce3846b9394ccff584f7b1dc99101693e210778c42cecc91bd5a068090",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Use powerful capabilities in Lucid to document the current state of your business. Keep people and AI agents aligned and moving into the future.",
+  "quote": "Use powerful capabilities in Lucid to document the current state of your business. Keep people and AI agents aligned and moving into the future.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lucid.co/",
+   "https://lucid.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lucid.co/",
+   "https://lucid.co/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "Lucid's generative AI features currently run on the Microsoft Azure OpenAI Service , opens in a new tab , and we are in the process of transitioning to Amazon Bedrock , opens in a new tab over the coming months.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

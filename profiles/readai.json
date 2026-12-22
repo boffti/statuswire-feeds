@@ -1,0 +1,46 @@
+{
+ "id": "readai",
+ "domain": "read.ai",
+ "sources": [
+  {
+   "url": "https://www.read.ai/",
+   "read": "2026-12-21",
+   "sha256": "d3a4130b5e7b99bae6be0edddc0581fc338c68811eae557620436300ebaf974f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.read.ai/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "9ff68a38c0e26857d93f335d1095fd7a99cde0f4062b06d80d01afd36ae7260a",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Read AI, the fastest growing AI meeting notetaker in the world, works wherever you work including Microsoft Teams, Google Meet, Zoom, Claude, ChatGPT, iOS, Android, and Desktop.",
+  "quote": "Read AI, the fastest growing AI meeting notetaker in the world, works wherever you work including Microsoft Teams, Google Meet, Zoom, Claude, ChatGPT, iOS, Android, and Desktop.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Read AI is an AI-powered meeting intelligence platform that helps individuals and teams capture, understand, and act on meetings through summaries, transcripts, insights, and automated workflows.",
+  "quote": "Read AI is an AI-powered meeting intelligence platform that helps individuals and teams capture, understand, and act on meetings through summaries, transcripts, insights, and automated workflows.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://read.ai/",
+   "https://www.read.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://read.ai/",
+   "https://www.read.ai/llms.txt",
+   "https://www.read.ai/account-and-privacy-center",
+   "https://www.read.ai/about",
+   "https://www.read.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

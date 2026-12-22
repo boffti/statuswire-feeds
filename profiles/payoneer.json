@@ -1,0 +1,34 @@
+{
+ "id": "payoneer",
+ "domain": "payoneer.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://payoneer.com/",
+   "https://www.payoneer.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://payoneer.com/",
+   "https://www.payoneer.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://payoneer.com/",
+   "https://www.payoneer.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://payoneer.com/",
+   "https://www.payoneer.com/"
+  ]
+ },
+ "lists": {}
+}

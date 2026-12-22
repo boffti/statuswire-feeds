@@ -1,0 +1,256 @@
+{
+ "id": "airwallex",
+ "domain": "airwallex.com",
+ "sources": [
+  {
+   "url": "https://www.airwallex.com/en-us",
+   "read": "2026-12-21",
+   "sha256": "664bd49f20c2921264a51f6f5ca7524f46d1b5054d312af9a6c25f66a72d7e3b",
+   "how": "home"
+  },
+  {
+   "url": "https://www.airwallex.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "5edd69a7850753b692924254f1a9e2381b6694ce44cd4eb1e0c5dd42dab807a6",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.airwallex.com/global/terms/sub-processors-list",
+   "read": "2026-12-21",
+   "sha256": "aa6a257902892d2090be7f310ef831a63bc8551839afdb7701ccc09a208e3f2e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Airwallex AI agents consolidate business accounts, transfers, cards, expenses, payments, and billing with $0 ACH and market-leading FX.",
+  "quote": "Airwallex AI agents consolidate business accounts, transfers, cards, expenses, payments, and billing with $0 ACH and market-leading FX.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Airwallex is a leading global financial platform for modern businesses, offering trusted solutions to manage everything from payments, treasury, and spend management to embedded finance.Since we were founded in 2015, we have grown to over 1,500 people across 23 international offices.",
+  "quote": "Airwallex is a leading global financial platform for modern businesses, offering trusted solutions to manage everything from payments, treasury, and spend management to embedded finance.Since we were founded in 2015, we have grown to over 1,500 people across 23 international offices.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airwallex.com/",
+   "https://www.airwallex.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform (GCP)",
+   "catalog": "gcp",
+   "purpose": "Cloud Infrastructure",
+   "location": "Global",
+   "from": "list",
+   "quote": "Google Cloud Platform (GCP) Cloud Infrastructure Primary cloud platform for hosting applications and managing customer/transaction data workloads Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Equinix",
+   "purpose": "Hardware data centre service",
+   "location": "Global",
+   "from": "list",
+   "quote": "Equinix Hardware data centre service Colocation for Visa / Mastercard / UPI connectivity, HSMs and card‑scheme infrastructure Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Support / Ticketing",
+   "location": "Global",
+   "from": "list",
+   "quote": "Zendesk Customer Support / Ticketing Central customer support platform for tickets, workflows, escalations and support analytics Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "CRM",
+   "location": "Global",
+   "from": "list",
+   "quote": "Salesforce CRM Primary CRM for customer relationship management Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Adobe Marketo Engage",
+   "purpose": "Marketing Automation",
+   "location": "Global",
+   "from": "list",
+   "quote": "Adobe Marketo Engage Marketing Automation Marketing automation and campaign orchestration Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Customer Communications (SMS and Email)",
+   "location": "Global",
+   "from": "list",
+   "quote": "Twilio Customer Communications (SMS and Email) SMS/MMS and notification delivery for 2FA, onboarding, risk and transaction alerts Email provider for user notifications and messaging (e.g. sending invoices via Billing) (Sub-)Processor Global",
+   "source": 2
+  },
+  {
+   "name": "MessageBird",
+   "catalog": "messagebird",
+   "purpose": "Customer Communications (SMS)",
+   "location": "Global",
+   "from": "list",
+   "quote": "MessageBird Customer Communications (SMS) Global SMS/communications platform for user notifications and alerts Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Infobip",
+   "catalog": "infobip",
+   "purpose": "Customer Communications (Messaging)",
+   "location": "Global",
+   "from": "list",
+   "quote": "Infobip Customer Communications (Messaging) WhatsApp API and tools for customer and sales messaging Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Customer Communications (Email)",
+   "location": "Global",
+   "from": "list",
+   "quote": "Mailgun Customer Communications (Email) Transactional email delivery for KYC and other internal and customer notifications Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Dialpad",
+   "catalog": "dialpad",
+   "purpose": "Voice / Call Analytics",
+   "location": "Global",
+   "from": "list",
+   "quote": "Dialpad Voice / Call Analytics VoIP calling and AI-powered transcription/analytics for customer-facing calls Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Google Ads",
+   "purpose": "Advertising / Acquisition",
+   "location": "Global",
+   "from": "list",
+   "quote": "Google Ads Advertising / Acquisition Customer and prospect acquisition and marketing analytics Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Onfido",
+   "purpose": "Identity Verification / Fraud Prevention",
+   "location": "Global",
+   "from": "list",
+   "quote": "Onfido Identity Verification / Fraud Prevention Global identity verification provider processing IDs, selfies and related PII for onboarding Processor Global",
+   "source": 2
+  },
+  {
+   "name": "DataZoo",
+   "purpose": "Identity Verification / Fraud Prevention",
+   "location": "Australia",
+   "from": "list",
+   "quote": "DataZoo Identity Verification / Fraud Prevention KYC services, particularly for Australian onboarding flows Processor Australia",
+   "source": 2
+  },
+  {
+   "name": "Refinitiv",
+   "purpose": "Identity Verification / Fraud Prevention",
+   "location": "Global",
+   "from": "list",
+   "quote": "Refinitiv Identity Verification / Fraud Prevention User identity verification and fraud detection Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Forter",
+   "purpose": "Fraud Prevention",
+   "location": "Global",
+   "from": "list",
+   "quote": "Forter Fraud Prevention Fraud detection engine processing end-user and transaction data to recommend approve/decline/additional checks Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Concentrix",
+   "purpose": "KYC / Customer Service / Monitoring",
+   "location": "Global",
+   "from": "list",
+   "quote": "Concentrix KYC / Customer Service / Monitoring Customer support function Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI / LLM Infrastructure",
+   "location": "Global",
+   "from": "list",
+   "quote": "OpenAI AI / LLM Infrastructure LLM provider used for development of AI products and internal tooling Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "purpose": "AI / Data Platform",
+   "location": "Global",
+   "from": "list",
+   "quote": "Databricks AI / Data Platform Unified data & AI platform (warehouse, engineering, ML, governance) Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Lorikeet",
+   "purpose": "AI Support Automation",
+   "location": "Global",
+   "from": "list",
+   "quote": "Lorikeet AI Support Automation AI-driven customer support automation layered on support channels Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Oracle",
+   "purpose": "ERP / Finance",
+   "location": "Global",
+   "from": "list",
+   "quote": "Oracle ERP / Finance ERP / procurement / EPM stack Processor Global",
+   "source": 2
+  },
+  {
+   "name": "One Clipboard, Inc. d/b/a Splash",
+   "purpose": "Event Management",
+   "location": "Global",
+   "from": "list",
+   "quote": "One Clipboard, Inc. d/b/a Splash Event Management Event management: invitations, landing pages, guest lists for customer/partner events Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Network Security",
+   "location": "Global",
+   "from": "list",
+   "quote": "Cloudflare Network Security Network security and anti-DDoS Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Google Looker",
+   "purpose": "Business Intelligence",
+   "location": "Global",
+   "from": "list",
+   "quote": "Google Looker Business Intelligence Analytics and dashboarding on customer, product and financial data Processor Global",
+   "source": 2
+  },
+  {
+   "name": "Splunk",
+   "purpose": "Platform Analytics/Monitoring",
+   "location": "Global",
+   "from": "list",
+   "quote": "Splunk Platform Analytics/Monitoring Platform analytics, outage detection, and security monitoring Processor; Sub-processor Global",
+   "source": 2
+  },
+  {
+   "name": "Sardine",
+   "purpose": "Fraud Prevention",
+   "location": "Global",
+   "from": "list",
+   "quote": "Sardine Fraud Prevention Fraud detection engine processing end-user and transaction data to recommend approve/decline/additional checks Processor Global",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.airwallex.com/global/terms/sub-processors-list"
+ }
+}

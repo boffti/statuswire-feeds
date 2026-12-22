@@ -1,0 +1,228 @@
+{
+ "id": "prezi",
+ "domain": "prezi.com",
+ "sources": [
+  {
+   "url": "https://prezi.com/",
+   "read": "2026-12-21",
+   "sha256": "cef5928b9a6d117295b93d51923a13f52e6e11cdac98f43428a48d2f8f2f24cf",
+   "how": "home"
+  },
+  {
+   "url": "https://prezi.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "9a46c501080311a943cdb49c69cf57ff37072ef80926f9c72b3be732257d222d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Prezi is an interactive presentation platform for educators, trainers, and teams. Bring the slides you have or describe what you're covering, run live polls and quizzes everyone joins from their phone, then share one link that keeps working after the session.",
+  "quote": "Prezi is an interactive presentation platform for educators, trainers, and teams. Bring the slides you have or describe what you're covering, run live polls and quizzes everyone joins from their phone, then share one link that keeps working after the session.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://prezi.com/",
+   "https://prezi.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Adyen",
+   "purpose": "Payment Provider",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Adyen Netherlands Payment Provider",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Hosting Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) United States Hosting Provider",
+   "source": 1
+  },
+  {
+   "name": "Avalara",
+   "catalog": "avalara",
+   "purpose": "Tax Software",
+   "location": "United States",
+   "from": "list",
+   "quote": "Avalara United States Tax Software",
+   "source": 1
+  },
+  {
+   "name": "Allpago",
+   "purpose": "Payment Provider",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Allpago United Kingdom Payment Provider",
+   "source": 1
+  },
+  {
+   "name": "Braintree",
+   "purpose": "Payment Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Braintree United States Payment Provider",
+   "source": 1
+  },
+  {
+   "name": "Braze",
+   "catalog": "braze",
+   "purpose": "Communication Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Braze United States Communication Provider",
+   "source": 1
+  },
+  {
+   "name": "Briteverify/Validity",
+   "purpose": "Email Validation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Briteverify/Validity United States Email Validation",
+   "source": 1
+  },
+  {
+   "name": "Discourse.org",
+   "purpose": "Automation Tooling",
+   "location": "United States",
+   "from": "list",
+   "quote": "Discourse.org United States Automation Tooling",
+   "source": 1
+  },
+  {
+   "name": "Drift",
+   "purpose": "Communication Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Drift United States Communication Provider",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Hosting Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google United States Hosting Provider",
+   "source": 1
+  },
+  {
+   "name": "GoToWebinar",
+   "purpose": "Webinar Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "GoToWebinar United States Webinar Provider",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "purpose": "Analytics Tooling",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hex United States Analytics Tooling",
+   "source": 1
+  },
+  {
+   "name": "Hotjar",
+   "catalog": "hotjar",
+   "purpose": "Analytics Tooling",
+   "location": "Malta",
+   "from": "list",
+   "quote": "Hotjar Malta Analytics Tooling",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "Customer Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "HubSpot United States Customer Management",
+   "source": 1
+  },
+  {
+   "name": "Mitzu",
+   "purpose": "Communication Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mitzu United States Communication Provider",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Analytics Tooling",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog United States Analytics Tooling",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce United States Customer Management",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe United States Payment Processor",
+   "source": 1
+  },
+  {
+   "name": "SurveyMonkey",
+   "catalog": "surveymonkey",
+   "purpose": "Communication Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "SurveyMonkey United States Communication Provider",
+   "source": 1
+  },
+  {
+   "name": "Zapier.com",
+   "catalog": "zapier",
+   "purpose": "Automation Tooling",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zapier.com United States Automation Tooling",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk United States Customer Management",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Webinar Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom United States Webinar Provider",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://prezi.com/legal/subprocessors/"
+ }
+}

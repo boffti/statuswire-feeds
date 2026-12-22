@@ -1,0 +1,222 @@
+{
+ "id": "spendesk",
+ "domain": "spendesk.com",
+ "sources": [
+  {
+   "url": "https://www.spendesk.com/",
+   "read": "2026-12-21",
+   "sha256": "ee1cb9ef7ead74f3fd1afba8dcd6c1552fd985d6252663e26bdb174cbbf834b5",
+   "how": "home"
+  },
+  {
+   "url": "https://www.spendesk.com/legals/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "3b83d22b40cd18eff3204a7fa248342c070867d48635fa94ad4bdfb7705540a9",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Automate spend management with one platform for expenses, cards and invoices. Get complete control and visibility while empowering teams to spend effortlessly. Trusted by 5,000+ companies.",
+  "quote": "Automate spend management with one platform for expenses, cards and invoices. Get complete control and visibility while empowering teams to spend effortlessly. Trusted by 5,000+ companies.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 5,000+ companies.",
+  "quote": "Trusted by 5,000+ companies.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Airbyte, Inc.",
+   "catalog": "airbyte",
+   "purpose": "Data analysis, ETL provider",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Airbyte, Inc. 2261 Market Street #4381 San Francisco, CA 94114, USA Data analysis, ETL provider Professional email address, User ID, usage data European Union DPA and standard contractual clauses // ISO 27001 / SOC 2 Type II",
+   "source": 1
+  },
+  {
+   "name": "Aircall SAS",
+   "catalog": "aircall",
+   "purpose": "Customer calls platform",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "Aircall SAS 11-15, rue Saint Georges, 75009 Paris, France Customer calls platform Full name, professional phone number, call recordings/content European Union / United States DPA and standard contractual clauses // SOC 2 Type II // Aircall is auto-certified Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Hosting services",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy, L-1855, Luxembourg Hosting services Full name, professional email address and phone number, User ID, IBAN, usage data (feature), financial transactions on the Platform European Union DPA // AWS Compliance program: CAS / ISO 9001 / ISO 27001 / ISO 27017 / ISO 27018 / PCI DSS level 1 / SOC 1 / SOC 2 Type II / SOC 3 / FedRAMP",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc.",
+   "purpose": "Data analysis for Services performance",
+   "location": "European Union / United States / Canada",
+   "from": "list",
+   "quote": "Amplitude, Inc. 201 3rd Street, Suite 200, San Francisco, CA 94103, USA Data analysis for Services performance Professional email address, User ID, usage data European Union / United States / Canada DPA and standard contractual clauses // ISO 27001 / ISO 27018 / SOC 2 Type II // Amplitude is auto-certified Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Anthropic Ireland, Limited (Claude Enterprise)",
+   "catalog": "anthropic",
+   "purpose": "AI assistant for internal productivity tasks",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "Anthropic Ireland, Limited (Claude Enterprise) 6th Floor, South Bank House, Barrow Street, Dublin 4, Ireland AI assistant for internal productivity tasks Full name, professional email address, User ID, usage data European Union / United States DPA and standard contractual clauses // SOC 2 Type 2 // ISO 27001 // ISO 42001",
+   "source": 1
+  },
+  {
+   "name": "MessageBird (Bird B.V.)",
+   "catalog": "messagebird",
+   "purpose": "SMS provider",
+   "location": "European Union",
+   "from": "list",
+   "quote": "MessageBird (Bird B.V.) Trompenburgstraat 2C, 1079 TX Amsterdam, Netherlands SMS provider Full name, professional email address and phone number, User ID European Union DPA // ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "DataDog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Data analysis for Services performance",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "DataDog, Inc. 620 8th Avenue, 45th Floor, New York, NY 10018, USA Data analysis for Services performance Connection data (logs) European Union / United States DPA and standard contractual clauses // ISO 27001 / ISO 27017 / ISO 27018 / SOC 2 Type II // Datadog is auto-certified Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Fivetran Inc.",
+   "catalog": "fivetran",
+   "purpose": "Data analysis, ETL provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran Inc. 1221 Broadway, Suite 2400, Oakland, CA 94612, USA Data analysis, ETL provider Professional email address, User ID, usage data United States DPA and standard contractual clauses // ISO 27001 / SOC 1 / SOC 2 Type II // Fivetran is auto-certified Data privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Forest Admin, Inc. (operating in France through: Forest Admin)",
+   "purpose": "Interface for data management",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "Forest Admin, Inc. (operating in France through: Forest Admin) 490 Post Street, Suite 640, San Francisco, CA 94102, USA (5 rue Cadet, 75009 Paris, France) Interface for data management Full name, professional email address, User ID, IBAN, usage data (feature), financial transactions on the Platform European Union / United States DPA and standard contractual clauses",
+   "source": 1
+  },
+  {
+   "name": "Generix Group SAS",
+   "purpose": "E-invoicing platform provider",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Generix Group SAS ARTEPARC – Bât. A, 2 rue des peupliers 59810 Lesquin, France E-invoicing platform provider Full name, professional email address, invoice data European Union DPA // ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud France",
+   "catalog": "gcp",
+   "purpose": "Cloud hosting and AI services",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "Google Cloud France 8 rue de Londres, 75009 Paris, France Cloud hosting and AI services Full name, professional email address, User ID, usage data European Union / United States DPA and standard contractual clauses // ISO 27001 / ISO 27017 / ISO 27018 / SOC 1 / SOC 2 Type II / SOC 3 / PCI DSS",
+   "source": 1
+  },
+  {
+   "name": "Intercom R&D Unlimited Company",
+   "catalog": "intercom",
+   "purpose": "Support platform / Messaging and ticketing system",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Company 2nd Floor, Stephen Court, 18-21 St. Stephen’s Green, Dublin 2, Ireland Support platform / Messaging and ticketing system Professional email address, User ID, message content United States DPA and standard contractual clauses // ISO 27001 / SOC 2 Type II / CSA // Intercom is auto-certified Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Looker (Google Cloud France SARL)",
+   "catalog": "gcp",
+   "purpose": "Data analysis",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "Looker (Google Cloud France SARL) 8 rue de Londres, 75009 Paris, France Data analysis Professional email address, User ID, usage data European Union / United States DPA and standard contractual clauses // SOC 2 Type II / ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "Mailjet SAS",
+   "catalog": "mailjet",
+   "purpose": "Email provider",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Mailjet SAS 43 rue de Dunkerque, 75010 Paris, France Email provider Full name, professional email address, User ID European Union DPA",
+   "source": 1
+  },
+  {
+   "name": "Dust (Permutation Lab SAS)",
+   "purpose": "Bot assistant for support platform",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Dust (Permutation Lab SAS) 86 avenue de Wagram, 75017 Paris, France Bot assistant for support platform Professional email address, User ID, message content European Union DPA // SOC2 Type II",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com France SAS",
+   "catalog": "salesforce",
+   "purpose": "CRM",
+   "location": "European Union / Worldwide (support purposes)",
+   "from": "list",
+   "quote": "Salesforce.com France SAS 3 Avenue Octave Gréard, 75007 Paris, France CRM Full name, professional email address, professional phone number, User ID European Union / Worldwide (support purposes) DPA and standard contractual clauses // ISO 27001 / SOC 2 Type II",
+   "source": 1
+  },
+  {
+   "name": "Slack (Salesforce.com France SAS)",
+   "catalog": "slack",
+   "purpose": "Approval notifications",
+   "location": "European Union / Worldwide (support purposes)",
+   "from": "list",
+   "quote": "Slack (Salesforce.com France SAS) 3 Avenue Octave Gréard, 75007 Paris, France Approval notifications User ID, Slack ID European Union / Worldwide (support purposes) DPA and standard contractual clauses // ISO 27001 / 27017 / 27018 / SOC 2 / SOC 3 // SAQ-A Self-certification questionnaire applicable in the payment card industry",
+   "source": 1
+  },
+  {
+   "name": "Segment (Twilio Ireland Limited)",
+   "catalog": "segment",
+   "purpose": "Data analysis, ETL provider",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "Segment (Twilio Ireland Limited) 70 Sir John Rogerson’s Quay, Dublin 2, D02 R296, Ireland Data analysis, ETL provider Full name, professional email address and phone number, User ID European Union / United States DPA // ISO 27001 / ISO 27017 / ISO 27018 / SOC 2 Type II",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Computing Netherlands B.V.",
+   "catalog": "snowflake",
+   "purpose": "Data analysis",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "Snowflake Computing Netherlands B.V. Gustav Mahlerlaan 300-314, 1082 ME Amsterdam, Netherlands Data analysis Full name, professional email address, User ID, IBAN, usage data (feature), financial transactions on the Platform European Union / United States DPA and standard contractual clauses // ISO 27001 / SOC 2 Type II / SOC 1 / PCI DSS / HITRUST",
+   "source": 1
+  },
+  {
+   "name": "Tickstar AB",
+   "purpose": "E-invoicing platform provider (Belgium)",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Tickstar AB Vasagatan 12, 7tr, 111 20 Stockholm, Sweden E-invoicing platform provider (Belgium) Full name, professional email address, invoice data European Union DPA // ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "Zerocoma, S.L.",
+   "purpose": "Invoices certified digitalisation (Spanish customers only)",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Zerocoma, S.L. Calle Conde de Peñalver, 36, 28006 Madrid, España Invoices certified digitalisation (Spanish customers only) Full name, professional email address European Union DPA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.spendesk.com/",
+  "subprocessors": "https://www.spendesk.com/legals/subprocessors/"
+ }
+}

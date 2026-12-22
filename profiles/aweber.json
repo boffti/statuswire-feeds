@@ -1,0 +1,43 @@
+{
+ "id": "aweber",
+ "domain": "aweber.com",
+ "sources": [
+  {
+   "url": "https://www.aweber.com/",
+   "read": "2026-12-21",
+   "sha256": "44e0313bdd72470b4e23ecca1a5587d09ae0029dc8277e6515fc260c942d02cf",
+   "how": "home"
+  },
+  {
+   "url": "https://www.aweber.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "708b3681555aafbc90463b18f00dbfe79c0b09dcf4215e52d46a5be06a7c4d1b",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Hire your own AI-powered team of designers, writers, and deliverability pros, with real people on support 24/7. Five AI specialists on every plan. Start free.",
+  "quote": "Hire your own AI-powered team of designers, writers, and deliverability pros, with real people on support 24/7. Five AI specialists on every plan. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "AWeber is an email marketing platform for small businesses, creators and one-person businesses, founded in 1998.",
+  "quote": "AWeber is an email marketing platform for small businesses, creators and one-person businesses, founded in 1998.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://aweber.com/",
+   "https://www.aweber.com/llms.txt",
+   "https://www.aweber.com/privacy.htm",
+   "https://www.aweber.com/sitemap.txt"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,34 @@
+{
+ "id": "paubox",
+ "domain": "paubox.net",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://paubox.net/",
+   "https://www.paubox.net/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://paubox.net/",
+   "https://www.paubox.net/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://paubox.net/",
+   "https://www.paubox.net/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://paubox.net/",
+   "https://www.paubox.net/"
+  ]
+ },
+ "lists": {}
+}

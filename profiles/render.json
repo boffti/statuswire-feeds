@@ -1,0 +1,46 @@
+{
+ "id": "render",
+ "domain": "render.com",
+ "sources": [
+  {
+   "url": "https://render.com/",
+   "read": "2026-12-21",
+   "sha256": "bea814ef2b20cf2d0571d501f7bbf80356f4e05be75fe602950ea6e56f35ad5d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Deploy and scale any app or agent from your first user to your billionth. Build faster on intuitive cloud infrastructure for the modern web.",
+  "quote": "Deploy and scale any app or agent from your first user to your billionth. Build faster on intuitive cloud infrastructure for the modern web.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://render.com/",
+   "https://render.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://render.com/",
+   "https://render.com/llms.txt",
+   "https://render.com/dpa",
+   "https://render.com/privacy",
+   "https://render.com/security",
+   "https://render.com/about",
+   "https://render.com/sitemap-index.xml",
+   "https://render.com/sitemap-index-0.xml",
+   "https://render.com/docs/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://render.com/security"
+ }
+}

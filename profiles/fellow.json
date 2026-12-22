@@ -1,0 +1,46 @@
+{
+ "id": "fellow",
+ "domain": "fellow.app",
+ "moved": "fellow.ai",
+ "sources": [
+  {
+   "url": "https://fellow.ai/",
+   "read": "2026-12-21",
+   "sha256": "ab2b7a0071fe2bd7457c42a188f43a86fe6d939e6903a3a810bff14f63771ae6",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Fellow is the secure AI meeting note taker that records, transcribes, and summarizes meetings for any team. SOC 2 Type II certified, HIPAA and GDPR compliant, with no AI training on your data.",
+  "quote": "Fellow is the secure AI meeting note taker that records, transcribes, and summarizes meetings for any team. SOC 2 Type II certified, HIPAA and GDPR compliant, with no AI training on your data.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fellow.app/",
+   "https://fellow.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://fellow.app/",
+   "https://fellow.ai/llms.txt",
+   "https://fellow.ai/fellow-app-sub-processors",
+   "https://fellow.ai/use-cases/legal",
+   "https://fellow.ai/features/privacy-controls",
+   "https://trust.fellow.ai/",
+   "https://fellow.ai/security",
+   "https://fellow.ai/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.fellow.ai/"
+ }
+}

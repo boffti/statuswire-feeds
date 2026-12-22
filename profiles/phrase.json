@@ -1,0 +1,173 @@
+{
+ "id": "phrase",
+ "domain": "phrase.com",
+ "sources": [
+  {
+   "url": "https://phrase.com/",
+   "read": "2026-12-21",
+   "sha256": "fa1182b69760bba2a78f212a6e3688d00c8c281c42f7ba906ed8f563fc65f5c1",
+   "how": "home"
+  },
+  {
+   "url": "https://phrase.com/subprocessor-overview/",
+   "read": "2026-12-21",
+   "sha256": "e705729be4cf96b9f3d7b96fdce6da2d5d0f11de1a870a45c65fdad1e1831152",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Phrase is the translation and localization software for global companies. Every language on brand, on time and checked before it goes live.",
+  "quote": "Phrase is the translation and localization software for global companies. Every language on brand, on time and checked before it goes live.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Phrase is the translation and localization software for global companies.",
+  "quote": "Phrase is the translation and localization software for global companies.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phrase.com/",
+   "https://phrase.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "hosting of the services and data storage provider, machine translation provider,for more information on the physical location of the servers, please visit this page .",
+   "location": "EU data center: France, IrelandUS data center: USA",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy, L-1855, Luxembourg hosting of the services and data storage provider, machine translation provider,for more information on the physical location of the servers, please visit this page . EU data center: France, IrelandUS data center: USA",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "machine translation provider, internal trend analysis provider, generative neural network machine learning model provider",
+   "location": "EU / USA",
+   "from": "list",
+   "quote": "Microsoft Corporation Redmond, WA 98052-7329, USA machine translation provider, internal trend analysis provider, generative neural network machine learning model provider EU / USA",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland Limited",
+   "purpose": "hosting of the services and data storage provider, machine translation provider, generative neural network machine learning model provider",
+   "location": "Worldwide(depending on user location)",
+   "from": "list",
+   "quote": "Google Ireland Limited Gordon House, Barrow Street, Dublin 4, Ireland hosting of the services and data storage provider, machine translation provider, generative neural network machine learning model provider Worldwide(depending on user location)",
+   "source": 1
+  },
+  {
+   "name": "Rozetta Corp.",
+   "purpose": "machine translation provider",
+   "location": "Japan",
+   "from": "list",
+   "quote": "Rozetta Corp. New Kudan Bldg., 3-7-1 Kanda Jimbocho, Chiyoda-ku, 101-0051 Tokyo, Japan machine translation provider Japan",
+   "source": 1
+  },
+  {
+   "name": "Tencent Cloud Europe B.V.",
+   "purpose": "machine translation provider",
+   "location": "EU (Germany)",
+   "from": "list",
+   "quote": "Tencent Cloud Europe B.V. Amelia-Mary-Earhart-Str. 8, c/o Youco24 Business Center, 605 49 Frankfurt am Main, Germany machine translation provider EU (Germany)",
+   "source": 1
+  },
+  {
+   "name": "OpenAI Ireland Ltd",
+   "catalog": "openai",
+   "purpose": "generative neural network machine learning model provider List of supported countries and territories is available here .",
+   "location": "EU (Ireland), USA",
+   "from": "list",
+   "quote": "OpenAI Ireland Ltd 1st Floor, The Liffey Trust Centre, 117-126 Sheriff Street Upper, D01 YC43 Dublin 1, Ireland generative neural network machine learning model provider List of supported countries and territories is available here . EU (Ireland), USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Computing Netherlands B.V.",
+   "catalog": "snowflake",
+   "purpose": "data analytics provider",
+   "location": "EU, USA",
+   "from": "list",
+   "quote": "Snowflake Computing Netherlands B.V. FOZ Building, Gustav Mahlerlaan 300-314, 1082 ME Amsterdam, Netherlands data analytics provider EU, USA",
+   "source": 1
+  },
+  {
+   "name": "Eleven Labs Inc.",
+   "purpose": "AI voice model provider",
+   "location": "EU",
+   "from": "list",
+   "quote": "Eleven Labs Inc. 169 Madison Ave, #2484, New York, New York 10016, United States AI voice model provider EU",
+   "source": 1
+  },
+  {
+   "name": "Palabra.AI LTD",
+   "purpose": "real-time speech-to-speech translation provider",
+   "location": "EU, USA",
+   "from": "list",
+   "quote": "Palabra.AI LTD 86-90 Paul Street, London EC2A 4NE, United Kingdom real-time speech-to-speech translation provider EU, USA",
+   "source": 1
+  },
+  {
+   "name": "Sinapi LLC",
+   "purpose": "connector development and hosting provider (used for integration with Storyblok)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sinapi LLC Santa Fe 1381, S2000, Rosario, Santa Fe, Argentina connector development and hosting provider (used for integration with Storyblok) USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic Ireland, Limited",
+   "catalog": "anthropic",
+   "purpose": "generative neural network machine learning model provider List of supported countries and territories is available here .",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic Ireland, Limited 6th Floor South Bank House, Barrow Street, Dublin, Ireland generative neural network machine learning model provider List of supported countries and territories is available here . USA",
+   "source": 1
+  },
+  {
+   "name": "ConvertAPI, UAB",
+   "purpose": "PDF conversion provider",
+   "location": "EU",
+   "from": "list",
+   "quote": "ConvertAPI, UAB Lauksargio g. 111, Vilnius, LT-10105, Lithuania PDF conversion provider EU",
+   "source": 1
+  },
+  {
+   "name": "DevHandler OÜ",
+   "purpose": "connector development and support services provider",
+   "location": "EU",
+   "from": "list",
+   "quote": "DevHandler OÜ Sepapaja tn 6, 15551 Tallinn, Estonia connector development and support services provider EU",
+   "source": 1
+  },
+  {
+   "name": "CyanGate LLC",
+   "purpose": "OneTeg integration provider",
+   "location": "US",
+   "from": "list",
+   "quote": "CyanGate LLC 8805 Old Indian Hill Rd, Cincinnati, OH 4524, United States of America OneTeg integration provider US",
+   "source": 1
+  },
+  {
+   "name": "TypeSafe AI, Inc.",
+   "purpose": "machine learning decision model provider",
+   "location": "US",
+   "from": "list",
+   "quote": "TypeSafe AI, Inc. 255 California Street, Suite 1300, San Francisco, CA 94117, United States of America machine learning decision model provider US",
+   "source": 1
+  },
+  {
+   "name": "Vistatec Limited",
+   "purpose": "Vistatec Verifier provider",
+   "location": "EU",
+   "from": "list",
+   "quote": "Vistatec Limited The Eight Building, Newmarket, Dublin 8, D08 T2TX, Ireland Vistatec Verifier provider EU",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.phrase.com/",
+  "subprocessors": "https://phrase.com/subprocessor-overview/"
+ }
+}

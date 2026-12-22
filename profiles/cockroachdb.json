@@ -1,0 +1,64 @@
+{
+ "id": "cockroachdb",
+ "domain": "cockroachlabs.com",
+ "sources": [
+  {
+   "url": "https://www.cockroachlabs.com/",
+   "read": "2026-12-22",
+   "sha256": "0d4bcb1fc23d4462bdc18dde5c8e2f3e993cbd9d65c927ff5b18006783f47ccc",
+   "how": "home"
+  },
+  {
+   "url": "https://www.cockroachlabs.com/cloud-terms-and-conditions/data-processing-addendum/cockroach-labs-sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "fb4d158d0342bd8d61a80058a3b1396cf50984ce1b63c7d73e584eeefb458ed5",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
+  "quote": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cockroachlabs.com/",
+   "https://www.cockroachlabs.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cockroachlabs.com/",
+   "https://www.cockroachlabs.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Cockroach Labs Canada, Inc.",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Cockroach Labs Canada, Inc. Canada",
+   "source": 1
+  },
+  {
+   "name": "Cockroach Labs Technologies India Private Limited",
+   "location": "India",
+   "from": "list",
+   "quote": "Cockroach Labs Technologies India Private Limited India",
+   "source": 1
+  },
+  {
+   "name": "Cockroach Labs UK Limited",
+   "location": "UK",
+   "from": "list",
+   "quote": "Cockroach Labs UK Limited UK",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.cockroachlabs.com/trust-center/",
+  "subprocessors": "https://www.cockroachlabs.com/cloud-terms-and-conditions/data-processing-addendum/cockroach-labs-sub-processors/"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "lithic",
+ "domain": "lithic.com",
+ "sources": [
+  {
+   "url": "https://www.lithic.com/",
+   "read": "2026-12-21",
+   "sha256": "aafa7c74e620dd94532314daac5befed5f646037a36b5e2644345105bca53f9e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Enterprise issuer processing infrastructure to scale card programs with 99.99% uptime, direct network connections, and comprehensive fraud controls.",
+  "quote": "Enterprise issuer processing infrastructure to scale card programs with 99.99% uptime, direct network connections, and comprehensive fraud controls.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lithic.com/",
+   "https://www.lithic.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lithic.com/",
+   "https://www.lithic.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lithic.com/",
+   "https://www.lithic.com/llms.txt",
+   "https://www.lithic.com/legal/privacy-policy",
+   "https://trust.lithic.com/",
+   "https://www.lithic.com/about",
+   "https://lithic.com/sitemap.xml",
+   "https://www.lithic.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.lithic.com/"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "miro",
+ "domain": "miro.com",
+ "sources": [
+  {
+   "url": "https://miro.com/",
+   "read": "2026-12-21",
+   "sha256": "5b13d5f99a3c2a7f86313085f1b69e34eb793c810e4192266577c86279f6dccd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Speed up product development from ideation to launch. Align teams, break tool silos, and ship what customers need in one AI-powered visual platform.",
+  "quote": "Speed up product development from ideation to launch. Align teams, break tool silos, and ship what customers need in one AI-powered visual platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://miro.com/",
+   "https://miro.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://miro.com/",
+   "https://miro.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://miro.com/",
+   "https://miro.com/llms.txt",
+   "https://miro.com/legal/privacy-policy/",
+   "https://miro.com/legal/subprocessors-list/",
+   "https://trust.miro.com/",
+   "https://miro.com/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.miro.com/"
+ }
+}

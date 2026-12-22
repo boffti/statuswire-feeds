@@ -1,0 +1,40 @@
+{
+ "id": "affinity",
+ "domain": "affinity.co",
+ "sources": [
+  {
+   "url": "https://www.affinity.co/",
+   "read": "2026-12-21",
+   "sha256": "5821d476996ee3dddc7509a4ea8fef3367c78b514119f4966994029ee60d3729",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Affinity CRM helps PE and VC firms source deals, manage relationships, and close faster with AI-powered relationship intelligence and automated data capture.",
+  "quote": "Affinity CRM helps PE and VC firms source deals, manage relationships, and close faster with AI-powered relationship intelligence and automated data capture.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Affinity CRM helps PE and VC firms source deals, manage relationships, and close faster with AI-powered relationship intelligence and automated data capture.",
+  "quote": "Affinity CRM helps PE and VC firms source deals, manage relationships, and close faster with AI-powered relationship intelligence and automated data capture.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://affinity.co/",
+   "https://www.affinity.co/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://affinity.co/",
+   "https://www.affinity.co/llms.txt",
+   "https://www.affinity.co/legal/privacy-policy",
+   "https://www.affinity.co/company/about",
+   "https://www.affinity.co/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

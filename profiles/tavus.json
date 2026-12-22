@@ -1,0 +1,41 @@
+{
+ "id": "tavus",
+ "domain": "tavus.io",
+ "sources": [
+  {
+   "url": "https://www.tavus.io/",
+   "read": "2026-12-21",
+   "sha256": "d1a0b24aae4dc1d060dad59d0fd9f9aa146bf880727c8246a6a0c4db1f2f4f50",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Personified Application Layers that see, hear, and respond face-to-face in real time. Build and deploy with our API, no-code PAL Maker, or enterprise Solutions. Interactive AI avatars and conversational video reimagined",
+  "quote": "Personified Application Layers that see, hear, and respond face-to-face in real time. Build and deploy with our API, no-code PAL Maker, or enterprise Solutions. Interactive AI avatars and conversational video reimagined",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tavus.io/",
+   "https://www.tavus.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tavus.io/",
+   "https://www.tavus.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tavus.io/",
+   "https://www.tavus.io/llms.txt",
+   "https://www.tavus.io/privacy-policy",
+   "https://www.tavus.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

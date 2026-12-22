@@ -1,0 +1,34 @@
+{
+ "id": "unbounce",
+ "domain": "unbounce.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://unbounce.com/",
+   "https://www.unbounce.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://unbounce.com/",
+   "https://www.unbounce.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://unbounce.com/",
+   "https://www.unbounce.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://unbounce.com/",
+   "https://www.unbounce.com/"
+  ]
+ },
+ "lists": {}
+}

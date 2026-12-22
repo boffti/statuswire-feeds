@@ -1,0 +1,42 @@
+{
+ "id": "strapi",
+ "domain": "strapi.io",
+ "sources": [
+  {
+   "url": "https://strapi.io/",
+   "read": "2026-12-21",
+   "sha256": "852255ce1468d5edd0c238bdfd01a6a218df31b8de08a933651380cba9e8cee9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Strapi is the next-gen headless CMS, open-source, JavaScript/TypeScript, enabling content-rich experiences to be created, managed and exposed to any device.",
+  "quote": "Strapi is the next-gen headless CMS, open-source, JavaScript/TypeScript, enabling content-rich experiences to be created, managed and exposed to any device.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://strapi.io/",
+   "https://strapi.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://strapi.io/",
+   "https://strapi.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://strapi.io/",
+   "https://strapi.io/llms.txt",
+   "https://strapi.io/privacy",
+   "https://strapi.io/about-us",
+   "https://strapi.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

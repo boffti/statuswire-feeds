@@ -1,0 +1,41 @@
+{
+ "id": "close",
+ "domain": "close.com",
+ "sources": [
+  {
+   "url": "https://close.com/",
+   "read": "2026-12-21",
+   "sha256": "43379ef16382bf5c41d732f9a2ef27c6925b565c2afbdc6f68cab287387aa6e7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Close is the CRM with a built-in AI teammate that works with your team to call leads, qualify prospects, book meetings, and keep your CRM up to date automatically, so you can focus on selling.",
+  "quote": "Close is the CRM with a built-in AI teammate that works with your team to call leads, qualify prospects, book meetings, and keep your CRM up to date automatically, so you can focus on selling.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://close.com/",
+   "https://close.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://close.com/",
+   "https://close.com/llms.txt",
+   "https://close.com/privacy",
+   "https://close.com/security",
+   "https://trust.close.com/subprocessors",
+   "https://close.com/about"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,52 @@
+{
+ "id": "medium",
+ "domain": "medium.com",
+ "sources": [
+  {
+   "url": "https://medium.com/",
+   "read": "2026-12-21",
+   "sha256": "ccfbf24df8d5987e28d7c0682c241191d4f5af4b93f23bea19631515b4625d88",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "On Medium, anyone can share insightful perspectives, useful knowledge, and life wisdom with the world.",
+  "quote": "On Medium, anyone can share insightful perspectives, useful knowledge, and life wisdom with the world.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://medium.com/",
+   "https://medium.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://medium.com/",
+   "https://medium.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://medium.com/",
+   "https://medium.com/llms.txt",
+   "https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
+   "https://medium.com/sitemap/sitemap.xml",
+   "https://medium.com/sitemap/catalogs/2024/catalogs-2024-09-05.xml",
+   "https://medium.com/sitemap/posts/2018/posts-2018-06-19.xml",
+   "https://medium.com/sitemap/posts/2005/posts-2005-07-11.xml",
+   "https://medium.com/sitemap/tags/2026/tags-2026-11-06.xml",
+   "https://medium.com/sitemap/publications/2018/publications-2018-11-24.xml",
+   "https://medium.com/sitemap/posts/2021/posts-2021-09-14.xml",
+   "https://medium.com/sitemap/posts/2023/posts-2023-06-25.xml",
+   "https://medium.com/sitemap/lists/2025/lists-2025-03-05.xml",
+   "https://medium.com/sitemap/posts/2001/posts-2001-06-02.xml",
+   "https://medium.com/sitemap/users/2025/users-2025-05-13.xml",
+   "https://medium.com/sitemap/tags/2022/tags-2022-02-10.xml"
+  ]
+ },
+ "lists": {}
+}

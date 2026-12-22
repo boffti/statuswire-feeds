@@ -1,0 +1,54 @@
+{
+ "id": "bitly",
+ "domain": "bitly.com",
+ "sources": [
+  {
+   "url": "https://bitly.com/",
+   "read": "2026-12-21",
+   "sha256": "4fe6b53b27c46f1544d602b91616c07827870f25afae9bc17a247a85c5251b82",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Bitly makes it easy to create, share, and track short links and QR Codes. Find what's resonating and scale it into bigger reach, more clicks, and more sales.",
+  "quote": "Bitly makes it easy to create, share, and track short links and QR Codes. Find what's resonating and scale it into bigger reach, more clicks, and more sales.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bitly.com/",
+   "https://bitly.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bitly.com/",
+   "https://bitly.com/llms.txt",
+   "https://bitly.com/pages/privacy/",
+   "https://bitly.com/pages/trust/",
+   "https://bitly.com/pages/about/",
+   "https://bitly.com/pages/sitemap_index.xml",
+   "https://bitly.com/pages/post-sitemap.xml",
+   "https://bitly.com/pages/page-sitemap.xml",
+   "https://bitly.com/pages/casestudy-sitemap.xml",
+   "https://bitly.com/pages/integration-sitemap.xml",
+   "https://bitly.com/pages/podcast-sitemap.xml",
+   "https://bitly.com/pages/press-sitemap.xml",
+   "https://bitly.com/pages/qr-gallery-sitemap.xml",
+   "https://bitly.com/pages/report-sitemap.xml",
+   "https://bitly.com/pages/videos-sitemap.xml",
+   "https://bitly.com/pages/webinar-sitemap.xml",
+   "https://bitly.com/pages/ebook-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://bitly.com/pages/trust/"
+ }
+}

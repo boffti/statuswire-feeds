@@ -1,0 +1,460 @@
+{
+ "id": "gitlab",
+ "domain": "gitlab.com",
+ "sources": [
+  {
+   "url": "https://about.gitlab.com/",
+   "read": "2026-12-21",
+   "sha256": "d21db88c1677c01a3037a3e6275683d41d371de30acd0c7cba1b4489c51bfa01",
+   "how": "home"
+  },
+  {
+   "url": "https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors",
+   "read": "2026-12-21",
+   "sha256": "92e5cce3fb9118be8ced32bb9744f1d94ffc8805dc3f083ad5f0c7a781e0c7c2",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Teams and agents ship trusted software faster with GitLab, the intelligent orchestration platform with context and governance for the entire software lifecycle.",
+  "quote": "Teams and agents ship trusted software faster with GitLab, the intelligent orchestration platform with context and governance for the entire software lifecycle.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gitlab.com/",
+   "https://about.gitlab.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gitlab.com/",
+   "https://about.gitlab.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud Hosting, Customer Support, and AI-Powered Product Features",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC United States Cloud Hosting, Customer Support, and AI-Powered Product Features GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Hosting and AI-Powered Product Features",
+   "location": "United States* * For GitLab Dedicated Customers the hosting location is your choice from our available AWS regions",
+   "from": "list",
+   "quote": "Amazon Web Services Inc. United States* * For GitLab Dedicated Customers the hosting location is your choice from our available AWS regions Cloud Hosting and AI-Powered Product Features GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Zendesk Inc.",
+   "purpose": "Support Services Portal",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Inc. United States Support Services Portal GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Elasticsearch Inc.",
+   "purpose": "Search Functionality and Application Logging and Debugging",
+   "location": "United States",
+   "from": "list",
+   "quote": "Elasticsearch Inc. United States Search Functionality and Application Logging and Debugging GitLab.com",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content Delivery Network",
+   "location": "United States and European Union",
+   "from": "list",
+   "quote": "Cloudflare Inc. United States and European Union Content Delivery Network GitLab.com",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Transactional Email APIs",
+   "location": "United States and European Union",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. United States and European Union Transactional Email APIs GitLab.com",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI-Powered Product Features and Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC United States AI-Powered Product Features and Customer Support GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Database Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "ClickHouse, Inc. United States Database Hosting GitLab.com and Dedicated",
+   "source": 1
+  },
+  {
+   "name": "IntouchCX Disrupt Inc.",
+   "purpose": "Outsourced Customer Support Business Processes",
+   "location": "India",
+   "from": "list",
+   "quote": "IntouchCX Disrupt Inc. India Outsourced Customer Support Business Processes GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "purpose": "AI-Powered Product Features",
+   "location": "United States and European Union",
+   "from": "list",
+   "quote": "Fireworks.ai, Inc. United States and European Union AI-Powered Product Features GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data Warehouse and Analytics Services for Customer Support Ticketing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Inc. United States Data Warehouse and Analytics Services for Customer Support Ticketing GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Fivetran, Inc.",
+   "catalog": "fivetran",
+   "purpose": "ELT Pipeline for Customer Support Ticketing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran, Inc. United States ELT Pipeline for Customer Support Ticketing GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI-Powered Product Features",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, LLC United States AI-Powered Product Features GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Glean Technologies, Inc.",
+   "purpose": "AI-Powered Knowledge Base for Support Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Glean Technologies, Inc. United States AI-Powered Knowledge Base for Support Services GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "HiddenLayer, Inc.",
+   "purpose": "Prompt Injection Security for AI-Powered Product Features",
+   "location": "United States",
+   "from": "list",
+   "quote": "HiddenLayer, Inc. United States Prompt Injection Security for AI-Powered Product Features GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Decagon AI, Inc.",
+   "catalog": "decagon",
+   "purpose": "First-Line Customer Support Agent",
+   "location": "United States",
+   "from": "list",
+   "quote": "Decagon AI, Inc. United States First-Line Customer Support Agent GitLab.com, Dedicated, and Self-Managed",
+   "source": 1
+  },
+  {
+   "name": "Sirius Federal",
+   "purpose": "Professional Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sirius Federal United States Professional Services",
+   "source": 1
+  },
+  {
+   "name": "CPrime",
+   "purpose": "Professional Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "CPrime United States Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Adfinis",
+   "purpose": "Professional Services",
+   "location": "European Economic Area, North Africa, Middle East, and Australia",
+   "from": "list",
+   "quote": "Adfinis European Economic Area, North Africa, Middle East, and Australia Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Adaptavist",
+   "purpose": "Professional Services",
+   "location": "United States, European Economic Area, Canada, Malaysia, and Australia",
+   "from": "list",
+   "quote": "Adaptavist United States, European Economic Area, Canada, Malaysia, and Australia Professional Services",
+   "source": 1
+  },
+  {
+   "name": "ReleaseTEAM",
+   "purpose": "Professional Services",
+   "location": "United States and Canada",
+   "from": "list",
+   "quote": "ReleaseTEAM United States and Canada Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Eficode",
+   "purpose": "Professional Services",
+   "location": "United States, United Kingdom, and European Economic Area",
+   "from": "list",
+   "quote": "Eficode United States, United Kingdom, and European Economic Area Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Ascend Integrated Technology Solutions, Inc.",
+   "purpose": "Professional Services",
+   "location": "United States and Canada",
+   "from": "list",
+   "quote": "Ascend Integrated Technology Solutions, Inc. United States and Canada Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Black Diamond Development, LLC",
+   "purpose": "Professional Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Black Diamond Development, LLC United States Professional Services",
+   "source": 1
+  },
+  {
+   "name": "demicon GmbH",
+   "purpose": "Professional Services",
+   "location": "Germany, Austria, and Switzerland",
+   "from": "list",
+   "quote": "demicon GmbH Germany, Austria, and Switzerland Professional Services",
+   "source": 1
+  },
+  {
+   "name": "ZYYX Inc.",
+   "purpose": "Professional Services",
+   "location": "Japan",
+   "from": "list",
+   "quote": "ZYYX Inc. Japan Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Cloud Ace, Inc.",
+   "purpose": "Professional Services",
+   "location": "Japan",
+   "from": "list",
+   "quote": "Cloud Ace, Inc. Japan Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Successive Technologies",
+   "purpose": "Professional Services",
+   "location": "United States, Canada, Middle East, and Japan",
+   "from": "list",
+   "quote": "Successive Technologies United States, Canada, Middle East, and Japan Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Sfeir S.A.",
+   "purpose": "Professional Services",
+   "location": "France, Belgium, and Luxembourg",
+   "from": "list",
+   "quote": "Sfeir S.A. France, Belgium, and Luxembourg Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Corewire GmbH",
+   "purpose": "Professional Services",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Corewire GmbH Germany Professional Services",
+   "source": 1
+  },
+  {
+   "name": "OTTRA Ltd",
+   "purpose": "Professional Services",
+   "location": "United Kingdom and European Economic Area",
+   "from": "list",
+   "quote": "OTTRA Ltd United Kingdom and European Economic Area Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Datamato Technologies Private Limited",
+   "purpose": "Professional Services",
+   "location": "India and United Arab Emirates",
+   "from": "list",
+   "quote": "Datamato Technologies Private Limited India and United Arab Emirates Professional Services",
+   "source": 1
+  },
+  {
+   "name": "X-RD Pty Ltd",
+   "purpose": "Professional Services",
+   "location": "Australia",
+   "from": "list",
+   "quote": "X-RD Pty Ltd Australia Professional Services",
+   "source": 1
+  },
+  {
+   "name": "VivaOps LLC",
+   "purpose": "Professional Services",
+   "location": "North America",
+   "from": "list",
+   "quote": "VivaOps LLC North America Professional Services",
+   "source": 1
+  },
+  {
+   "name": "cc cloud GmbH",
+   "purpose": "Professional Services",
+   "location": "Germany",
+   "from": "list",
+   "quote": "cc cloud GmbH Germany Professional Services",
+   "source": 1
+  },
+  {
+   "name": "JSaunders Solutions, LLC d/b/a NextLink Labs",
+   "purpose": "Professional Services",
+   "location": "United States and Canada",
+   "from": "list",
+   "quote": "JSaunders Solutions, LLC d/b/a NextLink Labs United States and Canada Professional Services",
+   "source": 1
+  },
+  {
+   "name": "ThunderSnow Industries Corporation",
+   "purpose": "Professional Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "ThunderSnow Industries Corporation United States Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Trend Solutions Co., Ltd.",
+   "purpose": "Professional Services",
+   "location": "Japan",
+   "from": "list",
+   "quote": "Trend Solutions Co., Ltd. Japan Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Norwin Technologies LLC",
+   "purpose": "Professional Services",
+   "location": "United States, European Economic Area, Asia Pacific, India, and Mexico",
+   "from": "list",
+   "quote": "Norwin Technologies LLC United States, European Economic Area, Asia Pacific, India, and Mexico Professional Services",
+   "source": 1
+  },
+  {
+   "name": "DF Tech FZ-LLC",
+   "purpose": "Professional Services",
+   "location": "United Arab Emirates and Saudi Arabia",
+   "from": "list",
+   "quote": "DF Tech FZ-LLC United Arab Emirates and Saudi Arabia Professional Services",
+   "source": 1
+  },
+  {
+   "name": "DevOps Enabler & Co.",
+   "purpose": "Professional Services",
+   "location": "India",
+   "from": "list",
+   "quote": "DevOps Enabler & Co. India Professional Services",
+   "source": 1
+  },
+  {
+   "name": "SPK and Associates, LLC",
+   "purpose": "Professional Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "SPK and Associates, LLC United States Professional Services",
+   "source": 1
+  },
+  {
+   "name": "CyberChange",
+   "purpose": "Professional Services",
+   "location": "Middle East, Turkey, and Africa",
+   "from": "list",
+   "quote": "CyberChange Middle East, Turkey, and Africa Professional Services",
+   "source": 1
+  },
+  {
+   "name": "N22 Technologies LLC",
+   "purpose": "Professional Services",
+   "location": "Middle East, Turkey, and Africa",
+   "from": "list",
+   "quote": "N22 Technologies LLC Middle East, Turkey, and Africa Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Par-Tec S.p.A",
+   "purpose": "Professional Services",
+   "location": "European Economic Area",
+   "from": "list",
+   "quote": "Par-Tec S.p.A European Economic Area Professional Services",
+   "source": 1
+  },
+  {
+   "name": "GitSimple, LLC",
+   "purpose": "Professional Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "GitSimple, LLC United States Professional Services",
+   "source": 1
+  },
+  {
+   "name": "HCS Company B.V.",
+   "purpose": "Professional Services",
+   "location": "European Economic Area",
+   "from": "list",
+   "quote": "HCS Company B.V. European Economic Area Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Devoteam SAS",
+   "purpose": "Professional Services",
+   "location": "France",
+   "from": "list",
+   "quote": "Devoteam SAS France Professional Services",
+   "source": 1
+  },
+  {
+   "name": "INflow LLC",
+   "purpose": "Professional Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "INflow LLC United States Professional Services",
+   "source": 1
+  },
+  {
+   "name": "CHARA-WEB Co., Ltd",
+   "purpose": "Professional Services",
+   "location": "Japan",
+   "from": "list",
+   "quote": "CHARA-WEB Co., Ltd Japan Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Integra Technologies FZE",
+   "purpose": "Professional Services",
+   "location": "United Arab Emirates, Saudi Arabia, and India",
+   "from": "list",
+   "quote": "Integra Technologies FZE United Arab Emirates, Saudi Arabia, and India Professional Services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://about.gitlab.com/security/",
+  "subprocessors": "https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors"
+ }
+}

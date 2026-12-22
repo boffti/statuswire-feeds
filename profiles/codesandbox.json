@@ -1,0 +1,34 @@
+{
+ "id": "codesandbox",
+ "domain": "codesandbox.io",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://codesandbox.io/",
+   "https://www.codesandbox.io/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://codesandbox.io/",
+   "https://www.codesandbox.io/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://codesandbox.io/",
+   "https://www.codesandbox.io/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://codesandbox.io/",
+   "https://www.codesandbox.io/"
+  ]
+ },
+ "lists": {}
+}

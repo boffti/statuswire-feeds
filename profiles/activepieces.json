@@ -1,0 +1,78 @@
+{
+ "id": "activepieces",
+ "domain": "activepieces.com",
+ "sources": [
+  {
+   "url": "https://www.activepieces.com/",
+   "read": "2026-12-21",
+   "sha256": "f1c9b1558233c3a04aa4d33a1168c7189ba96aa5d7a0ce196e415429224f261f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.activepieces.com/blog/workflow-automation-dpa-subprocessors-2026-guide",
+   "read": "2026-12-21",
+   "sha256": "6a79ed5ea9768d0c00d5d35c705010c668a5a0a992ec92807f5815ce0911f3ad",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Chat, agents, flows, tables, and 770+ apps in one workspace for your team and their AI assistants, like Claude, ChatGPT, and Gemini. Open source at the core.",
+  "quote": "Chat, agents, flows, tables, and 770+ apps in one workspace for your team and their AI assistants, like Claude, ChatGPT, and Gemini. Open source at the core.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://activepieces.com/",
+   "https://www.activepieces.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://activepieces.com/",
+   "https://www.activepieces.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Not confirmed",
+   "from": "list",
+   "quote": "Zapier Not confirmed Not confirmed Not confirmed No, cloud service Broad app catalogue Plan-level DPA terms unverified Fast SaaS-to-SaaS automation 2026-11-22, unverified",
+   "source": 1
+  },
+  {
+   "name": "Not confirmed",
+   "from": "list",
+   "quote": "Make Not confirmed Not confirmed Not confirmed No, cloud service Visual scenario design Notice mechanism unverified Multi-step data routing 2026-11-22, unverified",
+   "source": 1
+  },
+  {
+   "name": "Not confirmed",
+   "from": "list",
+   "quote": "n8n Not confirmed Not confirmed Not confirmed Yes; you then own the hosting subprocessors Self-hosting control Cloud terms differ from self-hosted terms Teams that must keep data in their own environment 2026-11-22, unverified",
+   "source": 1
+  },
+  {
+   "name": "Not confirmed",
+   "from": "list",
+   "quote": "Workato Not confirmed Not confirmed Not confirmed No, cloud service Enterprise governance focus Price and plan terms unverified Large integration programmes 2026-11-22, unverified",
+   "source": 1
+  },
+  {
+   "name": "Not confirmed",
+   "from": "list",
+   "quote": "Power Automate Covered by Microsoft's customer agreements; plan scope not confirmed Not confirmed Not confirmed No, cloud service Fits existing Microsoft tenancy Licensing is bundled, so cost is hard to isolate Organisations already on Microsoft 365 2026-11-22, unverified",
+   "source": 1
+  },
+  {
+   "name": "Not confirmed",
+   "from": "list",
+   "quote": "Activepieces Not confirmed Not confirmed Not confirmed Not confirmed Not confirmed Not confirmed Not confirmed 2026-11-22, unverified",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.activepieces.com/blog/workflow-automation-dpa-subprocessors-2026-guide"
+ }
+}

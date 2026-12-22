@@ -1,0 +1,45 @@
+{
+ "id": "meilisearch",
+ "domain": "meilisearch.com",
+ "sources": [
+  {
+   "url": "https://www.meilisearch.com/",
+   "read": "2026-12-21",
+   "sha256": "c95a13efe0151fdf11b7c13189831707bd85202d4738862f3d1d5f5ca806b432",
+   "how": "home"
+  },
+  {
+   "url": "https://trust.meilisearch.com/",
+   "read": "2026-12-21",
+   "sha256": "07cce84bb05bae7abeaccfdb873bf963e685103d5d70915cfb0e83547b8e78d7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Lightning-fast search and AI retrieval, trusted by 20,000+ teams. Fully managed on Meilisearch Cloud, or self-host the open source engine.",
+  "quote": "Lightning-fast search and AI retrieval, trusted by 20,000+ teams. Fully managed on Meilisearch Cloud, or self-host the open source engine.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Lightning-fast search and AI retrieval, trusted by 20,000+ teams.",
+  "quote": "Lightning-fast search and AI retrieval, trusted by 20,000+ teams.",
+  "source": 0
+ },
+ "kind": {
+  "value": "Search Engine",
+  "quote": "Search Engine",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Amazon Web Services AWS is used to host our main infrastructure.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.meilisearch.com/"
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "id": "gitguardian",
+ "domain": "gitguardian.com",
+ "sources": [
+  {
+   "url": "https://www.gitguardian.com/",
+   "read": "2026-12-21",
+   "sha256": "d0571cf3132bd9ef4de5b9abf6f97e8575bb5d4c5ac5f108ce7e93eb80283830",
+   "how": "home"
+  },
+  {
+   "url": "https://www.gitguardian.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "877122fd3f26e7401b106f9691721bef643f4f2311a6b7b505e641a14d7a21cd",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "GitGuardian is the credential layer security platform. Find every secret, see what it can reach, and stop the next breach. Available as SaaS or self-hosted. 🔐",
+  "quote": "GitGuardian is the credential layer security platform. Find every secret, see what it can reach, and stop the next breach. Available as SaaS or self-hosted. 🔐",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gitguardian.com/",
+   "https://www.gitguardian.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gitguardian.com/",
+   "https://www.gitguardian.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud Service provider, hosting Platform and Public Monitoring; Generative AI technology used to enhance AI features (AWS Bedrock)",
+   "location": "United States & Germany",
+   "from": "list",
+   "quote": "Amazon Web services (AWS) Cloud Service provider, hosting Platform and Public Monitoring; Generative AI technology used to enhance AI features (AWS Bedrock) United States & Germany",
+   "source": 1
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "Authentication service for Public Monitoring customers",
+   "location": "United States",
+   "from": "list",
+   "quote": "Auth0 Authentication service for Public Monitoring customers United States",
+   "source": 1
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Data analytics allowing user dashboard, behavior monitoring and profile data on Platform and Public Monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer.io Data analytics allowing user dashboard, behavior monitoring and profile data on Platform and Public Monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Workload monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog Workload monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "purpose": "Source code management for ggshield",
+   "location": "United States",
+   "from": "list",
+   "quote": "GitHub Source code management for ggshield United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Cloud service monitoring errors and performance for our web applications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Cloud service monitoring errors and performance for our web applications United States",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Customer data platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Segment Customer data platform United States",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Email sending service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid Email sending service United States",
+   "source": 1
+  },
+  {
+   "name": "OVH",
+   "purpose": "Cloud and bare metal hosting provider that hosts development servers, and internal services such as our main source code management instance.",
+   "location": "Europe & Canada",
+   "from": "list",
+   "quote": "OVH Cloud and bare metal hosting provider that hosts development servers, and internal services such as our main source code management instance. Europe & Canada",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehouse (Dwaas)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Data Warehouse (Dwaas) United States",
+   "source": 1
+  },
+  {
+   "name": "Amplitude",
+   "purpose": "Product usage data visualization",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude Product usage data visualization United States",
+   "source": 1
+  },
+  {
+   "name": "Beamer",
+   "purpose": "In-app notifications and surveys",
+   "location": "United States",
+   "from": "list",
+   "quote": "Beamer In-app notifications and surveys United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Web Application Firewall (WAF)",
+   "location": "United States & Germany",
+   "from": "list",
+   "quote": "Cloudflare Inc. Web Application Firewall (WAF) United States & Germany",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud Infrastructure, email and office applications; AI model hosting and inference used to enhance AI features (Gemini and Vertex AI)",
+   "location": "United States & Europe",
+   "from": "list",
+   "quote": "Google LLC Cloud Infrastructure, email and office applications; AI model hosting and inference used to enhance AI features (Gemini and Vertex AI) United States & Europe",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Support Platform",
+   "location": "United States & Europe",
+   "from": "list",
+   "quote": "Zendesk Customer Support Platform United States & Europe",
+   "source": 1
+  },
+  {
+   "name": "Coralogix",
+   "purpose": "Observability (log analytics, monitoring, and error tracking)",
+   "location": "Sweden",
+   "from": "list",
+   "quote": "Coralogix Observability (log analytics, monitoring, and error tracking) Sweden",
+   "source": 1
+  },
+  {
+   "name": "Supabase",
+   "catalog": "supabase",
+   "purpose": "Backend database services for internal operational tooling",
+   "location": "United States",
+   "from": "list",
+   "quote": "Supabase Backend database services for internal operational tooling United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI/ML services for specific AI-driven capabilities",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI/ML services for specific AI-driven capabilities United States",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Managed OLAP database for high-scale analytics, search and feature computation across the GitGuardian platform",
+   "location": "United States & Europe",
+   "from": "list",
+   "quote": "ClickHouse, Inc. Managed OLAP database for high-scale analytics, search and feature computation across the GitGuardian platform United States & Europe",
+   "source": 1
+  },
+  {
+   "name": "LangChain, Inc. (LangSmith)",
+   "catalog": "langsmith",
+   "purpose": "LLM observability and evaluation for Al-assisted features",
+   "location": "United States & Europe",
+   "from": "list",
+   "quote": "LangChain, Inc. (LangSmith) LLM observability and evaluation for Al-assisted features United States & Europe",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI model hosting and inference used to enhance AI features (Claude); AI assistant used for internal business operations",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC AI model hosting and inference used to enhance AI features (Claude); AI assistant used for internal business operations United States",
+   "source": 1
+  },
+  {
+   "name": "FUEL SASU (BlackFuel)",
+   "purpose": "AI model hosting and inference for open-weight models, used to enhance AI features and for internal engineering operations",
+   "location": "United States & Europe",
+   "from": "list",
+   "quote": "FUEL SASU (BlackFuel) AI model hosting and inference for open-weight models, used to enhance AI features and for internal engineering operations United States & Europe",
+   "source": 1
+  },
+  {
+   "name": "Railway Corp.",
+   "purpose": "Platform-as-a-service hosting for internal applications and proof-of-concepts",
+   "location": "United States & Europe",
+   "from": "list",
+   "quote": "Railway Corp. Platform-as-a-service hosting for internal applications and proof-of-concepts United States & Europe",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.gitguardian.com/legal/subprocessors"
+ }
+}

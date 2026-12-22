@@ -1,0 +1,387 @@
+{
+ "id": "smartrecruiters",
+ "domain": "smartrecruiters.com",
+ "sources": [
+  {
+   "url": "https://www.smartrecruiters.com/",
+   "read": "2026-12-21",
+   "sha256": "7d6fd71b9dd573d76edba134420a634e7c164621bbf3593b0b324317babf3523",
+   "how": "home"
+  },
+  {
+   "url": "https://www.smartrecruiters.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "1576c8117b1ba695cb0b73f2d1aaa8df6d5080488c47762d9c6e5dc97555d266",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Enterprise-grade AI hiring platform designed for HR and recruiting talent. SmartRecruiters all-in-one solution, so you can track applicants and hire easily.",
+  "quote": "Enterprise-grade AI hiring platform designed for HR and recruiting talent. SmartRecruiters all-in-one solution, so you can track applicants and hire easily.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Enterprise-grade AI hiring platform designed for HR and recruiting talent.",
+  "quote": "Enterprise-grade AI hiring platform designed for HR and recruiting talent.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://smartrecruiters.com/",
+   "https://www.smartrecruiters.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Data hosting.",
+   "location": "Hosting location is either: (1) Frankfurt, Germany, or (2) Ohio, United States, or (3) Sydney, Australia. The exact addresses are not disclosed by AWS. Backup hosting locations are in the same regions.",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy, L-1855, Luxembourg Data hosting. Hosting location is either: (1) Frankfurt, Germany, or (2) Ohio, United States, or (3) Sydney, Australia. The exact addresses are not disclosed by AWS. Backup hosting locations are in the same regions. SmartRecruit, Attrax, and any additional purchased software modules. 2010 2024",
+   "source": 1
+  },
+  {
+   "name": "Textkernel BV",
+   "purpose": "Textkernel scans a candidate’s uploaded documents and parses the data into the database, e.g.: it scans documents for a candidate’s first name and adds that data to the first name data field.",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Textkernel BV Nieuwendammerkade 26a5, Amsterdam, Noord-Holland 1022 AB, The Netherlands Textkernel scans a candidate’s uploaded documents and parses the data into the database, e.g.: it scans documents for a candidate’s first name and adds that data to the first name data field. Netherlands SmartRecruit 2014",
+   "source": 1
+  },
+  {
+   "name": "J-LABS Spoika z ograniczona odpowiedzialnoscia",
+   "purpose": "Software development",
+   "location": "N/A",
+   "from": "list",
+   "quote": "J-LABS Spoika z ograniczona odpowiedzialnoscia Ul. Zablocie 43a, 30-701 Krakow, Poland Software development N/A SmartRecruit 2020",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Web application security & performance solutions, including DNS and WAF components",
+   "location": "Nearest location to a visitor based on the metadata",
+   "from": "list",
+   "quote": "Cloudflare Inc. Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA Web application security & performance solutions, including DNS and WAF components Nearest location to a visitor based on the metadata SmartRecruit, and any additional purchased software modules. 2023",
+   "source": 1
+  },
+  {
+   "name": "DataDome Solutions Inc.",
+   "purpose": "Web application bot and online fraud protection solutions.",
+   "location": "European Union",
+   "from": "list",
+   "quote": "DataDome Solutions Inc. DataDome Solutions Inc., 524 Broadway, 11th Floor, New York New, York 10012, USA Web application bot and online fraud protection solutions. European Union SmartRecruit, and any additional purchased software modules. 2023",
+   "source": 1
+  },
+  {
+   "name": "Atlassian. Pty Ltd",
+   "catalog": "atlassian",
+   "purpose": "Atlassian’s Jira, Confluence and Opsgenie are sub-processor if it is required to store customer personal data for solving bugs and problems reported by customers",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Atlassian. Pty Ltd Level 6, 341 George Street – Sydney NSW 2000, Australia Atlassian’s Jira, Confluence and Opsgenie are sub-processor if it is required to store customer personal data for solving bugs and problems reported by customers Germany SmartRecruit, and any additional purchased software modules. 2024",
+   "source": 1
+  },
+  {
+   "name": "VISIER, INC.",
+   "purpose": "Talent Acquisition Analytics",
+   "location": "Germany (Active EU-US DPF Certification), Singapore or US, depending on the customer’s account hosting location.",
+   "from": "list",
+   "quote": "VISIER, INC. 548 Market Street, San Francisco, CA 94104-5401, USA Talent Acquisition Analytics Germany (Active EU-US DPF Certification), Singapore or US, depending on the customer’s account hosting location. SmartRecruit, and any additional purchased software modules. 2024",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Data hosting of Big Query instance. Use of Google APIs (e.g., geolocation)",
+   "location": "Saint-Ghislain, Belgium",
+   "from": "list",
+   "quote": "Google LLC 600 Amphitheatre Parkway, Mountain View, CA 94043, USA Data hosting of Big Query instance. Use of Google APIs (e.g., geolocation) Saint-Ghislain, Belgium SmartRecruit, and any additional purchased software modules. 2021",
+   "source": 1
+  },
+  {
+   "name": "UserVoice, Inc.",
+   "purpose": "Collecting, aggregating, analysing, and managing product feedback on behalf of the customer via a cloud-based SaaS platform",
+   "location": "GCP (primary, multi-availability zone); AWS (backup, geographically separate facility)",
+   "from": "list",
+   "quote": "UserVoice, Inc. 5540 Centerview Dr Ste 204 PMB 50800, Raleigh, NC 27606-8012 Collecting, aggregating, analysing, and managing product feedback on behalf of the customer via a cloud-based SaaS platform GCP (primary, multi-availability zone); AWS (backup, geographically separate facility) UserVoice feedback platform 2026",
+   "source": 1
+  },
+  {
+   "name": "SEON Technologies US Inc.",
+   "purpose": "Fake application prevention and risk assessment solutions, including detection of fake activity and suspicious users.",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "SEON Technologies US Inc. 310 Comal Street, Suite 270, Austin, TX, 78702 Fake application prevention and risk assessment solutions, including detection of fake activity and suspicious users. Ireland Risk Signals 2026",
+   "source": 1
+  },
+  {
+   "name": "ALEXANDER MANN BPO SOLUTIONS PTE. LTD. (SINGAPORE)",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "ALEXANDER MANN BPO SOLUTIONS PTE. LTD. (SINGAPORE) The Great Room AAiM Pte. Ltd. 63 Robinson Road, Level 8, 7 and 6, Singapore 068894 #08-00 Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation 2016",
+   "source": 1
+  },
+  {
+   "name": "Alexander Mann Solutions Limited",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Alexander Mann Solutions Limited 2nd floor, 60 London Wall, London, EC2M 5TQ Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation 2016",
+   "source": 1
+  },
+  {
+   "name": "Freonit GmbH",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Freonit GmbH Liethberg 15, 24576 Bad Bramstedt, Germany Provides professional services to customers for implementing SmartRecruiters’ software. N/A BI expertise 2024",
+   "source": 1
+  },
+  {
+   "name": "AdeptID",
+   "purpose": "Supporting in screening and ranking applicants",
+   "location": "AWS Frankfurt, Germany for EU-hosted Customers. AWS US (North Carolina) for US-hosted Customers.",
+   "from": "list",
+   "quote": "AdeptID 184 High St, Suite 602 Boston, MA 02110 Supporting in screening and ranking applicants AWS Frankfurt, Germany for EU-hosted Customers. AWS US (North Carolina) for US-hosted Customers. Winston Match 2025",
+   "source": 1
+  },
+  {
+   "name": "Joveo",
+   "purpose": "Technology partnership for conversational AI",
+   "location": "AWS Ireland for EU-hosted Customers. AWS North Virginia for US-hosted Customers.",
+   "from": "list",
+   "quote": "Joveo Joveo, Inc. 101 Jefferson Drive, 1st Floor Menlo Park, CA 94025 Technology partnership for conversational AI AWS Ireland for EU-hosted Customers. AWS North Virginia for US-hosted Customers. Winston Chat 2025",
+   "source": 1
+  },
+  {
+   "name": "HIREPORT NL B.V",
+   "purpose": "Only for recruitment and/or talent acquisition purposes.",
+   "location": "AWS Frankfurt, Germany",
+   "from": "list",
+   "quote": "HIREPORT NL B.V Van Diemenstraat 134, 1013CN, Amsterdam, The Netherlands Only for recruitment and/or talent acquisition purposes. AWS Frankfurt, Germany Agency Portal for relevant customers 2024",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io Inc.",
+   "catalog": "pendo",
+   "purpose": "Provide SmartRecruiters customers’ application users with in-app contextual guidance and walk-throughs in order improve user adoption and deflect support tickets",
+   "location": "Google Cloud USA",
+   "from": "list",
+   "quote": "Pendo.io Inc. Pendo.io Inc., 301 Hillsborough St, Raleigh, NC 27603, USA Provide SmartRecruiters customers’ application users with in-app contextual guidance and walk-throughs in order improve user adoption and deflect support tickets Google Cloud USA SmartRecruit, if SmartTips is acquired as part of an additional purchased module. 2023",
+   "source": 1
+  },
+  {
+   "name": "AMS – Alexander Mann Solutions Corporation",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "AMS – Alexander Mann Solutions Corporation Erieview Tower 1301, Suite 1200, East 9th Street, Cleveland, Ohio 44114, USA Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation. 2016",
+   "source": 1
+  },
+  {
+   "name": "Alliantis GmbH",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Alliantis GmbH Erika-Mann-Street 53 80636 Munich, Germany Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation. 2020",
+   "source": 1
+  },
+  {
+   "name": "Cielo Inc.",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Cielo Inc. 200 S Executive Dr #400 Brookfield, Wisconsin 53005-4216 Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation. 2020",
+   "source": 1
+  },
+  {
+   "name": "Talent Tech Solutions Pty Ltd.",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Talent Tech Solutions Pty Ltd. 45 Magnolia Rd Gardenvale, Victoria, Australia 3185 Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation (excluding tech/development). 2020",
+   "source": 1
+  },
+  {
+   "name": "TQ Solutions",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "TQ Solutions Level 1, 328 Main Street Mornington, 3931, Victoria, Australia Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation (excluding tech/development). 2023",
+   "source": 1
+  },
+  {
+   "name": "Dispatch",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Dispatch 1155 North Service Road West Unit 11 Oakville, Ontario; Canada, L6M 3E3 Provides professional services to customers for implementing SmartRecruiters’ software. N/A Technical work within the scope of an implementation. 2022",
+   "source": 1
+  },
+  {
+   "name": "EdgeTech Consulting, LLC.",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "EdgeTech Consulting, LLC. 44 Merrimac Street Newburyport, MA 01950 Provides professional services to customers for implementing SmartRecruiters’ software. N/A Technical work within the scope of an implementation. 2021",
+   "source": 1
+  },
+  {
+   "name": "NDM Global Inc.",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "NDM Global Inc. 13819 Clusterberry Dr. Frisco, TX 75035 Provides professional services to customers for implementing SmartRecruiters’ software. N/A Technical work within the scope of an implementation. 2020",
+   "source": 1
+  },
+  {
+   "name": "Vroom Consultancy B.V. (worldofwork)",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Vroom Consultancy B.V. (worldofwork) Hogehilweg 19 1101 CB Amsterdam NL Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation (excluding tech/development). 2020",
+   "source": 1
+  },
+  {
+   "name": "Dare to change Ltd.",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Dare to change Ltd. Fényes Adolf utca Budapest, 1036 Hungary Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation (excluding tech/development). 2023",
+   "source": 1
+  },
+  {
+   "name": "CLOUDORIZON LIMITED",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "CLOUDORIZON LIMITED 130 Old St London, EC1V 9BD United Kingdom Provides professional services to customers for implementing SmartRecruiters’ software. N/A Technical work within the scope of an implementation. 2023",
+   "source": 1
+  },
+  {
+   "name": "Jitterbit, Inc.",
+   "catalog": "jitterbit",
+   "purpose": "If requested during implementation, the Cloud connector used to host and maintain any custom integrations between Customer’s system and SmartRecruiters platform.",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Jitterbit, Inc. 1301 Marina Village Pkwy Alameda, CA 94501, USA If requested during implementation, the Cloud connector used to host and maintain any custom integrations between Customer’s system and SmartRecruiters platform. Netherlands SmartRecruit, and any additional purchased software modules. 2015",
+   "source": 1
+  },
+  {
+   "name": "Rhaegal SASU",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "Rhaegal SASU 1011 route de Montastruc, 33880 Baurech, France Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation. 2019",
+   "source": 1
+  },
+  {
+   "name": "The Udder Group Limited t/a Udder",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "The Udder Group Limited t/a Udder Registered Office: 85 Great Portland Street, First Floor, London, United Kingdom, W1W 7LT Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation. 2022",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Twilio sends text and WhatsApp messages between a candidate and a Customer.",
+   "location": "United States for SMS messages. WhatsApp stores messages on the WhatsApp user’s device.",
+   "from": "list",
+   "quote": "Twilio, Inc. 375 Beale Street, Suite 300 San Francisco, CA 94105, USA Twilio sends text and WhatsApp messages between a candidate and a Customer. United States for SMS messages. WhatsApp stores messages on the WhatsApp user’s device. SmartMessage & SmartPal, Winston Chat 2020",
+   "source": 1
+  },
+  {
+   "name": "xFive Pty Ltd",
+   "purpose": "Provides professional services to customers for implementing SmartRecruiters’ software.",
+   "location": "N/A",
+   "from": "list",
+   "quote": "xFive Pty Ltd PO Box 537, Chelsea, VIC 3196, Australia Provides professional services to customers for implementing SmartRecruiters’ software. N/A All modules within the scope of an implementation. 2019",
+   "source": 1
+  },
+  {
+   "name": "Zendesk Inc. (formerly Smooch Technologies Inc.)",
+   "purpose": "Used to power the sending and receiving of messages from the SmartPal platform to users and applicants.",
+   "location": "The United States or the EEA as determined by a customer during implementation.",
+   "from": "list",
+   "quote": "Zendesk Inc. (formerly Smooch Technologies Inc.) 989 Market St, San Francisco, CA 94103, USA Used to power the sending and receiving of messages from the SmartPal platform to users and applicants. The United States or the EEA as determined by a customer during implementation. SmartPal 2020",
+   "source": 1
+  },
+  {
+   "name": "Mailgun**",
+   "catalog": "mailgun",
+   "purpose": "Mailgun powers the email functionality between candidates and customers in SmartRecruiters’ software.",
+   "location": "Frankfurt, Germany",
+   "from": "list",
+   "quote": "Mailgun** 112 E Pecan St. #1135, San Antonio, TX 78205, USA Mailgun powers the email functionality between candidates and customers in SmartRecruiters’ software. Frankfurt, Germany SmartRecruit 2021",
+   "source": 1
+  },
+  {
+   "name": "SendGrid Inc.**",
+   "purpose": "SendGrid powers the email functionality between candidates and customers in SmartRecruiters’ software.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid Inc.** 1801 California Street Suite 500, Denver, Colorado, 80202, USA SendGrid powers the email functionality between candidates and customers in SmartRecruiters’ software. United States SmartRecruit 2017",
+   "source": 1
+  },
+  {
+   "name": "Tableau Software, LLC",
+   "purpose": "Analyzing Data",
+   "location": "Frankfurt, Germany",
+   "from": "list",
+   "quote": "Tableau Software, LLC 1621 N 34th St., Seattle WA 98103 Analyzing Data Frankfurt, Germany Insights Managed Service 2016",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Ireland Operations Limited",
+   "purpose": "Data hosting, email and traffic redirection",
+   "location": "London, United Kingdom",
+   "from": "list",
+   "quote": "Microsoft Ireland Operations Limited One Microsoft Place, South County Business Park, Leopardstown, Dublin 18D18 P521 Data hosting, email and traffic redirection London, United Kingdom Attrax 2022",
+   "source": 1
+  },
+  {
+   "name": "VONQ B.V.",
+   "purpose": "Managed Services",
+   "location": "Frankfurt, Germany",
+   "from": "list",
+   "quote": "VONQ B.V. Beursplein 37 (3011 AA) in Rotterdam, the Netherlands Managed Services Frankfurt, Germany SmartDistribute 2022",
+   "source": 1
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "If requested during implementation, the Cloud connector used to host and maintain any custom integrations between Customer’s system and SmartRecruiters platform.",
+   "location": "European Union, Australia, USA (Default).",
+   "from": "list",
+   "quote": "Workato, Inc. 215 Castro Street, Suite 300, Mountain View, CA, 94041 If requested during implementation, the Cloud connector used to host and maintain any custom integrations between Customer’s system and SmartRecruiters platform. European Union, Australia, USA (Default). SmartRecruit, and any additional purchased software modules 2022",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, inc. (Salesforce is only a sub-processor if a customer places personal information in a support ticket)",
+   "catalog": "salesforce",
+   "purpose": "Support ticketing system",
+   "location": "Washington D.C., USA",
+   "from": "list",
+   "quote": "Salesforce.com, inc. (Salesforce is only a sub-processor if a customer places personal information in a support ticket) Salesforce Tower, 415 Mission Street, 3rd Floor, San Francisco, CA, 94105, United States Support ticketing system Washington D.C., USA SmartRecruit, and any additional purchased software modules 2015",
+   "source": 1
+  },
+  {
+   "name": "DeepL SE",
+   "catalog": "deepl",
+   "purpose": "Translation of keywords & data uploaded by the user",
+   "location": "The default hosting location for SmartRecruiters’ customers is Frankfurt, Germany, unless another country’s hosting is designated in an order form between SmartRecruiters and a customer.",
+   "from": "list",
+   "quote": "DeepL SE Maarweg 165, 50825 Cologne, Germany Translation of keywords & data uploaded by the user The default hosting location for SmartRecruiters’ customers is Frankfurt, Germany, unless another country’s hosting is designated in an order form between SmartRecruiters and a customer. SmartAssistant & Copilots (SmartRecruit) 2020",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.smartrecruiters.com/",
+  "subprocessors": "https://www.smartrecruiters.com/legal/subprocessors/"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "xendit",
+ "domain": "xendit.co",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://xendit.co/",
+   "https://www.xendit.co/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://xendit.co/",
+   "https://www.xendit.co/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://xendit.co/",
+   "https://www.xendit.co/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://xendit.co/",
+   "https://www.xendit.co/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,141 @@
+{
+ "id": "circle",
+ "domain": "circle.com",
+ "sources": [
+  {
+   "url": "https://www.circle.com/",
+   "read": "2026-12-21",
+   "sha256": "abafaaca1ce84928070abd538561afb80523217543a78ea4cfd80c67a3a3a7f1",
+   "how": "home"
+  },
+  {
+   "url": "https://www.circle.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "0f39b01f4c29afd1e961384faaa1b0c0a60c5913c397ce1825e8b1111ddab50c",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.circle.com/legal/sub-processor-list",
+   "read": "2026-12-21",
+   "sha256": "0ec9785a0ddbf86ae135e6fb41f75bd27230354552e119df3a18cc6626f5b113",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Build onchain with a trusted full-stack platform including Arc, CPN, and USDC. Power payments, trading, and access to the agentic economy.",
+  "quote": "Build onchain with a trusted full-stack platform including Arc, CPN, and USDC. Power payments, trading, and access to the agentic economy.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Circle is a global financial technology firm and the full-stack platform for the internet financial system, providing the tech stack for the agentic economy — including USDC, EURC, Arc, and a full suite of APIs, wallets, and developer tools for moving money, building onchain applications, and powering AI-native finance.",
+  "quote": "Circle is a global financial technology firm and the full-stack platform for the internet financial system, providing the tech stack for the agentic economy — including USDC, EURC, Arc, and a full suite of APIs, wallets, and developer tools for moving money, building onchain applications, and powering AI-native finance.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://circle.com/",
+   "https://www.circle.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. All Personal Data Categories Cloud Storage, Backend Infrastructure United States",
+   "source": 2
+  },
+  {
+   "name": "Atlassian Pty Ltd (Jira/Confluence)",
+   "catalog": "atlassian",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd (Jira/Confluence) Contact Data, Identity Data, Profile Data, Technical Data Customer Support United States",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC Contact Data, Identity Data, Profile Data, Usage Data Circle’s Business Operations, Analytics United States",
+   "source": 2
+  },
+  {
+   "name": "HubSpot, Inc.",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "HubSpot, Inc. Contact Data, Identity Data, Profile Data, Marketing and Communication Data Customer Relationship Management United States",
+   "source": 2
+  },
+  {
+   "name": "IDology, Inc.",
+   "from": "list",
+   "quote": "IDology, Inc. Contact Data, Identity Data Sanctions Screening United States",
+   "source": 2
+  },
+  {
+   "name": "Jumio Corporation",
+   "from": "list",
+   "quote": "Jumio Corporation Contact Data, Identity Data Identity Verification United States",
+   "source": 2
+  },
+  {
+   "name": "LexisNexis Risk Solutions FL Inc.",
+   "from": "list",
+   "quote": "LexisNexis Risk Solutions FL Inc. Contact Data, Identity Data Sanctions Screening United States",
+   "source": 2
+  },
+  {
+   "name": "MaxMind, Inc.",
+   "from": "list",
+   "quote": "MaxMind, Inc. Location Data, Technical Data Fraud Protection United States",
+   "source": 2
+  },
+  {
+   "name": "Okta, Inc.",
+   "from": "list",
+   "quote": "Okta, Inc. Contact Data, Identity Data, Location Data, Profile Data Provide Circle Services, Security United States",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI All Personal Data Categories Circle’s Business Operations, Provide Circle Services United States",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce Contact Data, Identity Data, Marketing and Communication Data, Profile Data Customer Relationship Management, Customer Support United States",
+   "source": 2
+  },
+  {
+   "name": "Thomson Reuters",
+   "from": "list",
+   "quote": "Thomson Reuters Contact Data, Identity Data Sanctions Screening United States",
+   "source": 2
+  },
+  {
+   "name": "Unit21, Inc.",
+   "from": "list",
+   "quote": "Unit21, Inc. Contact Data, Identity Data Service Analytics, Security, Fraud Protection United States",
+   "source": 2
+  },
+  {
+   "name": "Virtu Corporation",
+   "from": "list",
+   "quote": "Virtu Corporation Contact Data, Identity Data, Technical Data Security United States",
+   "source": 2
+  },
+  {
+   "name": "ZenDesk, Inc.",
+   "from": "list",
+   "quote": "ZenDesk, Inc. Contact Data, Identity Data, Profile Data Customer Support United States",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.circle.com/legal/sub-processor-list"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "todoist",
+ "domain": "todoist.com",
+ "sources": [
+  {
+   "url": "https://www.todoist.com/",
+   "read": "2026-12-21",
+   "sha256": "f38cdcd690732d6698b33e117ea166ba2d5cf41520517acb8e86318479b78da7",
+   "how": "home"
+  },
+  {
+   "url": "https://www.todoist.com/security",
+   "read": "2026-12-21",
+   "sha256": "bdb8eb760f93dd4fb15d688a6e23151f1b056bce869b57ff9fd57d58b221350e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Trusted by 30 million people and teams. Todoist is the world's favorite task manager and to-do list app. Finally become focused, organized and calm.",
+  "quote": "Trusted by 30 million people and teams. Todoist is the world's favorite task manager and to-do list app. Finally become focused, organized and calm.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 30 million people and teams.",
+  "quote": "Trusted by 30 million people and teams.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://todoist.com/",
+   "https://www.todoist.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "At Rest We use Amazon Web Services (AWS) servers to host all user data.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

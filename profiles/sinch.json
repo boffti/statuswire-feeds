@@ -1,0 +1,333 @@
+{
+ "id": "sinch",
+ "domain": "sinch.com",
+ "sources": [
+  {
+   "url": "https://sinch.com/",
+   "read": "2026-12-21",
+   "sha256": "79e36d887ed78954066a38dda82148c3df0ddddfe177bf8b5b85c263afc2581e",
+   "how": "home"
+  },
+  {
+   "url": "https://sinch.com/legal/data-protection-agreement-sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "de4e544f77afd605eeda845c1f64517e49a1215a41ef3e4dca24475d44cf6280",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Unlock meaningful conversations across the customer journey with programmable SMS, voice, email, video, & verification APIs!",
+  "quote": "Unlock meaningful conversations across the customer journey with programmable SMS, voice, email, video, & verification APIs!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sinch.com/",
+   "https://sinch.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sinch.com/",
+   "https://sinch.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Third Party Entity",
+   "from": "list",
+   "quote": "Third Party Entity Hosting Location; Sinch Region (if applicable) Sinch Service Activity Notes",
+   "source": 1
+  },
+  {
+   "name": "Aiven Oy Address: Antinkatu 1, 00100 Helsinki, Finland Business ID (Finland): 2795743-5",
+   "catalog": "aiven",
+   "from": "list",
+   "quote": "Aiven Oy Address: Antinkatu 1, 00100 Helsinki, Finland Business ID (Finland): 2795743-5 • Sinch Engage (MessageMedia) : EU • Chatlayer : EU, USA, Brazil, India • Chatlayer • Sinch Engage (MessageMedia) • Chatlayer : Infrastructure • Sinch Engage (MessageMedia) : Managed Kafka (event streaming and traces)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services Australia Pty Ltd Address: Level 37, 2-26 Park Street, Sydney, NSW 2000, Australia Australian Company Number (ACN): 605 345 891",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services Australia Pty Ltd Address: Level 37, 2-26 Park Street, Sydney, NSW 2000, Australia Australian Company Number (ACN): 605 345 891 Australia • Sinch Engage (MessageMedia) • Contact Pro Hosting",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL Address: 38 Avenue John F. Kennedy, L-1855 Luxembourg Luxembourg Trade and Companies Register No. (Luxembourg): B186284",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Address: 38 Avenue John F. Kennedy, L-1855 Luxembourg Luxembourg Trade and Companies Register No. (Luxembourg): B186284 • Messaging : Ireland – EU1 • Contact Pro : Germany • Chatlayer, Engage Classic (MessengerPeople) : Ireland – EU1, Germany – EU2 • Omnichannel Connector : Ireland • Number Lookup : EU, USA • Sinch Engage (MessageMedia) : Ireland • Conversation API :",
+   "source": 1
+  },
+  {
+   "name": "Appcues, Inc. Address: 68 Harrison Ave 605, PMB 94414, Boston, MA 02111, USA Registered Company Number (Delaware, USA): 5421870",
+   "catalog": "appcues",
+   "from": "list",
+   "quote": "Appcues, Inc. Address: 68 Harrison Ave 605, PMB 94414, Boston, MA 02111, USA Registered Company Number (Delaware, USA): 5421870 USA Messaging (MM2) Infrastructure, User onboarding, Feature release announcements",
+   "source": 1
+  },
+  {
+   "name": "AssemblyAI, Inc. Address: 169 Madison Avenue, Suite 38365, New York, NY 10016, USA Registered Company Number (Delaware, USA): 6280120",
+   "catalog": "assemblyai",
+   "from": "list",
+   "quote": "AssemblyAI, Inc. Address: 169 Madison Avenue, Suite 38365, New York, NY 10016, USA Registered Company Number (Delaware, USA): 6280120 EU (Ireland), US Contact Pro Speech to Text conversion, Conversation content analysis",
+   "source": 1
+  },
+  {
+   "name": "Chargebee Inc. Address: 909 Rose Avenue, Suite 950, North Bethesda, MD 20852, USA Registered Company Number (Delaware, USA): 4888352",
+   "catalog": "chargebee",
+   "from": "list",
+   "quote": "Chargebee Inc. Address: 909 Rose Avenue, Suite 950, North Bethesda, MD 20852, USA Registered Company Number (Delaware, USA): 4888352 EU Engage Classic (MessengerPeople) Billing",
+   "source": 1
+  },
+  {
+   "name": "LogRocket, Inc. Address: 87 Summer Street, 3rd Floor, Boston, MA 02110, USA Registered Company Number (Delaware, USA): 5793952 LEI: 9845007F1AFK8AE07078",
+   "catalog": "logrocket",
+   "from": "list",
+   "quote": "LogRocket, Inc. Address: 87 Summer Street, 3rd Floor, Boston, MA 02110, USA Registered Company Number (Delaware, USA): 5793952 LEI: 9845007F1AFK8AE07078 US Messaging (MM2) Tracking user actions on the platform to debug errors",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc. Address: 201 Third Street, Suite 200, San Francisco, CA 94103, USA Registered Company Number (Delaware, USA): 5072121 LEI: 984500EZ87C703978858",
+   "from": "list",
+   "quote": "Amplitude, Inc. Address: 201 Third Street, Suite 200, San Francisco, CA 94103, USA Registered Company Number (Delaware, USA): 5072121 LEI: 984500EZ87C703978858 US • Messaging (MM2) • Sinch Engage (MessageMedia) Web analytics of platform usage",
+   "source": 1
+  },
+  {
+   "name": "Equinix, Inc. Address: One Lagoon Drive, Redwood City, CA 94065, USA Registered Company Number (Delaware, USA): 2911438 LEI: 549300EVUN2BTLJ3GT74",
+   "from": "list",
+   "quote": "Equinix, Inc. Address: One Lagoon Drive, Redwood City, CA 94065, USA Registered Company Number (Delaware, USA): 2911438 LEI: 549300EVUN2BTLJ3GT74 USA – US5 Messaging Hosting",
+   "source": 1
+  },
+  {
+   "name": "Extrinsica Global Limited Address: 3rd Floor, 11-21 Paul Street, London, EC2A 4JU, United Kingdom Company Number (United Kingdom): 07293625",
+   "from": "list",
+   "quote": "Extrinsica Global Limited Address: 3rd Floor, 11-21 Paul Street, London, EC2A 4JU, United Kingdom Company Number (United Kingdom): 07293625 USA – US7 Messaging Hosting",
+   "source": 1
+  },
+  {
+   "name": "GlobalConnect AB Address: Bäverns Gränd 17, 753 81 Uppsala, Sweden Corporate Identity Number (Sweden): 556597-6122",
+   "from": "list",
+   "quote": "GlobalConnect AB Address: Bäverns Gränd 17, 753 81 Uppsala, Sweden Corporate Identity Number (Sweden): 556597-6122 Sweden – EU3 • Messaging • Campaigns Hosting",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited Address: 70 Sir John Rogerson’s Quay, Dublin 2, D02 R296, Ireland Company Number (Ireland): 660412 LEI: 98450052CF14CFEB6435",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited Address: 70 Sir John Rogerson’s Quay, Dublin 2, D02 R296, Ireland Company Number (Ireland): 660412 LEI: 98450052CF14CFEB6435 • Chatlayer : Germany – EU2 • Engage Classic (MessengerPeople) : Germany – EU2 • Contact Pro : EU • Chatlayer • Engage Classic (MessengerPeople) • Contact Pro • Chatlayer : Hosting, Machine learning; Speech to text and text to speech ( Voicebots",
+   "source": 1
+  },
+  {
+   "name": "Google LLC Address: 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA Registered Company Number (Delaware, USA): 3582691 LEI: 7ZW8QJWVPR4P1J1KQY45",
+   "from": "list",
+   "quote": "Google LLC Address: 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA Registered Company Number (Delaware, USA): 3582691 LEI: 7ZW8QJWVPR4P1J1KQY45 • In-App Calling : USA, EU, Australia • Chatlayer : USA, EU, Australia • Sinch Engage (MessageMedia) : USA, EU, Australia • Mailgun : USA – us-west1, us-east4, Belgium – europe-west1, Australia – australia-southeast1 • Messaging (MM2) : USA, EU,",
+   "source": 1
+  },
+  {
+   "name": "Jibe Mobile, Inc. Address: 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",
+   "from": "list",
+   "quote": "Jibe Mobile, Inc. Address: 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA EU, USA, Brazil Conversation API Service Provisioning and Support for RCS Channel messages",
+   "source": 1
+  },
+  {
+   "name": "J-Labs sp. z o.o. Address: Zabłocie 43A, 30-701 Kraków, Poland National Court Register (KRS) No. (Poland): 0000366661",
+   "from": "list",
+   "quote": "J-Labs sp. z o.o. Address: Zabłocie 43A, 30-701 Kraków, Poland National Court Register (KRS) No. (Poland): 0000366661 EU • Chatlayer • WhatsApp • Messenger • Instagram • Rich Messaging (incl. Conversation API, KakaoTalk, LINE, WeChat, Telegram) • Flows • Sinch Live Chat • Number Lookup • Conversation API : Service provisioning, Development, Support • All other listed services : Service",
+   "source": 1
+  },
+  {
+   "name": "MacStadium, Inc. Address: 3340 Peachtree Road NE, Suite 2330, Atlanta, GA 30326, USA Registered Company Number (Georgia, USA): 11091897",
+   "from": "list",
+   "quote": "MacStadium, Inc. Address: 3340 Peachtree Road NE, Suite 2330, Atlanta, GA 30326, USA Registered Company Number (Georgia, USA): 11091897 USA Email on Acid Cloud Datacenters",
+   "source": 1
+  },
+  {
+   "name": "MongoDB Limited Address: Building Two, Number One Ballsbridge, Dublin 4, D04 Y3X9, Ireland Company Number (Ireland): 499992",
+   "catalog": "mongodb",
+   "from": "list",
+   "quote": "MongoDB Limited Address: Building Two, Number One Ballsbridge, Dublin 4, D04 Y3X9, Ireland Company Number (Ireland): 499992 • Chatlayer : EU • Engage Classic (MessengerPeople) : EU • Sinch Engage (MessageMedia) : EU, Australia, USA • Voice API v2 : EU • Chatlayer • Engage Classic (MessengerPeople) • Sinch Engage (MessageMedia) • Voice API v2 Hosting and Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Deel, Inc. Address: 425 1st Street, San Francisco, CA 94105, USA Registered Company Number (Delaware, USA): 6465099 LEI: 549300IFGBDZQE2NZG16",
+   "catalog": "deel",
+   "from": "list",
+   "quote": "Deel, Inc. Address: 425 1st Street, San Francisco, CA 94105, USA Registered Company Number (Delaware, USA): 6465099 LEI: 549300IFGBDZQE2NZG16 Global • VAS • Policy & Charging • SMS Firewall • Signaling Firewall • A2P Monetization Customer Support, Project Management, Deployment, Service Provisioning, Managed Services",
+   "source": 1
+  },
+  {
+   "name": "Oracle Svenska Aktiebolag Address: Råsundavägen 4, 169 67 Solna, Sweden Corporate Identity Number (Sweden): 556254-6746",
+   "from": "list",
+   "quote": "Oracle Svenska Aktiebolag Address: Råsundavägen 4, 169 67 Solna, Sweden Corporate Identity Number (Sweden): 556254-6746 EU • VAS • Policy & Charging • SMS Firewall • Signaling Firewall • A2P Monetization Database, Infrastructure, Support",
+   "source": 1
+  },
+  {
+   "name": "Red Hat Limited Address: 6700 Cork Airport Business Park, Kinsale Road, Co. Cork, T12 XR60, Ireland Company Number (Ireland): 304873 LEI: 5493001TVDI7HN3NXF23",
+   "from": "list",
+   "quote": "Red Hat Limited Address: 6700 Cork Airport Business Park, Kinsale Road, Co. Cork, T12 XR60, Ireland Company Number (Ireland): 304873 LEI: 5493001TVDI7HN3NXF23 EU • VAS • Policy & Charging • SMS Firewall • Signaling Firewall • A2P Monetization Operating System, Support",
+   "source": 1
+  },
+  {
+   "name": "Stripe Payments Europe, Limited Address: One Wilton Park, Wilton Place, Dublin 2, D02 FX04, Ireland Company Number (Ireland): 513174 LEI: 549300DSKP4KJP52XY61",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Payments Europe, Limited Address: One Wilton Park, Wilton Place, Dublin 2, D02 FX04, Ireland Company Number (Ireland): 513174 LEI: 549300DSKP4KJP52XY61 • Chatlayer : EU • Mailjet : USA, EU (Ireland) • Mailgun : USA, EU (Ireland) • Chatlayer • Mailjet • Mailgun • Chatlayer : Billing • Mailjet : Billing, support of billing and payment systems • Mailgun : Billing, support of billing and",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc. Address: 181 Fremont Street, 17th Floor, San Francisco, CA 94105, USA Registered Company Number (Delaware, USA): 4661237 LEI: 549300SLI6BN94BKKO36",
+   "from": "list",
+   "quote": "Zendesk, Inc. Address: 181 Fremont Street, 17th Floor, San Francisco, CA 94105, USA Registered Company Number (Delaware, USA): 4661237 LEI: 549300SLI6BN94BKKO36 USA, EU, APAC • Messaging • Voice API • In-App Calling • Verification • Sinch Engage (MessageMedia) • Engage Classic (MessengerPeople) • Chatlayer • Mailgun • Mailjet • Email on Acid • Elastic SIP Trunking Customer Support Platform",
+   "source": 1
+  },
+  {
+   "name": "ConfigCat Kft. Address: Tátra utca 5/A 1. em. 2. ajtó, 1136 Budapest, Hungary Company Registration Number (Hungary): 01-09-352162",
+   "catalog": "configcat",
+   "from": "list",
+   "quote": "ConfigCat Kft. Address: Tátra utca 5/A 1. em. 2. ajtó, 1136 Budapest, Hungary Company Registration Number (Hungary): 01-09-352162 EU • Engage Classic (MessengerPeople) • Sinch Engage (MessageMedia) • Conversation API (WhatsApp) Application feature flagging",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc. Address: 620 8th Avenue, 45th Floor, New York, NY 10018, USA Registered Company Number (Nevada, USA): E56855732026-0 LEI: 549300F6JNO0KRPO1K63",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog, Inc. Address: 620 8th Avenue, 45th Floor, New York, NY 10018, USA Registered Company Number (Nevada, USA): E56855732026-0 LEI: 549300F6JNO0KRPO1K63 USA, EU • Chatlayer • Sinch Engage (MessageMedia) • Engage Classic (MessengerPeople) • Elastic SIP Trunking • Fax API • Functions Observability",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc. Address: 101 Townsend Street, San Francisco, CA 94107, USA Registered Company Number (Delaware, USA): 4710875 LEI: 5493007DY18BGNLDWU14",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Address: 101 Townsend Street, San Francisco, CA 94107, USA Registered Company Number (Delaware, USA): 4710875 LEI: 5493007DY18BGNLDWU14 EU Engage Classic (MessengerPeople) Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC Address: 1455 3rd Street, San Francisco, CA 94158, USA Registered Company Number (Delaware, USA): 7063675 LEI: 984500C7AD3A48B9FP18",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC Address: 1455 3rd Street, San Francisco, CA 94158, USA Registered Company Number (Delaware, USA): 7063675 LEI: 984500C7AD3A48B9FP18 EU • Chatlayer • Engage Classic (MessengerPeople) • Sinch Engage (MessageMedia) Machine learning",
+   "source": 1
+  },
+  {
+   "name": "84codes AB (CloudAMQP) Address: c/o IOFFICE, Sveavägen 34, 111 34 Stockholm, Sweden Corporate Identity Number (Sweden): 556898-0782",
+   "catalog": "cloudamqp",
+   "from": "list",
+   "quote": "84codes AB (CloudAMQP) Address: c/o IOFFICE, Sveavägen 34, 111 34 Stockholm, Sweden Corporate Identity Number (Sweden): 556898-0782 EU • Chatlayer • Engage Classic (MessengerPeople) Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Ably Realtime Ltd Address: 9th Floor, 107 Cheapside, London, EC2V 6DN, United Kingdom Company Number (United Kingdom): 06946246 LEI: 213800AGWICGP8LLSV07",
+   "catalog": "ably",
+   "from": "list",
+   "quote": "Ably Realtime Ltd Address: 9th Floor, 107 Cheapside, London, EC2V 6DN, United Kingdom Company Number (United Kingdom): 06946246 LEI: 213800AGWICGP8LLSV07 EU • Engage Classic (MessengerPeople) • Sinch Engage (MessageMedia) • Engage Classic (MessengerPeople) : Cloud service for live updates • Sinch Engage (MessageMedia) : Inbox real-time notifications",
+   "source": 1
+  },
+  {
+   "name": "Zesium Mobile d.o.o. Address: Mičurinova 8, 21000 Novi Sad, Serbia Registration Number (Serbia): 08812691",
+   "from": "list",
+   "quote": "Zesium Mobile d.o.o. Address: Mičurinova 8, 21000 Novi Sad, Serbia Registration Number (Serbia): 08812691 EU Sinch Live Chat Service Provisioning and Support",
+   "source": 1
+  },
+  {
+   "name": "SFDC Ireland Limited Address: Salesforce Tower, Spencer Place, Dublin 1, D01 W2Y3, Ireland Company Number (Ireland): 394272 LEI: 549300UONRKY537S9629",
+   "from": "list",
+   "quote": "SFDC Ireland Limited Address: Salesforce Tower, Spencer Place, Dublin 1, D01 W2Y3, Ireland Company Number (Ireland): 394272 LEI: 549300UONRKY537S9629 USA, EU (Germany), AU Omnichannel Connector Processing of customer data",
+   "source": 1
+  },
+  {
+   "name": "Scaleway SAS Address: 8, rue de la Ville-l’Évêque, 75008 Paris, France Trade and Companies Register Number (RCS Paris, France): 433 115 904",
+   "catalog": "scaleway",
+   "from": "list",
+   "quote": "Scaleway SAS Address: 8, rue de la Ville-l’Évêque, 75008 Paris, France Trade and Companies Register Number (RCS Paris, France): 433 115 904 France Campaigns Hosting and Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Reseau Group LLC Address: 250 South Main Street, Suite 200, Naperville, IL 60564, USA",
+   "from": "list",
+   "quote": "Reseau Group LLC Address: 250 South Main Street, Suite 200, Naperville, IL 60564, USA US, India Number Lookup Support",
+   "source": 1
+  },
+  {
+   "name": "Forge Technology, Inc. (Paragon) Address: 1301 N Broadway STE 32593, Los Angeles, CA 90012, USA",
+   "catalog": "paragon",
+   "from": "list",
+   "quote": "Forge Technology, Inc. (Paragon) Address: 1301 N Broadway STE 32593, Los Angeles, CA 90012, USA EU Applications Ecosystem Integrations Hosting and Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Emagine Consulting AB Address: David Bagares Gata 3, 111 38 Stockholm, Sweden Corporate Identity Number (Sweden): 559002-8899",
+   "from": "list",
+   "quote": "Emagine Consulting AB Address: David Bagares Gata 3, 111 38 Stockholm, Sweden Corporate Identity Number (Sweden): 559002-8899 EU • Number Lookup • Chatlayer • WhatsApp • Messenger • Instagram • Rich Messaging (incl. Conversation API, KakaoTalk, LINE, WeChat, Telegram, Sinch Push Notification) • Flows Service provisioning and Support, Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Cloudinary Inc. Address: 6201 America Center Drive, Suite 220, San Jose, CA 95002, USA Registered Company Number (Delaware, USA): 5677895",
+   "catalog": "cloudinary",
+   "from": "list",
+   "quote": "Cloudinary Inc. Address: 6201 America Center Drive, Suite 220, San Jose, CA 95002, USA Registered Company Number (Delaware, USA): 5677895 US Sinch SMS for Zoho Ecosystems Extension MMS Hosting (US/AU) Planned deprecation in the first half of 2026",
+   "source": 1
+  },
+  {
+   "name": "Userlist, Inc. Address: 6595 Roswell Road, Suite G2130, Atlanta, GA 30328, USA",
+   "from": "list",
+   "quote": "Userlist, Inc. Address: 6595 Roswell Road, Suite G2130, Atlanta, GA 30328, USA USA Sinch SMS for Zoho Ecosystems Extension Analytics Planned to be replaced with Gainsight in the first half of 2026",
+   "source": 1
+  },
+  {
+   "name": "OrecX LLC (subsidiary of CallMiner) Address: 1 North LaSalle, Suite 1375, Chicago, IL 60602, USA",
+   "from": "list",
+   "quote": "OrecX LLC (subsidiary of CallMiner) Address: 1 North LaSalle, Suite 1375, Chicago, IL 60602, USA USA UCaaS call recording Recording call audio",
+   "source": 1
+  },
+  {
+   "name": "Neustar, Inc. (a TransUnion company) Address: 11955 Democracy Drive, 16th Floor, Reston, VA 20190, USA",
+   "from": "list",
+   "quote": "Neustar, Inc. (a TransUnion company) Address: 11955 Democracy Drive, 16th Floor, Reston, VA 20190, USA USA Elastic SIP Trunking STIR/SHAKEN attestation",
+   "source": 1
+  },
+  {
+   "name": "Emagine Sp. z o.o. Address: ul. Wronia 10, 00-840 Warszawa, Poland KRS Number (Poland): 0000279461",
+   "from": "list",
+   "quote": "Emagine Sp. z o.o. Address: ul. Wronia 10, 00-840 Warszawa, Poland KRS Number (Poland): 0000279461 EU • WhatsApp • Rich Messaging (incl. Conversation API) Service provisioning, development and customer support",
+   "source": 1
+  },
+  {
+   "name": "Moesif, Inc. Address: 77 Van Ness Ave, Suite 101 #1513, San Francisco, CA 94102, USA",
+   "from": "list",
+   "quote": "Moesif, Inc. Address: 77 Van Ness Ave, Suite 101 #1513, San Francisco, CA 94102, USA USA Fax API Observability",
+   "source": 1
+  },
+  {
+   "name": "TD SYNNEX Sweden AB Address: Gustav III:s Boulevard 32, 169 73 Solna, Sweden Corporate Identity Number (Sweden): 556231-4533 LEI: 549300EUACLGQD4X9I61",
+   "from": "list",
+   "quote": "TD SYNNEX Sweden AB Address: Gustav III:s Boulevard 32, 169 73 Solna, Sweden Corporate Identity Number (Sweden): 556231-4533 LEI: 549300EUACLGQD4X9I61 EU • VAS • Policy & Charging • SMS Firewall • Signaling Firewall • A2P Monetization Hardware Support",
+   "source": 1
+  },
+  {
+   "name": "Advania Sverige AB Address: Fredsborgsgatan 24, 117 58 Stockholm, Sweden Corporate Identity Number (Sweden): 556214-9996 LEI: 549300RCK7IWKX0A3711",
+   "from": "list",
+   "quote": "Advania Sverige AB Address: Fredsborgsgatan 24, 117 58 Stockholm, Sweden Corporate Identity Number (Sweden): 556214-9996 LEI: 549300RCK7IWKX0A3711 Sweden • VAS • Policy & Charging • SMS Firewall • Signaling Firewall • A2P Monetization Operations",
+   "source": 1
+  },
+  {
+   "name": "VAT Compliance UK Limited Address: First Floor, Omni House, 252 Belsize Road, London, NW6 4BT, United Kingdom Company Number (United Kingdom): 15474015",
+   "from": "list",
+   "quote": "VAT Compliance UK Limited Address: First Floor, Omni House, 252 Belsize Road, London, NW6 4BT, United Kingdom Company Number (United Kingdom): 15474015 Ireland, Netherlands, Germany, South Africa Internal Financial Operations (incl. Order-to-Cash / E-invoicing and Source-to-Pay / Accounts Payable) Processing billing data to generate, distribute, and report compliant electronic invoices to",
+   "source": 1
+  },
+  {
+   "name": "Soniox Inc. Address: 1045 Helm Lane, Foster City, CA 94404, USA",
+   "from": "list",
+   "quote": "Soniox Inc. Address: 1045 Helm Lane, Foster City, CA 94404, USA EU, USA Contact Pro Speech-to-Text Conversion and Conversation Content Analysis",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.sinch.com/",
+  "subprocessors": "https://sinch.com/legal/data-protection-agreement-sub-processors/"
+ }
+}

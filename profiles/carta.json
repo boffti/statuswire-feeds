@@ -1,0 +1,498 @@
+{
+ "id": "carta",
+ "domain": "carta.com",
+ "sources": [
+  {
+   "url": "https://carta.com/",
+   "read": "2026-12-21",
+   "sha256": "1849c2c6d9a6505bf71727ede6d8ab46cccb49d6ac0fc70e41f2323d10055620",
+   "how": "home"
+  },
+  {
+   "url": "https://carta.com/legal/privacy/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "020baae127048009d276e72c5d95d1d40106d4d63bdf0677adeb387c88f0d92f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Carta’s ERP for private capital combines software and services to deliver connected clarity and control across equity, fund, and portfolio management.",
+  "quote": "Carta’s ERP for private capital combines software and services to deliver connected clarity and control across equity, fund, and portfolio management.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://carta.com/",
+   "https://carta.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://carta.com/",
+   "https://carta.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Alloy",
+   "catalog": "alloy",
+   "purpose": "Identity management system to fulfill KYC/AML and customer identification requirements",
+   "location": "USA",
+   "from": "list",
+   "quote": "Alloy Identity management system to fulfill KYC/AML and customer identification requirements USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Datacenter colocation services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services Datacenter colocation services USA",
+   "source": 1
+  },
+  {
+   "name": "Amplitude",
+   "purpose": "User data analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amplitude User data analytics USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI inference and data analysis",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic, PBC AI inference and data analysis USA",
+   "source": 1
+  },
+  {
+   "name": "Anvil",
+   "purpose": "Contract generation and electronic signature tool",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anvil Contract generation and electronic signature tool USA",
+   "source": 1
+  },
+  {
+   "name": "Box",
+   "catalog": "box",
+   "purpose": "File transfer",
+   "location": "USA",
+   "from": "list",
+   "quote": "Box File transfer USA",
+   "source": 1
+  },
+  {
+   "name": "BrainTrust Data, Inc.",
+   "purpose": "AI tool that monitors and evaluates model outputs",
+   "location": "USA",
+   "from": "list",
+   "quote": "BrainTrust Data, Inc. AI tool that monitors and evaluates model outputs USA",
+   "source": 1
+  },
+  {
+   "name": "Census",
+   "purpose": "Pipeline data processing provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Census Pipeline data processing provider USA",
+   "source": 1
+  },
+  {
+   "name": "Chorus by ZoomInfo",
+   "purpose": "Customer support communication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Chorus by ZoomInfo Customer support communication USA",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Network Security",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare Network Security USA",
+   "source": 1
+  },
+  {
+   "name": "Confluent Cloud",
+   "catalog": "confluent",
+   "purpose": "Event streaming and logging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Confluent Cloud Event streaming and logging USA",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Infrastructure and error monitoring service for cloud-based applications.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog Infrastructure and error monitoring service for cloud-based applications. USA",
+   "source": 1
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "purpose": "AI Model Inference and Fine Tuning",
+   "location": "USA, Japan, Singapore, Australia, Germany, UK, Sweden, Netherlands, France, Switzerland and Australia",
+   "from": "list",
+   "quote": "Fireworks.ai, Inc. AI Model Inference and Fine Tuning USA, Japan, Singapore, Australia, Germany, UK, Sweden, Netherlands, France, Switzerland and Australia",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Pipeline data processing provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran Pipeline data processing provider USA",
+   "source": 1
+  },
+  {
+   "name": "Forethought.ai",
+   "catalog": "forethought",
+   "purpose": "Customer support communication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Forethought.ai Customer support communication USA",
+   "source": 1
+  },
+  {
+   "name": "Front",
+   "catalog": "front",
+   "purpose": "Customer support communication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Front Customer support communication USA",
+   "source": 1
+  },
+  {
+   "name": "Global Relay",
+   "purpose": "Data archiving for compliance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Global Relay Data archiving for compliance USA",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Data analysis and cloud infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Cloud Platform Data analysis and cloud infrastructure USA",
+   "source": 1
+  },
+  {
+   "name": "Hex Technologies, Inc.",
+   "catalog": "hex",
+   "purpose": "Data platform for data science and analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hex Technologies, Inc. Data platform for data science and analytics USA",
+   "source": 1
+  },
+  {
+   "name": "Infinit-O Global, Limited",
+   "purpose": "Professional service outsourcing services",
+   "location": "Phillipines",
+   "from": "list",
+   "quote": "Infinit-O Global, Limited Professional service outsourcing services Phillipines",
+   "source": 1
+  },
+  {
+   "name": "Iterable",
+   "catalog": "iterable",
+   "purpose": "Client and marketing email automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Iterable Client and marketing email automation USA",
+   "source": 1
+  },
+  {
+   "name": "LexisNexis",
+   "purpose": "BSA/AML and KYC screening",
+   "location": "USA",
+   "from": "list",
+   "quote": "LexisNexis BSA/AML and KYC screening USA",
+   "source": 1
+  },
+  {
+   "name": "Lob.com",
+   "purpose": "Mail and address verification automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Lob.com Mail and address verification automation USA",
+   "source": 1
+  },
+  {
+   "name": "Looker",
+   "purpose": "Business intelligence",
+   "location": "USA",
+   "from": "list",
+   "quote": "Looker Business intelligence USA",
+   "source": 1
+  },
+  {
+   "name": "Lumopath, Inc.",
+   "purpose": "Communication and collaboration analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Lumopath, Inc. Communication and collaboration analytics USA",
+   "source": 1
+  },
+  {
+   "name": "Marketo",
+   "purpose": "Marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Marketo Marketing USA",
+   "source": 1
+  },
+  {
+   "name": "Mixmax",
+   "purpose": "Scheduling and email automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mixmax Scheduling and email automation USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Service Provider for AI Functions",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI Service Provider for AI Functions USA",
+   "source": 1
+  },
+  {
+   "name": "Patrina Corporation",
+   "purpose": "Data and records archiving",
+   "location": "USA",
+   "from": "list",
+   "quote": "Patrina Corporation Data and records archiving USA",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "User data analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pendo User data analytics USA",
+   "source": 1
+  },
+  {
+   "name": "Plaid Inc.",
+   "catalog": "plaid",
+   "purpose": "Bank integration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Plaid Inc. Bank integration USA",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Client relationship management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce Client relationship management USA",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Communication and collaboration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Communication and collaboration USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Data warehouse USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Money movement and account verification",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe Money movement and account verification USA",
+   "source": 1
+  },
+  {
+   "name": "Thomson Reuters",
+   "purpose": "Identity management system to fulfill KYC/AML and customer identification requirements",
+   "location": "USA",
+   "from": "list",
+   "quote": "Thomson Reuters Identity management system to fulfill KYC/AML and customer identification requirements USA",
+   "source": 1
+  },
+  {
+   "name": "Workato",
+   "catalog": "workato",
+   "purpose": "Workflow automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Workato Workflow automation USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Datacenter colocation services",
+   "location": "EU and USA",
+   "from": "list",
+   "quote": "Amazon Web Services Datacenter colocation services EU and USA",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Provides a cloud-based bug tracking system, where we may process end user data to the extent necessary to reproduce and fix bugs, and in general as necessary to deliver and improve the Carta Europe services.",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Atlassian Provides a cloud-based bug tracking system, where we may process end user data to the extent necessary to reproduce and fix bugs, and in general as necessary to deliver and improve the Carta Europe services. Australia",
+   "source": 1
+  },
+  {
+   "name": "BrainTrust Data, Inc.",
+   "purpose": "AI tool that monitors and evaluates model outputs",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "BrainTrust Data, Inc. AI tool that monitors and evaluates model outputs Ireland",
+   "source": 1
+  },
+  {
+   "name": "ConvertIO",
+   "purpose": "Online service for securely converting files between file formats.",
+   "location": "Cyprus",
+   "from": "list",
+   "quote": "ConvertIO Online service for securely converting files between file formats. Cyprus",
+   "source": 1
+  },
+  {
+   "name": "DocuSign",
+   "purpose": "Electronic signing of documents.",
+   "location": "USA",
+   "from": "list",
+   "quote": "DocuSign Electronic signing of documents. USA",
+   "source": 1
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "purpose": "Product analytics platform used when developing new features and services. It stores user contact details, product usage recordings and product usage analytics.",
+   "location": "USA",
+   "from": "list",
+   "quote": "FullStory Product analytics platform used when developing new features and services. It stores user contact details, product usage recordings and product usage analytics. USA",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "User support and engagement platform used to display content in the product. It stores user contact details and product interaction data.",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Intercom User support and engagement platform used to display content in the product. It stores user contact details and product interaction data. Ireland",
+   "source": 1
+  },
+  {
+   "name": "Johnston Carmichael LLP",
+   "purpose": "Tax Services",
+   "location": "UK",
+   "from": "list",
+   "quote": "Johnston Carmichael LLP Tax Services UK",
+   "source": 1
+  },
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "purpose": "Provides a cloud-based internal collaboration system, much like an intranet, where we may reference customer data as necessary to deliver and improve the Carta Europe services.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Notion Provides a cloud-based internal collaboration system, much like an intranet, where we may reference customer data as necessary to deliver and improve the Carta Europe services. USA",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com EMEA Limited",
+   "catalog": "salesforce",
+   "purpose": "Provides us with a cloud application platform (Heroku) for running the Application and leveraging platform extensions for error analysis, mail sending, and more.",
+   "location": "UK, EU and USA",
+   "from": "list",
+   "quote": "Salesforce.com EMEA Limited Provides us with a cloud application platform (Heroku) for running the Application and leveraging platform extensions for error analysis, mail sending, and more. UK, EU and USA",
+   "source": 1
+  },
+  {
+   "name": "SendSafely",
+   "purpose": "File encryption service.",
+   "location": "USA",
+   "from": "list",
+   "quote": "SendSafely File encryption service. USA",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Cloud-based application and error monitoring platform.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sentry Cloud-based application and error monitoring platform. USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse",
+   "location": "Ireland and USA",
+   "from": "list",
+   "quote": "Snowflake Data warehouse Ireland and USA",
+   "source": 1
+  },
+  {
+   "name": "Sutro Labs Inc. d/b/a/ Census",
+   "purpose": "Provides data integration services.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sutro Labs Inc. d/b/a/ Census Provides data integration services. USA",
+   "source": 1
+  },
+  {
+   "name": "Typeform, S.L.",
+   "catalog": "typeform",
+   "purpose": "Online form building tool for collecting user feedback in online surveys. It stores user identifications and anonymised user feedback.",
+   "location": "Spain",
+   "from": "list",
+   "quote": "Typeform, S.L. Online form building tool for collecting user feedback in online surveys. It stores user identifications and anonymised user feedback. Spain",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Platform for text messages used for 2FA and for transactional emails (via the Twilio company SendGrid).",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Platform for text messages used for 2FA and for transactional emails (via the Twilio company SendGrid). USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.carta.com/",
+  "subprocessors": "https://carta.com/legal/privacy/sub-processors/"
+ }
+}

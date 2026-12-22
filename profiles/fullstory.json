@@ -1,0 +1,105 @@
+{
+ "id": "fullstory",
+ "domain": "fullstory.com",
+ "sources": [
+  {
+   "url": "https://www.fullstory.com/",
+   "read": "2026-12-21",
+   "sha256": "7a9f55e8a86f8fd5996017cd3892c1f5b45f68f3a55313b4368982f4819b4327",
+   "how": "home"
+  },
+  {
+   "url": "https://www.fullstory.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "deb586bdf6298ef0f339837bc27adaa1dc38dd720c33ce3feff879db4db6c7db",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.fullstory.com/legal/subprocessor-list/",
+   "read": "2026-12-21",
+   "sha256": "fe04e70b720bcf34fb25e294cbd224c839d12569dbae8f5ffb58436aae421699",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Fullstory automatically captures every user interaction, giving teams and AI agents the context to spot problems and fix friction before it compounds.",
+  "quote": "Fullstory automatically captures every user interaction, giving teams and AI agents the context to spot problems and fix friction before it compounds.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Fullstory is an intelligent digital experience company that helps businesses understand their end users.",
+  "quote": "Fullstory is an intelligent digital experience company that helps businesses understand their end users.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fullstory.com/",
+   "https://www.fullstory.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google LLC",
+   "purpose": "Data storage and processing, security monitoring, and AI model inference for in-product AI features",
+   "location": "United States; Germany",
+   "from": "list",
+   "quote": "Google LLC Data storage and processing, security monitoring, and AI model inference for in-product AI features Customer data and Customer’s end-users’ data United States; Germany",
+   "source": 2
+  },
+  {
+   "name": "Fastly, Inc. (Signal Sciences Corporation)",
+   "catalog": "fastly",
+   "purpose": "Real-time threat detection and prevention; web application Firewall",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fastly, Inc. (Signal Sciences Corporation) Real-time threat detection and prevention; web application Firewall Customer data and Customer’s end-users’ data United States",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management solution platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce Customer relationship management solution platform Customer data United States",
+   "source": 2
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer service platform that supports customer interactions e.g. via email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Customer service platform that supports customer interactions e.g. via email Customer data and Customer’s end-users’ data, as is provided by the individual that reached out to Fullstory, such as name, email address, phone number United States",
+   "source": 2
+  },
+  {
+   "name": "Marketo",
+   "purpose": "Cloud-based Email and Marketing Services tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Marketo Cloud-based Email and Marketing Services tool Customer data United States",
+   "source": 2
+  },
+  {
+   "name": "OpenAI (optional)",
+   "catalog": "openai",
+   "purpose": "Support various Generative AI features within Fullstory",
+   "from": "list",
+   "quote": "OpenAI (optional) Support various Generative AI features within Fullstory Customer data and Customer’s end-users’ data",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Support delivery of the SaaS Services to Customer",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Support delivery of the SaaS Services to Customer Customer data and Customer’s end-users’ data United States",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.fullstory.com/legal/subprocessor-list/"
+ }
+}

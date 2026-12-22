@@ -1,0 +1,209 @@
+{
+ "id": "fastspring",
+ "domain": "fastspring.com",
+ "sources": [
+  {
+   "url": "https://fastspring.com/",
+   "read": "2026-12-21",
+   "sha256": "37e7f4aa1199955f24d21e225e410e73a11c784cea57adfe7d5e398b5aa30214",
+   "how": "home"
+  },
+  {
+   "url": "https://fastspring.com/terms-use/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "40295f16e0280e1a0db9375a0c2c1c28671165c0a84b5fbdfe3502996290998e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Sell globally and stay compliant with our merchant-of-record model. Get top payment methods in 200+ regions, enterprise-grade service, and expert support.",
+  "quote": "Sell globally and stay compliant with our merchant-of-record model. Get top payment methods in 200+ regions, enterprise-grade service, and expert support.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fastspring.com/",
+   "https://fastspring.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fastspring.com/",
+   "https://fastspring.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Pay",
+   "purpose": "Payment Processing",
+   "location": "US: 410 Terry Ave N., Seattle, WA, US EU: 38 avenue J.F. Kennedy, L-1855, Luxembourg UK: 1 Principal Place, Worship St, London, EC2A 2FA, UK",
+   "from": "list",
+   "quote": "Amazon Pay Payment Processing US: 410 Terry Ave N., Seattle, WA, US EU: 38 avenue J.F. Kennedy, L-1855, Luxembourg UK: 1 Principal Place, Worship St, London, EC2A 2FA, UK",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Data storage, email",
+   "location": "Virginia, US",
+   "from": "list",
+   "quote": "Amazon Web Services Data storage, email Virginia, US",
+   "source": 1
+  },
+  {
+   "name": "ANTOM",
+   "purpose": "Payment Processing",
+   "location": "Virginia, US",
+   "from": "list",
+   "quote": "ANTOM Payment Processing Virginia, US",
+   "source": 1
+  },
+  {
+   "name": "BLOCK",
+   "purpose": "Payment Processing",
+   "location": "Oakland, California, US",
+   "from": "list",
+   "quote": "BLOCK Payment Processing Oakland, California, US",
+   "source": 1
+  },
+  {
+   "name": "Checkout.com",
+   "purpose": "Payment Processing",
+   "location": "London, New York, Singapore",
+   "from": "list",
+   "quote": "Checkout.com Payment Processing London, New York, Singapore",
+   "source": 1
+  },
+  {
+   "name": "Citcon",
+   "purpose": "Payment Processing",
+   "location": "San Jose, California, US",
+   "from": "list",
+   "quote": "Citcon Payment Processing San Jose, California, US",
+   "source": 1
+  },
+  {
+   "name": "eBanx",
+   "purpose": "Payment Processing",
+   "location": "Virginia, US California, US",
+   "from": "list",
+   "quote": "eBanx Payment Processing Virginia, US California, US",
+   "source": 1
+  },
+  {
+   "name": "Ever C",
+   "purpose": "Persistent risk monitoring",
+   "location": "New York, Tel Aviv, Shanghai Yigal Alon St 55a, Tel Aviv-Yafo, 6789153, Israel",
+   "from": "list",
+   "quote": "Ever C Persistent risk monitoring New York, Tel Aviv, Shanghai Yigal Alon St 55a, Tel Aviv-Yafo, 6789153, Israel",
+   "source": 1
+  },
+  {
+   "name": "GoCardless",
+   "catalog": "gocardless",
+   "purpose": "Payment Processing",
+   "location": "GoCardless Ltd., Sutton Yard, 65 Goswell Road, London, EC1V 7EN, United Kingdom GoCardless SAS, WeWork – 7 rue de Madrid, 75008. Paris GoCardless Ltd., 10-20 Gwynne St, Cremorne, VIC 3121, Australia GoCardless Ltd., Gustava Zemgala gat. 74, Vidzemes priekšpilsēta, Rīga, LV-1039, Latvia",
+   "from": "list",
+   "quote": "GoCardless Payment Processing GoCardless Ltd., Sutton Yard, 65 Goswell Road, London, EC1V 7EN, United Kingdom GoCardless SAS, WeWork – 7 rue de Madrid, 75008. Paris GoCardless Ltd., 10-20 Gwynne St, Cremorne, VIC 3121, Australia GoCardless Ltd., Gustava Zemgala gat. 74, Vidzemes priekšpilsēta, Rīga, LV-1039, Latvia",
+   "source": 1
+  },
+  {
+   "name": "Hyperwallet",
+   "purpose": "Payout processing",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Hyperwallet Payout processing San Francisco, CA",
+   "source": 1
+  },
+  {
+   "name": "Max Mind",
+   "purpose": "Provides data related to IP addresses",
+   "location": "San Jose, CA, US Virginia, US London, UK",
+   "from": "list",
+   "quote": "Max Mind Provides data related to IP addresses San Jose, CA, US Virginia, US London, UK",
+   "source": 1
+  },
+  {
+   "name": "Onfido",
+   "purpose": "Third party provider of KYB/KYC checks for vendor verification",
+   "location": "14-18 Finsbury Square, London EC2A 1AH",
+   "from": "list",
+   "quote": "Onfido Third party provider of KYB/KYC checks for vendor verification 14-18 Finsbury Square, London EC2A 1AH",
+   "source": 1
+  },
+  {
+   "name": "PayPal",
+   "catalog": "paypal",
+   "purpose": "Payment processing",
+   "location": "Phoenix, AZ, US Salt Lake City, UT, US",
+   "from": "list",
+   "quote": "PayPal Payment processing Phoenix, AZ, US Salt Lake City, UT, US",
+   "source": 1
+  },
+  {
+   "name": "Pendo fka Hexagon",
+   "catalog": "pendo",
+   "purpose": "User activity and analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo fka Hexagon User activity and analytics United States",
+   "source": 1
+  },
+  {
+   "name": "RAZOR PAY",
+   "purpose": "Payment Processing",
+   "location": "Bengaluru, India",
+   "from": "list",
+   "quote": "RAZOR PAY Payment Processing Bengaluru, India",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error Monitoring and Distributed Tracing",
+   "location": "Frankfurt, Germany Iowa, USA",
+   "from": "list",
+   "quote": "Sentry Error Monitoring and Distributed Tracing Frankfurt, Germany Iowa, USA",
+   "source": 1
+  },
+  {
+   "name": "ShuftiPro",
+   "purpose": "Third party provider of KYB/KYC, AML and sanctions checks for vendor verification",
+   "location": "Office 409, Coppergate House, 10 White’s Row, London E1 7NF, United Kingdom",
+   "from": "list",
+   "quote": "ShuftiPro Third party provider of KYB/KYC, AML and sanctions checks for vendor verification Office 409, Coppergate House, 10 White’s Row, London E1 7NF, United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Sift",
+   "catalog": "sift",
+   "purpose": "Third-party payment risk scoring provider. Fraud risk assessment and detection used as a prerequisite for transactions.",
+   "location": "Charlotte Place, Queen Charlotte Street, Bristol, BS1 4EX, United Kingdom 120 East 23rd Street, 5th Floor, New York, NY 10010, USA",
+   "from": "list",
+   "quote": "Sift Third-party payment risk scoring provider. Fraud risk assessment and detection used as a prerequisite for transactions. Charlotte Place, Queen Charlotte Street, Bristol, BS1 4EX, United Kingdom 120 East 23rd Street, 5th Floor, New York, NY 10010, USA",
+   "source": 1
+  },
+  {
+   "name": "WorldPay",
+   "purpose": "Payment processing",
+   "location": "Florence, KY, US Grand Rapids, MI, US",
+   "from": "list",
+   "quote": "WorldPay Payment processing Florence, KY, US Grand Rapids, MI, US",
+   "source": 1
+  },
+  {
+   "name": "Y Meadows",
+   "purpose": "AI/ML for automation of processing of Tier 1 support cases.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Y Meadows AI/ML for automation of processing of Tier 1 support cases. United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.fastspring.com/",
+  "subprocessors": "https://fastspring.com/terms-use/subprocessors/"
+ }
+}

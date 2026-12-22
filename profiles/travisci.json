@@ -1,0 +1,47 @@
+{
+ "id": "travisci",
+ "domain": "travis-ci.com",
+ "sources": [
+  {
+   "url": "https://www.travis-ci.com/",
+   "read": "2026-12-21",
+   "sha256": "7989007481c904993d3da7781b7c8377e62c542962385e26e999df43433bbf3e",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.travis-ci.com/legal/privacy-policy",
+   "read": "2026-12-21",
+   "sha256": "86eba9a158fc92cf04c55c6fc1e56295a633a98b909c38b02b97ec62e8427b41",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Travis CI is the most simple and flexible ci/cd tool available today. Find out how Travis CI can help with continuous integration and continuous delivery.",
+  "quote": "Travis CI is the most simple and flexible ci/cd tool available today. Find out how Travis CI can help with continuous integration and continuous delivery.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://travis-ci.com/",
+   "https://www.travis-ci.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://travis-ci.com/",
+   "https://www.travis-ci.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "from": "prose",
+   "quote": "For further information please refer to https://policies.google.com/privacy?hl=de Heroku We use the service by Heroku Inc. by salesforce.com Inc., the Landmark @ One Market, Suite 300, San Francisco, California 94105 USA for the purpose of hosting your data provided in the Travis CI Software.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

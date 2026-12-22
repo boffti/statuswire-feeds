@@ -1,0 +1,41 @@
+{
+ "id": "appledeveloper",
+ "domain": "developer.apple.com",
+ "sources": [
+  {
+   "url": "https://developer.apple.com/",
+   "read": "2026-12-21",
+   "sha256": "e2a01e8ba79b703a505d0419dc8acd34ed3082a58b8fbc0bedd0ac879d8a03e5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "There’s never been a better time to develop for Apple platforms.",
+  "quote": "There’s never been a better time to develop for Apple platforms.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://developer.apple.com/",
+   "https://developer.apple.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://developer.apple.com/",
+   "https://developer.apple.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://developer.apple.com/",
+   "https://developer.apple.com/llms.txt",
+   "https://developer.apple.com/security/",
+   "https://developer.apple.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

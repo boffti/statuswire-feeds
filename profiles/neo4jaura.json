@@ -1,0 +1,45 @@
+{
+ "id": "neo4jaura",
+ "domain": "neo4j.com",
+ "sources": [
+  {
+   "url": "https://neo4j.com/",
+   "read": "2026-12-21",
+   "sha256": "48ec72d05132a44ad989c63f77d98c6c97f3ba58086c4843c88c8bf8b01bb8f6",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Connect data as it's stored with Neo4j. Perform powerful, complex queries at scale and speed with our graph data platform.",
+  "quote": "Connect data as it's stored with Neo4j. Perform powerful, complex queries at scale and speed with our graph data platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://neo4j.com/",
+   "https://neo4j.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://neo4j.com/",
+   "https://neo4j.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://neo4j.com/",
+   "https://neo4j.com/llms.txt",
+   "https://neo4j.com/use-cases/privacy-risk-compliance/",
+   "https://trust.neo4j.com/",
+   "https://trust.neo4j.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://neo4j.com/company/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.neo4j.com/"
+ }
+}

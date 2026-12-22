@@ -1,0 +1,43 @@
+{
+ "id": "chameleon",
+ "domain": "chameleon.io",
+ "sources": [
+  {
+   "url": "https://www.chameleon.io/",
+   "read": "2026-12-21",
+   "sha256": "fb89d6e46bdb7cac662c6cf1345b15c5dbf6515da3596c8ca62618ef667612ae",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Chameleon learns how people use your product, pinpoints where they struggle, and creates personalized in-app guidance for each user. Then it tracks what improved.",
+  "quote": "Chameleon learns how people use your product, pinpoints where they struggle, and creates personalized in-app guidance for each user. Then it tracks what improved.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://chameleon.io/",
+   "https://www.chameleon.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "Product Management",
+  "quote": "Product Management",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://chameleon.io/",
+   "https://www.chameleon.io/llms.txt",
+   "https://trust.chameleon.io/",
+   "https://trust.chameleon.io/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://www.chameleon.io/security",
+   "https://www.chameleon.io/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.chameleon.io/"
+ }
+}

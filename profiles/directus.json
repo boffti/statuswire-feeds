@@ -1,0 +1,50 @@
+{
+ "id": "directus",
+ "domain": "directus.io",
+ "moved": "directus.com",
+ "sources": [
+  {
+   "url": "https://directus.com/",
+   "read": "2026-12-21",
+   "sha256": "c30cd1411ed2625985a010bbcbeca1afac3aa39594f85ebe36470def9749f2e6",
+   "how": "home"
+  },
+  {
+   "url": "https://trust.directus.com/",
+   "read": "2026-12-21",
+   "sha256": "c85b45bf45d4efbf21b988089c5a8bf80616e46cd1eaf53f5dfcb0fe094280f2",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The collaborative backend and self-hostable headless CMS over any database. No-code interface, REST + GraphQL APIs, and MCP for Claude, ChatGPT, and Cursor.",
+  "quote": "The collaborative backend and self-hostable headless CMS over any database. No-code interface, REST + GraphQL APIs, and MCP for Claude, ChatGPT, and Cursor.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://directus.io/",
+   "https://directus.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://directus.io/",
+   "https://directus.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Northflank",
+   "catalog": "northflank",
+   "from": "prose",
+   "quote": "Effective February 1, 2026, we have engaged Northflank to provide [e.g., cloud infrastructure, application hosting, and deployment services].",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.directus.com/"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "firebase",
+ "domain": "firebase.google.com",
+ "sources": [
+  {
+   "url": "https://firebase.google.com/?hl=pt-br",
+   "read": "2026-12-21",
+   "sha256": "32e421efb0e7d1d514efbfc05469a47518f72e3b5f8ec87fc6ca38df92414c6e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Descubra o Firebase, a plataforma de desenvolvimento de aplicativos móveis e da Web do Google que ajuda os desenvolvedores a criar aplicativos e jogos que os usuários adoram.",
+  "quote": "Descubra o Firebase, a plataforma de desenvolvimento de aplicativos móveis e da Web do Google que ajuda os desenvolvedores a criar aplicativos e jogos que os usuários adoram.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://firebase.google.com/",
+   "https://firebase.google.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://firebase.google.com/",
+   "https://firebase.google.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://firebase.google.com/",
+   "https://firebase.google.com/llms.txt",
+   "https://firebase.google.com/sitemap.xml",
+   "https://firebase.google.com/sitemap_0_of_2.xml",
+   "https://firebase.google.com/sitemap_1_of_2.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,72 @@
+{
+ "id": "posthog",
+ "domain": "posthog.com",
+ "sources": [
+  {
+   "url": "https://posthog.com/",
+   "read": "2026-12-21",
+   "sha256": "3848ebf32b3e7c450f6c6b2fa90cade45054337c85f89547f4666940b40d969c",
+   "how": "home"
+  },
+  {
+   "url": "https://posthog.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "cdd61a84a95a88af0222c482b5c9fec545dd5f0aa1b228e7e2d6fadd05a84a2c",
+   "how": "llms"
+  },
+  {
+   "url": "https://posthog.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "856cc84bc68cd993f1fe42382344d0b605863e3622b0c5613d42a804169383a1",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
+  "quote": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
+  "source": 0
+ },
+ "audience": {
+  "value": "On top of the data sit tools for product analytics, web analytics, session replay, feature flags, experiments, error tracking, surveys, AI observability, a data warehouse, data pipelines, and workflows.",
+  "quote": "On top of the data sit tools for product analytics, web analytics, session replay, feature flags, experiments, error tracking, surveys, AI observability, a data warehouse, data pipelines, and workflows.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud storage of PostHog Cloud data",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Managed reverse proxy, edge-network, content delivery, security, and traffic routing services of infrastructure",
+   "source": 2
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "from": "list",
+   "quote": "Modal Labs, Inc. Serverless compute infrastructure for isolated code execution",
+   "source": 2
+  },
+  {
+   "name": "Wiz",
+   "catalog": "wiz",
+   "from": "list",
+   "quote": "Wiz, Inc. Security vulnerability management and detection",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://posthog.com/subprocessors"
+ }
+}

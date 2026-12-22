@@ -1,0 +1,45 @@
+{
+ "id": "speechmatics",
+ "domain": "speechmatics.com",
+ "sources": [
+  {
+   "url": "https://www.speechmatics.com/",
+   "read": "2026-12-21",
+   "sha256": "3679db179a171397d432bfe5930d7db010170a3428578e4211bfeeb08a73565e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.speechmatics.com/security",
+   "read": "2026-12-21",
+   "sha256": "22f4de6bc83a230ba17e0dbc488da03e622c09bfb54b181018eb090d90125712",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Speechmatics builds speech-to-text APIs for real conversations, not clean demos. Build Voice AI that understands accents, multiple speakers, and multilingual speech.",
+  "quote": "Speechmatics builds speech-to-text APIs for real conversations, not clean demos. Build Voice AI that understands accents, multiple speakers, and multilingual speech.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://speechmatics.com/",
+   "https://www.speechmatics.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "Protecting your data is our top priority Cloud Security Our cloud infrastructure is hosted on Azure, which includes built-in security services that provide threat protection and unrestricted cloud scalability.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

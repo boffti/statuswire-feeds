@@ -1,0 +1,41 @@
+{
+ "id": "infura",
+ "domain": "infura.io",
+ "sources": [
+  {
+   "url": "https://www.infura.io/",
+   "read": "2026-12-21",
+   "sha256": "d638e48a429751b6e6c44846821c920a6353147a7b423b35810ebdfa63e71264",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Infura's development suite provides instant, scalable API access to Ethereum and other blockchain networks. Connect your app to Ethereum and other blockchain networks, for free!",
+  "quote": "Infura's development suite provides instant, scalable API access to Ethereum and other blockchain networks. Connect your app to Ethereum and other blockchain networks, for free!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://infura.io/",
+   "https://www.infura.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://infura.io/",
+   "https://www.infura.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://infura.io/",
+   "https://www.infura.io/llms.txt",
+   "https://www.infura.io/about",
+   "https://www.infura.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

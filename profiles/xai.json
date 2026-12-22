@@ -1,0 +1,251 @@
+{
+ "id": "xai",
+ "domain": "x.ai",
+ "moved": "spacexsi.com",
+ "sources": [
+  {
+   "url": "https://spacexsi.com/",
+   "read": "2026-12-21",
+   "sha256": "3eb8d96664f0ef1d3da7acf1a020d152dbbd8264821bd01a2230c89cda107c57",
+   "how": "home"
+  },
+  {
+   "url": "https://spacexsi.com/legal/subprocessor-list",
+   "read": "2026-12-21",
+   "sha256": "8c1e174341410e94e17e288c862f9ae5a900ab7b40713ad0bdc2995694ef8dd0",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "SpaceXSI builds Grok — frontier AI models for reasoning, voice, image generation, and more. Build with the Grok API.",
+  "quote": "SpaceXSI builds Grok — frontier AI models for reasoning, voice, image generation, and more. Build with the Grok API.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://x.ai/",
+   "https://spacexsi.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://x.ai/",
+   "https://spacexsi.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS Cloud infrastructure, services, and support",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure, services, and support",
+   "location": "US",
+   "from": "list",
+   "quote": "AWS Cloud infrastructure, services, and support Cloud infrastructure, services, and support US",
+   "source": 1
+  },
+  {
+   "name": "Axiom Services and support",
+   "catalog": "axiom",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Axiom Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "Chronosphere Services and support",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Chronosphere Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse Services and support",
+   "catalog": "clickhouse",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "ClickHouse Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare Content delivery",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery",
+   "location": "US",
+   "from": "list",
+   "quote": "Cloudflare Content delivery Content delivery US",
+   "source": 1
+  },
+  {
+   "name": "Elasticsearch Services and support",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Elasticsearch Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Cloud infrastructure, services, and support",
+   "catalog": "gcp",
+   "purpose": "Cloud infrastructure, services, and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Cloud Cloud infrastructure, services, and support Cloud infrastructure, services, and support US",
+   "source": 1
+  },
+  {
+   "name": "GrowthBook Services and support",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "GrowthBook Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "Hive Content delivery",
+   "purpose": "Content delivery",
+   "location": "US",
+   "from": "list",
+   "quote": "Hive Content delivery Content delivery US",
+   "source": 1
+  },
+  {
+   "name": "Hubspot Services and support",
+   "catalog": "hubspot",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Hubspot Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "LiveKit Real-time media",
+   "catalog": "livekit",
+   "purpose": "Real-time media",
+   "location": "US",
+   "from": "list",
+   "quote": "LiveKit Real-time media Real-time media US",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc Cloud database service",
+   "catalog": "mongodb",
+   "purpose": "Cloud database service",
+   "location": "US",
+   "from": "list",
+   "quote": "MongoDB, Inc Cloud database service Cloud database service US",
+   "source": 1
+  },
+  {
+   "name": "Okta Services and support",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Okta Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "Oracle Cloud infrastructure, services, and support",
+   "catalog": "oraclecloud",
+   "purpose": "Cloud infrastructure, services, and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Oracle Cloud infrastructure, services, and support Cloud infrastructure, services, and support US",
+   "source": 1
+  },
+  {
+   "name": "Paypal (Braintree) Payment processing",
+   "catalog": "paypal",
+   "purpose": "Payment processing",
+   "location": "US",
+   "from": "list",
+   "quote": "Paypal (Braintree) Payment processing Payment processing US",
+   "source": 1
+  },
+  {
+   "name": "Sentry Error monitoring",
+   "catalog": "sentry",
+   "purpose": "Error monitoring",
+   "location": "US",
+   "from": "list",
+   "quote": "Sentry Error monitoring Error monitoring US",
+   "source": 1
+  },
+  {
+   "name": "Stripe Payment processing",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "location": "US",
+   "from": "list",
+   "quote": "Stripe Payment processing Payment processing US",
+   "source": 1
+  },
+  {
+   "name": "Twilio Services and support",
+   "catalog": "twilio",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Twilio Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "Vercel Web hosting and deployment",
+   "catalog": "vercel",
+   "purpose": "Web hosting and deployment",
+   "location": "US",
+   "from": "list",
+   "quote": "Vercel Web hosting and deployment Web hosting and deployment US",
+   "source": 1
+  },
+  {
+   "name": "Wiz Services and support",
+   "catalog": "wiz",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Wiz Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "WorkOS Services and support",
+   "catalog": "workos",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "WorkOS Services and support Services and support US",
+   "source": 1
+  },
+  {
+   "name": "SpaceXSI Affiliates Cloud infrastructure, services, and support",
+   "purpose": "Cloud infrastructure, services, and support",
+   "location": "US",
+   "from": "list",
+   "quote": "SpaceXSI Affiliates Cloud infrastructure, services, and support Cloud infrastructure, services, and support US",
+   "source": 1
+  },
+  {
+   "name": "SpaceXSI Subsidiary Services and support",
+   "purpose": "Services and support",
+   "location": "UK",
+   "from": "list",
+   "quote": "SpaceXSI Subsidiary Services and support Services and support UK",
+   "source": 1
+  },
+  {
+   "name": "Zendesk Services and support",
+   "purpose": "Services and support",
+   "location": "US",
+   "from": "list",
+   "quote": "Zendesk Services and support Services and support US",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://spacexsi.com/legal/subprocessor-list"
+ }
+}

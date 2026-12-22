@@ -1,0 +1,207 @@
+{
+ "id": "frontegg",
+ "domain": "frontegg.com",
+ "sources": [
+  {
+   "url": "https://frontegg.com/",
+   "read": "2026-12-21",
+   "sha256": "9b660266da2869606db5411606dd4793cc6961e7646b3a0ee498538b9cd86697",
+   "how": "home"
+  },
+  {
+   "url": "https://frontegg.com/trust-center/privacy/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "89b8e009a8633df064f192ca466b4eb3b21042a1f831d9e2c7f959563dde3191",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Frontegg is customer identity and access management (CIAM) for B2B SaaS: login, SSO, SCIM, multi-tenancy and a customer admin portal. Free up to 7,500 MAU.",
+  "quote": "Frontegg is customer identity and access management (CIAM) for B2B SaaS: login, SSO, SCIM, multi-tenancy and a customer admin portal. Free up to 7,500 MAU.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://frontegg.com/",
+   "https://frontegg.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://frontegg.com/",
+   "https://frontegg.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc",
+   "catalog": "aws",
+   "purpose": "Description Cloud hosting provider",
+   "location": "Data Processing Location EU / US / CA / AU / UK (per customer choice)",
+   "from": "list",
+   "quote": "Provider Amazon Web Services, Inc Description Cloud hosting provider Data Processing Location EU / US / CA / AU / UK (per customer choice)",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Description AI model provider (LLM inference)",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Anthropic, PBC Description AI model provider (LLM inference) Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Description Communications technology provider (SMS and email)",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Twilio, Inc. Description Communications technology provider (SMS and email) Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "MongoDB Inc.",
+   "catalog": "mongodb",
+   "purpose": "Description Database hosting provider",
+   "location": "Data Processing Location EU / US / CA / AU / UK (per customer choice)",
+   "from": "list",
+   "quote": "Provider MongoDB Inc. Description Database hosting provider Data Processing Location EU / US / CA / AU / UK (per customer choice)",
+   "source": 1
+  },
+  {
+   "name": "Coralogix Ltd.",
+   "purpose": "Description Logs",
+   "location": "Data Processing Location EU / US / CA / AU / UK (per customer choice)",
+   "from": "list",
+   "quote": "Provider Coralogix Ltd. Description Logs Data Processing Location EU / US / CA / AU / UK (per customer choice)",
+   "source": 1
+  },
+  {
+   "name": "Ipdata, LLC",
+   "purpose": "Description IP resolving",
+   "location": "Data Processing Location EU",
+   "from": "list",
+   "quote": "Provider Ipdata, LLC Description IP resolving Data Processing Location EU",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Description Business Intelligence Analytics",
+   "location": "Data Processing Location EU",
+   "from": "list",
+   "quote": "Provider Snowflake, Inc. Description Business Intelligence Analytics Data Processing Location EU",
+   "source": 1
+  },
+  {
+   "name": "Rivery Technologies, Ltd.",
+   "purpose": "Description Data Integration",
+   "location": "Data Processing Location EU",
+   "from": "list",
+   "quote": "Provider Rivery Technologies, Ltd. Description Data Integration Data Processing Location EU",
+   "source": 1
+  },
+  {
+   "name": "Hubspot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "Description CRM",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Hubspot, Inc. Description CRM Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "Heap, Inc.",
+   "catalog": "heap",
+   "purpose": "Description Product analytics",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Heap, Inc. Description Product analytics Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Description Product analytics",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Google, LLC Description Product analytics Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "FullStory, Inc.",
+   "catalog": "fullstory",
+   "purpose": "Description Product analytics",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider FullStory, Inc. Description Product analytics Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "AppCues, Inc.",
+   "purpose": "Description Product onboarding",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider AppCues, Inc. Description Product onboarding Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc. (Segment)",
+   "catalog": "twilio",
+   "purpose": "Description Product analytics",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Twilio, Inc. (Segment) Description Product analytics Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Description Platform debugging",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Functional Software, Inc. (Sentry) Description Platform debugging Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Description AI assistance",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Anthropic, PBC Description AI assistance Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc. (Slack)",
+   "catalog": "salesforce",
+   "purpose": "Description Communication",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Salesforce, Inc. (Slack) Description Communication Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "DevRev, Inc.",
+   "purpose": "Description Support",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider DevRev, Inc. Description Support Data Processing Location US",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Description Support",
+   "location": "Data Processing Location US",
+   "from": "list",
+   "quote": "Provider Zendesk, Inc. Description Support Data Processing Location US",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://frontegg.com/trust-center",
+  "subprocessors": "https://frontegg.com/trust-center/privacy/sub-processors"
+ }
+}

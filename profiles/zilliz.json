@@ -1,0 +1,123 @@
+{
+ "id": "zilliz",
+ "domain": "zilliz.com",
+ "sources": [
+  {
+   "url": "https://zilliz.com/",
+   "read": "2026-12-21",
+   "sha256": "78233e3fd64704dacc89fc305f2b4cdaec271e27b1fb710cd69f8fe616f66689",
+   "how": "home"
+  },
+  {
+   "url": "https://zilliz.com/trust-center/subprocessors-list",
+   "read": "2026-12-21",
+   "sha256": "fd6e4465786b6df4e74ea65f43f0599a0d9f4210fed72dcf2dcd22e68843e4a2",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Zilliz offers a fully managed Vector Lakebase powered by Milvus, unifying real-time vector search, lake-scale discovery, and AI data operations. Available across AWS, Google Cloud, and Azure regions worldwide.",
+  "quote": "Zilliz offers a fully managed Vector Lakebase powered by Milvus, unifying real-time vector search, lake-scale discovery, and AI data operations. Available across AWS, Google Cloud, and Azure regions worldwide.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zilliz.com/",
+   "https://zilliz.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zilliz.com/",
+   "https://zilliz.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure services, data storage, and hosting",
+   "location": "US,CA,EU, AP(SG,JP) and customer-selected cloud regions",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Various technical and system-related data Cloud infrastructure services, data storage, and hosting US,CA,EU, AP(SG,JP) and customer-selected cloud regions",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Service",
+   "catalog": "gcp",
+   "purpose": "Cloud infrastructure services, data storage, and hosting",
+   "location": "US,EU, AP(SG) and customer-selected cloud regions",
+   "from": "list",
+   "quote": "Google Cloud Service Various technical and system-related data Cloud infrastructure services, data storage, and hosting US,EU, AP(SG) and customer-selected cloud regions",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud infrastructure services, data storage, and hosting",
+   "location": "US,EU, AP(IN) and customer-selected cloud regions",
+   "from": "list",
+   "quote": "Microsoft Azure Various technical and system-related data Cloud infrastructure services, data storage, and hosting US,EU, AP(IN) and customer-selected cloud regions",
+   "source": 1
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "Authentication when logging in",
+   "location": "US",
+   "from": "list",
+   "quote": "Auth0 Email address, password Authentication when logging in US",
+   "source": 1
+  },
+  {
+   "name": "Snowflake & Tableau",
+   "catalog": "snowflake",
+   "purpose": "User behavior analysis, revenue data monitoring",
+   "location": "US",
+   "from": "list",
+   "quote": "Snowflake & Tableau Contact information (name, email address, country, company, billing address) User behavior analysis, revenue data monitoring US",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Generating bills and processing payments",
+   "location": "US",
+   "from": "list",
+   "quote": "Stripe Payment information (email address, billing address, invoice, TAX ID) Generating bills and processing payments US",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "User support services for troubleshooting product issues",
+   "location": "US",
+   "from": "list",
+   "quote": "Zendesk Contact information (name, email address) User support services for troubleshooting product issues US",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "Customer data access for profile updates, marketing prospect qualification, and sales leads validation",
+   "location": "US",
+   "from": "list",
+   "quote": "HubSpot Company name, website, phone number, contact name, email, phone number Customer data access for profile updates, marketing prospect qualification, and sales leads validation US",
+   "source": 1
+  },
+  {
+   "name": "Vanta",
+   "catalog": "vanta",
+   "purpose": "Compliance monitoring and risk assessment",
+   "location": "US",
+   "from": "list",
+   "quote": "Vanta Security and compliance-related data Compliance monitoring and risk assessment US",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://zilliz.com/trust-center",
+  "subprocessors": "https://zilliz.com/trust-center/subprocessors-list"
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "id": "pleo",
+ "domain": "pleo.io",
+ "sources": [
+  {
+   "url": "https://www.pleo.io/us",
+   "read": "2026-12-21",
+   "sha256": "87aee7b320863c85122b03b3f8b618f84ff2b1fda834684abff7cf231320539b",
+   "how": "home"
+  },
+  {
+   "url": "https://www.pleo.io/en/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "890ca374e92515224317821ba28cf47da94a506ee267f8054c29c1f50735c7ea",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "The business expenses solution that empowers your people to do more. Join the thousands of companies that trust Pleo to make paying for stuff at work easier",
+  "quote": "The business expenses solution that empowers your people to do more. Join the thousands of companies that trust Pleo to make paying for stuff at work easier",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pleo.io/",
+   "https://www.pleo.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pleo.io/",
+   "https://www.pleo.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "location": "US",
+   "from": "list",
+   "quote": "Anthropic, PBC AI-product enablement US Read More",
+   "source": 1
+  },
+  {
+   "name": "Ashby",
+   "catalog": "ashby",
+   "location": "US",
+   "from": "list",
+   "quote": "Ashby Recruiting Processes US Read More",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "location": "Ireland, EU",
+   "from": "list",
+   "quote": "AWS Application Infrastructure, Cloud Hosting Ireland, EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Everlaw",
+   "location": "EU",
+   "from": "list",
+   "quote": "Everlaw Privacy Management EU Read more",
+   "source": 1
+  },
+  {
+   "name": "Freshworks",
+   "location": "EU",
+   "from": "list",
+   "quote": "Freshworks Customer support EU Read more",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform (GCP)",
+   "catalog": "gcp",
+   "location": "EU",
+   "from": "list",
+   "quote": "Google Cloud Platform (GCP) Analytics, App Functionalities EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Gong (optional)",
+   "catalog": "gong",
+   "location": "EU",
+   "from": "list",
+   "quote": "Gong (optional) Insights Analysis EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland",
+   "location": "EU",
+   "from": "list",
+   "quote": "Google Ireland Productivity suite EU Read more",
+   "source": 1
+  },
+  {
+   "name": "Grafana",
+   "location": "US",
+   "from": "list",
+   "quote": "Grafana Data Visualization US Read More",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "location": "US",
+   "from": "list",
+   "quote": "Hubspot Marketing Activities US Read More",
+   "source": 1
+  },
+  {
+   "name": "Iterable",
+   "catalog": "iterable",
+   "location": "US",
+   "from": "list",
+   "quote": "Iterable Communication platform US Read more",
+   "source": 1
+  },
+  {
+   "name": "Launchdarkly",
+   "catalog": "launchdarkly",
+   "location": "EU",
+   "from": "list",
+   "quote": "Launchdarkly Improve Application Feature Development EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "location": "EU",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud Provider EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Onfido",
+   "location": "EU",
+   "from": "list",
+   "quote": "Onfido Identity Verification, Fraud Detection and Compliance EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Pay UK",
+   "location": "UK",
+   "from": "list",
+   "quote": "Pay UK Fraud UK Read More",
+   "source": 1
+  },
+  {
+   "name": "Scrive",
+   "location": "EU",
+   "from": "list",
+   "quote": "Scrive Identity Verification, Fraud Detection and Compliance EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Taktile",
+   "location": "EU",
+   "from": "list",
+   "quote": "Taktile Fraud Prevention EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Vitally",
+   "location": "EU",
+   "from": "list",
+   "quote": "Vitally Customer support EU Read more",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "location": "US",
+   "from": "list",
+   "quote": "Anthropic AI-product enablement US Read More",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "location": "Ireland, EU",
+   "from": "list",
+   "quote": "AWS Hosting Services Ireland, EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Enfuce",
+   "location": "Frankfurt, EU",
+   "from": "list",
+   "quote": "Enfuce Payment Processing Frankfurt, EU Read More",
+   "source": 1
+  },
+  {
+   "name": "FreshWork & FreshDesk",
+   "location": "EU",
+   "from": "list",
+   "quote": "FreshWork & FreshDesk Support Ticketing System EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform (GCP)",
+   "catalog": "gcp",
+   "location": "EU",
+   "from": "list",
+   "quote": "Google Cloud Platform (GCP) Hosting Services EU Read More",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "location": "US",
+   "from": "list",
+   "quote": "HubSpot Customer Relationship Management (CRM) System US Read More",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "location": "EU",
+   "from": "list",
+   "quote": "Microsoft Azure Hosting Services EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Notion Labs",
+   "catalog": "notion",
+   "location": "EU",
+   "from": "list",
+   "quote": "Notion Labs Customer Support EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Saltedge",
+   "location": "Frankfurt, EU",
+   "from": "list",
+   "quote": "Saltedge Open Banking Compliance with PSD2 Frankfurt, EU Read More",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "location": "EU",
+   "from": "list",
+   "quote": "Twilio Analytics Functionalities EU Read More",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.pleo.io/en/sub-processors"
+ }
+}

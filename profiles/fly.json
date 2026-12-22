@@ -1,0 +1,380 @@
+{
+ "id": "fly",
+ "domain": "fly.io",
+ "sources": [
+  {
+   "url": "https://fly.io/",
+   "read": "2026-12-21",
+   "sha256": "41ebb63d79a5c773e955053ee2ab38fba76324c58766876e2e23a36e95b8112c",
+   "how": "home"
+  },
+  {
+   "url": "https://fly.io/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "053ba0fef7b0ddd24c29336fcd358fd3a9781ed50d082f341e87f4777597dfd1",
+   "how": "llms"
+  },
+  {
+   "url": "https://fly.io/legal/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "96ce8973ed48d90c4d01c4299b1875120c419897745ad3ce849a0b26f0a1d500",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Deploy apps, agents, and databases on hardware-isolated VMs. Pay only for the seconds they run. Sign up free.",
+  "quote": "Deploy apps, agents, and databases on hardware-isolated VMs. Pay only for the seconds they run. Sign up free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Customer workloads on Fly.io are hardware-isolated for security, and can scale horizontally and vertically.",
+  "quote": "Customer workloads on Fly.io are hardware-isolated for security, and can scale horizontally and vertically.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI-assisted log analysis, support responses, and signup classification",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic United States AI-assisted log analysis, support responses, and signup classification",
+   "source": 2
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Account management, backup storage, engineering support",
+   "location": "United States",
+   "from": "list",
+   "quote": "AWS United States Account management, backup storage, engineering support",
+   "source": 2
+  },
+  {
+   "name": "CacheNetworks",
+   "purpose": "Hosting provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "CacheNetworks United States Hosting provider",
+   "source": 2
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "purpose": "Audit log storage for control plane API requests",
+   "location": "United States",
+   "from": "list",
+   "quote": "ClickHouse United States Audit log storage for control plane API requests",
+   "source": 2
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Newsletters and transactional email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer.io United States Newsletters and transactional email",
+   "source": 2
+  },
+  {
+   "name": "DataPacket",
+   "purpose": "Hosting provider",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "DataPacket United Kingdom Hosting provider",
+   "source": 2
+  },
+  {
+   "name": "Depot",
+   "catalog": "depot",
+   "purpose": "Customer software builds",
+   "location": "United States",
+   "from": "list",
+   "quote": "Depot United States Customer software builds",
+   "source": 2
+  },
+  {
+   "name": "Discord",
+   "catalog": "discord",
+   "purpose": "Customer support communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Discord United States Customer support communication",
+   "source": 2
+  },
+  {
+   "name": "Discourse",
+   "purpose": "Customer support communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Discourse United States Customer support communication",
+   "source": 2
+  },
+  {
+   "name": "Dropbox Sign",
+   "catalog": "dropboxsign",
+   "purpose": "Agreement signing (DPA, BAA, NDA)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Dropbox Sign United States Agreement signing (DPA, BAA, NDA)",
+   "source": 2
+  },
+  {
+   "name": "Google",
+   "purpose": "Productivity suite and cloud infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google United States Productivity suite and cloud infrastructure",
+   "source": 2
+  },
+  {
+   "name": "Help Scout",
+   "catalog": "helpscout",
+   "purpose": "Customer support communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Help Scout United States Customer support communication",
+   "source": 2
+  },
+  {
+   "name": "Hivelocity",
+   "purpose": "Hosting provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hivelocity United States Hosting provider",
+   "source": 2
+  },
+  {
+   "name": "Honeycomb",
+   "catalog": "honeycomb",
+   "purpose": "Tracing and observability",
+   "location": "United States",
+   "from": "list",
+   "quote": "Honeycomb United States Tracing and observability",
+   "source": 2
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "Customer relationship management",
+   "location": "United States",
+   "from": "list",
+   "quote": "HubSpot United States Customer relationship management",
+   "source": 2
+  },
+  {
+   "name": "incident.io",
+   "catalog": "incidentio",
+   "purpose": "Incident response and on-call management",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "incident.io United Kingdom Incident response and on-call management",
+   "source": 2
+  },
+  {
+   "name": "IPinfo",
+   "purpose": "Signup IP geolocation and risk scoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "IPinfo United States Signup IP geolocation and risk scoring",
+   "source": 2
+  },
+  {
+   "name": "Latitude",
+   "purpose": "Hosting provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Latitude United States Hosting provider",
+   "source": 2
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "purpose": "Feature rollout management",
+   "location": "United States",
+   "from": "list",
+   "quote": "LaunchDarkly United States Feature rollout management",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Transactional email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun United States Transactional email",
+   "source": 2
+  },
+  {
+   "name": "Metronome",
+   "purpose": "Billing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Metronome United States Billing",
+   "source": 2
+  },
+  {
+   "name": "NetActuate",
+   "purpose": "Hosting provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "NetActuate United States Hosting provider",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Incident summary generation",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI United States Incident summary generation",
+   "source": 2
+  },
+  {
+   "name": "OpenRouter",
+   "catalog": "openrouter",
+   "purpose": "AI model routing for internal tooling",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenRouter United States AI model routing for internal tooling",
+   "source": 2
+  },
+  {
+   "name": "PeopleDataLabs",
+   "purpose": "Signup risk scoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "PeopleDataLabs United States Signup risk scoring",
+   "source": 2
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "purpose": "Customer support communication",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Plain United Kingdom Customer support communication",
+   "source": 2
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Product analytics",
+   "location": "Germany",
+   "from": "list",
+   "quote": "PostHog Germany Product analytics",
+   "source": 2
+  },
+  {
+   "name": "RudderStack",
+   "catalog": "rudderstack",
+   "purpose": "Product analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "RudderStack United States Product analytics",
+   "source": 2
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error reporting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry United States Error reporting",
+   "source": 2
+  },
+  {
+   "name": "Slab",
+   "catalog": "slab",
+   "purpose": "Knowledge management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slab United States Knowledge management",
+   "source": 2
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Customer support communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack United States Customer support communication",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Customer relationship management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake United States Customer relationship management",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing, fraud and abuse prevention",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe United States Payment processing, fraud and abuse prevention",
+   "source": 2
+  },
+  {
+   "name": "Tigris",
+   "purpose": "Object storage for Sprites",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tigris United States Object storage for Sprites",
+   "source": 2
+  },
+  {
+   "name": "Timescale",
+   "purpose": "Time-series metrics storage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Timescale United States Time-series metrics storage",
+   "source": 2
+  },
+  {
+   "name": "VictoriaMetrics",
+   "purpose": "Usage metrics storage for Sprites",
+   "location": "United States",
+   "from": "list",
+   "quote": "VictoriaMetrics United States Usage metrics storage for Sprites",
+   "source": 2
+  },
+  {
+   "name": "Vultr",
+   "purpose": "Hosting provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vultr United States Hosting provider",
+   "source": 2
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "Enterprise single sign-on and directory sync (SAML, OIDC, SCIM)",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS United States Enterprise single sign-on and directory sync (SAML, OIDC, SCIM)",
+   "source": 2
+  },
+  {
+   "name": "Zenlayer",
+   "purpose": "Hosting provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zenlayer United States Hosting provider",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://fly.io/legal/sub-processors/"
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "id": "lightspeed",
+ "domain": "lightspeedhq.com",
+ "sources": [
+  {
+   "url": "https://www.lightspeedhq.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "882cbfd39f86c7f0090ad653ae5306e07eef2b64bdfc2c0b9cbd0ae42e223db2",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lightspeedhq.com/",
+   "https://www.lightspeedhq.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lightspeedhq.com/",
+   "https://www.lightspeedhq.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lightspeedhq.com/",
+   "https://www.lightspeedhq.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "ActiveCampaign, LLC",
+   "catalog": "activecampaign",
+   "purpose": "Email delivery service",
+   "from": "list",
+   "quote": "ActiveCampaign, LLC Email delivery service eCom (E-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Ably Real-time Ltd.",
+   "catalog": "ably",
+   "purpose": "Customer capture and display",
+   "from": "list",
+   "quote": "Ably Real-time Ltd. Customer capture and display Retail (R-Series) United Kingdom",
+   "source": 0
+  },
+  {
+   "name": "Adyen",
+   "purpose": "Payment processing",
+   "from": "list",
+   "quote": "Adyen Payment processing Payments B2B The Netherlands",
+   "source": 0
+  },
+  {
+   "name": "Airbrake",
+   "catalog": "airbrake",
+   "purpose": "Error monitoring",
+   "from": "list",
+   "quote": "Airbrake Error monitoring Retail (R-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Appcues, Inc.",
+   "catalog": "appcues",
+   "purpose": "In-app notifications",
+   "from": "list",
+   "quote": "Appcues, Inc. In-app notifications Retail (R-Series) Golf B2B USA",
+   "source": 0
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud hosting provider",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud hosting provider Retail (R-Series) Retail (X-Series) eCom (C-Series) eCom (E-Series) Hospitality (K-Series) Hospitality (L-Series) Hospitality (G-Series) Loyalty Golf Payments B2B USA",
+   "source": 0
+  },
+  {
+   "name": "Cayan (TSYS)",
+   "purpose": "Payment processing",
+   "from": "list",
+   "quote": "Cayan (TSYS) Payment processing Payments USA",
+   "source": 0
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Application security and rate-limiting",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Application security and rate-limiting eCom (C-Series) Payments USA",
+   "source": 0
+  },
+  {
+   "name": "CloudStrap AD",
+   "purpose": "Push notifications for apps",
+   "from": "list",
+   "quote": "CloudStrap AD Push notifications for apps eCom (E-Series) Bulgaria",
+   "source": 0
+  },
+  {
+   "name": "ConfigCat Kft.",
+   "catalog": "configcat",
+   "purpose": "Feature flags",
+   "from": "list",
+   "quote": "ConfigCat Kft. Feature flags Golf Hungary",
+   "source": 0
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Infrastructure monitoring",
+   "from": "list",
+   "quote": "Datadog, Inc. Infrastructure monitoring Golf USA",
+   "source": 0
+  },
+  {
+   "name": "EFSTA",
+   "purpose": "Fiscal integration Spain/Italy",
+   "from": "list",
+   "quote": "EFSTA Fiscal integration Spain/Italy K-Series Spain/Italy",
+   "source": 0
+  },
+  {
+   "name": "Elasticsearch B.V.",
+   "purpose": "In-app search",
+   "from": "list",
+   "quote": "Elasticsearch B.V. In-app search eCom (C-Series) Golf The Netherlands & USA",
+   "source": 0
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud hosting provider, data analysis",
+   "from": "list",
+   "quote": "Google LLC Cloud hosting provider, data analysis Retail (R-Series) Retail (X-Series) eCom (C-Series) eCom (E-Series) Hospitality (K-Series) Hospitality (G-series) Hospitality (L-series) Loyalty Golf Payments B2B USA",
+   "source": 0
+  },
+  {
+   "name": "Hetzner Online GmbH",
+   "catalog": "hetzner",
+   "purpose": "Cloud hosting provider",
+   "from": "list",
+   "quote": "Hetzner Online GmbH Cloud hosting provider Hospitality (G-Series) Germany",
+   "source": 0
+  },
+  {
+   "name": "HubSpot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "Customer relationship management",
+   "from": "list",
+   "quote": "HubSpot, Inc. Customer relationship management eCom (E-Series) Golf USA",
+   "source": 0
+  },
+  {
+   "name": "Infinicept, Inc.",
+   "purpose": "Payment facilitator",
+   "from": "list",
+   "quote": "Infinicept, Inc. Payment facilitator B2B USA",
+   "source": 0
+  },
+  {
+   "name": "Intercom, Inc.",
+   "catalog": "intercom",
+   "purpose": "In-app chat support",
+   "from": "list",
+   "quote": "Intercom, Inc. In-app chat support Retail (R-Series) Retail (X-Series) eCom (C-Series) Hospitality (K-Series) Hospitality (L-Series) Golf USA",
+   "source": 0
+  },
+  {
+   "name": "Intercom R&D Unlimited Company",
+   "catalog": "intercom",
+   "purpose": "In-app chat support",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Company In-app chat support eCom (E-Series) Ireland",
+   "source": 0
+  },
+  {
+   "name": "IT LLC",
+   "purpose": "Technical support",
+   "from": "list",
+   "quote": "IT LLC Technical support eCom (E-Series) Russia",
+   "source": 0
+  },
+  {
+   "name": "Klaviyo, Inc.",
+   "catalog": "klaviyo",
+   "purpose": "Marketing automation",
+   "from": "list",
+   "quote": "Klaviyo, Inc. Marketing automation B2B USA",
+   "source": 0
+  },
+  {
+   "name": "Logz.io",
+   "catalog": "logzio",
+   "purpose": "Logging tool",
+   "from": "list",
+   "quote": "Logz.io Logging tool Golf United Kingdom",
+   "source": 0
+  },
+  {
+   "name": "Looker Data Sciences, Inc. (Google Cloud)",
+   "catalog": "gcp",
+   "purpose": "Data analysis",
+   "from": "list",
+   "quote": "Looker Data Sciences, Inc. (Google Cloud) Data analysis Retail (R-Series) Hospitality (L-Series) Golf USA",
+   "source": 0
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Email delivery service",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. Email delivery service Hospitality (G-Series) Hospitality (L-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Marsello",
+   "purpose": "Customer loyalty services",
+   "from": "list",
+   "quote": "Marsello Customer loyalty services Retail (X-Series) New Zealand",
+   "source": 0
+  },
+  {
+   "name": "MessageBird B.V.",
+   "catalog": "messagebird",
+   "purpose": "SMS Messaging",
+   "from": "list",
+   "quote": "MessageBird B.V. SMS Messaging eCom (C-Series) Netherlands",
+   "source": 0
+  },
+  {
+   "name": "Ory",
+   "purpose": "Authentication",
+   "from": "list",
+   "quote": "Ory Authentication Retail (R-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Popout, Inc.",
+   "purpose": "Shipping management",
+   "from": "list",
+   "quote": "Popout, Inc. Shipping management eCom (E-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Propay Inc.",
+   "purpose": "Payment processing",
+   "from": "list",
+   "quote": "Propay Inc. Payment processing Payments USA",
+   "source": 0
+  },
+  {
+   "name": "Pusher Ltd.",
+   "catalog": "pusher",
+   "purpose": "In-app notifications",
+   "from": "list",
+   "quote": "Pusher Ltd. In-app notifications Golf UK",
+   "source": 0
+  },
+  {
+   "name": "Segment.io, Inc",
+   "catalog": "segment",
+   "purpose": "Analytics aggregation",
+   "from": "list",
+   "quote": "Segment.io, Inc Analytics aggregation B2B Hospitality (K-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "SendGrid, Inc.",
+   "purpose": "Email delivery service",
+   "from": "list",
+   "quote": "SendGrid, Inc. Email delivery service B2B Hospitality (K-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Sentry (Functional Software, Inc.)",
+   "catalog": "sentry",
+   "purpose": "Error monitoring",
+   "from": "list",
+   "quote": "Sentry (Functional Software, Inc.) Error monitoring Retail (R-Series) B2B USA",
+   "source": 0
+  },
+  {
+   "name": "Storecove",
+   "purpose": "E-Invoicing",
+   "from": "list",
+   "quote": "Storecove E-Invoicing Hospitality (K-Series) Hospitality (L-Series) Retail (R-Series) eCom (E-Series) Netherlands",
+   "source": 0
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payments processing",
+   "from": "list",
+   "quote": "Stripe, Inc. Payments processing Golf Payments USA",
+   "source": 0
+  },
+  {
+   "name": "Spreedly, Inc.",
+   "purpose": "PCI compliant gateway",
+   "from": "list",
+   "quote": "Spreedly, Inc. PCI compliant gateway B2B USA",
+   "source": 0
+  },
+  {
+   "name": "TAIGER",
+   "purpose": "Fiscal integration Belgium",
+   "from": "list",
+   "quote": "TAIGER Fiscal integration Belgium Hospitality (K-Series) Hospitality (L-Series) Belgium",
+   "source": 0
+  },
+  {
+   "name": "The Rocket Science Group LLC",
+   "purpose": "Marketing communication delivery",
+   "from": "list",
+   "quote": "The Rocket Science Group LLC Marketing communication delivery eCom (E-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Timekit, Inc.",
+   "purpose": "Appointment booking",
+   "from": "list",
+   "quote": "Timekit, Inc. Appointment booking eCom (C-Series) Canada",
+   "source": 0
+  },
+  {
+   "name": "TPS Unlimited, Inc.",
+   "purpose": "Tax automation",
+   "from": "list",
+   "quote": "TPS Unlimited, Inc. Tax automation eCom (E-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "SMS messaging",
+   "from": "list",
+   "quote": "Twilio Inc. SMS messaging Hospitality (K-Series) eCom (C-Series) Golf LoyaltyB2B Retail (R-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "TPS Unlimited, Inc. (formerly Wootric Inc.)",
+   "purpose": "Customer experience management",
+   "from": "list",
+   "quote": "TPS Unlimited, Inc. (formerly Wootric Inc.) Customer experience management eCom (E-Series) USA",
+   "source": 0
+  },
+  {
+   "name": "Zapier, Inc.",
+   "catalog": "zapier",
+   "purpose": "Workflow automation",
+   "from": "list",
+   "quote": "Zapier, Inc. Workflow automation Golf USA",
+   "source": 0
+  },
+  {
+   "name": "Zendesk Inc.",
+   "purpose": "Customer communications",
+   "from": "list",
+   "quote": "Zendesk Inc. Customer communications Retail (R-Series) Retail (X-Series) eCom (C-Series) eCom (E-Series) Hospitality (K-Series) Hospitality (L-Series) Hospitality (G-Series) Loyalty B2B Payments USA",
+   "source": 0
+  },
+  {
+   "name": "Zuora, Inc.",
+   "catalog": "zuora",
+   "purpose": "Subscription services",
+   "from": "list",
+   "quote": "Zuora, Inc. Subscription services Hospitality (G-Series) USA",
+   "source": 0
+  }
+ ],
+ "lists": {
+  "trust": "https://www.lightspeedhq.com/security/",
+  "subprocessors": "https://www.lightspeedhq.com/legal/subprocessors/"
+ }
+}

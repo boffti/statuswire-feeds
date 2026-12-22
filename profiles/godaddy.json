@@ -1,0 +1,34 @@
+{
+ "id": "godaddy",
+ "domain": "godaddy.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://godaddy.com/",
+   "https://www.godaddy.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://godaddy.com/",
+   "https://www.godaddy.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://godaddy.com/",
+   "https://www.godaddy.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://godaddy.com/",
+   "https://www.godaddy.com/"
+  ]
+ },
+ "lists": {}
+}

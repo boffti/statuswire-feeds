@@ -1,0 +1,263 @@
+{
+ "id": "honeycomb",
+ "domain": "honeycomb.io",
+ "sources": [
+  {
+   "url": "https://www.honeycomb.io/",
+   "read": "2026-12-21",
+   "sha256": "8c7020ce475ed1b8734edcc0c95082e72b3d226dba069029a050ef4d0a9d8d0f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.honeycomb.io/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "4bb0631c2c146c63373a826438e23588cdc5ce2579bc3323a3f5e2425bc52399",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Honeycomb is the observability platform built for AI-era software. Fast queries, unified telemetry, and LLM observability. Used by Slack, Intercom, and Dropbox.",
+  "quote": "Honeycomb is the observability platform built for AI-era software. Fast queries, unified telemetry, and LLM observability. Used by Slack, Intercom, and Dropbox.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Used by Slack, Intercom, and Dropbox.",
+  "quote": "Used by Slack, Intercom, and Dropbox.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://honeycomb.io/",
+   "https://www.honeycomb.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud service provider and AI services. Customer may designate data residency upon signup.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud service provider and AI services. Customer may designate data residency upon signup. US, EU",
+   "source": 1
+  },
+  {
+   "name": "Ampcode",
+   "purpose": "Internal Engineering Tooling",
+   "location": "US",
+   "from": "list",
+   "quote": "Ampcode Internal Engineering Tooling US",
+   "source": 1
+  },
+  {
+   "name": "Amplitude",
+   "purpose": "User Experience Analytics",
+   "location": "US",
+   "from": "list",
+   "quote": "Amplitude User Experience Analytics US",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI Services",
+   "location": "US",
+   "from": "list",
+   "quote": "Anthropic AI Services US",
+   "source": 1
+  },
+  {
+   "name": "Asana",
+   "catalog": "asana",
+   "purpose": "Internal support collaboration",
+   "location": "US",
+   "from": "list",
+   "quote": "Asana Internal support collaboration US",
+   "source": 1
+  },
+  {
+   "name": "Braintrust Data",
+   "catalog": "braintrust",
+   "purpose": "User Experience Analytics",
+   "location": "US",
+   "from": "list",
+   "quote": "Braintrust Data User Experience Analytics US",
+   "source": 1
+  },
+  {
+   "name": "dbt Labs",
+   "purpose": "Business intelligence services",
+   "location": "US",
+   "from": "list",
+   "quote": "dbt Labs Business intelligence services US",
+   "source": 1
+  },
+  {
+   "name": "Dovetail",
+   "catalog": "dovetail",
+   "purpose": "User research and customer feedback software for the analysis, organization, and storage of research and feedback artifacts",
+   "location": "AUS",
+   "from": "list",
+   "quote": "Dovetail User research and customer feedback software for the analysis, organization, and storage of research and feedback artifacts AUS",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Business intelligence services",
+   "location": "US",
+   "from": "list",
+   "quote": "Fivetran Business intelligence services US",
+   "source": 1
+  },
+  {
+   "name": "Fluint",
+   "purpose": "Sales pipeline creation and acceleration",
+   "location": "US",
+   "from": "list",
+   "quote": "Fluint Sales pipeline creation and acceleration US",
+   "source": 1
+  },
+  {
+   "name": "Gong.io",
+   "catalog": "gong",
+   "purpose": "Sales conversation and revenue intelligence platform",
+   "location": "US",
+   "from": "list",
+   "quote": "Gong.io Sales conversation and revenue intelligence platform US",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Business applications, communication, and AI Services",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Business applications, communication, and AI Services US",
+   "source": 1
+  },
+  {
+   "name": "Incident.io",
+   "purpose": "Incident tracking and response",
+   "location": "EU",
+   "from": "list",
+   "quote": "Incident.io Incident tracking and response EU",
+   "source": 1
+  },
+  {
+   "name": "Kapa.ai",
+   "purpose": "AI-Powered help and information retrieval",
+   "location": "US",
+   "from": "list",
+   "quote": "Kapa.ai AI-Powered help and information retrieval US",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "purpose": "Internal Support Collaboration",
+   "location": "US",
+   "from": "list",
+   "quote": "Linear Internal Support Collaboration US",
+   "source": 1
+  },
+  {
+   "name": "Mode Analytics",
+   "purpose": "Business intelligence services",
+   "location": "US",
+   "from": "list",
+   "quote": "Mode Analytics Business intelligence services US",
+   "source": 1
+  },
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "purpose": "Internal Documentation and Collaboration",
+   "location": "US",
+   "from": "list",
+   "quote": "Notion Internal Documentation and Collaboration US",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI services",
+   "location": "US",
+   "from": "list",
+   "quote": "OpenAI AI services US",
+   "source": 1
+  },
+  {
+   "name": "PagerDuty (Jeli)",
+   "purpose": "Incident tracking and response",
+   "location": "US",
+   "from": "list",
+   "quote": "PagerDuty (Jeli) Incident tracking and response US",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Support Ticketing system. NOTE this vendor is only considered a subprocessor IF you provide telemetry data containing PII when submitting a customer support request ticket.",
+   "location": "US",
+   "from": "list",
+   "quote": "Pylon Support Ticketing system. NOTE this vendor is only considered a subprocessor IF you provide telemetry data containing PII when submitting a customer support request ticket. US",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer Relationship Management",
+   "location": "US",
+   "from": "list",
+   "quote": "Salesforce Customer Relationship Management US",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "Transactional emails and alerts",
+   "location": "US",
+   "from": "list",
+   "quote": "SendGrid Transactional emails and alerts US",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehousing services",
+   "location": "US",
+   "from": "list",
+   "quote": "Snowflake Data Warehousing services US",
+   "source": 1
+  },
+  {
+   "name": "Unblocked",
+   "purpose": "Internal Engineering AI Tooling",
+   "location": "US",
+   "from": "list",
+   "quote": "Unblocked Internal Engineering AI Tooling US",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "Workflow Automation",
+   "location": "US",
+   "from": "list",
+   "quote": "Zapier Workflow Automation US",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Virtual Meetings and Collaboration",
+   "location": "US",
+   "from": "list",
+   "quote": "Zoom Virtual Meetings and Collaboration US",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.honeycomb.io/subprocessors"
+ }
+}

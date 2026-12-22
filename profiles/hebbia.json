@@ -1,0 +1,43 @@
+{
+ "id": "hebbia",
+ "domain": "hebbia.ai",
+ "moved": "hebbia.com",
+ "sources": [
+  {
+   "url": "https://www.hebbia.com/",
+   "read": "2026-12-21",
+   "sha256": "1b2c978ba2b92bd52e728b4d52b059088e0054cec9a7dbad7da1e512eb66910f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The leading AI platform for finance, used by the world's leading asset managers, investment banks, law firms and Fortune 500 companies.",
+  "quote": "The leading AI platform for finance, used by the world's leading asset managers, investment banks, law firms and Fortune 500 companies.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The leading AI platform for finance, used by the world's leading asset managers, investment banks, law firms and Fortune 500 companies.",
+  "quote": "The leading AI platform for finance, used by the world's leading asset managers, investment banks, law firms and Fortune 500 companies.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hebbia.ai/",
+   "https://www.hebbia.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hebbia.ai/",
+   "https://www.hebbia.com/llms.txt",
+   "https://www.hebbia.com/legal/",
+   "https://www.hebbia.com/privacy/",
+   "https://www.hebbia.com/security/",
+   "https://www.hebbia.com/about/",
+   "https://www.hebbia.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

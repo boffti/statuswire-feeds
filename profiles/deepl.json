@@ -1,0 +1,49 @@
+{
+ "id": "deepl",
+ "domain": "deepl.com",
+ "sources": [
+  {
+   "url": "https://www.deepl.com/en",
+   "read": "2026-12-21",
+   "sha256": "43762043d22c4b6fa3af2ccbf09c68175fa5e9fd235130febea67ca94bbc1efa",
+   "how": "home"
+  },
+  {
+   "url": "https://www.deepl.com/en/privacy",
+   "read": "2026-12-21",
+   "sha256": "05d2c4ca22aeff5799c2ccb389926a51da3538c0babfc9f0765f10227a552eb5",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Explore our AI suite and get more done: Translate speech, text, and media, or integrate the DeepL API.",
+  "quote": "Explore our AI suite and get more done: Translate speech, text, and media, or integrate the DeepL API.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepl.com/",
+   "https://www.deepl.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepl.com/",
+   "https://www.deepl.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "prose",
+   "quote": "To protect our website, the data transfer between your browser and our servers is routed through Cloudflare's infrastructure in order to analyze whether it is an abusive attack.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.deepl.com/"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "fingerprint",
+ "domain": "fingerprint.com",
+ "sources": [
+  {
+   "url": "https://fingerprint.com/",
+   "read": "2026-12-21",
+   "sha256": "4b8734621b1bd8e2868f50edab6ba34d80ab83787130cf57a0b8856810b5c112",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The Fingerprint device intelligence platform works across web and mobile applications to identify all visitors with industry-leading accuracy — even if they’re anonymous.",
+  "quote": "The Fingerprint device intelligence platform works across web and mobile applications to identify all visitors with industry-leading accuracy — even if they’re anonymous.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fingerprint.com/",
+   "https://fingerprint.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fingerprint.com/",
+   "https://fingerprint.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fingerprint.com/",
+   "https://fingerprint.com/llms.txt",
+   "https://docs.fingerprint.com/docs/privacy-policy",
+   "https://fingerprint.com/security/",
+   "https://fingerprint.com/about-us/",
+   "https://fingerprint.com/sitemap-index.xml",
+   "https://fingerprint.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,146 @@
+{
+ "id": "kinsta",
+ "domain": "kinsta.com",
+ "sources": [
+  {
+   "url": "https://kinsta.com/",
+   "read": "2026-12-21",
+   "sha256": "c971541410dd8bea6692ea855b1f5749d6bb4b78feb737e3734ea4512b5beba8",
+   "how": "home"
+  },
+  {
+   "url": "https://kinsta.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "f34d30bd889d6d90e8491f28a80b7ce10a616603718f06fa3a74ccf36f15509c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Voted #1 WordPress Hosting Provider on G2. Enterprise-grade speed, security, and support. See what sets us apart with your first month free.",
+  "quote": "Voted #1 WordPress Hosting Provider on G2. Enterprise-grade speed, security, and support. See what sets us apart with your first month free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kinsta.com/",
+   "https://kinsta.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kinsta.com/",
+   "https://kinsta.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Security and performance",
+   "location": "Regional – Kinsta utilizes the Cloudflare Data Localization Suite. Data centers are located around the world. For additional information, please review Cloudflare’s commitment to GDPR compliance and their article on data localization .",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Kinsta Managed Hosting Sevalla Security and performance Regional – Kinsta utilizes the Cloudflare Data Localization Suite. Data centers are located around the world. For additional information, please review Cloudflare’s commitment to GDPR compliance and their article on data localization .",
+   "source": 1
+  },
+  {
+   "name": "Google LLC / Google Ireland Limited",
+   "purpose": "Hosting and security",
+   "location": "Customer’s Choice – Customers choose the data center where their Customer Applications will be hosted. Data centers are located around the world. Note : Kinsta’s analytics cluster, which processes IP addresses and other access log information from Client Applications, is hosted in the United States. For additional information, please review https://cloud.google.com/privacy/gdpr .",
+   "from": "list",
+   "quote": "Google LLC / Google Ireland Limited Kinsta Managed Hosting Sevalla Hosting and security Customer’s Choice – Customers choose the data center where their Customer Applications will be hosted. Data centers are located around the world. Note : Kinsta’s analytics cluster, which processes IP addresses and other access log information from Client Applications, is hosted in the United States. For",
+   "source": 1
+  },
+  {
+   "name": "Oracle America, Inc",
+   "purpose": "Hosting and security",
+   "location": "Customer’s Choice – Customers choose the data center where their Customer Applications will be hosted. Data centers are located around the world. Note : Kinsta’s analytics cluster, which processes IP addresses and other access log information from Client Applications, is hosted in the United States. For additional information, please review https://www.oracle.com/security/gdpr/ .",
+   "from": "list",
+   "quote": "Oracle America, Inc Kinsta Managed Hosting Sevalla Hosting and security Customer’s Choice – Customers choose the data center where their Customer Applications will be hosted. Data centers are located around the world. Note : Kinsta’s analytics cluster, which processes IP addresses and other access log information from Client Applications, is hosted in the United States. For additional information,",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "DNS services (Route 53)",
+   "location": "United States For additional information, please review https://aws.amazon.com/compliance/data-privacy/ .",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Kinsta Managed Hosting DNS services (Route 53) United States For additional information, please review https://aws.amazon.com/compliance/data-privacy/ .",
+   "source": 1
+  },
+  {
+   "name": "Clickhouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Analytics and log storage",
+   "location": "United States For additional information, please review https://trust.clickhouse.com/ .",
+   "from": "list",
+   "quote": "Clickhouse, Inc. Kinsta Managed Hosting Sevalla Analytics and log storage United States For additional information, please review https://trust.clickhouse.com/ .",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc.",
+   "catalog": "intercom",
+   "purpose": "Customer support and communication",
+   "location": "United States For additional information, please review https://www.intercom.com/legal/security-policy .",
+   "from": "list",
+   "quote": "Intercom, Inc. Kinsta Managed Hosting Sevalla Customer support and communication United States For additional information, please review https://www.intercom.com/legal/security-policy .",
+   "source": 1
+  },
+  {
+   "name": "Hubspot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "Customer support and communication",
+   "location": "United States For additional information, please review https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions .",
+   "from": "list",
+   "quote": "Hubspot, Inc. Kinsta Managed Hosting Sevalla Customer support and communication United States For additional information, please review https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions .",
+   "source": 1
+  },
+  {
+   "name": "Mailchannels Corporation",
+   "purpose": "Transmitting transactional emails",
+   "location": "Canada, United States For additional information, please review https://www.mailchannels.com/gdpr/ .",
+   "from": "list",
+   "quote": "Mailchannels Corporation Kinsta Managed Hosting Transmitting transactional emails Canada, United States For additional information, please review https://www.mailchannels.com/gdpr/ .",
+   "source": 1
+  },
+  {
+   "name": "Inactiv.com Media Solutions Private Limited and BlogVault Inc. d/b/a Migrate Guru",
+   "purpose": "Migrations",
+   "location": "European Union For additional information, please review https://migrateguru.com/gdpr/ .",
+   "from": "list",
+   "quote": "Inactiv.com Media Solutions Private Limited and BlogVault Inc. d/b/a Migrate Guru Kinsta Managed Hosting Migrations European Union For additional information, please review https://migrateguru.com/gdpr/ .",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI-powered tooling and analytics",
+   "location": "United States and Ireland For additional information, please review https://www.anthropic.com/legal/non-user-privacy-policy and https://www.anthropic.com/legal/data-processing-addendum .",
+   "from": "list",
+   "quote": "Anthropic, PBC Kinsta Managed Hosting Sevalla AI-powered tooling and analytics United States and Ireland For additional information, please review https://www.anthropic.com/legal/non-user-privacy-policy and https://www.anthropic.com/legal/data-processing-addendum .",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC / OpenAI Ireland Limited",
+   "catalog": "openai",
+   "purpose": "AI-powered tooling and analytics",
+   "location": "United States and Ireland For additional information, please review https://openai.com/policies/privacy-policy/ and https://openai.com/policies/data-processing-addendum/ .",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC / OpenAI Ireland Limited Kinsta Managed Hosting Sevalla AI-powered tooling and analytics United States and Ireland For additional information, please review https://openai.com/policies/privacy-policy/ and https://openai.com/policies/data-processing-addendum/ .",
+   "source": 1
+  },
+  {
+   "name": "Patchstack OÜ",
+   "purpose": "Security, vulnerability detection, and virtual patching",
+   "location": "United States and European Union For additional information, please review https://patchstack.com/privacy-policy and https://patchstack.com/terms-and-conditions/ .",
+   "from": "list",
+   "quote": "Patchstack OÜ Kinsta Managed Hosting Security, vulnerability detection, and virtual patching United States and European Union For additional information, please review https://patchstack.com/privacy-policy and https://patchstack.com/terms-and-conditions/ .",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.kinsta.com/",
+  "subprocessors": "https://kinsta.com/legal/subprocessors/"
+ }
+}

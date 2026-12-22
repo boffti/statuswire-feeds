@@ -1,0 +1,56 @@
+{
+ "id": "cartesia",
+ "domain": "cartesia.ai",
+ "sources": [
+  {
+   "url": "https://www.cartesia.ai/",
+   "read": "2026-12-21",
+   "sha256": "379d62fbaebf56759d42a32719c9a15caed46dda60143fbf7317efc10d0e533f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cartesia builds real-time voice AI: production voice agents, lifelike text-to-speech, and accurate speech-to-text in 49 languages.",
+  "quote": "Cartesia builds real-time voice AI: production voice agents, lifelike text-to-speech, and accurate speech-to-text in 49 languages.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cartesia.ai/",
+   "https://www.cartesia.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cartesia.ai/",
+   "https://www.cartesia.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cartesia.ai/",
+   "https://www.cartesia.ai/llms.txt",
+   "https://www.cartesia.ai/legal/privacy",
+   "https://trust.cartesia.ai/",
+   "https://www.cartesia.ai/company",
+   "https://www.cartesia.ai/sitemap-index.xml",
+   "https://www.cartesia.ai/sitemap-pages-es-0.xml",
+   "https://www.cartesia.ai/sitemap-pages-ja-0.xml",
+   "https://www.cartesia.ai/sitemap-pages-fr-0.xml",
+   "https://www.cartesia.ai/sitemap-pages-ko-0.xml",
+   "https://www.cartesia.ai/sitemap-pages-pt-0.xml",
+   "https://www.cartesia.ai/sitemap-pages-it-0.xml",
+   "https://www.cartesia.ai/sitemap-pages-0.xml",
+   "https://www.cartesia.ai/voices/library/sitemap.xml",
+   "https://www.cartesia.ai/sitemap-blog-0.xml",
+   "https://www.cartesia.ai/sitemap-learn-0.xml",
+   "https://www.cartesia.ai/sitemap-glossary-0.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.cartesia.ai/"
+ }
+}

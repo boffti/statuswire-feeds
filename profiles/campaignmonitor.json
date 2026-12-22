@@ -1,0 +1,55 @@
+{
+ "id": "campaignmonitor",
+ "domain": "campaignmonitor.com",
+ "sources": [
+  {
+   "url": "https://www.campaignmonitor.com/",
+   "read": "2026-12-21",
+   "sha256": "9170ae46a0d0ee477faa15493d8bab2448da8aeb68d99dcfbc3f92956044fae4",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Get results with email marketing. Gain loyal customers and manage customer journeys with our best-in-class email campaign software.",
+  "quote": "Get results with email marketing. Gain loyal customers and manage customer journeys with our best-in-class email campaign software.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://campaignmonitor.com/",
+   "https://www.campaignmonitor.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://campaignmonitor.com/",
+   "https://www.campaignmonitor.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://campaignmonitor.com/",
+   "https://www.campaignmonitor.com/llms.txt",
+   "https://www.campaignmonitor.com/trust/",
+   "https://www.campaignmonitor.com/company/",
+   "https://www.campaignmonitor.com/sitemap_index.xml",
+   "https://www.campaignmonitor.com/page-sitemap.xml",
+   "https://www.campaignmonitor.com/post-sitemap.xml",
+   "https://www.campaignmonitor.com/post-sitemap2.xml",
+   "https://www.campaignmonitor.com/resources-sitemap.xml",
+   "https://www.campaignmonitor.com/technicalguides-sitemap.xml",
+   "https://www.campaignmonitor.com/devresources-sitemap.xml",
+   "https://www.campaignmonitor.com/agencyresources-sitemap.xml",
+   "https://www.campaignmonitor.com/webinars-sitemap.xml",
+   "https://www.campaignmonitor.com/infographics-sitemap.xml",
+   "https://www.campaignmonitor.com/cmglossary-sitemap.xml",
+   "https://www.campaignmonitor.com/collections-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.campaignmonitor.com/trust/"
+ }
+}

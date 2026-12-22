@@ -1,0 +1,34 @@
+{
+ "id": "shift4",
+ "domain": "shift4.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://shift4.com/",
+   "https://www.shift4.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://shift4.com/",
+   "https://www.shift4.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://shift4.com/",
+   "https://www.shift4.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://shift4.com/",
+   "https://www.shift4.com/"
+  ]
+ },
+ "lists": {}
+}

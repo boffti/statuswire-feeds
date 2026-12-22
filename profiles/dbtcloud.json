@@ -1,0 +1,48 @@
+{
+ "id": "dbtcloud",
+ "domain": "getdbt.com",
+ "sources": [
+  {
+   "url": "https://www.getdbt.com/",
+   "read": "2026-12-21",
+   "sha256": "a058e6e9b08cf33b270e35b3c85dc55cd3f89bcf6db3bcc4f467ea52c1cbbf14",
+   "how": "home"
+  },
+  {
+   "url": "https://www.getdbt.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "18bddc3e3918d963824c0532e3e7a1ebd015ccb6c0ae31f7cf9c9391b8e012ac",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "dbt Labs empowers data teams to build reliable, governed data pipelines—accelerating analytics and AI initiatives with speed and confidence.",
+  "quote": "dbt Labs empowers data teams to build reliable, governed data pipelines—accelerating analytics and AI initiatives with speed and confidence.",
+  "source": 0
+ },
+ "audience": {
+  "value": "dbt is the standard for data transformation, letting data teams work like software engineers. dbt Labs builds dbt Core, dbt Fusion and the dbt platform, used by tens of thousands of teams to build, test and document analytics code.",
+  "quote": "dbt is the standard for data transformation, letting data teams work like software engineers. dbt Labs builds dbt Core, dbt Fusion and the dbt platform, used by tens of thousands of teams to build, test and document analytics code.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getdbt.com/",
+   "https://www.getdbt.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getdbt.com/",
+   "https://www.getdbt.com/llms.txt",
+   "https://www.getdbt.com/cloud/privacy-policy",
+   "https://www.getdbt.com/security",
+   "https://www.getdbt.com/dbt-labs/about-us",
+   "https://www.getdbt.com/sitemap.xml",
+   "https://www.getdbt.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

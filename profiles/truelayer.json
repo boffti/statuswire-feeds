@@ -1,0 +1,43 @@
+{
+ "id": "truelayer",
+ "domain": "truelayer.com",
+ "sources": [
+  {
+   "url": "https://truelayer.com/",
+   "read": "2026-12-21",
+   "sha256": "8c7ea8a65cc40304eef94e3641c8bb6b09ba4ad357f4249a4203b2f8d0abcdc3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "We power faster and safer online payments with our open banking payments network. Onboard users, accept payments & make payouts in seconds. Learn more today.",
+  "quote": "We power faster and safer online payments with our open banking payments network. Onboard users, accept payments & make payouts in seconds. Learn more today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://truelayer.com/",
+   "https://truelayer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://truelayer.com/",
+   "https://truelayer.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://truelayer.com/",
+   "https://truelayer.com/llms.txt",
+   "https://truelayer.com/legal/employee-privacy/",
+   "https://truelayer.com/security/",
+   "https://truelayer.com/about/",
+   "https://truelayer.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

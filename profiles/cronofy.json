@@ -1,0 +1,42 @@
+{
+ "id": "cronofy",
+ "domain": "cronofy.com",
+ "sources": [
+  {
+   "url": "https://www.cronofy.com/",
+   "read": "2026-12-21",
+   "sha256": "8a5a310395e0060149f0bb5cde449f92105fa58bfb6743a1133d2c397835dafb",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Add native calendar sync, scheduling and meeting transcription to your product on one integration. The infrastructure behind 450+ SaaS products.",
+  "quote": "Add native calendar sync, scheduling and meeting transcription to your product on one integration. The infrastructure behind 450+ SaaS products.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cronofy.com/",
+   "https://www.cronofy.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cronofy.com/",
+   "https://www.cronofy.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cronofy.com/",
+   "https://www.cronofy.com/llms.txt",
+   "https://www.cronofy.com/privacy",
+   "https://www.cronofy.com/about",
+   "https://www.cronofy.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

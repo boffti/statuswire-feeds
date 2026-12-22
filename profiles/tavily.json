@@ -1,0 +1,47 @@
+{
+ "id": "tavily",
+ "domain": "tavily.com",
+ "sources": [
+  {
+   "url": "https://www.tavily.com/",
+   "read": "2026-12-21",
+   "sha256": "ca8b8222c170b2134dd11060128a1b4bebbbeb8650b4a07c14ba613494c404ad",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.tavily.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "0c49fca036b93387e9d8fd949c10327e5e234061eab73ca279187aa0dd1ef32b",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Tavily is the real‑time search engine built for AI agents scaling from prototype to production. Get high-quality, fresh, structured web context from one API.",
+  "quote": "Tavily is the real‑time search engine built for AI agents scaling from prototype to production. Get high-quality, fresh, structured web context from one API.",
+  "source": 0
+ },
+ "audience": {
+  "value": "This index helps agents and developers find the right Tavily doc fast.",
+  "quote": "This index helps agents and developers find the right Tavily doc fast.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tavily.com/",
+   "https://www.tavily.com/llms.txt",
+   "https://www.tavily.com/privacy",
+   "https://trust.tavily.com/",
+   "https://www.tavily.com/about",
+   "https://tavily.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.tavily.com/"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "spacelift",
+ "domain": "spacelift.io",
+ "sources": [
+  {
+   "url": "https://spacelift.io/",
+   "read": "2026-12-21",
+   "sha256": "ae9c456c8a148ef8c79529f55426c0ef9392bfbc4aee2411fa7095e9acb58a64",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Spacelift helps orchestrate your entire infrastructure pipeline (Terraform, OpenTofu, Ansible and more) to deliver secure, cost-effective, and high-performance infrastructure.",
+  "quote": "Spacelift helps orchestrate your entire infrastructure pipeline (Terraform, OpenTofu, Ansible and more) to deliver secure, cost-effective, and high-performance infrastructure.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Spacelift helps orchestrate your entire infrastructure pipeline (Terraform, OpenTofu, Ansible and more) to deliver secure, cost-effective, and high-performance infrastructure.",
+  "quote": "Spacelift helps orchestrate your entire infrastructure pipeline (Terraform, OpenTofu, Ansible and more) to deliver secure, cost-effective, and high-performance infrastructure.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://spacelift.io/",
+   "https://spacelift.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://spacelift.io/",
+   "https://spacelift.io/llms.txt",
+   "https://docs.spacelift.io/legal/privacy",
+   "https://trust.spacelift.io/",
+   "https://spacelift.io/security",
+   "https://spacelift.io/about-us",
+   "https://spacelift.io/sitemap.xml",
+   "https://spacelift.io/sitemap-0.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.spacelift.io/"
+ }
+}

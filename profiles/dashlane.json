@@ -1,0 +1,380 @@
+{
+ "id": "dashlane",
+ "domain": "dashlane.com",
+ "sources": [
+  {
+   "url": "https://www.dashlane.com/",
+   "read": "2026-12-21",
+   "sha256": "38ea81628987125fdaeb6492be9802eed1800ed3dc730531774c8f7fe200d832",
+   "how": "home"
+  },
+  {
+   "url": "https://www.dashlane.com/privacy/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "0be72e9c0599185e986235f56b7571089ae21a1a16b17913e853381f7e716756",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Prevent credential breaches with Dashlane. Proactive credential security and password management for organizations, recognized by GigaOm as a Leader.",
+  "quote": "Prevent credential breaches with Dashlane. Proactive credential security and password management for organizations, recognized by GigaOm as a Leader.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Proactive credential security and password management for organizations, recognized by GigaOm as a Leader.",
+  "quote": "Proactive credential security and password management for organizations, recognized by GigaOm as a Leader.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dashlane.com/",
+   "https://www.dashlane.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon WebServices, Inc. (AWS)",
+   "catalog": "aws",
+   "purpose": "Storage and processing of encrypted Secured Data.",
+   "location": "Ireland, Germany",
+   "from": "list",
+   "quote": "Amazon WebServices, Inc. (AWS) Ireland, Germany Storage and processing of encrypted Secured Data.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Cloudfront (AWS)",
+   "catalog": "aws",
+   "purpose": "Delivery of encrypted Secured Data and logs to user devices.",
+   "location": "Global, based on user location",
+   "from": "list",
+   "quote": "Amazon Cloudfront (AWS) Global, based on user location Delivery of encrypted Secured Data and logs to user devices.",
+   "source": 1
+  },
+  {
+   "name": "Ada Support, Inc.",
+   "purpose": "User support",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Ada Support, Inc. Canada User support",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Storage of user databases",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "AWS Ireland Storage of user databases",
+   "source": 1
+  },
+  {
+   "name": "Intersections, LLC",
+   "purpose": "VPN (select plans)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intersections, LLC United States VPN (select plans)",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid, Inc.",
+   "purpose": "Email campaign manager",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid, Inc. United States Email campaign manager",
+   "source": 1
+  },
+  {
+   "name": "Spycloud, Inc.",
+   "purpose": "Dark web monitoring (select plans)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Spycloud, Inc. United States Dark web monitoring (select plans)",
+   "source": 1
+  },
+  {
+   "name": "Vonage, Inc.",
+   "purpose": "2FA verification",
+   "location": "United States, UK, Netherlands",
+   "from": "list",
+   "quote": "Vonage, Inc. United States, UK, Netherlands 2FA verification",
+   "source": 1
+  },
+  {
+   "name": "ZenDesk, Inc.",
+   "purpose": "User support platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "ZenDesk, Inc. United States User support platform",
+   "source": 1
+  },
+  {
+   "name": "Checkout Ltd.",
+   "purpose": "Payment processor",
+   "location": "France, United States",
+   "from": "list",
+   "quote": "Checkout Ltd. France, United States Payment processor",
+   "source": 1
+  },
+  {
+   "name": "Paypal, Inc.",
+   "catalog": "paypal",
+   "purpose": "Payment processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Paypal, Inc. United States Payment processor",
+   "source": 1
+  },
+  {
+   "name": "ProcessOut, Inc.",
+   "purpose": "Payment router",
+   "location": "France, United States",
+   "from": "list",
+   "quote": "ProcessOut, Inc. France, United States Payment router",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. United States Payment processor",
+   "source": 1
+  },
+  {
+   "name": "Adjust, Inc.",
+   "catalog": "adjust",
+   "purpose": "Mobile analytics (crash reporting)",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Adjust, Inc. Germany Mobile analytics (crash reporting)",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc.",
+   "purpose": "Site analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, Inc. United States Site analytics",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. d/b/a Sentry",
+   "catalog": "sentry",
+   "purpose": "Mobile analytics (crash reporting)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. d/b/a Sentry United States Mobile analytics (crash reporting)",
+   "source": 1
+  },
+  {
+   "name": "Enterpret, Inc.",
+   "purpose": "User feedback",
+   "location": "United States",
+   "from": "list",
+   "quote": "Enterpret, Inc. United States User feedback",
+   "source": 1
+  },
+  {
+   "name": "Great Question, Inc.",
+   "purpose": "User feedback",
+   "location": "United States",
+   "from": "list",
+   "quote": "Great Question, Inc. United States User feedback",
+   "source": 1
+  },
+  {
+   "name": "Braze, Inc.",
+   "catalog": "braze",
+   "purpose": "Engagement and marketing platform (B2B only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Braze, Inc. United States Engagement and marketing platform (B2B only)",
+   "source": 1
+  },
+  {
+   "name": "Calendly, LLC",
+   "catalog": "calendly",
+   "purpose": "Meetings management (B2B)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Calendly, LLC United States Meetings management (B2B)",
+   "source": 1
+  },
+  {
+   "name": "Gong.io Ltd.",
+   "catalog": "gong",
+   "purpose": "Sales call recording (B2B only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gong.io Ltd. United States Sales call recording (B2B only)",
+   "source": 1
+  },
+  {
+   "name": "LeanData, Inc",
+   "purpose": "Scheduling software and Sales automation (B2B only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "LeanData, Inc United States Scheduling software and Sales automation (B2B only)",
+   "source": 1
+  },
+  {
+   "name": "Marketo, Inc.",
+   "purpose": "Engagement and marketing platform (B2B only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Marketo, Inc. United States Engagement and marketing platform (B2B only)",
+   "source": 1
+  },
+  {
+   "name": "Qualified.com, Inc.",
+   "catalog": "qualified",
+   "purpose": "Conversational marketing and sales platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Qualified.com, Inc. United States Conversational marketing and sales platform",
+   "source": 1
+  },
+  {
+   "name": "Rattle Software",
+   "purpose": "Revenue operations and workflow automation platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rattle Software United States Revenue operations and workflow automation platform",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer Relationship Management platform (B2B only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. United States Customer Relationship Management platform (B2B only)",
+   "source": 1
+  },
+  {
+   "name": "Sprout Social",
+   "catalog": "sproutsocial",
+   "purpose": "Social media management platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sprout Social United States Social media management platform",
+   "source": 1
+  },
+  {
+   "name": "Vitally, Inc.",
+   "purpose": "Customer Success platform (B2B only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vitally, Inc. United States Customer Success platform (B2B only)",
+   "source": 1
+  },
+  {
+   "name": "Wingify",
+   "purpose": "Experience optimization and behavioral analytics platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Wingify United States Experience optimization and behavioral analytics platform",
+   "source": 1
+  },
+  {
+   "name": "ZoomInfo, Inc.",
+   "catalog": "zoominfo",
+   "purpose": "Contact management (B2B only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "ZoomInfo, Inc. United States Contact management (B2B only)",
+   "source": 1
+  },
+  {
+   "name": "Bill.com, LLC",
+   "purpose": "Invoicing system",
+   "location": "United States",
+   "from": "list",
+   "quote": "Bill.com, LLC United States Invoicing system",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Site and system security and monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. United States Site and system security and monitoring",
+   "source": 1
+  },
+  {
+   "name": "Docusign, Inc.",
+   "purpose": "Signature management (B2B only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Docusign, Inc. United States Signature management (B2B only)",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc.",
+   "purpose": "Email, document, and storage provider",
+   "location": "United States, France",
+   "from": "list",
+   "quote": "Google, Inc. United States, France Email, document, and storage provider",
+   "source": 1
+  },
+  {
+   "name": "Greenhouse",
+   "catalog": "greenhouse",
+   "purpose": "Recruitment platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Greenhouse United States Recruitment platform",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn Corporation",
+   "catalog": "linkedin",
+   "purpose": "Recruitment platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "LinkedIn Corporation United States Recruitment platform",
+   "source": 1
+  },
+  {
+   "name": "Netsuite, Inc.",
+   "purpose": "Accounting system",
+   "location": "United States",
+   "from": "list",
+   "quote": "Netsuite, Inc. United States Accounting system",
+   "source": 1
+  },
+  {
+   "name": "Pennylane, SAS",
+   "purpose": "Accounting system",
+   "location": "France",
+   "from": "list",
+   "quote": "Pennylane, SAS France Accounting system",
+   "source": 1
+  },
+  {
+   "name": "Slack, Inc.",
+   "catalog": "slack",
+   "purpose": "Communication tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack, Inc. United States Communication tool",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Video conference provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. United States Video conference provider",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.dashlane.com/",
+  "subprocessors": "https://www.dashlane.com/privacy/subprocessors"
+ }
+}

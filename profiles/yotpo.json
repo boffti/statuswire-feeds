@@ -1,0 +1,266 @@
+{
+ "id": "yotpo",
+ "domain": "yotpo.com",
+ "sources": [
+  {
+   "url": "https://www.yotpo.com/",
+   "read": "2026-12-21",
+   "sha256": "22b1c959e3bf1c8e2842cf739a5cd098bf71c890743735f19c69692b4099a0b8",
+   "how": "home"
+  },
+  {
+   "url": "https://www.yotpo.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "4f86a63cdc3d19edc5ec2789f430a9935b7e8feea0f7761b2a9e36b5b08682fe",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.yotpo.com/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "142caee4ba01b8098d8c4819c1facda1deae0a7ec290b658dee5ea03b6c0117c",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Drive eCommerce growth with Yotpo. Build loyalty programs, collect reviews, and boost AI visibility to get found, earn trust, and turn shoppers into advocates.",
+  "quote": "Drive eCommerce growth with Yotpo. Build loyalty programs, collect reviews, and boost AI visibility to get found, earn trust, and turn shoppers into advocates.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Yotpo is an eCommerce retention and AI-visibility platform that helps brands get found, earn trust, and turn one-time shoppers into repeat customers and advocates.",
+  "quote": "Yotpo is an eCommerce retention and AI-visibility platform that helps brands get found, earn trust, and turn one-time shoppers into repeat customers and advocates.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://yotpo.com/",
+   "https://www.yotpo.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud computing / storage provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud computing / storage provider USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Akamai Technologies Israel Ltd.",
+   "catalog": "akamai",
+   "purpose": "CDN",
+   "location": "Israel",
+   "from": "list",
+   "quote": "Akamai Technologies Israel Ltd. CDN Israel EU & UK Adequacy Decision",
+   "source": 2
+  },
+  {
+   "name": "Edgecast Inc.",
+   "purpose": "CDN",
+   "location": "USA",
+   "from": "list",
+   "quote": "Edgecast Inc. CDN USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Salesforce.com, inc.",
+   "catalog": "salesforce",
+   "purpose": "Ticketing and support services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce.com, inc. Ticketing and support services USA Standard Contractual Clauses/PDF",
+   "source": 2
+  },
+  {
+   "name": "SendGrid Inc.",
+   "purpose": "Email communication with End-Users",
+   "location": "USA",
+   "from": "list",
+   "quote": "SendGrid Inc. Email communication with End-Users USA Standard Contractual Clauses/PDF",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Data warehouse USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Gearset Ltd.",
+   "purpose": "Backup services for Salesforce",
+   "location": "UK",
+   "from": "list",
+   "quote": "Gearset Ltd. Backup services for Salesforce UK EU & UK Adequacy Decision",
+   "source": 2
+  },
+  {
+   "name": "Coralogix, Inc.",
+   "purpose": "Log aggregation and correlation",
+   "location": "Israel",
+   "from": "list",
+   "quote": "Coralogix, Inc. Log aggregation and correlation Israel EU & UK Adequacy Decision",
+   "source": 2
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "Product functionality and internal services.",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI, LLC Product functionality and internal services. USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Quack AI, Inc.",
+   "purpose": "Support and knowledge automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Quack AI, Inc. Support and knowledge automation USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Click House, Inc",
+   "purpose": "Data warehouse",
+   "location": "USA",
+   "from": "list",
+   "quote": "Click House, Inc Data warehouse USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Ask-AI Technologies Inc.(Mosaic AI)",
+   "purpose": "Ticket resolution, knowledge generation, case intelligence, support operations",
+   "location": "USA",
+   "from": "list",
+   "quote": "Ask-AI Technologies Inc.(Mosaic AI) Ticket resolution, knowledge generation, case intelligence, support operations USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Anthropic, PBC (Claude)",
+   "catalog": "anthropic",
+   "purpose": "Product functionality and internal automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic, PBC (Claude) Product functionality and internal automation USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Google LLC (Gemini)",
+   "catalog": "gemini",
+   "purpose": "Product functionality and internal automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC (Gemini) Product functionality and internal automation USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "n8n GmbH",
+   "purpose": "Data flow integration and automation",
+   "location": "Germany",
+   "from": "list",
+   "quote": "n8n GmbH Data flow integration and automation Germany EU-based entity",
+   "source": 2
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "Data flow integration and automation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Workato, Inc. Data flow integration and automation USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Pylon Labs, Inc.",
+   "catalog": "pylon",
+   "purpose": "Customer support platform (ticketing and support communications)",
+   "location": "EU",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. Customer support platform (ticketing and support communications) EU EU-based entity",
+   "source": 2
+  },
+  {
+   "name": "Kaltura Inc.",
+   "catalog": "kaltura",
+   "purpose": "Video hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Kaltura Inc. Video hosting USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Peaberry Software Inc. (Customer.io)",
+   "catalog": "customerio",
+   "purpose": "Email service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Peaberry Software Inc. (Customer.io) Email service provider USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Targetbay, Inc.",
+   "purpose": "Provides syndication services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Targetbay, Inc. Provides syndication services USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Kaltura inc.",
+   "catalog": "kaltura",
+   "purpose": "Video hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Kaltura inc. Video hosting USA Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "SMSBump Limited",
+   "purpose": "SMSBump headquarters, includes development, sales and customer success teams",
+   "location": "Bulgaria",
+   "from": "list",
+   "quote": "SMSBump Limited SMSBump headquarters, includes development, sales and customer success teams Bulgaria EU-based entity",
+   "source": 2
+  },
+  {
+   "name": "Alfa Business Outsourcing Philippines Inc DBA Teams.ph",
+   "purpose": "Provides customer support and human moderation (as applicable) services to Yotpo’s Merchants and Shoppers",
+   "location": "Philippines",
+   "from": "list",
+   "quote": "Alfa Business Outsourcing Philippines Inc DBA Teams.ph Provides customer support and human moderation (as applicable) services to Yotpo’s Merchants and Shoppers Philippines Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Support Enterprises Inc.",
+   "purpose": "Provides customer support and human moderation (as applicable) services to Yotpo’s Merchants and Shoppers",
+   "location": "Philippines",
+   "from": "list",
+   "quote": "Support Enterprises Inc. Provides customer support and human moderation (as applicable) services to Yotpo’s Merchants and Shoppers Philippines Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Channel Information Technology Support and Leasing Services Corp",
+   "purpose": "Provides customer support and human moderation (as applicable) services to Yotpo’s Merchants and Shoppers",
+   "location": "Philippines",
+   "from": "list",
+   "quote": "Channel Information Technology Support and Leasing Services Corp Provides customer support and human moderation (as applicable) services to Yotpo’s Merchants and Shoppers Philippines Standard Contractual Clauses",
+   "source": 2
+  },
+  {
+   "name": "Hire Horatio, LLC",
+   "purpose": "Provides customer success and support services to Yotpo’s Merchants and Shoppers",
+   "location": "Dominican Republic",
+   "from": "list",
+   "quote": "Hire Horatio, LLC Provides customer success and support services to Yotpo’s Merchants and Shoppers Dominican Republic Standard Contractual Clauses",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.yotpo.com/subprocessors/"
+ }
+}

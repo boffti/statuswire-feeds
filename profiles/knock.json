@@ -1,0 +1,245 @@
+{
+ "id": "knock",
+ "domain": "knock.app",
+ "sources": [
+  {
+   "url": "https://knock.app/",
+   "read": "2026-12-21",
+   "sha256": "e78ab90303d13459156104fc8ef7cc2ad89e0b5897ce6060d16e8e51a145861c",
+   "how": "home"
+  },
+  {
+   "url": "https://knock.app/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "314b8a7f4a52c56936c88316edfd944e134f43038088b7e357e5fddc0aff42ad",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Knock is agentic customer engagement infrastructure to grow faster. Ship cross-channel lifecycle and transactional messaging from your favorite agent.",
+  "quote": "Knock is agentic customer engagement infrastructure to grow faster. Ship cross-channel lifecycle and transactional messaging from your favorite agent.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://knock.app/",
+   "https://knock.app/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and infrastructure provider",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud hosting and infrastructure provider USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse Cloud, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Database hosting",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "ClickHouse Cloud, Inc. Database hosting USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Cloud hosting and DNS",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Cloud hosting and DNS USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Infrastructure Monitoring",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Datadog, Inc. Infrastructure Monitoring USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data pipeline and integration platform",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Fivetran Data pipeline and integration platform USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Support services for Sales",
+   "location": "USA",
+   "from": "list",
+   "quote": "Intercom Support services for Sales USA",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "purpose": "Feature flags used for software rollout",
+   "location": "USA",
+   "from": "list",
+   "quote": "LaunchDarkly Feature flags used for software rollout USA",
+   "source": 1
+  },
+  {
+   "name": "MongoDB (Atlas)",
+   "catalog": "mongodb",
+   "purpose": "Database hosting",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "MongoDB (Atlas) Database hosting USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Omni",
+   "purpose": "Business intelligence platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Omni Business intelligence platform USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "purpose": "Usage-based billing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Orb Usage-based billing USA",
+   "source": 1
+  },
+  {
+   "name": "Prequel",
+   "purpose": "Data sharing platform",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Prequel Data sharing platform USA; EU",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Product analytics platform",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "PostHog Product analytics platform USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Postmark (ActiveCampaign)",
+   "catalog": "activecampaign",
+   "purpose": "Application Email Service",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Postmark (ActiveCampaign) Application Email Service USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Customer support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pylon Customer support USA",
+   "source": 1
+  },
+  {
+   "name": "Resend",
+   "catalog": "resend",
+   "purpose": "Email provider",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Resend Email provider USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Sentry, Inc.",
+   "catalog": "sentry",
+   "purpose": "Software error tracking",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Sentry, Inc. Software error tracking USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Support services (messaging)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Support services (messaging) USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe Payment processing USA",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer",
+   "purpose": "Search indexing for workspace content",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Turbopuffer Search indexing for workspace content USA; EU",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Cloud hosting and AI gateway",
+   "location": "USA; EU",
+   "from": "list",
+   "quote": "Vercel Cloud hosting and AI gateway USA; EU",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "Enterprise authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "WorkOS Enterprise authentication USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.knock.app/",
+  "subprocessors": "https://knock.app/legal/subprocessors"
+ }
+}

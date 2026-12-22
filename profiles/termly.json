@@ -1,0 +1,356 @@
+{
+ "id": "termly",
+ "domain": "termly.io",
+ "sources": [
+  {
+   "url": "https://termly.io/",
+   "read": "2026-12-21",
+   "sha256": "1625e6e3da03c7e6f9b56c7582aa5e461deb0d359080021f7f3db1b574170dba",
+   "how": "home"
+  },
+  {
+   "url": "https://termly.io/our-sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "4da31f5a56e31a299d9563e2345e68625d00486cb1fadff5dec71d54630ff8c7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Termly is your all-in-one compliance solution for data privacy laws worldwide. Privacy policy generator, cookie consent, terms, and more.",
+  "quote": "Termly is your all-in-one compliance solution for data privacy laws worldwide. Privacy policy generator, cookie consent, terms, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://termly.io/",
+   "https://termly.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://termly.io/",
+   "https://termly.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Accuranker",
+   "purpose": "Search Engine Optimization",
+   "location": "Denmark",
+   "from": "list",
+   "quote": "Accuranker Denmark Search Engine Optimization [email protected] –",
+   "source": 1
+  },
+  {
+   "name": "Ahrefs",
+   "purpose": "Search Engine Optimization",
+   "location": "Singapore",
+   "from": "list",
+   "quote": "Ahrefs Singapore Search Engine Optimization [email protected] –",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Hosting",
+   "location": "USA, Washington",
+   "from": "list",
+   "quote": "Amazon Web Services USA, Washington Hosting Contact Portal AWS Security Center",
+   "source": 1
+  },
+  {
+   "name": "Appcues",
+   "catalog": "appcues",
+   "purpose": "Improve products & services",
+   "location": "USA, Massachusetts",
+   "from": "list",
+   "quote": "Appcues USA, Massachusetts Improve products & services [email protected] Appcues Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Corporation",
+   "catalog": "atlassian",
+   "purpose": "Improve products & services",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Atlassian Corporation Australia Improve products & services [email protected] Atlassian Trust Center",
+   "source": 1
+  },
+  {
+   "name": "BareMetrics",
+   "purpose": "Business metrics and reporting",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "BareMetrics USA, California Business metrics and reporting [email protected] BareMetrics Security page",
+   "source": 1
+  },
+  {
+   "name": "BigQuery",
+   "purpose": "Combines data to create summary of user actions",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "BigQuery USA, California Combines data to create summary of user actions Google privacy portal Google Cloud Security Center",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Proxy server, authentication",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Cloudflare, Inc. USA, California Proxy server, authentication [email protected] [email protected] Cloudflare Compliance Center Cloudflare Transparency report",
+   "source": 1
+  },
+  {
+   "name": "CyberComply",
+   "purpose": "DSAR Management",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "CyberComply United Kingdom DSAR Management [email protected] CyberComply Security Page",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Application performance, metrics aggregation, displaying data and alerting",
+   "location": "USA, New York",
+   "from": "list",
+   "quote": "Datadog USA, New York Application performance, metrics aggregation, displaying data and alerting [email protected] Datadog Security Center",
+   "source": 1
+  },
+  {
+   "name": "Fellow",
+   "catalog": "fellow",
+   "purpose": "Work Management",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Fellow USA, California Work Management [email protected] Fellow Security & Compliance Center",
+   "source": 1
+  },
+  {
+   "name": "G2.com",
+   "purpose": "Customer review collection and review status verification (in-app review prompts)",
+   "location": "USA, Illinois",
+   "from": "list",
+   "quote": "G2.com USA, Illinois Customer review collection and review status verification (in-app review prompts) [email protected] G2 legal center",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Analytics and advertising Communications Single Sign-On authentication",
+   "location": "USA, Wisconsin",
+   "from": "list",
+   "quote": "Google LLC USA, Wisconsin Analytics and advertising Communications Single Sign-On authentication Google privacy portal Google Cloud Security Center",
+   "source": 1
+  },
+  {
+   "name": "Heap",
+   "catalog": "heap",
+   "purpose": "Analyze user behavior",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Heap USA, California Analyze user behavior [email protected] Heap Security Center",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Customer Relationship Management",
+   "location": "USA, New Hampshire",
+   "from": "list",
+   "quote": "Hubspot USA, New Hampshire Customer Relationship Management [email protected] Hubspot Security Center",
+   "source": 1
+  },
+  {
+   "name": "Impact Tech",
+   "purpose": "Referral network management",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Impact Tech USA, California Referral network management [email protected] [email protected]",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Provide Customer Service",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Intercom USA, California Provide Customer Service [email protected] Intercom Security Page",
+   "source": 1
+  },
+  {
+   "name": "Looker Studio (formerly Google Data Studio)",
+   "purpose": "Combines data to create summary of user actions",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Looker Studio (formerly Google Data Studio) USA, California Combines data to create summary of user actions Google privacy portal Google Cloud Security Center",
+   "source": 1
+  },
+  {
+   "name": "Microsoft 365 Exchange Online",
+   "catalog": "m365",
+   "purpose": "Email hosting and mail services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft 365 Exchange Online USA Email hosting and mail services Microsoft privacy portal Microsoft Service Trust Portal",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Ads",
+   "purpose": "Search Engine advertising",
+   "location": "USA, Washington",
+   "from": "list",
+   "quote": "Microsoft Ads USA, Washington Search Engine advertising Microsoft privacy portal Microsoft Service Trust Portal",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Entra",
+   "purpose": "SSO and identity provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Entra USA SSO and identity provider Microsoft privacy portal Microsoft Service Trust Portal",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Clarity",
+   "purpose": "Search Engine Optimization",
+   "location": "USA, Washington",
+   "from": "list",
+   "quote": "Microsoft Clarity USA, Washington Search Engine Optimization Microsoft privacy portal Microsoft Service Trust Portal",
+   "source": 1
+  },
+  {
+   "name": "Microsoft SharePoint/OneDrive",
+   "purpose": "File storage and collaboration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft SharePoint/OneDrive USA File storage and collaboration Microsoft privacy portal Microsoft privacy portal",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Teams",
+   "purpose": "Team communication and video conferencing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Teams USA Team communication and video conferencing Microsoft privacy portal Microsoft privacy portal",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel",
+   "catalog": "mixpanel",
+   "purpose": "Analyze user behavior",
+   "location": "USA, California (data hosted in the Netherlands)",
+   "from": "list",
+   "quote": "Mixpanel USA, California (data hosted in the Netherlands) Analyze user behavior [email protected] Mixpanel Security Overview Mixpanel Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "purpose": "Dashboards to improve Customer Service",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Retool USA, California Dashboards to improve Customer Service [email protected] Retool Security Page",
+   "source": 1
+  },
+  {
+   "name": "Semrush",
+   "purpose": "Search Engine Optimization",
+   "location": "USA, Massachusetts",
+   "from": "list",
+   "quote": "Semrush USA, Massachusetts Search Engine Optimization [email protected] Semrush Security Center",
+   "source": 1
+  },
+  {
+   "name": "SendGrid, Inc.",
+   "purpose": "Marketing and product communications",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "SendGrid, Inc. USA, California Marketing and product communications [email protected] SendGrid Security Center",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error monitoring",
+   "location": "USA, Wisconsin",
+   "from": "list",
+   "quote": "Sentry USA, Wisconsin Error monitoring [email protected] Sentry Security Center",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Communications",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Slack USA, California Communications [email protected] Slack Security Center",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payments and refunds processing",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Stripe USA, California Payments and refunds processing [email protected] Stripe Security Documentation",
+   "source": 1
+  },
+  {
+   "name": "Trello",
+   "catalog": "trello",
+   "purpose": "Work Management",
+   "location": "USA, New York",
+   "from": "list",
+   "quote": "Trello USA, New York Work Management [email protected] Trello Security Center",
+   "source": 1
+  },
+  {
+   "name": "Userflow",
+   "purpose": "Product onboarding and user guidance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Userflow USA Product onboarding and user guidance [email protected] Userflow Security",
+   "source": 1
+  },
+  {
+   "name": "WPEngine",
+   "purpose": "Website hosting",
+   "location": "USA, Texas",
+   "from": "list",
+   "quote": "WPEngine USA, Texas Website hosting [email protected] WPEngine Security Practices",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "Improve products & services",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Zapier USA, California Improve products & services [email protected] Zapier Security & Compliance",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk USA Customer support platform [email protected] Zendesk Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Communications",
+   "location": "USA, California",
+   "from": "list",
+   "quote": "Zoom USA, California Communications [email protected] Zoom Trust Center",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://termly.io/our-sub-processors/"
+ }
+}

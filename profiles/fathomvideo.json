@@ -1,0 +1,39 @@
+{
+ "id": "fathomvideo",
+ "domain": "fathom.video",
+ "moved": "fathom.ai",
+ "sources": [
+  {
+   "url": "https://www.fathom.ai/",
+   "read": "2026-12-21",
+   "sha256": "ef6b61f9a26a313bb909d62081211df4aa1d69dd2060ae1860886d74cc1da1fc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Fathom captures, transcribes, and summarizes Zoom, Google Meet, and Microsoft Teams calls. Free for individuals, with AI-powered CRM updates for teams.",
+  "quote": "Fathom captures, transcribes, and summarizes Zoom, Google Meet, and Microsoft Teams calls. Free for individuals, with AI-powered CRM updates for teams.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Free for individuals, with AI-powered CRM updates for teams.",
+  "quote": "Free for individuals, with AI-powered CRM updates for teams.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fathom.video/",
+   "https://www.fathom.ai/llms.txt",
+   "https://www.fathom.ai/privacy",
+   "https://www.fathom.ai/about-us",
+   "https://www.fathom.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

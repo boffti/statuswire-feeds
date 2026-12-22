@@ -1,0 +1,44 @@
+{
+ "id": "singlestore",
+ "domain": "singlestore.com",
+ "sources": [
+  {
+   "url": "https://www.singlestore.com/",
+   "read": "2026-12-21",
+   "sha256": "bebfca10c93fa13729041ffd316ea5cfd4b8aa5776c8539c892cfe7aa1bd1201",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "SingleStore is the new database for applications and AI agents: run transactions, analytics, vector and full-text search on one copy of your live data.",
+  "quote": "SingleStore is the new database for applications and AI agents: run transactions, analytics, vector and full-text search on one copy of your live data.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://singlestore.com/",
+   "https://www.singlestore.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://singlestore.com/",
+   "https://www.singlestore.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://singlestore.com/",
+   "https://www.singlestore.com/llms.txt",
+   "https://www.singlestore.com/legal/",
+   "https://www.singlestore.com/privacy-notice/",
+   "https://www.singlestore.com/contact/#sub-processors-affiliates",
+   "https://www.singlestore.com/security/",
+   "https://www.singlestore.com/company/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,45 @@
+{
+ "id": "duolingo",
+ "domain": "duolingo.com",
+ "sources": [
+  {
+   "url": "https://www.duolingo.com/",
+   "read": "2026-12-21",
+   "sha256": "b8e8732d5ade21d6666563a580b1c0becee5f7cfaef2dd989387e30356202b48",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Duolingo is the world's most popular way to learn a language. It's 100% free, fun and science-based. Practice online on duolingo.com or on the apps!",
+  "quote": "Duolingo is the world's most popular way to learn a language. It's 100% free, fun and science-based. Practice online on duolingo.com or on the apps!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://duolingo.com/",
+   "https://www.duolingo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://duolingo.com/",
+   "https://www.duolingo.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://duolingo.com/",
+   "https://www.duolingo.com/llms.txt",
+   "https://www.duolingo.com/sitemap_index.xml",
+   "https://www.duolingo.com/sitemap_static.xml",
+   "https://www.duolingo.com/sitemap_courses.xml",
+   "https://www.duolingo.com/sitemap_misc.xml",
+   "https://www.duolingo.com/sitemap_chess.xml",
+   "https://blog.duolingo.com/rss/"
+  ]
+ },
+ "lists": {}
+}

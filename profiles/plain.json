@@ -1,0 +1,45 @@
+{
+ "id": "plain",
+ "domain": "plain.com",
+ "sources": [
+  {
+   "url": "https://plain.com/",
+   "read": "2026-12-21",
+   "sha256": "9086991845ea725d250c9ca9f3ac5b5e8b04308af79a25e4297ee298a34b062e",
+   "how": "home"
+  },
+  {
+   "url": "https://plain.com/docs/product/security",
+   "read": "2026-12-21",
+   "sha256": "47ccc2b46da4b7ebaed622f1c6e0b4d3c0224bfa2d5bbb24bc9b2bfc4a1205e0",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Plain is the agentic platform to orchestrate customer work. Turn every conversation into faster answers, better products, and customers who stay. Trusted by B2B companies like Vercel, Framer, Modal, and n8n.",
+  "quote": "Plain is the agentic platform to orchestrate customer work. Turn every conversation into faster answers, better products, and customers who stay. Trusted by B2B companies like Vercel, Framer, Modal, and n8n.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by B2B companies like Vercel, Framer, Modal, and n8n.",
+  "quote": "Trusted by B2B companies like Vercel, Framer, Modal, and n8n.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Workspaces in Plain’s UK region are hosted in AWS eu-west-2 (London), and workspaces in Plain’s US region are hosted in AWS us-west-2 (Oregon).",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.plain.com/"
+ }
+}

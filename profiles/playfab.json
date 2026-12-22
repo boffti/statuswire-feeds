@@ -1,0 +1,35 @@
+{
+ "id": "playfab",
+ "domain": "playfab.com",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://playfab.com/",
+   "https://playfab.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://playfab.com/",
+   "https://playfab.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://playfab.com/",
+   "https://playfab.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://playfab.com/",
+   "https://playfab.com/llms.txt",
+   "https://playfab.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

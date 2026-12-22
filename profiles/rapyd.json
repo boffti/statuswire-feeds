@@ -1,0 +1,215 @@
+{
+ "id": "rapyd",
+ "domain": "rapyd.net",
+ "sources": [
+  {
+   "url": "https://www.rapyd.net/",
+   "read": "2026-12-21",
+   "sha256": "23976de96392c276b773dee9e95f4770a00ea2245f93fa58a9cc05c732ff1ddb",
+   "how": "home"
+  },
+  {
+   "url": "https://www.rapyd.net/security-compliance/subsidiaries-and-sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "5156c44993dcb6d41e3e783ea1a45b38164129e59716633d9ed1638ee98252c0",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Accept, send and manage payments to anyone, anywhere. Faster, cheaper and easier with more global payment solutions than anyone else.",
+  "quote": "Accept, send and manage payments to anyone, anywhere. Faster, cheaper and easier with more global payment solutions than anyone else.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rapyd.net/",
+   "https://www.rapyd.net/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rapyd.net/",
+   "https://www.rapyd.net/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Allpay",
+   "purpose": "Card printing, packing and mailing",
+   "location": "UK/EEA",
+   "from": "list",
+   "quote": "Allpay UK/EEA Card printing, packing and mailing",
+   "source": 1
+  },
+  {
+   "name": "Idemia",
+   "purpose": "Card printing, packing and mailing",
+   "location": "EEA",
+   "from": "list",
+   "quote": "Idemia EEA Card printing, packing and mailing",
+   "source": 1
+  },
+  {
+   "name": "Umslag",
+   "purpose": "Secure printing and mailing of card-related correspondence and PIN mailers",
+   "location": "Iceland",
+   "from": "list",
+   "quote": "Umslag Iceland Secure printing and mailing of card-related correspondence and PIN mailers",
+   "source": 1
+  },
+  {
+   "name": "Advania",
+   "purpose": "IT services and hosting; cardholder statement and document delivery",
+   "location": "Iceland",
+   "from": "list",
+   "quote": "Advania Iceland IT services and hosting; cardholder statement and document delivery",
+   "source": 1
+  },
+  {
+   "name": "Síminn/Sýn",
+   "purpose": "Telecommunications services; SMS delivery of notifications and authentication messages",
+   "location": "Iceland",
+   "from": "list",
+   "quote": "Síminn/Sýn Iceland Telecommunications services; SMS delivery of notifications and authentication messages",
+   "source": 1
+  },
+  {
+   "name": "Azure (Message Queue)",
+   "catalog": "azure",
+   "purpose": "Cloud-based message queuing for transaction and event processing",
+   "location": "EEA/UK",
+   "from": "list",
+   "quote": "Azure (Message Queue) EEA/UK Cloud-based message queuing for transaction and event processing",
+   "source": 1
+  },
+  {
+   "name": "VCAS – Visa Europe (3‑DS ACS)",
+   "purpose": "Cardholder authentication for online payments (3-D Secure Access Control Server)",
+   "location": "EEA/UK",
+   "from": "list",
+   "quote": "VCAS – Visa Europe (3‑DS ACS) EEA/UK Cardholder authentication for online payments (3-D Secure Access Control Server)",
+   "source": 1
+  },
+  {
+   "name": "AWS/GCP",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and infrastructure",
+   "location": "EEA/UK",
+   "from": "list",
+   "quote": "AWS/GCP EEA/UK Cloud hosting and infrastructure",
+   "source": 1
+  },
+  {
+   "name": "ControlPlane",
+   "purpose": "Cloud infrastructure and security engineering support",
+   "location": "EEA",
+   "from": "list",
+   "quote": "ControlPlane EEA Cloud infrastructure and security engineering support",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud computing services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. USA Cloud computing services",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Cloud computing services",
+   "location": "Ireland and Germany",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Ireland and Germany Cloud computing services",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Cloud-based monitoring, logging, and performance analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog USA Cloud-based monitoring, logging, and performance analytics",
+   "source": 1
+  },
+  {
+   "name": "Au10tix",
+   "purpose": "Identity Verification",
+   "location": "USA",
+   "from": "list",
+   "quote": "Au10tix USA Identity Verification",
+   "source": 1
+  },
+  {
+   "name": "ComplyAdvantage",
+   "purpose": "Screening Lists",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "ComplyAdvantage Ireland Screening Lists",
+   "source": 1
+  },
+  {
+   "name": "Trulioo",
+   "purpose": "Identity and Address Verification",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Trulioo Canada Identity and Address Verification",
+   "source": 1
+  },
+  {
+   "name": "Ever C",
+   "purpose": "Website Verification",
+   "location": "Israel",
+   "from": "list",
+   "quote": "Ever C Israel Website Verification",
+   "source": 1
+  },
+  {
+   "name": "Companies House",
+   "purpose": "UK Beneficial Ownership Verification",
+   "location": "UK",
+   "from": "list",
+   "quote": "Companies House UK UK Beneficial Ownership Verification",
+   "source": 1
+  },
+  {
+   "name": "Myinfo business",
+   "purpose": "Singapore Beneficial Ownership Verification and Company Verification",
+   "location": "Singapore",
+   "from": "list",
+   "quote": "Myinfo business Singapore Singapore Beneficial Ownership Verification and Company Verification",
+   "source": 1
+  },
+  {
+   "name": "Token io",
+   "purpose": "Bank Account Verification",
+   "location": "UK",
+   "from": "list",
+   "quote": "Token io UK Bank Account Verification",
+   "source": 1
+  },
+  {
+   "name": "CreditSafe",
+   "purpose": "Credit information",
+   "location": "UK",
+   "from": "list",
+   "quote": "CreditSafe UK Credit information",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Cloud services, Google workspace, AI models to support Rapyd’s operations",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google USA Cloud services, Google workspace, AI models to support Rapyd’s operations",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.rapyd.net/security-compliance/subsidiaries-and-sub-processors/"
+ }
+}

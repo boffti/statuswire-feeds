@@ -1,0 +1,45 @@
+{
+ "id": "slack",
+ "domain": "slack.com",
+ "sources": [
+  {
+   "url": "https://slack.com/",
+   "read": "2026-12-21",
+   "sha256": "aa6858fcd7ef78727cec2e799ecb2a55e098530f2884b5a56302237719e8bb18",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Boost productivity and save time with Slack — the AI work platform for managing projects, automating workflows, and connecting teams securely. Start working smarter today.",
+  "quote": "Boost productivity and save time with Slack — the AI work platform for managing projects, automating workflows, and connecting teams securely. Start working smarter today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://slack.com/",
+   "https://slack.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://slack.com/",
+   "https://slack.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://slack.com/",
+   "https://slack.com/llms.txt",
+   "https://slack.com/legal",
+   "https://slack.com/slack-subprocessors",
+   "https://slack.com/trust/privacy/privacy-policy",
+   "https://slack.com/trust",
+   "https://slack.com/solutions/security",
+   "https://slack.com/about"
+  ]
+ },
+ "lists": {}
+}
