@@ -1,0 +1,4182 @@
+{
+ "v": 1,
+ "providers": {
+  "aws": [
+   {
+    "vendor": "ably",
+    "source": "list",
+    "url": "https://ably.com/legals/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. https://aws.amazon.com/"
+   },
+   {
+    "vendor": "abnormalsecurity",
+    "source": "list",
+    "url": "https://abnormal.ai/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting and cloud service provider"
+   },
+   {
+    "vendor": "acquia",
+    "source": "list",
+    "url": "https://www.acquia.com/about-us/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Provides Infrastructure-as-a-Service (IaaS) inclusive of tooling and services to manage cloud resources. Provides a data lake platform for machine learning. AWS Rekognition is an Artificial Intelligence platform that powers metadata auto-tagging and search by similar functionality in Acquia DAM."
+   },
+   {
+    "vendor": "activecampaign",
+    "source": "list",
+    "url": "https://www.activecampaign.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services Data Storage Service United States, European Union, Australia"
+   },
+   {
+    "vendor": "adapty",
+    "source": "prose",
+    "url": "https://adapty.io/privacy/",
+    "checked": "2026-12-21",
+    "says": "To host personal data and enable our Service to operate and be distributed we use Amazon Web Services , which is a hosting and backend service provided by Amazon."
+   },
+   {
+    "vendor": "airbrake",
+    "source": "prose",
+    "url": "https://www.airbrake.io/privacy",
+    "checked": "2026-12-21",
+    "says": "For example, we use third parties such as Amazon Web Services for hosting and third parties to bill you for the Airbrake software."
+   },
+   {
+    "vendor": "aircall",
+    "source": "list",
+    "url": "https://aircall.io/subprocessorlist/",
+    "checked": "2026-12-22",
+    "says": "Hosting of all data in Aircall product."
+   },
+   {
+    "vendor": "airship",
+    "source": "list",
+    "url": "https://www.airship.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services: Integration service"
+   },
+   {
+    "vendor": "airtable",
+    "source": "list",
+    "url": "https://www.airtable.com/company/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure, transactional email"
+   },
+   {
+    "vendor": "aiven",
+    "source": "list",
+    "url": "https://aiven.io/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Management services for DNS, Disaster recovery, backup, long term storage of audits logs."
+   },
+   {
+    "vendor": "algolia",
+    "source": "list",
+    "url": "https://www.algolia.com/policies/infrastructure-and-sub-processors",
+    "checked": "2026-12-22",
+    "says": "Amazon Web Services, Inc. Cloud Service Provider United States"
+   },
+   {
+    "vendor": "amp",
+    "source": "list",
+    "url": "https://ampcode.com/security/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Runs Anthropic Claude models for LLM inference on Amazon Bedrock."
+   },
+   {
+    "vendor": "amplitude",
+    "source": "list",
+    "url": "https://amplitude.com/subprocessor-list",
+    "checked": "2026-12-22",
+    "says": "Cloud hosting and infrastructure provider; generative AI technology used to enhance AI features (AWS Bedrock)"
+   },
+   {
+    "vendor": "apache",
+    "source": "prose",
+    "url": "https://privacy.apache.org/policies/privacy-policy-public.html",
+    "checked": "2026-12-22",
+    "says": "AWS data centers are certified to ISO 27001, 27017 and 2018 as well as PCI DSS Level 1. (d) Microsoft Azure: Hosting The Apache Software Foundation uses the Microsoft Azure Data Centers (Microsoft Corporation, One Microsoft Way, Redmond, Washington 98052 USA) to maintain our servers."
+   },
+   {
+    "vendor": "apollographql",
+    "source": "list",
+    "url": "https://www.apollographql.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services United States"
+   },
+   {
+    "vendor": "appsflyer",
+    "source": "list",
+    "url": "https://www.appsflyer.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. and its subprocessors listed at https://aws.amazon.com/compliance/third-party-access/ Data Hosting Provider EU/USA"
+   },
+   {
+    "vendor": "aptible",
+    "source": "list",
+    "url": "https://trust.aptible.com/",
+    "checked": "2026-12-21",
+    "says": "AWS United States"
+   },
+   {
+    "vendor": "arkoselabs",
+    "source": "list",
+    "url": "https://www.arkoselabs.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud Platform, Infrastructure, Data, Security and Management Tools"
+   },
+   {
+    "vendor": "asana",
+    "source": "list",
+    "url": "https://asana.com/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "ashby",
+    "source": "prose",
+    "url": "https://www.ashbyhq.com/resources/security",
+    "checked": "2026-12-21",
+    "says": "We host Ashby using comprehensively hardened infrastructure-as-a-service (IaaS) platforms from Amazon Web Services ."
+   },
+   {
+    "vendor": "atlassian",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "atlassiancompass",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "atlassiandeveloper",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "atlassianguard",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "atlassianrovo",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "atlassiansupport",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "auvik",
+    "source": "list",
+    "url": "https://www.auvik.com/sub-processors/",
+    "checked": "2026-12-22",
+    "says": "Amazon Web Services Inc. Infrastructure services Australia, Canada, Germany, Ireland, United States"
+   },
+   {
+    "vendor": "bandwidth",
+    "source": "list",
+    "url": "https://www.bandwidth.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. (AWS) Hosted software infrastructure for all Processor Services USA, EU"
+   },
+   {
+    "vendor": "bitwarden",
+    "source": "list",
+    "url": "https://bitwarden.com/help/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Hosting infrastructure"
+   },
+   {
+    "vendor": "blackboard",
+    "source": "list",
+    "url": "https://www.blackboard.com/trust-center/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services (AWS)"
+   },
+   {
+    "vendor": "blacksmith",
+    "source": "list",
+    "url": "https://docs.blacksmith.sh/about/sub-processors",
+    "checked": "2026-12-21",
+    "says": "All services"
+   },
+   {
+    "vendor": "blandai",
+    "source": "list",
+    "url": "https://www.bland.ai/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AWS - Cloud infrastructure and storage (United States, Europe, Asia)"
+   },
+   {
+    "vendor": "boldsign",
+    "source": "list",
+    "url": "https://boldsign.com/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Cloud Computing Services"
+   },
+   {
+    "vendor": "botpress",
+    "source": "prose",
+    "url": "https://botpress.com/legal/privacy-statement",
+    "checked": "2026-12-21",
+    "says": "Intercom Intercom is used to provide live support to visitors of the service and the Website. ‍ Data collected through the Service Amazon Web Services AWS hosts our cloud services and all Customer Data."
+   },
+   {
+    "vendor": "branch",
+    "source": "list",
+    "url": "https://legal.branch.io/saas/subprocessor-list/",
+    "checked": "2026-12-22",
+    "says": "Hosting & cloud infrastructure"
+   },
+   {
+    "vendor": "brightcove",
+    "source": "list",
+    "url": "https://www.brightcove.com/legal/services-subprocessors",
+    "checked": "2026-12-21",
+    "says": "All"
+   },
+   {
+    "vendor": "buildkite",
+    "source": "list",
+    "url": "https://buildkite.com/about/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud-based web hosting and infrastructure services"
+   },
+   {
+    "vendor": "buttondown",
+    "source": "list",
+    "url": "https://buttondown.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Application hosting and cloud infrastructure"
+   },
+   {
+    "vendor": "bynder",
+    "source": "list",
+    "url": "https://www.bynder.com/en/legal/sub-processors-bynder/",
+    "checked": "2026-12-22",
+    "says": "Amazon Web Services EMEA SARL Cloud Service Provider Luxembourg"
+   },
+   {
+    "vendor": "calcom",
+    "source": "list",
+    "url": "https://trust.cal.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Database, object storage for uploads and Cal Video recordings, backups Data: All product data: account, booking, billing and support records; uploaded images and media; Cal Video recordings and transcripts"
+   },
+   {
+    "vendor": "calendly",
+    "source": "list",
+    "url": "https://calendly.com/help/calendly-sub-processors-gdpr-ccpa",
+    "checked": "2026-12-21",
+    "says": "Infrastructure"
+   },
+   {
+    "vendor": "capsule",
+    "source": "list",
+    "url": "https://capsulecrm.com/dpa/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Hosting Services"
+   },
+   {
+    "vendor": "carta",
+    "source": "list",
+    "url": "https://carta.com/legal/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Datacenter colocation services"
+   },
+   {
+    "vendor": "chargebee",
+    "source": "list",
+    "url": "https://www.chargebee.com/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure provider: Utilized for hosting, database management, storage, analytics, and security operations that support and strengthen the Chargebee platform. Additionally, Amazon's AI service, AWS Bedrock, is integrated to power artificial intelligence features within the application."
+   },
+   {
+    "vendor": "checkly",
+    "source": "prose",
+    "url": "https://www.checklyhq.com/security/",
+    "checked": "2026-12-21",
+    "says": "Our infrastructure provider AWS maintains numerous certifications, including PCI, HIPAA, ISO, and SOC compliance."
+   },
+   {
+    "vendor": "checkr",
+    "source": "list",
+    "url": "https://checkr.com/legal/sub-processor-list",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting, Analytics"
+   },
+   {
+    "vendor": "chilipiper",
+    "source": "prose",
+    "url": "https://www.chilipiper.com/security",
+    "checked": "2026-12-22",
+    "says": "Subprocessors and data handling The current subprocessor list, including Google Cloud Platform for app hosting and AWS for website hosting, plus our data retention and deletion procedures."
+   },
+   {
+    "vendor": "chroma",
+    "source": "list",
+    "url": "https://www.trychroma.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "circle",
+    "source": "list",
+    "url": "https://www.circle.com/legal/sub-processor-list",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. All Personal Data Categories Cloud Storage, Backend Infrastructure United States"
+   },
+   {
+    "vendor": "clearbit",
+    "source": "list",
+    "url": "https://clearbit.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Public Cloud Data Center"
+   },
+   {
+    "vendor": "clever",
+    "source": "list",
+    "url": "https://www.clever.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and server management"
+   },
+   {
+    "vendor": "clickup",
+    "source": "list",
+    "url": "https://clickup.com/terms/dpa/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure (Cloud Service Provider)"
+   },
+   {
+    "vendor": "clockworkrecruiting",
+    "source": "list",
+    "url": "https://www.clockworkrecruiting.com/subprocessor-list",
+    "checked": "2026-12-22",
+    "says": "Hosting Infrastructure"
+   },
+   {
+    "vendor": "cloudflare",
+    "source": "list",
+    "url": "https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Email Security (formerly Area 1)"
+   },
+   {
+    "vendor": "cloudinary",
+    "source": "list",
+    "url": "https://cloudinary.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting Services"
+   },
+   {
+    "vendor": "commercetools",
+    "source": "list",
+    "url": "https://commercetools.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting of the Service"
+   },
+   {
+    "vendor": "configcat",
+    "source": "list",
+    "url": "https://configcat.com/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services"
+   },
+   {
+    "vendor": "confluence",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "conga",
+    "source": "list",
+    "url": "https://conga.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting Services"
+   },
+   {
+    "vendor": "contentsquare",
+    "source": "list",
+    "url": "https://contentsquare.com/privacy-center/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Data hosting for the following plans: Pro & Enterprise and Experience Analytics Extension to Product Analytics (“DXA Extension”)"
+   },
+   {
+    "vendor": "contentstack",
+    "source": "list",
+    "url": "https://www.contentstack.com/legal/subprocessors?personalize_variants=o_0%2Ct_1",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting"
+   },
+   {
+    "vendor": "conviva",
+    "source": "list",
+    "url": "https://www.conviva.ai/conviva-subprocessors",
+    "checked": "2026-12-22",
+    "says": "Hosting services"
+   },
+   {
+    "vendor": "copper",
+    "source": "list",
+    "url": "https://support.copper.com/en/articles/8823378-copper-sub-processors",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "courier",
+    "source": "list",
+    "url": "https://www.courier.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services Cloud infrastructure"
+   },
+   {
+    "vendor": "crowdin",
+    "source": "list",
+    "url": "https://support.crowdin.com/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Hosting services, file storage and backup services"
+   },
+   {
+    "vendor": "customerio",
+    "source": "list",
+    "url": "https://customer.io/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting"
+   },
+   {
+    "vendor": "cypress",
+    "source": "list",
+    "url": "https://www.cypress.io/subprocessors?utm_medium=website&utm_source=cypress.io&utm_content=footer",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services"
+   },
+   {
+    "vendor": "daily",
+    "source": "list",
+    "url": "https://www.daily.co/legal/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider"
+   },
+   {
+    "vendor": "dashlane",
+    "source": "list",
+    "url": "https://www.dashlane.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Storage and processing of encrypted Secured Data."
+   },
+   {
+    "vendor": "databricks",
+    "source": "list",
+    "url": "https://www.databricks.com/legal/databricks-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "datadog",
+    "source": "list",
+    "url": "https://www.datadoghq.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Infrastructure services"
+   },
+   {
+    "vendor": "datarobot",
+    "source": "list",
+    "url": "https://www.datarobot.com/privacy/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider for multi-tenant SaaS offering (MTS)"
+   },
+   {
+    "vendor": "datawrapper",
+    "source": "prose",
+    "url": "https://www.datawrapper.de/security",
+    "checked": "2026-12-22",
+    "says": "Because all of our infrastructure and data sits in not one, but two AWS datacenters (Frankfurt and Stockholm), Datawrapper will continue to run even if one of the datacenters goes down."
+   },
+   {
+    "vendor": "datocms",
+    "source": "prose",
+    "url": "https://www.datocms.com/security",
+    "checked": "2026-12-21",
+    "says": "More details Read more about the security policies of the infrastructure providers that we use: AWS Cloudflare Application Our web servers are running in a dedicated Kubernetes cluster in AWS hosted on EKS managed service."
+   },
+   {
+    "vendor": "deepgram",
+    "source": "list",
+    "url": "https://deepgram.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "A cloud computing platform offering a variety of services such as hosting, storage, computing, and databases, widely used by businesses and individuals for scalable, efficient, and flexible cloud solutions."
+   },
+   {
+    "vendor": "depot",
+    "source": "list",
+    "url": "https://depot.dev/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "descript",
+    "source": "list",
+    "url": "https://www.descript.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AWS Engineering AWS privacy policy: https://aws.amazon.com/compliance/data-privacy-faq/ (opens in new tab) US"
+   },
+   {
+    "vendor": "digitalocean",
+    "source": "list",
+    "url": "https://www.digitalocean.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "All DigitalOcean Services"
+   },
+   {
+    "vendor": "docker",
+    "source": "list",
+    "url": "https://www.docker.com/trust/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "doodle",
+    "source": "prose",
+    "url": "https://doodle.com/en/features/security/",
+    "checked": "2026-12-22",
+    "says": "Architecture We host our services on Amazon Web Services (AWS) and MongoDB Atlas in Dublin, Ireland."
+   },
+   {
+    "vendor": "doxyme",
+    "source": "prose",
+    "url": "https://doxy.me/site/security",
+    "checked": "2026-12-21",
+    "says": "We host our systems in secure, U.S.-based AWS data centers covered under a Business Associate Agreement (BAA)."
+   },
+   {
+    "vendor": "dx",
+    "source": "list",
+    "url": "https://getdx.com/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Cloud services provider"
+   },
+   {
+    "vendor": "earthly",
+    "source": "prose",
+    "url": "https://earthly.dev/security/",
+    "checked": "2026-12-21",
+    "says": "Cloud Security Cloud Infrastructure Security All of our services are hosted with Amazon Web Services (AWS)."
+   },
+   {
+    "vendor": "elastic",
+    "source": "list",
+    "url": "https://www.elastic.co/agreements/external_subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting (other than in Europe, the Middle East, and Africa)"
+   },
+   {
+    "vendor": "element",
+    "source": "prose",
+    "url": "https://element.io/legal/privacy",
+    "checked": "2026-12-21",
+    "says": "Error and crash reporting When errors or crashes occur we may collect diagnostic information to help us find a solution, using the application-monitoring platform Sentry, which we run ourselves on AWS servers in Frankfurt, Germany."
+   },
+   {
+    "vendor": "fastly",
+    "source": "list",
+    "url": "https://docs.fastly.com/products/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Australia, Brazil, Canada, France, Germany, India, Ireland, Japan, Singapore, South Africa, South Korea, Sweden, United Kingdom, United States"
+   },
+   {
+    "vendor": "fastspring",
+    "source": "list",
+    "url": "https://fastspring.com/terms-use/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Data storage, email"
+   },
+   {
+    "vendor": "fathom",
+    "source": "list",
+    "url": "https://usefathom.com/legal/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "fibery",
+    "source": "prose",
+    "url": "https://fibery.com/security",
+    "checked": "2026-12-21",
+    "says": "Our servers are hosted on Amazon Web Services platform."
+   },
+   {
+    "vendor": "fivetran",
+    "source": "prose",
+    "url": "https://www.fivetran.com/security",
+    "checked": "2026-12-21",
+    "says": "Cloud provider selection Fivetran’s default cloud service provider is Google Cloud Platform, or you can choose to run on Amazon Web Services or Azure on our Enterprise plan."
+   },
+   {
+    "vendor": "fly",
+    "source": "list",
+    "url": "https://fly.io/legal/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Account management, backup storage, engineering support"
+   },
+   {
+    "vendor": "forethought",
+    "source": "list",
+    "url": "https://forethought.ai/data-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Web Hosting Services"
+   },
+   {
+    "vendor": "freshcaller",
+    "source": "list",
+    "url": "https://www.freshworks.com/privacy/sub-processor/",
+    "checked": "2026-12-22",
+    "says": "Primary cloud infrastructure provider for Freshworks, where all SaaS applications are hosted. Almost all data stored, processed and transmitted through Freshworks products and services resides on Amazon Web Services data centers."
+   },
+   {
+    "vendor": "freshdesk",
+    "source": "list",
+    "url": "https://www.freshworks.com/privacy/sub-processor/",
+    "checked": "2026-12-22",
+    "says": "Primary cloud infrastructure provider for Freshworks, where all SaaS applications are hosted. Almost all data stored, processed and transmitted through Freshworks products and services resides on Amazon Web Services data centers."
+   },
+   {
+    "vendor": "front",
+    "source": "list",
+    "url": "https://front.com/legal/list-of-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. 410 Terry Avenue North Seattle, WA 98109 aws.amazon.com"
+   },
+   {
+    "vendor": "frontegg",
+    "source": "list",
+    "url": "https://frontegg.com/trust-center/privacy/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Description Cloud hosting provider"
+   },
+   {
+    "vendor": "gainsight",
+    "source": "list",
+    "url": "https://www.gainsight.com/policy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "gem",
+    "source": "prose",
+    "url": "https://www.gem.com/compliance/security",
+    "checked": "2026-12-21",
+    "says": "We use Heroku for our application servers and AWS for our databases, along with a few other AWS services without significant customer data or permissions."
+   },
+   {
+    "vendor": "gitguardian",
+    "source": "list",
+    "url": "https://www.gitguardian.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Service provider, hosting Platform and Public Monitoring; Generative AI technology used to enhance AI features (AWS Bedrock)"
+   },
+   {
+    "vendor": "github",
+    "source": "list",
+    "url": "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosted Infrastructure, Data Hosting, AI Inference and AI Services"
+   },
+   {
+    "vendor": "gitlab",
+    "source": "list",
+    "url": "https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting and AI-Powered Product Features"
+   },
+   {
+    "vendor": "gitpod",
+    "source": "prose",
+    "url": "https://ona.com/legal/privacy-policy",
+    "checked": "2026-12-21",
+    "says": "For orchestration and management purposes, certain metadata and interactions are transmitted to the Ona management plane, hosted in AWS us east 1 (N."
+   },
+   {
+    "vendor": "gong",
+    "source": "list",
+    "url": "https://www.gong.io/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud services, language transcription, and application AI functionality"
+   },
+   {
+    "vendor": "grafanacloud",
+    "source": "list",
+    "url": "https://grafana.com/legal/list-of-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Infrastructure, Cloud Service Provider, Optional: AI feature"
+   },
+   {
+    "vendor": "graphite",
+    "source": "prose",
+    "url": "https://graphite.com/privacy",
+    "checked": "2026-12-21",
+    "says": "Reliable Hosted on AWS and built for scale, our system is resilient to downtime."
+   },
+   {
+    "vendor": "greenhouse",
+    "source": "list",
+    "url": "https://www.greenhouse.com/subprocessors-in-use",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. (AWS)"
+   },
+   {
+    "vendor": "hackerone",
+    "source": "list",
+    "url": "https://www.hackerone.com/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "harvest",
+    "source": "list",
+    "url": "https://www.getharvest.com/privacy-policy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure Partner"
+   },
+   {
+    "vendor": "harvey",
+    "source": "list",
+    "url": "https://www.harvey.ai/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AI provider and cloud services provider"
+   },
+   {
+    "vendor": "hasura",
+    "source": "list",
+    "url": "https://hasura.io/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AI Provider"
+   },
+   {
+    "vendor": "helpscout",
+    "source": "list",
+    "url": "https://www.helpscout.com/company/legal/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure hosting"
+   },
+   {
+    "vendor": "hex",
+    "source": "list",
+    "url": "https://learn.hex.tech/docs/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosted infrastructure and data hosting"
+   },
+   {
+    "vendor": "honeycomb",
+    "source": "list",
+    "url": "https://www.honeycomb.io/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider and AI services. Customer may designate data residency upon signup."
+   },
+   {
+    "vendor": "hotjar",
+    "source": "list",
+    "url": "https://contentsquare.com/privacy-center/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Data hosting for the following plans: Pro & Enterprise and Experience Analytics Extension to Product Analytics (“DXA Extension”)"
+   },
+   {
+    "vendor": "hubspot",
+    "source": "list",
+    "url": "https://legal.hubspot.com/sub-processors-page",
+    "checked": "2026-12-21",
+    "says": "Hosting & Infrastructure"
+   },
+   {
+    "vendor": "hygraph",
+    "source": "list",
+    "url": "https://hygraph.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services Hosts the Hygraph application and stores customer content and files Any AWS region, as chosen by the customer for the project Always"
+   },
+   {
+    "vendor": "imperva",
+    "source": "list",
+    "url": "https://www.imperva.com/trust-center/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud computing, analytic, and storage services"
+   },
+   {
+    "vendor": "infisical",
+    "source": "list",
+    "url": "https://infisical.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infisical is supported using resources and services provided by AWS."
+   },
+   {
+    "vendor": "influxdb",
+    "source": "list",
+    "url": "https://www.influxdata.com/legal/influxdata-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud services hosting provider (Amazon EC2, Amazon EBS, Amazon S3)"
+   },
+   {
+    "vendor": "infobip",
+    "source": "list",
+    "url": "https://www.infobip.com/policies/processors",
+    "checked": "2026-12-21",
+    "says": "Provisioning of cloud hosting for various services – data analysis, email campaigns, proxying and balancing for white-label customers. That includes auxiliary utilities such as DNS, monitoring and support. Storage, provision of products and services used for communication between Infobip platform and other origination or termination points for various communication services; supporting services for Text-to-Speech (TTS) like Amazon Polly."
+   },
+   {
+    "vendor": "instatus",
+    "source": "list",
+    "url": "https://instatus.com/policies/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Primary hosting: application servers, primary database, queues, file storage, backups and email sending (Amazon SES)"
+   },
+   {
+    "vendor": "intercom",
+    "source": "list",
+    "url": "https://www.intercom.com/legal/subprocessors-list",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. - Hosting, storage and processing (including AI processing) of Customer Data (USA)."
+   },
+   {
+    "vendor": "iterable",
+    "source": "list",
+    "url": "https://iterable.com/legal/iterable-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Infrastructure as a service."
+   },
+   {
+    "vendor": "jamf",
+    "source": "list",
+    "url": "https://www.jamf.com/trust-center/legal/jamf-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting [1]"
+   },
+   {
+    "vendor": "jfrog",
+    "source": "list",
+    "url": "https://jfrog.com/trust/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. (AWS) Cloud Computing Services. Controllers can choose the location and region in accordance with the list available here . Contact AWS AWS Compliance"
+   },
+   {
+    "vendor": "jira",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "jiraalign",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "jiraproductdiscovery",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "jiraservicemanagement",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "jotform",
+    "source": "list",
+    "url": "https://www.jotform.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Data storage"
+   },
+   {
+    "vendor": "kaltura",
+    "source": "list",
+    "url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure provider; content delivery network ; AI Services"
+   },
+   {
+    "vendor": "kandji",
+    "source": "list",
+    "url": "https://www.iru.com/legal/service-providers",
+    "checked": "2026-12-21",
+    "says": "Third-party hosting provider"
+   },
+   {
+    "vendor": "kaseya",
+    "source": "list",
+    "url": "https://www.kaseya.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services Location(s)"
+   },
+   {
+    "vendor": "kinde",
+    "source": "list",
+    "url": "https://docs.kinde.com/trust-center/privacy-and-compliance/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "AWS"
+   },
+   {
+    "vendor": "kinsta",
+    "source": "list",
+    "url": "https://kinsta.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "DNS services (Route 53)"
+   },
+   {
+    "vendor": "klaviyo",
+    "source": "list",
+    "url": "https://www.klaviyo.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting Provider"
+   },
+   {
+    "vendor": "knock",
+    "source": "list",
+    "url": "https://knock.app/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and infrastructure provider"
+   },
+   {
+    "vendor": "lambdatest",
+    "source": "list",
+    "url": "https://www.testmuai.com/legal/sub-processor/",
+    "checked": "2026-12-21",
+    "says": "Cloud data hosting Services, Infrastructure, and Storage."
+   },
+   {
+    "vendor": "langfuse",
+    "source": "list",
+    "url": "https://clickhouse.com/legal/agreements/langfuse-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and infrastructure provider"
+   },
+   {
+    "vendor": "launchdarkly",
+    "source": "list",
+    "url": "https://launchdarkly.com/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "AWS Cloud Security"
+   },
+   {
+    "vendor": "lightspeed",
+    "source": "list",
+    "url": "https://www.lightspeedhq.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider"
+   },
+   {
+    "vendor": "lokalise",
+    "source": "list",
+    "url": "https://lokalise.com/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting infrastructure and services. Machine translation services (Lokalise Messages) AI services"
+   },
+   {
+    "vendor": "lumaai",
+    "source": "list",
+    "url": "https://lumalabs.ai/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Address: Amazon Web Services, Inc., 410 Terry Avenue North, Seattle, WA 98109-5210"
+   },
+   {
+    "vendor": "lumahealth",
+    "source": "prose",
+    "url": "https://www.lumahealth.io/platform/how-it-works/security-trust",
+    "checked": "2026-12-22",
+    "says": "Our code-based microservices architecture allows us to quickly deploy a production instance into any AWS data center should the need arise."
+   },
+   {
+    "vendor": "lusha",
+    "source": "list",
+    "url": "https://www.lusha.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "mailgun",
+    "source": "prose",
+    "url": "https://www.mailgun.com/legal/privacy-policy/",
+    "checked": "2026-12-21",
+    "says": "Hosting Services We host the website and operate the platform using third parties, including Google Cloud Platform, AWS®, MacStadium and Rackspace®."
+   },
+   {
+    "vendor": "mapbox",
+    "source": "list",
+    "url": "https://www.mapbox.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services (“AWS”) , Hosting provider, USA"
+   },
+   {
+    "vendor": "matomo",
+    "source": "list",
+    "url": "https://matomo.org/matomo-cloud-dpa/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Secure infrastructure for servers and databases and logs."
+   },
+   {
+    "vendor": "mattermost",
+    "source": "list",
+    "url": "https://mattermost.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider; Business Operations"
+   },
+   {
+    "vendor": "matterport",
+    "source": "list",
+    "url": "https://matterport.com/legal/matterport-subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "maxio",
+    "source": "list",
+    "url": "https://www.maxio.com/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Amazon Web Services, Inc. Seattle, WA Hosting Services Core Service"
+   },
+   {
+    "vendor": "maze",
+    "source": "prose",
+    "url": "https://maze.co/security/",
+    "checked": "2026-12-21",
+    "says": "Datacenter security All our platform infrastructure is hosted on Amazon Web services (“AWS”) facilities, within virtual private clouds “VPC” we configure and manage to safeguard against unauthorized network requests."
+   },
+   {
+    "vendor": "meilisearch",
+    "source": "prose",
+    "url": "https://trust.meilisearch.com/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services AWS is used to host our main infrastructure."
+   },
+   {
+    "vendor": "memcachier",
+    "source": "list",
+    "url": "https://www.memcachier.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "We use Amazon Web Services (AWS) for providing machines to run our core caching service for customers on Heroku, or who signup with MemCachier directly and select AWS as their datacenter for cache hosting."
+   },
+   {
+    "vendor": "messagebird",
+    "source": "list",
+    "url": "https://bird.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "All services"
+   },
+   {
+    "vendor": "metabase",
+    "source": "list",
+    "url": "https://www.metabase.com/hosting/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services"
+   },
+   {
+    "vendor": "mixmax",
+    "source": "list",
+    "url": "https://www.mixmax.com/legal/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Hosting provider"
+   },
+   {
+    "vendor": "moderntreasury",
+    "source": "list",
+    "url": "https://www.moderntreasury.com/legal/subprocessor-list",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. 410 Terry Avenue North, Seattle, WA"
+   },
+   {
+    "vendor": "mondaycom",
+    "source": "list",
+    "url": "https://monday.com/l/privacy/sub-processors-subsidiaries-support/",
+    "checked": "2026-12-21",
+    "says": "Platform services, Storage.API"
+   },
+   {
+    "vendor": "mongodb",
+    "source": "list",
+    "url": "https://www.mongodb.com/products/platform/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Provider"
+   },
+   {
+    "vendor": "mural",
+    "source": "list",
+    "url": "https://www.mural.co/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services Cloud Service Provider"
+   },
+   {
+    "vendor": "nango",
+    "source": "list",
+    "url": "https://nango.dev/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "AWS Cloud computing USA"
+   },
+   {
+    "vendor": "newrelic",
+    "source": "list",
+    "url": "https://newrelic.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure, Cloud service provider, including AI services for intelligence features"
+   },
+   {
+    "vendor": "nextiva",
+    "source": "list",
+    "url": "https://www.nextiva.com/privacy-policy.html?doc=06",
+    "checked": "2026-12-21",
+    "says": "Application and Cloud Hosting"
+   },
+   {
+    "vendor": "ninjaone",
+    "source": "list",
+    "url": "https://trust.ninjaone.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services (AWS) Cloud infrastructure/hosting"
+   },
+   {
+    "vendor": "nomic",
+    "source": "prose",
+    "url": "https://www.nomic.ai/security",
+    "checked": "2026-12-21",
+    "says": "Data residency in your selected AWS region (Frankfurt, Sydney, Oregon, or London) Nomic-managed infrastructure and operations Processing involves our sub-processors as listed above No on-prem or customer-managed VPC required Need a Specific Region?"
+   },
+   {
+    "vendor": "notion",
+    "source": "list",
+    "url": "https://trust.notion.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AWS · USA, European Union, Korea, Japan"
+   },
+   {
+    "vendor": "nutshell",
+    "source": "prose",
+    "url": "https://www.nutshell.com/security",
+    "checked": "2026-12-22",
+    "says": "We partner with the industry’s most trusted infrastructure provider, Amazon Web Services (AWS), to store and secure your CRM data."
+   },
+   {
+    "vendor": "nylas",
+    "source": "list",
+    "url": "https://www.nylas.com/security/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "okendo",
+    "source": "list",
+    "url": "https://okendo.io/legal-merchants/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. Location: Washington, USA"
+   },
+   {
+    "vendor": "openai",
+    "source": "list",
+    "url": "https://openai.com/policies/sub-processor-list/",
+    "checked": "2026-12-21",
+    "says": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business"
+   },
+   {
+    "vendor": "opsgenie",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "orb",
+    "source": "list",
+    "url": "https://www.withorb.com/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "otter",
+    "source": "list",
+    "url": "https://otter.ai/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider and customer data storage platform"
+   },
+   {
+    "vendor": "oyster",
+    "source": "list",
+    "url": "https://legal.oysterhr.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Virtual Data Center Services"
+   },
+   {
+    "vendor": "panther",
+    "source": "list",
+    "url": "https://panther.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. Infrastructure-as-a-Service"
+   },
+   {
+    "vendor": "parallels",
+    "source": "list",
+    "url": "https://www.parallels.com/about/legal/sub-processors/",
+    "checked": "2026-12-22",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "peopledatalabs",
+    "source": "prose",
+    "url": "https://www.peopledatalabs.com/security",
+    "checked": "2026-12-21",
+    "says": "People Data Labs leverages AWS and Elastic Cloud data centers for our customer data and production systems."
+   },
+   {
+    "vendor": "phrase",
+    "source": "list",
+    "url": "https://phrase.com/subprocessor-overview/",
+    "checked": "2026-12-21",
+    "says": "hosting of the services and data storage provider, machine translation provider,for more information on the physical location of the servers, please visit this page ."
+   },
+   {
+    "vendor": "picsart",
+    "source": "list",
+    "url": "https://picsart.com/api-platform/trust/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "plain",
+    "source": "prose",
+    "url": "https://plain.com/docs/product/security",
+    "checked": "2026-12-21",
+    "says": "Workspaces in Plain’s UK region are hosted in AWS eu-west-2 (London), and workspaces in Plain’s US region are hosted in AWS us-west-2 (Oregon)."
+   },
+   {
+    "vendor": "planful",
+    "source": "list",
+    "url": "https://planful.com/legal/sub-processors/",
+    "checked": "2026-12-22",
+    "says": "Hosting of Financial Planning Services"
+   },
+   {
+    "vendor": "pleo",
+    "source": "list",
+    "url": "https://www.pleo.io/en/sub-processors",
+    "checked": "2026-12-21",
+    "says": "AWS Application Infrastructure, Cloud Hosting Ireland, EU Read More"
+   },
+   {
+    "vendor": "plivo",
+    "source": "list",
+    "url": "https://www.plivo.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Platform Services"
+   },
+   {
+    "vendor": "podia",
+    "source": "list",
+    "url": "https://www.podia.com/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Amazon Web Services (United States): Cloud hosting and file storage"
+   },
+   {
+    "vendor": "polar",
+    "source": "list",
+    "url": "https://polar.sh/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Serving core billing platform features and storing historical platform usage for security audits"
+   },
+   {
+    "vendor": "posthog",
+    "source": "list",
+    "url": "https://posthog.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. Cloud storage of PostHog Cloud data"
+   },
+   {
+    "vendor": "postman",
+    "source": "prose",
+    "url": "https://www.postman.com/security/",
+    "checked": "2026-12-21",
+    "says": "Our company's product data and backups are hosted on AWS servers in the EU and the U.S., which offer strong security and privacy-focused features."
+   },
+   {
+    "vendor": "prefect",
+    "source": "list",
+    "url": "https://www.prefect.io/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud provider hosting our managed execution environments"
+   },
+   {
+    "vendor": "prezi",
+    "source": "list",
+    "url": "https://prezi.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Hosting Provider"
+   },
+   {
+    "vendor": "productboard",
+    "source": "prose",
+    "url": "https://www.productboard.com/platform/security/",
+    "checked": "2026-12-21",
+    "says": "The services and data are hosted in Amazon Web Services (AWS) facilities (us-east-1) in the USA."
+   },
+   {
+    "vendor": "pylon",
+    "source": "list",
+    "url": "https://www.usepylon.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure"
+   },
+   {
+    "vendor": "pypi",
+    "source": "prose",
+    "url": "https://policies.python.org/python.org/Privacy-Notice/",
+    "checked": "2026-12-21",
+    "says": "Specifically, we use: Amazon Web Services (AWS) to host the PyCon US website."
+   },
+   {
+    "vendor": "qualtrics",
+    "source": "list",
+    "url": "https://www.qualtrics.com/subprocessor-list/",
+    "checked": "2026-12-22",
+    "says": "Infrastructure / hosting services and storage, including backups. Software delivery and associated services."
+   },
+   {
+    "vendor": "rapid7",
+    "source": "list",
+    "url": "https://www.rapid7.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services (AWS) Cloud Hosting Personal data captured in scan data, admin, and user data, and product and offering data Australia, Canada, Germany, Ireland, Japan, United States Data processor for customer security data"
+   },
+   {
+    "vendor": "rapyd",
+    "source": "list",
+    "url": "https://www.rapyd.net/security-compliance/subsidiaries-and-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and infrastructure"
+   },
+   {
+    "vendor": "reclaim",
+    "source": "list",
+    "url": "https://reclaim.ai/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services Cloud Hosting"
+   },
+   {
+    "vendor": "recurly",
+    "source": "list",
+    "url": "https://recurly.com/legal/privacy/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider for Recurly Engage"
+   },
+   {
+    "vendor": "resend",
+    "source": "list",
+    "url": "https://resend.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. (USA) : Third party hosting and sending provider"
+   },
+   {
+    "vendor": "restream",
+    "source": "list",
+    "url": "https://restream.io/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Hosting & Infrastructure"
+   },
+   {
+    "vendor": "retool",
+    "source": "list",
+    "url": "https://docs.retool.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Offerings"
+   },
+   {
+    "vendor": "revenuecat",
+    "source": "list",
+    "url": "https://www.revenuecat.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure provider used to host systems, run production systems, and store and process data required to operate our services."
+   },
+   {
+    "vendor": "rippling",
+    "source": "prose",
+    "url": "https://www.rippling.com/trust/security",
+    "checked": "2026-12-21",
+    "says": "Data and infrastructure security We're built to secure your most sensitive data Secure infrastructure provider All data is housed in physically secure, US-based AWS data centers across multiple availability zones."
+   },
+   {
+    "vendor": "riverside",
+    "source": "list",
+    "url": "https://riverside.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud storage"
+   },
+   {
+    "vendor": "rootly",
+    "source": "list",
+    "url": "https://docs.rootly.com/configuration/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting. Rootly’s primary cloud infrastructure: compute, application databases, object storage, queuing, and event routing."
+   },
+   {
+    "vendor": "rubygems",
+    "source": "prose",
+    "url": "https://rubygems.org/pages/about",
+    "checked": "2026-12-21",
+    "says": "Our infrastructure is currently hosted on AWS ."
+   },
+   {
+    "vendor": "rudderstack",
+    "source": "prose",
+    "url": "https://www.rudderstack.com/security/",
+    "checked": "2026-12-21",
+    "says": "Our Data Processing Addendum lists our subprocessors and lets you choose the AWS region that hosts your data."
+   },
+   {
+    "vendor": "salesloft",
+    "source": "list",
+    "url": "https://www.salesloft.com/legal/clari-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Service provider"
+   },
+   {
+    "vendor": "savvycal",
+    "source": "prose",
+    "url": "https://savvycal.com/security",
+    "checked": "2026-12-21",
+    "says": "Hosted in the US Hosted on AWS in Virginia, with our database on Crunchy Bridge in AWS us-east."
+   },
+   {
+    "vendor": "scaleai",
+    "source": "list",
+    "url": "https://scale.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. - Infrastructure Provider"
+   },
+   {
+    "vendor": "segment",
+    "source": "list",
+    "url": "https://www.twilio.com/en-us/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "All Services & Products"
+   },
+   {
+    "vendor": "sentry",
+    "source": "list",
+    "url": "https://sentry.io/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services"
+   },
+   {
+    "vendor": "serpapi",
+    "source": "list",
+    "url": "https://serpapi.com/legal#privacy-policy-section-4",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services : cloud infrastructure and website hosting"
+   },
+   {
+    "vendor": "shortcut",
+    "source": "list",
+    "url": "https://www.shortcut.com/gdpr-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services Shortcut, Korey Cloud Hosting United States of America"
+   },
+   {
+    "vendor": "showpad",
+    "source": "list",
+    "url": "https://www.showpad.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting services"
+   },
+   {
+    "vendor": "sigma",
+    "source": "list",
+    "url": "https://www.sigmacomputing.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting"
+   },
+   {
+    "vendor": "sinch",
+    "source": "list",
+    "url": "https://sinch.com/legal/data-protection-agreement-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services Australia Pty Ltd Address: Level 37, 2-26 Park Street, Sydney, NSW 2000, Australia Australian Company Number (ACN): 605 345 891 Australia • Sinch Engage (MessageMedia) • Contact Pro Hosting"
+   },
+   {
+    "vendor": "sketch",
+    "source": "list",
+    "url": "https://www.sketch.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Provides data hosting services for Sketch platform"
+   },
+   {
+    "vendor": "smartrecruiters",
+    "source": "list",
+    "url": "https://www.smartrecruiters.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Data hosting."
+   },
+   {
+    "vendor": "smartsheet",
+    "source": "list",
+    "url": "https://www.smartsheet.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting provider of internal tools"
+   },
+   {
+    "vendor": "snyk",
+    "source": "list",
+    "url": "https://snyk.io/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "SaaS Services hosting provider serving as the backbone of our infrastructure for several of our products and Services. AWS may have access to all Customer Data. However, as a general principle, AWS will not access any Customer instances of the Snyk Services except in limited cases such as to investigate service issues."
+   },
+   {
+    "vendor": "sonarqubecloud",
+    "source": "list",
+    "url": "https://www.sonarsource.com/legal/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy, L-1855 Luxembourg"
+   },
+   {
+    "vendor": "sparkpost",
+    "source": "list",
+    "url": "https://bird.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "All services"
+   },
+   {
+    "vendor": "spendesk",
+    "source": "list",
+    "url": "https://www.spendesk.com/legals/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Hosting services"
+   },
+   {
+    "vendor": "splashtop",
+    "source": "list",
+    "url": "https://www.splashtop.com/legal/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Database (hosting) and infrastructure."
+   },
+   {
+    "vendor": "statuscake",
+    "source": "list",
+    "url": "https://www.statuscake.com/gdpr-statuscake-data-processing-agreement/",
+    "checked": "2026-12-22",
+    "says": "Cloud hosting & infrastructure"
+   },
+   {
+    "vendor": "statuspage",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
+   },
+   {
+    "vendor": "stream",
+    "source": "list",
+    "url": "https://getstream.io/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider and Amazon Rekognition (when opted in using the dashboard) - applicable to ChatAPI, Feeds API, Video API"
+   },
+   {
+    "vendor": "stripe",
+    "source": "list",
+    "url": "https://stripe.com/legal/service-providers",
+    "checked": "2026-12-22",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "sumologic",
+    "source": "list",
+    "url": "https://www.sumologic.com/solutions/security/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc."
+   },
+   {
+    "vendor": "superwhisper",
+    "source": "list",
+    "url": "https://trust.superwhisper.com/subprocessors",
+    "checked": "2026-12-22",
+    "says": "AWS Cloud infrastructure, storage, and hosting for speech and language model inference."
+   },
+   {
+    "vendor": "surrealdb",
+    "source": "list",
+    "url": "https://surrealdb.com/legal/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "surveymonkey",
+    "source": "list",
+    "url": "https://www.surveymonkey.com/mp/legal/subprocessor-list/",
+    "checked": "2026-12-22",
+    "says": "Cloud hosting and data storage; generative AI technology for SurveyMonkey's AI features (AWS Bedrock)"
+   },
+   {
+    "vendor": "svix",
+    "source": "list",
+    "url": "https://www.svix.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Svix uses AWS as its cloud service provider (CSP), that provides compute, power, storage, and other application services over the Internet. Customer Content is stored and processed only in the AWS region selected by the customer."
+   },
+   {
+    "vendor": "synthesia",
+    "source": "list",
+    "url": "https://www.synthesia.io/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "1. Name: Amazon Web Services EMEA SARL"
+   },
+   {
+    "vendor": "tailscale",
+    "source": "list",
+    "url": "https://tailscale.com/dpa-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider; AI model hosting and processing for certain PAM features"
+   },
+   {
+    "vendor": "tawkto",
+    "source": "prose",
+    "url": "https://www.tawk.to/security/",
+    "checked": "2026-12-21",
+    "says": "Infrastructure We leverage the security of trusted hosting partners — including Google Cloud, AWS, and Digital Ocean — which provide both physical and technological safeguards."
+   },
+   {
+    "vendor": "taxjar",
+    "source": "list",
+    "url": "https://www.taxjar.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "teamviewer",
+    "source": "prose",
+    "url": "https://www.teamviewer.com/en-us/legal/privacy-and-cookies/",
+    "checked": "2026-12-21",
+    "says": "In connection with hosting and processing your data on your behalf, we may use certain subprocessors, e.g., Anexia Internetdienstleistungs GmbH, Amazon Web Services, Google Ireland Ltd., TeamViewer Austria GmbH, Stack IT KG, etc."
+   },
+   {
+    "vendor": "teamwork",
+    "source": "list",
+    "url": "https://www.teamwork.com/legal/teamwork-com-ai-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services (AWS) Cloud infrastructure"
+   },
+   {
+    "vendor": "telnyx",
+    "source": "list",
+    "url": "https://telnyx.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting for applications and messaging; S3 storage of call detail records and recordings; Polly speech synthesis for AI features. Data may include message content, audio, submitted text, phone numbers, timestamps and call metadata."
+   },
+   {
+    "vendor": "tenable",
+    "source": "list",
+    "url": "https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services (AWS) Cloud Hosting service for Tenable Vulnerability Management and customer data containers Any Personal Data captured in Scan Data and Admin User Information Either United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), and the UAE. AWS directly supports our"
+   },
+   {
+    "vendor": "termly",
+    "source": "list",
+    "url": "https://termly.io/our-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "tigerdata",
+    "source": "list",
+    "url": "https://www.tigerdata.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure Provider"
+   },
+   {
+    "vendor": "timely",
+    "source": "list",
+    "url": "https://www.timely.com/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Hosting and cloud computing"
+   },
+   {
+    "vendor": "todoist",
+    "source": "prose",
+    "url": "https://www.todoist.com/security",
+    "checked": "2026-12-21",
+    "says": "At Rest We use Amazon Web Services (AWS) servers to host all user data."
+   },
+   {
+    "vendor": "totango",
+    "source": "list",
+    "url": "https://www.totango.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Entity Name: Amazon Web Services, Inc. Subprocessing Activities: Cloud Service Provider"
+   },
+   {
+    "vendor": "transistor",
+    "source": "list",
+    "url": "https://transistor.fm/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Application hosting; RDS PostgreSQL database storing account and podcast data"
+   },
+   {
+    "vendor": "trayio",
+    "source": "list",
+    "url": "https://tray.ai/legal/sub-processors/",
+    "checked": "2026-12-22",
+    "says": "Infrastructure provider"
+   },
+   {
+    "vendor": "trengo",
+    "source": "prose",
+    "url": "https://trengo.com/security",
+    "checked": "2026-12-21",
+    "says": "Physical security Our application is hosted on Amazon Web Services (AWS)."
+   },
+   {
+    "vendor": "triggerdev",
+    "source": "list",
+    "url": "https://trigger.dev/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc (USA) : Cloud computing infrastructure and services"
+   },
+   {
+    "vendor": "turbopuffer",
+    "source": "list",
+    "url": "https://turbopuffer.com/docs/security/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Compute and storage, model inference"
+   },
+   {
+    "vendor": "twilio",
+    "source": "list",
+    "url": "https://www.twilio.com/en-us/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "All Services & Products"
+   },
+   {
+    "vendor": "twingate",
+    "source": "list",
+    "url": "https://www.twingate.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. (United States) Provides infrastructure for hosted connectors"
+   },
+   {
+    "vendor": "twist",
+    "source": "prose",
+    "url": "https://twist.com/security",
+    "checked": "2026-12-21",
+    "says": "At Rest We use Amazon Web Services (AWS) servers to host all user data."
+   },
+   {
+    "vendor": "ubicloud",
+    "source": "list",
+    "url": "https://www.ubicloud.com/docs/about/sub-processors#customer-content-data",
+    "checked": "2026-12-22",
+    "says": "Infrastructure (server) and data hosting*"
+   },
+   {
+    "vendor": "unity",
+    "source": "list",
+    "url": "https://unity.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services 1. Economy"
+   },
+   {
+    "vendor": "uploadcare",
+    "source": "list",
+    "url": "https://uploadcare.com/about/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "upsun",
+    "source": "list",
+    "url": "https://upsun.com/trust-center/privacy/subprocessor-list/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and storage; Secure execution of Upsun Dispatch AI agent runs in isolated microVM sandboxes; AI model inference for Upsun Dispatch through Amazon Bedrock ( models developed by Anthropic, and by OpenAI, run by AWS)."
+   },
+   {
+    "vendor": "veracode",
+    "source": "list",
+    "url": "https://www.veracode.com/legal-privacy/subprocessors-notification",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. Cloud Service Provider United States, Germany"
+   },
+   {
+    "vendor": "vidyard",
+    "source": "prose",
+    "url": "https://trust.vidyard.com/",
+    "checked": "2026-12-21",
+    "says": "Our production environment is hosted on Linux in AWS."
+   },
+   {
+    "vendor": "vimeo",
+    "source": "list",
+    "url": "https://vimeo.com/legal/enterprise-terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. Cloud infrastructure hosting"
+   },
+   {
+    "vendor": "walkme",
+    "source": "list",
+    "url": "https://www.walkme.com/walkme-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Hosting infrastructure services"
+   },
+   {
+    "vendor": "warp",
+    "source": "list",
+    "url": "https://www.warp.dev/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure / hosting"
+   },
+   {
+    "vendor": "whimsical",
+    "source": "list",
+    "url": "https://whimsical.com/terms/privacy/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure host"
+   },
+   {
+    "vendor": "workable",
+    "source": "list",
+    "url": "https://www.workable.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "A cloud data storage, including Application / Web Servers. Also providing a Global Content Delivery Network service used for caching of traffic. Hosting facilities are located in the AWS US East zone."
+   },
+   {
+    "vendor": "workvivo",
+    "source": "list",
+    "url": "https://www.workvivo.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud Services Provider Intelligent Features Service Provider (Optional)"
+   },
+   {
+    "vendor": "xai",
+    "source": "list",
+    "url": "https://spacexsi.com/legal/subprocessor-list",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure, services, and support"
+   },
+   {
+    "vendor": "xero",
+    "source": "list",
+    "url": "https://www.xero.com/au/legal/xero-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Cloud infrastructure service provider, United States"
+   },
+   {
+    "vendor": "yotpo",
+    "source": "list",
+    "url": "https://www.yotpo.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud computing / storage provider"
+   },
+   {
+    "vendor": "yousign",
+    "source": "list",
+    "url": "https://youtrust.com/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloud infrastructure and storage services"
+   },
+   {
+    "vendor": "zapier",
+    "source": "list",
+    "url": "https://zapier.com/legal/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloud service and artificial intelligence provider"
+   },
+   {
+    "vendor": "zed",
+    "source": "list",
+    "url": "https://zed.dev/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Telemetry ingestion and storage"
+   },
+   {
+    "vendor": "zendesk",
+    "source": "prose",
+    "url": "https://www.zendesk.com/trust-center/",
+    "checked": "2026-12-22",
+    "says": "Cloud Security Cloud & Network Infrastructure We host Service Data primarily in Amazon Web Services (AWS) data centers that are certified as ISO 27001, PCI DSS Service Provider Level 1, and SOC 2 compliant."
+   },
+   {
+    "vendor": "zep",
+    "source": "list",
+    "url": "https://www.getzep.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services used to host and operate Zep's platform, including storage of customer data and execution of application workloads."
+   },
+   {
+    "vendor": "zilliz",
+    "source": "list",
+    "url": "https://zilliz.com/trust-center/subprocessors-list",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services, data storage, and hosting"
+   },
+   {
+    "vendor": "zoominfo",
+    "source": "list",
+    "url": "https://www.zoominfo.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and infrastructure provider"
+   },
+   {
+    "vendor": "zulip",
+    "source": "list",
+    "url": "https://zulip.com/policies/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Amazon Web Services, Inc. for cloud infrastructure."
+   },
+   {
+    "vendor": "zyte",
+    "source": "list",
+    "url": "https://www.zyte.com/terms-policies/subprocessor/",
+    "checked": "2026-12-21",
+    "says": "Hosting provider"
+   }
+  ],
+  "azure": [
+   {
+    "vendor": "360learning",
+    "source": "prose",
+    "url": "https://360learning.com/privacy-and-security/",
+    "checked": "2026-12-21",
+    "says": "Azure cloud hosting 360Learning is using Microsoft Azure as our cloud service provider."
+   },
+   {
+    "vendor": "abnormalsecurity",
+    "source": "list",
+    "url": "https://abnormal.ai/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Artificial intelligence-enabled functionality"
+   },
+   {
+    "vendor": "aircall",
+    "source": "list",
+    "url": "https://aircall.io/subprocessorlist/",
+    "checked": "2026-12-22",
+    "says": "Generation of conversation insights (Call summarisation, Key topics list, Talk ratio etc.) from voice transcriptions. Provision of inputs for AI Voice Agent"
+   },
+   {
+    "vendor": "amplitude",
+    "source": "list",
+    "url": "https://amplitude.com/subprocessor-list",
+    "checked": "2026-12-22",
+    "says": "Cloud service Provider"
+   },
+   {
+    "vendor": "apache",
+    "source": "prose",
+    "url": "https://privacy.apache.org/policies/privacy-policy-public.html",
+    "checked": "2026-12-22",
+    "says": "AWS data centers are certified to ISO 27001, 27017 and 2018 as well as PCI DSS Level 1. (d) Microsoft Azure: Hosting The Apache Software Foundation uses the Microsoft Azure Data Centers (Microsoft Corporation, One Microsoft Way, Redmond, Washington 98052 USA) to maintain our servers."
+   },
+   {
+    "vendor": "applitools",
+    "source": "prose",
+    "url": "https://applitools.com/legal/privacy-policy/",
+    "checked": "2026-12-21",
+    "says": "We share information collected through the Website with third party platforms, such as Microsoft Azure which is our hosting provider or Salesforce, our CRM."
+   },
+   {
+    "vendor": "blackboard",
+    "source": "list",
+    "url": "https://www.blackboard.com/trust-center/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Microsoft (Azure)"
+   },
+   {
+    "vendor": "boldsign",
+    "source": "list",
+    "url": "https://boldsign.com/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Cloud Computing Services"
+   },
+   {
+    "vendor": "clickup",
+    "source": "list",
+    "url": "https://clickup.com/terms/dpa/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Application AI Functionality"
+   },
+   {
+    "vendor": "contentsquare",
+    "source": "list",
+    "url": "https://contentsquare.com/privacy-center/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Data hosting for the following plans: Pro & Enterprise and Experience Analytics Extension to Product Analytics (“DXA Extension”)"
+   },
+   {
+    "vendor": "contentstack",
+    "source": "list",
+    "url": "https://www.contentstack.com/legal/subprocessors?personalize_variants=o_0%2Ct_1",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting"
+   },
+   {
+    "vendor": "crowdin",
+    "source": "list",
+    "url": "https://support.crowdin.com/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Provides AI models in support of Crowdin’s AI/ML-powered features"
+   },
+   {
+    "vendor": "datadog",
+    "source": "list",
+    "url": "https://www.datadoghq.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Infrastructure services"
+   },
+   {
+    "vendor": "deepgram",
+    "source": "list",
+    "url": "https://deepgram.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "A multinational technology company that produces, licenses, and supports a wide range of software, hardware, and cloud services."
+   },
+   {
+    "vendor": "elastic",
+    "source": "list",
+    "url": "https://www.elastic.co/agreements/external_subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "fivetran",
+    "source": "prose",
+    "url": "https://www.fivetran.com/security",
+    "checked": "2026-12-21",
+    "says": "Cloud provider selection Fivetran’s default cloud service provider is Google Cloud Platform, or you can choose to run on Amazon Web Services or Azure on our Enterprise plan."
+   },
+   {
+    "vendor": "front",
+    "source": "list",
+    "url": "https://front.com/legal/list-of-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Azure by Microsoft Corporation, Inc. One Microsoft Way. Redmond, Washington 98052-6399 microsoft.com"
+   },
+   {
+    "vendor": "github",
+    "source": "list",
+    "url": "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosted Infrastructure, Data Hosting, AI Inference and AI Services"
+   },
+   {
+    "vendor": "grafanacloud",
+    "source": "list",
+    "url": "https://grafana.com/legal/list-of-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Infrastructure, Cloud Service Provider"
+   },
+   {
+    "vendor": "haveibeenpwned",
+    "source": "prose",
+    "url": "https://haveibeenpwned.com/Privacy",
+    "checked": "2026-12-21",
+    "says": "Superlative securely stores the personal information we hold in a Western United States of America Microsoft Azure data centre."
+   },
+   {
+    "vendor": "hotjar",
+    "source": "list",
+    "url": "https://contentsquare.com/privacy-center/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Data hosting for the following plans: Pro & Enterprise and Experience Analytics Extension to Product Analytics (“DXA Extension”)"
+   },
+   {
+    "vendor": "influxdb",
+    "source": "list",
+    "url": "https://www.influxdata.com/legal/influxdata-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud services hosting provider"
+   },
+   {
+    "vendor": "jfrog",
+    "source": "list",
+    "url": "https://jfrog.com/trust/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Microsoft Azure, Corp. (Azure) Contact Azure Azure Compliance"
+   },
+   {
+    "vendor": "juro",
+    "source": "prose",
+    "url": "https://juro.com/privacy",
+    "checked": "2026-12-22",
+    "says": "US Microsoft Privacy Policy Data in AI inputs and outputs Data contained in PDF documents in Juro We use Microsoft Azure servers to provide generative AI functionality."
+   },
+   {
+    "vendor": "kaltura",
+    "source": "list",
+    "url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
+    "checked": "2026-12-21",
+    "says": "Optional Infrastructure"
+   },
+   {
+    "vendor": "kaseya",
+    "source": "list",
+    "url": "https://www.kaseya.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Microsoft Azure Location(s)"
+   },
+   {
+    "vendor": "lambdatest",
+    "source": "list",
+    "url": "https://www.testmuai.com/legal/sub-processor/",
+    "checked": "2026-12-21",
+    "says": "Cloud data hosting Services, Infrastructure, and Storage"
+   },
+   {
+    "vendor": "lucid",
+    "source": "prose",
+    "url": "https://lucid.co/security",
+    "checked": "2026-12-21",
+    "says": "Lucid's generative AI features currently run on the Microsoft Azure OpenAI Service , opens in a new tab , and we are in the process of transitioning to Amazon Bedrock , opens in a new tab over the coming months."
+   },
+   {
+    "vendor": "memcachier",
+    "source": "list",
+    "url": "https://www.memcachier.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Microsoft Azure We use Microsoft Azure for providing machines to run our core caching service for customers who signup with MemCachier directly and select Azure as their datacenter for cache hosting, or signup with MemCachier through the Azure developer marketplace."
+   },
+   {
+    "vendor": "messagebird",
+    "source": "list",
+    "url": "https://bird.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Numbers"
+   },
+   {
+    "vendor": "mongodb",
+    "source": "list",
+    "url": "https://www.mongodb.com/products/platform/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AI models for certain optional generative AI features included in the Cloud Services"
+   },
+   {
+    "vendor": "mural",
+    "source": "list",
+    "url": "https://www.mural.co/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Microsoft Azure Cloud Service Provider"
+   },
+   {
+    "vendor": "newrelic",
+    "source": "list",
+    "url": "https://newrelic.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure, Cloud service provider, including AI services for intelligence features"
+   },
+   {
+    "vendor": "planful",
+    "source": "list",
+    "url": "https://planful.com/legal/sub-processors/",
+    "checked": "2026-12-22",
+    "says": "Hosting of Financial Planning Services"
+   },
+   {
+    "vendor": "pleo",
+    "source": "list",
+    "url": "https://www.pleo.io/en/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Microsoft Azure Cloud Provider EU Read More"
+   },
+   {
+    "vendor": "pylon",
+    "source": "list",
+    "url": "https://www.usepylon.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AI Inference"
+   },
+   {
+    "vendor": "rapyd",
+    "source": "list",
+    "url": "https://www.rapyd.net/security-compliance/subsidiaries-and-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud-based message queuing for transaction and event processing"
+   },
+   {
+    "vendor": "redcanary",
+    "source": "list",
+    "url": "https://www.zscaler.com/privacy-compliance/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Microsoft Corporation (Azure)"
+   },
+   {
+    "vendor": "replit",
+    "source": "list",
+    "url": "https://replit.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure"
+   },
+   {
+    "vendor": "rootly",
+    "source": "list",
+    "url": "https://docs.rootly.com/configuration/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "salesloft",
+    "source": "list",
+    "url": "https://www.salesloft.com/legal/clari-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Service provider"
+   },
+   {
+    "vendor": "segment",
+    "source": "list",
+    "url": "https://www.twilio.com/en-us/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Conversation Intelligence"
+   },
+   {
+    "vendor": "showpad",
+    "source": "list",
+    "url": "https://www.showpad.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Translation and TTS"
+   },
+   {
+    "vendor": "sigma",
+    "source": "list",
+    "url": "https://www.sigmacomputing.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "sparkpost",
+    "source": "list",
+    "url": "https://bird.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Numbers"
+   },
+   {
+    "vendor": "speechmatics",
+    "source": "prose",
+    "url": "https://www.speechmatics.com/security",
+    "checked": "2026-12-21",
+    "says": "Protecting your data is our top priority Cloud Security Our cloud infrastructure is hosted on Azure, which includes built-in security services that provide threat protection and unrestricted cloud scalability."
+   },
+   {
+    "vendor": "splashtop",
+    "source": "list",
+    "url": "https://www.splashtop.com/legal/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Database (Hosting) and Infrastructure"
+   },
+   {
+    "vendor": "staffbase",
+    "source": "prose",
+    "url": "https://staffbase.com/privacy-data-protection",
+    "checked": "2026-12-21",
+    "says": "Data hosting Staffbase currently offers three hosting locations for our servers hosted by Microsoft Azure: EU, US, and Australia."
+   },
+   {
+    "vendor": "stream",
+    "source": "list",
+    "url": "https://getstream.io/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider - applicable to Video API"
+   },
+   {
+    "vendor": "stripe",
+    "source": "list",
+    "url": "https://stripe.com/legal/service-providers",
+    "checked": "2026-12-22",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "tenable",
+    "source": "list",
+    "url": "https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors",
+    "checked": "2026-12-21",
+    "says": "Microsoft Operations Ireland Limited (Azure) Hosting service for Tenable Identity Exposure and individual customer instances. Any Personal Data captured in indicator/exposure results, raw AD event metadata, and Admin User Information France, Ireland, Netherlands, Hong Kong, England, Australia, Singapore, United States, UAE, India Microsoft Azure is our cloud-service provider for the Tenable"
+   },
+   {
+    "vendor": "tigerdata",
+    "source": "list",
+    "url": "https://www.tigerdata.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure Provider"
+   },
+   {
+    "vendor": "twilio",
+    "source": "list",
+    "url": "https://www.twilio.com/en-us/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Conversation Intelligence"
+   },
+   {
+    "vendor": "unity",
+    "source": "list",
+    "url": "https://unity.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Microsoft Azure 1. Unity Version Control (formerly known as PlasticSCM)"
+   },
+   {
+    "vendor": "upsun",
+    "source": "list",
+    "url": "https://upsun.com/trust-center/privacy/subprocessor-list/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and storage."
+   },
+   {
+    "vendor": "vimeo",
+    "source": "list",
+    "url": "https://vimeo.com/legal/enterprise-terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Microsoft Corporation (Azure OpenAI Service)"
+   },
+   {
+    "vendor": "warp",
+    "source": "list",
+    "url": "https://www.warp.dev/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure / hosting"
+   },
+   {
+    "vendor": "workable",
+    "source": "list",
+    "url": "https://www.workable.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "To provide AI model inference services."
+   },
+   {
+    "vendor": "xero",
+    "source": "list",
+    "url": "https://www.xero.com/au/legal/xero-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Microsoft Azure, Cloud infrastructure service provider, United States"
+   },
+   {
+    "vendor": "yousign",
+    "source": "list",
+    "url": "https://youtrust.com/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloud infrastructure and storage services"
+   },
+   {
+    "vendor": "zep",
+    "source": "list",
+    "url": "https://www.getzep.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud compute and storage services supporting model inference, data processing, and operation of Zep-managed workloads."
+   },
+   {
+    "vendor": "zilliz",
+    "source": "list",
+    "url": "https://zilliz.com/trust-center/subprocessors-list",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services, data storage, and hosting"
+   }
+  ],
+  "gcp": [
+   {
+    "vendor": "acquia",
+    "source": "list",
+    "url": "https://www.acquia.com/about-us/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Provides Infrastructure-as-a-Service (IaaS) inclusive of tooling and services to manage cloud resources."
+   },
+   {
+    "vendor": "airwallex",
+    "source": "list",
+    "url": "https://www.airwallex.com/global/terms/sub-processors-list",
+    "checked": "2026-12-21",
+    "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "aiven",
+    "source": "list",
+    "url": "https://aiven.io/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Management services for Aiven console, backup, API, system of record database, centralized logging and monitoring systems."
+   },
+   {
+    "vendor": "amp",
+    "source": "list",
+    "url": "https://ampcode.com/security/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Hosts primary infrastructure for ampcode.com, thread and attachment storage, Amp Boxes, Gemini Enterprise Agent Platform (Vertex AI) inference, and Android push notifications (FCM)."
+   },
+   {
+    "vendor": "apollographql",
+    "source": "list",
+    "url": "https://www.apollographql.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Google Cloud United States"
+   },
+   {
+    "vendor": "appsflyer",
+    "source": "list",
+    "url": "https://www.appsflyer.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Services and its subprocessors as listed here: https://cloud.google.com/terms/subprocessors Data Hosting Provider EU/USA"
+   },
+   {
+    "vendor": "aptible",
+    "source": "list",
+    "url": "https://trust.aptible.com/",
+    "checked": "2026-12-21",
+    "says": "Google Cloud United States"
+   },
+   {
+    "vendor": "asana",
+    "source": "list",
+    "url": "https://asana.com/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "boldsign",
+    "source": "list",
+    "url": "https://boldsign.com/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "AI Platform Services"
+   },
+   {
+    "vendor": "brightcove",
+    "source": "list",
+    "url": "https://www.brightcove.com/legal/services-subprocessors",
+    "checked": "2026-12-21",
+    "says": "All"
+   },
+   {
+    "vendor": "buildkite",
+    "source": "list",
+    "url": "https://buildkite.com/about/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure, compute, storage, and database services"
+   },
+   {
+    "vendor": "bynder",
+    "source": "list",
+    "url": "https://www.bynder.com/en/legal/sub-processors-bynder/",
+    "checked": "2026-12-22",
+    "says": "Google's Looker provides an interface for Bynder’s Analytics module."
+   },
+   {
+    "vendor": "carta",
+    "source": "list",
+    "url": "https://carta.com/legal/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Data analysis and cloud infrastructure"
+   },
+   {
+    "vendor": "chatfuel",
+    "source": "prose",
+    "url": "https://chatfuel.com/privacy-policy",
+    "checked": "2026-12-21",
+    "says": "Our Services and the Personal Data we hold are hosted on Google Cloud infrastructure in the United States."
+   },
+   {
+    "vendor": "chilipiper",
+    "source": "prose",
+    "url": "https://www.chilipiper.com/security",
+    "checked": "2026-12-22",
+    "says": "All in-transit data is encrypted with 256 bit SSL, and all our operations run on Google Cloud Platform and Kubernetes. 03 Physical security We follow the Google security model."
+   },
+   {
+    "vendor": "chroma",
+    "source": "list",
+    "url": "https://www.trychroma.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "clearbit",
+    "source": "list",
+    "url": "https://clearbit.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Public Cloud Data Center"
+   },
+   {
+    "vendor": "cloudinary",
+    "source": "list",
+    "url": "https://cloudinary.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting Services"
+   },
+   {
+    "vendor": "cohere",
+    "source": "list",
+    "url": "https://trustcenter.cohere.com/?format=html",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Infrastructure Service Provider Location: USA"
+   },
+   {
+    "vendor": "crowdin",
+    "source": "list",
+    "url": "https://support.crowdin.com/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Screenshots Processing"
+   },
+   {
+    "vendor": "customerio",
+    "source": "list",
+    "url": "https://customer.io/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosting, Analytics, AI"
+   },
+   {
+    "vendor": "cypress",
+    "source": "list",
+    "url": "https://www.cypress.io/subprocessors?utm_medium=website&utm_source=cypress.io&utm_content=footer",
+    "checked": "2026-12-21",
+    "says": "Google Cloud"
+   },
+   {
+    "vendor": "datasite",
+    "source": "list",
+    "url": "https://www.datasite.com/en/legal/sub-processors",
+    "checked": "2026-12-22",
+    "says": "Semantic Search"
+   },
+   {
+    "vendor": "descript",
+    "source": "list",
+    "url": "https://www.descript.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Engineering Google Cloud privacy policy: https://cloud.google.com/terms/cloud-privacy-notice (opens in new tab) US"
+   },
+   {
+    "vendor": "digitalocean",
+    "source": "list",
+    "url": "https://www.digitalocean.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Google Cloud (GCP) Infrastructure USA (CA)"
+   },
+   {
+    "vendor": "fivetran",
+    "source": "prose",
+    "url": "https://www.fivetran.com/security",
+    "checked": "2026-12-21",
+    "says": "Cloud provider selection Fivetran’s default cloud service provider is Google Cloud Platform, or you can choose to run on Amazon Web Services or Azure on our Enterprise plan."
+   },
+   {
+    "vendor": "float",
+    "source": "prose",
+    "url": "https://www.float.com/privacy",
+    "checked": "2026-12-21",
+    "says": "Our Website and Service are hosted by Google Cloud Platform in the United States."
+   },
+   {
+    "vendor": "gainsight",
+    "source": "list",
+    "url": "https://www.gainsight.com/policy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Back-up Cloud Service Provider"
+   },
+   {
+    "vendor": "github",
+    "source": "list",
+    "url": "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Hosted Infrastructure, AI Inference and AI Services"
+   },
+   {
+    "vendor": "gong",
+    "source": "list",
+    "url": "https://www.gong.io/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud services, language transcription, and application AI functionality"
+   },
+   {
+    "vendor": "gorgias",
+    "source": "list",
+    "url": "https://www.gorgias.com/legal/list-of-data-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "greenhouse",
+    "source": "list",
+    "url": "https://www.greenhouse.com/subprocessors-in-use",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Platform, Google, LLC"
+   },
+   {
+    "vendor": "harvest",
+    "source": "list",
+    "url": "https://www.getharvest.com/privacy-policy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure Partner"
+   },
+   {
+    "vendor": "harvey",
+    "source": "list",
+    "url": "https://www.harvey.ai/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AI provider"
+   },
+   {
+    "vendor": "hookdeck",
+    "source": "list",
+    "url": "https://hookdeck.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "infisical",
+    "source": "list",
+    "url": "https://infisical.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infisical uses Google Cloud to store disaster recovery backups."
+   },
+   {
+    "vendor": "infobip",
+    "source": "list",
+    "url": "https://www.infobip.com/policies/processors",
+    "checked": "2026-12-21",
+    "says": "Provisioning of large language model (LLM) capabilities within Infobip AgentOS platform, enabling autonomous multimodal AI-driven task execution, information retrieval and conversational assistance. Available as a selectable LLM provider*."
+   },
+   {
+    "vendor": "jasper",
+    "source": "list",
+    "url": "https://www.jasper.ai/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure & hosting"
+   },
+   {
+    "vendor": "jfrog",
+    "source": "list",
+    "url": "https://jfrog.com/trust/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Platform, LLC (GCP) Contact GCP GCP Compliance"
+   },
+   {
+    "vendor": "kaseya",
+    "source": "list",
+    "url": "https://www.kaseya.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Google Cloud - Belgium (europe-west1), US - South Carolina (us-east1)"
+   },
+   {
+    "vendor": "lightspeed",
+    "source": "list",
+    "url": "https://www.lightspeedhq.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Data analysis"
+   },
+   {
+    "vendor": "liveblocks",
+    "source": "list",
+    "url": "https://liveblocks.io/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Google Cloud United States AI Copilots knowledge file conversions"
+   },
+   {
+    "vendor": "mailgun",
+    "source": "prose",
+    "url": "https://www.mailgun.com/legal/privacy-policy/",
+    "checked": "2026-12-21",
+    "says": "Hosting Services We host the website and operate the platform using third parties, including Google Cloud Platform, AWS®, MacStadium and Rackspace®."
+   },
+   {
+    "vendor": "messagebird",
+    "source": "list",
+    "url": "https://bird.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "SMS"
+   },
+   {
+    "vendor": "mondaycom",
+    "source": "list",
+    "url": "https://monday.com/l/privacy/sub-processors-subsidiaries-support/",
+    "checked": "2026-12-21",
+    "says": "Platform services, WorkCanvas, monday code, WorkAssests"
+   },
+   {
+    "vendor": "motion",
+    "source": "list",
+    "url": "https://www.usemotion.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Compute platform"
+   },
+   {
+    "vendor": "newrelic",
+    "source": "list",
+    "url": "https://newrelic.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Data storage and diagnostics"
+   },
+   {
+    "vendor": "ninjaone",
+    "source": "list",
+    "url": "https://trust.ninjaone.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Platform (GCP) Cloud services and fraud prevention"
+   },
+   {
+    "vendor": "nylas",
+    "source": "list",
+    "url": "https://www.nylas.com/security/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "odoo",
+    "source": "prose",
+    "url": "https://www.odoo.com/privacy",
+    "checked": "2026-12-22",
+    "says": "Free Trial Session Recording Free trial sesssions recording data is processed by FullStory (see our Service Providers ) in Google Cloud data centers located in the United States."
+   },
+   {
+    "vendor": "openai",
+    "source": "list",
+    "url": "https://openai.com/policies/sub-processor-list/",
+    "checked": "2026-12-21",
+    "says": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business"
+   },
+   {
+    "vendor": "otter",
+    "source": "list",
+    "url": "https://otter.ai/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "picsart",
+    "source": "list",
+    "url": "https://picsart.com/api-platform/trust/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloud service provider"
+   },
+   {
+    "vendor": "pleo",
+    "source": "list",
+    "url": "https://www.pleo.io/en/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Platform (GCP) Analytics, App Functionalities EU Read More"
+   },
+   {
+    "vendor": "prefect",
+    "source": "list",
+    "url": "https://www.prefect.io/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud provider hosting our secure servers and services"
+   },
+   {
+    "vendor": "pylon",
+    "source": "list",
+    "url": "https://www.usepylon.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "AI Inference"
+   },
+   {
+    "vendor": "rapid7",
+    "source": "list",
+    "url": "https://www.rapid7.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Cloud Hosting Employee PII and Customer PII such as names, email addresses, and IP addresses United States, EU Google Cloud Platform (IaaS)"
+   },
+   {
+    "vendor": "redcanary",
+    "source": "list",
+    "url": "https://www.zscaler.com/privacy-compliance/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Platform Hosting for certain features of Zscaler Digital Experience (ZDX), cloud infrastructure entitlement management (CIEM), IoT Discovery Report, Zscaler Breach Predictor, Data Security Posture Management (DSPM), Zscaler Network Observability, Zscaler Copilot, ZAgent, Risk360, and Zero Trust Browser"
+   },
+   {
+    "vendor": "restream",
+    "source": "list",
+    "url": "https://restream.io/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure provider"
+   },
+   {
+    "vendor": "riverside",
+    "source": "list",
+    "url": "https://riverside.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud computing"
+   },
+   {
+    "vendor": "rollbar",
+    "source": "list",
+    "url": "https://docs.rollbar.com/docs/data-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure"
+   },
+   {
+    "vendor": "rootly",
+    "source": "list",
+    "url": "https://docs.rootly.com/configuration/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "salesloft",
+    "source": "list",
+    "url": "https://www.salesloft.com/legal/clari-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Service Provider"
+   },
+   {
+    "vendor": "scaleai",
+    "source": "list",
+    "url": "https://scale.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Google LLC (Google Cloud Platform) - Infrastructure Provider"
+   },
+   {
+    "vendor": "sentry",
+    "source": "list",
+    "url": "https://sentry.io/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services"
+   },
+   {
+    "vendor": "sigma",
+    "source": "list",
+    "url": "https://www.sigmacomputing.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "sinch",
+    "source": "list",
+    "url": "https://sinch.com/legal/data-protection-agreement-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Google Cloud EMEA Limited Address: 70 Sir John Rogerson’s Quay, Dublin 2, D02 R296, Ireland Company Number (Ireland): 660412 LEI: 98450052CF14CFEB6435 • Chatlayer : Germany – EU2 • Engage Classic (MessengerPeople) : Germany – EU2 • Contact Pro : EU • Chatlayer • Engage Classic (MessengerPeople) • Contact Pro • Chatlayer : Hosting, Machine learning; Speech to text and text to speech ( Voicebots"
+   },
+   {
+    "vendor": "snyk",
+    "source": "list",
+    "url": "https://snyk.io/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "SaaS Services hosting provider serving as the backbone of our infrastructure for several of our products and Services. GCP may have access to all Customer Data. However, as a general principle, GCP will not access any Customer instances of the Snyk Services except in limited cases such as to investigate service issues."
+   },
+   {
+    "vendor": "sparkpost",
+    "source": "list",
+    "url": "https://bird.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "SMS"
+   },
+   {
+    "vendor": "spendesk",
+    "source": "list",
+    "url": "https://www.spendesk.com/legals/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and AI services"
+   },
+   {
+    "vendor": "splashtop",
+    "source": "list",
+    "url": "https://www.splashtop.com/legal/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Infrastructure (Relay servers). Does not store customer data."
+   },
+   {
+    "vendor": "statuscake",
+    "source": "list",
+    "url": "https://www.statuscake.com/gdpr-statuscake-data-processing-agreement/",
+    "checked": "2026-12-22",
+    "says": "Cloud hosting & infrastructure"
+   },
+   {
+    "vendor": "stream",
+    "source": "list",
+    "url": "https://getstream.io/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud Service Provider"
+   },
+   {
+    "vendor": "synthesia",
+    "source": "list",
+    "url": "https://www.synthesia.io/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "1. Name: Google Cloud EMEA Limited"
+   },
+   {
+    "vendor": "tawkto",
+    "source": "prose",
+    "url": "https://www.tawk.to/security/",
+    "checked": "2026-12-21",
+    "says": "Infrastructure We leverage the security of trusted hosting partners — including Google Cloud, AWS, and Digital Ocean — which provide both physical and technological safeguards."
+   },
+   {
+    "vendor": "tenable",
+    "source": "list",
+    "url": "https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors",
+    "checked": "2026-12-21",
+    "says": "Vertex AI provides cloud-based services for developing and deploying AI models in support of Tenable's AI/ML-powered product features. Gemini's generative AI features assist us with customer technical support inquiries."
+   },
+   {
+    "vendor": "tigerdata",
+    "source": "list",
+    "url": "https://www.tigerdata.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infrastructure Provider"
+   },
+   {
+    "vendor": "timely",
+    "source": "list",
+    "url": "https://www.timely.com/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Geolocation"
+   },
+   {
+    "vendor": "toggl",
+    "source": "list",
+    "url": "https://toggl.com/legal/sub-processor-list",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure (IaaS) and AI inference services (Vertex AI)"
+   },
+   {
+    "vendor": "totango",
+    "source": "list",
+    "url": "https://www.totango.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Entity Name: Google Cloud Subprocessing Activities: Cloud Service Provider"
+   },
+   {
+    "vendor": "turbopuffer",
+    "source": "list",
+    "url": "https://turbopuffer.com/docs/security/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Compute and storage, model inference"
+   },
+   {
+    "vendor": "ubicloud",
+    "source": "list",
+    "url": "https://www.ubicloud.com/docs/about/sub-processors#customer-content-data",
+    "checked": "2026-12-22",
+    "says": "Infrastructure (server) and data hosting*"
+   },
+   {
+    "vendor": "unity",
+    "source": "list",
+    "url": "https://unity.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Platform (including Looker & Google Big Query where applicable)"
+   },
+   {
+    "vendor": "uploadcare",
+    "source": "list",
+    "url": "https://uploadcare.com/about/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud storage provider"
+   },
+   {
+    "vendor": "usertesting",
+    "source": "list",
+    "url": "https://www.usertesting.com/testapic-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Data Center and Computing Service Provider"
+   },
+   {
+    "vendor": "walkme",
+    "source": "list",
+    "url": "https://www.walkme.com/walkme-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Hosting infrastructure services AI services (only in use in connection with WalkMe backend or optional Generative AI features)"
+   },
+   {
+    "vendor": "whimsical",
+    "source": "list",
+    "url": "https://whimsical.com/terms/privacy/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Facilitate Google single sign-on for customers"
+   },
+   {
+    "vendor": "workable",
+    "source": "list",
+    "url": "https://www.workable.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "The Google Cloud Platform is used for Application / Web servers as well as Backup servers/ Hosting services. Cloud storage. Hosting facilities are located in the GCP US East zone. Google Gemini may be used for CV parsing."
+   },
+   {
+    "vendor": "xai",
+    "source": "list",
+    "url": "https://spacexsi.com/legal/subprocessor-list",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure, services, and support"
+   },
+   {
+    "vendor": "xero",
+    "source": "list",
+    "url": "https://www.xero.com/au/legal/xero-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Google Cloud Platform, Cloud infrastructure service provider, United States"
+   },
+   {
+    "vendor": "xmatters",
+    "source": "list",
+    "url": "https://www.xmatters.com/trust/privacy/sub-processors",
+    "checked": "2026-12-21",
+    "says": "GCP provides hosting infrastructure for xMatters software. This includes, but is not limited to virtual machines, container clusters and virtualized networking."
+   },
+   {
+    "vendor": "yapily",
+    "source": "list",
+    "url": "https://www.yapily.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud storage of Yapily platform, data and services"
+   },
+   {
+    "vendor": "zilliz",
+    "source": "list",
+    "url": "https://zilliz.com/trust-center/subprocessors-list",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services, data storage, and hosting"
+   },
+   {
+    "vendor": "zyte",
+    "source": "list",
+    "url": "https://www.zyte.com/terms-policies/subprocessor/",
+    "checked": "2026-12-21",
+    "says": "Infrastructure provider"
+   }
+  ],
+  "cloudflare": [
+   {
+    "vendor": "airwallex",
+    "source": "list",
+    "url": "https://www.airwallex.com/global/terms/sub-processors-list",
+    "checked": "2026-12-21",
+    "says": "Network Security"
+   },
+   {
+    "vendor": "aiven",
+    "source": "list",
+    "url": "https://aiven.io/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Reverse proxy for Aiven’s web and API interfaces: content delivery, DDoS protection and web application firewall (WAF)."
+   },
+   {
+    "vendor": "algolia",
+    "source": "list",
+    "url": "https://www.algolia.com/policies/infrastructure-and-sub-processors",
+    "checked": "2026-12-22",
+    "says": "Cloudflare provides content distribution (CDN), security and DNS services for web traffic to and from the services. The primary information Cloudflare has access to is information in and associated with the Algolia website URL that the end-user is interacting with (which includes end-user IP address)."
+   },
+   {
+    "vendor": "amp",
+    "source": "list",
+    "url": "https://ampcode.com/security/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Delivers transactional and notification emails and relays encrypted WebRTC traffic (TURN) for Terminal and Desktop sessions."
+   },
+   {
+    "vendor": "applitools",
+    "source": "prose",
+    "url": "https://applitools.com/legal/privacy-policy/",
+    "checked": "2026-12-21",
+    "says": "ADDITIONAL INFORMATION REGARDING TRANSFERS OF PERSONAL DATA Storage: Our Website is hosted on Cloudflare, which serves it from data centers in the US and around the world."
+   },
+   {
+    "vendor": "asana",
+    "source": "list",
+    "url": "https://asana.com/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc. Model Context Protocol (MCP) server United States"
+   },
+   {
+    "vendor": "atlassian",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "atlassiancompass",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "atlassiandeveloper",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "atlassianguard",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "atlassianrovo",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "atlassiansupport",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "auvik",
+    "source": "list",
+    "url": "https://www.auvik.com/sub-processors/",
+    "checked": "2026-12-22",
+    "says": "Auvik.com"
+   },
+   {
+    "vendor": "blackboard",
+    "source": "list",
+    "url": "https://www.blackboard.com/trust-center/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare"
+   },
+   {
+    "vendor": "blacksmith",
+    "source": "list",
+    "url": "https://docs.blacksmith.sh/about/sub-processors",
+    "checked": "2026-12-21",
+    "says": "All services"
+   },
+   {
+    "vendor": "blandai",
+    "source": "list",
+    "url": "https://www.bland.ai/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare - Content delivery network provider (Processing is performed at the data center closest to the End User)"
+   },
+   {
+    "vendor": "buttondown",
+    "source": "list",
+    "url": "https://buttondown.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network and security services"
+   },
+   {
+    "vendor": "calcom",
+    "source": "list",
+    "url": "https://trust.cal.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "DNS, CDN, bot protection (Turnstile), WAF; R2 storage for uploads, avatars and cal.video recordings; email routing metadata; may be used as an alternative email transport; Live Cal Video Data: Uploaded images and media; call recordings and transcripts (configuration-dependent); when used for email: sender/recipient names and addresses, subject and body, calendar invite details, live audio, video, screen share, chat and participant names of Cal Video calls; meeting, session and participant records kept by Cloudflare"
+   },
+   {
+    "vendor": "calendly",
+    "source": "list",
+    "url": "https://calendly.com/help/calendly-sub-processors-gdpr-ccpa",
+    "checked": "2026-12-21",
+    "says": "Content Delivery Network (CDN) and Distributed Denial of Service (DDoS) mitigation"
+   },
+   {
+    "vendor": "carta",
+    "source": "list",
+    "url": "https://carta.com/legal/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Network Security"
+   },
+   {
+    "vendor": "cloudinary",
+    "source": "list",
+    "url": "https://cloudinary.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "CDN, WAF"
+   },
+   {
+    "vendor": "configcat",
+    "source": "list",
+    "url": "https://configcat.com/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services"
+   },
+   {
+    "vendor": "confluence",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "contentstack",
+    "source": "list",
+    "url": "https://www.contentstack.com/legal/subprocessors?personalize_variants=o_0%2Ct_1",
+    "checked": "2026-12-21",
+    "says": "CDN and security services"
+   },
+   {
+    "vendor": "courier",
+    "source": "list",
+    "url": "https://www.courier.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Content delivery"
+   },
+   {
+    "vendor": "crowdin",
+    "source": "list",
+    "url": "https://support.crowdin.com/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services for application hosting and secure user authentication"
+   },
+   {
+    "vendor": "daily",
+    "source": "list",
+    "url": "https://www.daily.co/legal/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Network traversal"
+   },
+   {
+    "vendor": "dashlane",
+    "source": "list",
+    "url": "https://www.dashlane.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Site and system security and monitoring"
+   },
+   {
+    "vendor": "datocms",
+    "source": "prose",
+    "url": "https://www.datocms.com/security",
+    "checked": "2026-12-21",
+    "says": "More details Read more about the security policies of the infrastructure providers that we use: AWS Cloudflare Application Our web servers are running in a dedicated Kubernetes cluster in AWS hosted on EKS managed service."
+   },
+   {
+    "vendor": "deepgram",
+    "source": "list",
+    "url": "https://deepgram.com/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "A leading cloud platform that provides security, performance, and reliability services for internet applications. It protects websites and APIs from malicious traffic, speeds up content delivery through a global edge network, and ensures high availability with intelligent traffic routing and DDoS mitigation."
+   },
+   {
+    "vendor": "deepl",
+    "source": "prose",
+    "url": "https://www.deepl.com/en/privacy",
+    "checked": "2026-12-21",
+    "says": "To protect our website, the data transfer between your browser and our servers is routed through Cloudflare's infrastructure in order to analyze whether it is an abusive attack."
+   },
+   {
+    "vendor": "digitalocean",
+    "source": "list",
+    "url": "https://www.digitalocean.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Platform Security Services USA (CA)"
+   },
+   {
+    "vendor": "docker",
+    "source": "list",
+    "url": "https://www.docker.com/trust/privacy/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "doppler",
+    "source": "list",
+    "url": "https://www.doppler.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "dub",
+    "source": "list",
+    "url": "https://dub.co/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Purpose: Image hosting and CDN"
+   },
+   {
+    "vendor": "dx",
+    "source": "list",
+    "url": "https://getdx.com/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "WAF"
+   },
+   {
+    "vendor": "elastic",
+    "source": "list",
+    "url": "https://www.elastic.co/agreements/external_subprocessors",
+    "checked": "2026-12-21",
+    "says": "CDN / edge proxy for Jina AI APIs and dashboard"
+   },
+   {
+    "vendor": "expo",
+    "source": "list",
+    "url": "https://expo.dev/privacy/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare , USA , CDN for serving content for website and services"
+   },
+   {
+    "vendor": "forethought",
+    "source": "list",
+    "url": "https://forethought.ai/data-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content Distribution Network"
+   },
+   {
+    "vendor": "freshcaller",
+    "source": "list",
+    "url": "https://www.freshworks.com/privacy/sub-processor/",
+    "checked": "2026-12-22",
+    "says": "Cloudflare delivers services such as Web Application Firewall, DDoS (Distributed Denial-of-Service) Protection, a content delivery network (CDN), Malware protection and many other additional services to make freshworks products faster and more secure."
+   },
+   {
+    "vendor": "freshdesk",
+    "source": "list",
+    "url": "https://www.freshworks.com/privacy/sub-processor/",
+    "checked": "2026-12-22",
+    "says": "Cloudflare delivers services such as Web Application Firewall, DDoS (Distributed Denial-of-Service) Protection, a content delivery network (CDN), Malware protection and many other additional services to make freshworks products faster and more secure."
+   },
+   {
+    "vendor": "gitguardian",
+    "source": "list",
+    "url": "https://www.gitguardian.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Web Application Firewall (WAF)"
+   },
+   {
+    "vendor": "github",
+    "source": "list",
+    "url": "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery service"
+   },
+   {
+    "vendor": "gitlab",
+    "source": "list",
+    "url": "https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content Delivery Network"
+   },
+   {
+    "vendor": "gorgias",
+    "source": "list",
+    "url": "https://www.gorgias.com/legal/list-of-data-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Third-party content delivery network"
+   },
+   {
+    "vendor": "greenhouse",
+    "source": "list",
+    "url": "https://www.greenhouse.com/subprocessors-in-use",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc. Email tracking and firewall services for Greenhouse Sourcing Automation"
+   },
+   {
+    "vendor": "hackerone",
+    "source": "list",
+    "url": "https://www.hackerone.com/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content Delivery Network and DDoS Prevention"
+   },
+   {
+    "vendor": "hasura",
+    "source": "list",
+    "url": "https://hasura.io/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "CDN & Security"
+   },
+   {
+    "vendor": "hex",
+    "source": "list",
+    "url": "https://learn.hex.tech/docs/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "hookdeck",
+    "source": "list",
+    "url": "https://hookdeck.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Hosting"
+   },
+   {
+    "vendor": "hubspot",
+    "source": "list",
+    "url": "https://legal.hubspot.com/sub-processors-page",
+    "checked": "2026-12-21",
+    "says": "Content Delivery Network"
+   },
+   {
+    "vendor": "hygraph",
+    "source": "list",
+    "url": "https://hygraph.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Content delivery network: caches and delivers content to your end users USA Always"
+   },
+   {
+    "vendor": "ilovepdf",
+    "source": "list",
+    "url": "https://www.ilovepdf.com/help/privacy/subprocessors",
+    "checked": "2026-12-22",
+    "says": "iLovePDF iLoveSign iLoveIMG iLoveAPI"
+   },
+   {
+    "vendor": "infisical",
+    "source": "list",
+    "url": "https://infisical.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Infisical uses Cloudflare for network security and content delivery services."
+   },
+   {
+    "vendor": "influxdb",
+    "source": "list",
+    "url": "https://www.influxdata.com/legal/influxdata-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Content delivery network"
+   },
+   {
+    "vendor": "instatus",
+    "source": "list",
+    "url": "https://instatus.com/policies/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Network security, DDoS protection and delivery for our API"
+   },
+   {
+    "vendor": "intercom",
+    "source": "list",
+    "url": "https://www.intercom.com/legal/subprocessors-list",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc. - Transport Layer Security (\"TLS\") protection for customers using a custom domain to host their Intercom Articles (USA)."
+   },
+   {
+    "vendor": "jasper",
+    "source": "list",
+    "url": "https://www.jasper.ai/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure & hosting"
+   },
+   {
+    "vendor": "jira",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "jiraalign",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "jiraproductdiscovery",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "jiraservicemanagement",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "kaltura",
+    "source": "list",
+    "url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
+    "checked": "2026-12-21",
+    "says": "Content delivery network"
+   },
+   {
+    "vendor": "kaseya",
+    "source": "list",
+    "url": "https://www.kaseya.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc Location(s)"
+   },
+   {
+    "vendor": "kinde",
+    "source": "list",
+    "url": "https://docs.kinde.com/trust-center/privacy-and-compliance/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloudflare"
+   },
+   {
+    "vendor": "kinsta",
+    "source": "list",
+    "url": "https://kinsta.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Security and performance"
+   },
+   {
+    "vendor": "klaviyo",
+    "source": "list",
+    "url": "https://www.klaviyo.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Web Application Firewall"
+   },
+   {
+    "vendor": "knock",
+    "source": "list",
+    "url": "https://knock.app/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting and DNS"
+   },
+   {
+    "vendor": "lambdatest",
+    "source": "list",
+    "url": "https://www.testmuai.com/legal/sub-processor/",
+    "checked": "2026-12-21",
+    "says": "Provides content distribution (CDN), security and DNS services for web traffic transmitted to and from the Services. OR Secure and manage traffic to the Services, with access to URL interactions and IP addresses."
+   },
+   {
+    "vendor": "launchdarkly",
+    "source": "list",
+    "url": "https://launchdarkly.com/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Privacy USA"
+   },
+   {
+    "vendor": "lightspeed",
+    "source": "list",
+    "url": "https://www.lightspeedhq.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Application security and rate-limiting"
+   },
+   {
+    "vendor": "liveblocks",
+    "source": "list",
+    "url": "https://liveblocks.io/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Cloudflare edge locations Hosting and storage services"
+   },
+   {
+    "vendor": "lumaai",
+    "source": "list",
+    "url": "https://lumalabs.ai/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Address: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107"
+   },
+   {
+    "vendor": "mattermost",
+    "source": "list",
+    "url": "https://mattermost.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Security and DNS Services"
+   },
+   {
+    "vendor": "matterport",
+    "source": "list",
+    "url": "https://matterport.com/legal/matterport-subprocessors",
+    "checked": "2026-12-22",
+    "says": "WAF, CDN and DDoS Services"
+   },
+   {
+    "vendor": "mondaycom",
+    "source": "list",
+    "url": "https://monday.com/l/privacy/sub-processors-subsidiaries-support/",
+    "checked": "2026-12-21",
+    "says": "Platform services"
+   },
+   {
+    "vendor": "motion",
+    "source": "list",
+    "url": "https://www.usemotion.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network"
+   },
+   {
+    "vendor": "nextiva",
+    "source": "list",
+    "url": "https://www.nextiva.com/privacy-policy.html?doc=06",
+    "checked": "2026-12-21",
+    "says": "Content Delivery Network, Web Application Firewall"
+   },
+   {
+    "vendor": "ninjaone",
+    "source": "list",
+    "url": "https://trust.ninjaone.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Web application firewall"
+   },
+   {
+    "vendor": "notion",
+    "source": "list",
+    "url": "https://trust.notion.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare · Global"
+   },
+   {
+    "vendor": "nylas",
+    "source": "list",
+    "url": "https://www.nylas.com/security/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "CDN, Hosting Provider and Web Application Firewall"
+   },
+   {
+    "vendor": "openai",
+    "source": "list",
+    "url": "https://openai.com/policies/sub-processor-list/",
+    "checked": "2026-12-21",
+    "says": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business"
+   },
+   {
+    "vendor": "opsgenie",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "orb",
+    "source": "list",
+    "url": "https://www.withorb.com/terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Hosting and fraud/abuse detection services"
+   },
+   {
+    "vendor": "panther",
+    "source": "list",
+    "url": "https://panther.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare Web Infrastructure"
+   },
+   {
+    "vendor": "parallels",
+    "source": "list",
+    "url": "https://www.parallels.com/about/legal/sub-processors/",
+    "checked": "2026-12-22",
+    "says": "Content Delivery Network (CDN), Web Application Firewall (WAF), DDoS protection, reverse proxy, and secure delivery of customer-facing services"
+   },
+   {
+    "vendor": "picsart",
+    "source": "list",
+    "url": "https://picsart.com/api-platform/trust/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Content delivery network; platform security as a service"
+   },
+   {
+    "vendor": "podia",
+    "source": "list",
+    "url": "https://www.podia.com/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloudflare (United States): Content delivery, video hosting, and security"
+   },
+   {
+    "vendor": "posthog",
+    "source": "list",
+    "url": "https://posthog.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc. Managed reverse proxy, edge-network, content delivery, security, and traffic routing services of infrastructure"
+   },
+   {
+    "vendor": "qualtrics",
+    "source": "list",
+    "url": "https://www.qualtrics.com/subprocessor-list/",
+    "checked": "2026-12-22",
+    "says": "Content delivery network and web application firewall for our web services."
+   },
+   {
+    "vendor": "recharge",
+    "source": "list",
+    "url": "https://getrecharge.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Load balancing and DDoS protection"
+   },
+   {
+    "vendor": "reclaim",
+    "source": "list",
+    "url": "https://reclaim.ai/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare CDN & cloud security"
+   },
+   {
+    "vendor": "replit",
+    "source": "list",
+    "url": "https://replit.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure"
+   },
+   {
+    "vendor": "resembleai",
+    "source": "list",
+    "url": "https://trust.resemble.ai/?format=html",
+    "checked": "2026-12-21",
+    "says": "Cloudflare is a cloud network platform providing content delivery, DDoS protection, and DNS services. Resemble AI uses Cloudflare to secure and optimize the performance of its web infrastructure."
+   },
+   {
+    "vendor": "resend",
+    "source": "list",
+    "url": "https://resend.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc. (USA) : Web application firewall"
+   },
+   {
+    "vendor": "restream",
+    "source": "list",
+    "url": "https://restream.io/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network & WAF"
+   },
+   {
+    "vendor": "retool",
+    "source": "list",
+    "url": "https://docs.retool.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud Offerings"
+   },
+   {
+    "vendor": "revenuecat",
+    "source": "list",
+    "url": "https://www.revenuecat.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery and security service used to serve user requests, cache content, and protect our services from network attacks."
+   },
+   {
+    "vendor": "rootly",
+    "source": "list",
+    "url": "https://docs.rootly.com/configuration/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network, edge networking, and web application firewall"
+   },
+   {
+    "vendor": "sentry",
+    "source": "list",
+    "url": "https://sentry.io/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services"
+   },
+   {
+    "vendor": "serpapi",
+    "source": "list",
+    "url": "https://serpapi.com/legal#privacy-policy-section-4",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc. : content delivery network and web application firewall"
+   },
+   {
+    "vendor": "sigma",
+    "source": "list",
+    "url": "https://www.sigmacomputing.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Web Application Firewall"
+   },
+   {
+    "vendor": "sinch",
+    "source": "list",
+    "url": "https://sinch.com/legal/data-protection-agreement-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc. Address: 101 Townsend Street, San Francisco, CA 94107, USA Registered Company Number (Delaware, USA): 4710875 LEI: 5493007DY18BGNLDWU14 EU Engage Classic (MessengerPeople) Infrastructure"
+   },
+   {
+    "vendor": "sketch",
+    "source": "list",
+    "url": "https://www.sketch.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Content delivery network (CDN). Provides data hosting of static files for Sketch website"
+   },
+   {
+    "vendor": "smartrecruiters",
+    "source": "list",
+    "url": "https://www.smartrecruiters.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Web application security & performance solutions, including DNS and WAF components"
+   },
+   {
+    "vendor": "snyk",
+    "source": "list",
+    "url": "https://snyk.io/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Snyk uses Cloudflare for content delivery and website security"
+   },
+   {
+    "vendor": "standuply",
+    "source": "list",
+    "url": "https://standuply.com/security-subprocessors",
+    "checked": "2026-12-22",
+    "says": "Web infrastructure and security provider"
+   },
+   {
+    "vendor": "statuspage",
+    "source": "list",
+    "url": "https://www.atlassian.com/legal/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network provider"
+   },
+   {
+    "vendor": "superwhisper",
+    "source": "list",
+    "url": "https://trust.superwhisper.com/subprocessors",
+    "checked": "2026-12-22",
+    "says": "Cloudflare API hosting, databases, file storage, content delivery, DNS, and network security."
+   },
+   {
+    "vendor": "svix",
+    "source": "list",
+    "url": "https://www.svix.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Unused by default. Custom URLs are powered by Cloudflare, so customers who enable that feature have Customer Content pass through Cloudflare's network in transit. Customers who have not enabled custom URLs have no Customer Content processed by Cloudflare."
+   },
+   {
+    "vendor": "telnyx",
+    "source": "list",
+    "url": "https://telnyx.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Provision of CDN, DDoS protection, and Internet security services; data processed could include web traffic data and potentially personal data of website visitors, such as IP addresses and user agent strings."
+   },
+   {
+    "vendor": "tenable",
+    "source": "list",
+    "url": "https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc Web traffic monitoring Any Personal Data captured in Scan Data Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), or the UAE. Cloudflare provides web traffic monitoring services for the Tenable One platform."
+   },
+   {
+    "vendor": "termly",
+    "source": "list",
+    "url": "https://termly.io/our-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Proxy server, authentication"
+   },
+   {
+    "vendor": "tigerdata",
+    "source": "list",
+    "url": "https://www.tigerdata.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery"
+   },
+   {
+    "vendor": "timely",
+    "source": "list",
+    "url": "https://www.timely.com/subprocessors/",
+    "checked": "2026-12-22",
+    "says": "Provides edge network security and content delivery."
+   },
+   {
+    "vendor": "totango",
+    "source": "list",
+    "url": "https://www.totango.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Entity Name: Cloudflare Subprocessing Activities: Web application firewall"
+   },
+   {
+    "vendor": "transistor",
+    "source": "list",
+    "url": "https://transistor.fm/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "CDN, DNS, DDoS protection, and R2 object storage for podcast media"
+   },
+   {
+    "vendor": "triggerdev",
+    "source": "list",
+    "url": "https://trigger.dev/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc (USA) : CDN, security, and DNS services"
+   },
+   {
+    "vendor": "ubicloud",
+    "source": "list",
+    "url": "https://www.ubicloud.com/docs/about/sub-processors#customer-content-data",
+    "checked": "2026-12-22",
+    "says": "GitHub Actions cache"
+   },
+   {
+    "vendor": "upsun",
+    "source": "list",
+    "url": "https://upsun.com/trust-center/privacy/subprocessor-list/",
+    "checked": "2026-12-21",
+    "says": "Web application security, CDN caching, DDoS mitigation; AI model inference (Workers AI) and AI request routing (AI Gateway) for Upsun Dispatch, using open-weight models and models developed by Cloudflare."
+   },
+   {
+    "vendor": "vimeo",
+    "source": "list",
+    "url": "https://vimeo.com/legal/enterprise-terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloudflare, Inc. Web application firewall"
+   },
+   {
+    "vendor": "whimsical",
+    "source": "list",
+    "url": "https://whimsical.com/terms/privacy/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Security and performance systems"
+   },
+   {
+    "vendor": "workable",
+    "source": "list",
+    "url": "https://www.workable.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Performance and security services, including content delivery network (CDN), caching and DDoS protection."
+   },
+   {
+    "vendor": "xai",
+    "source": "list",
+    "url": "https://spacexsi.com/legal/subprocessor-list",
+    "checked": "2026-12-21",
+    "says": "Content delivery"
+   },
+   {
+    "vendor": "zed",
+    "source": "list",
+    "url": "https://zed.dev/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Network services, hosting, and data storage"
+   },
+   {
+    "vendor": "zep",
+    "source": "list",
+    "url": "https://www.getzep.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Content delivery, web application firewall, and edge services used to protect and accelerate Zep's platform."
+   }
+  ],
+  "fastly": [
+   {
+    "vendor": "acquia",
+    "source": "list",
+    "url": "https://www.acquia.com/about-us/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content Delivery Network / CDN"
+   },
+   {
+    "vendor": "bitwarden",
+    "source": "list",
+    "url": "https://bitwarden.com/help/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Hosting infrastructure"
+   },
+   {
+    "vendor": "brightcove",
+    "source": "list",
+    "url": "https://www.brightcove.com/legal/services-subprocessors",
+    "checked": "2026-12-21",
+    "says": "All"
+   },
+   {
+    "vendor": "cloudinary",
+    "source": "list",
+    "url": "https://cloudinary.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "CDN"
+   },
+   {
+    "vendor": "contentstack",
+    "source": "list",
+    "url": "https://www.contentstack.com/legal/subprocessors?personalize_variants=o_0%2Ct_1",
+    "checked": "2026-12-21",
+    "says": "CDN"
+   },
+   {
+    "vendor": "front",
+    "source": "list",
+    "url": "https://front.com/legal/list-of-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Fastly, Inc. 475 Brannan St. #300. San Francisco, CA 94107 fastly.com"
+   },
+   {
+    "vendor": "fullstory",
+    "source": "list",
+    "url": "https://www.fullstory.com/legal/subprocessor-list/",
+    "checked": "2026-12-21",
+    "says": "Real-time threat detection and prevention; web application Firewall"
+   },
+   {
+    "vendor": "github",
+    "source": "list",
+    "url": "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery service"
+   },
+   {
+    "vendor": "greenhouse",
+    "source": "list",
+    "url": "https://www.greenhouse.com/subprocessors-in-use",
+    "checked": "2026-12-21",
+    "says": "Fastly, Inc. Delivering assets (images, documents, client-side source code) and firewall services"
+   },
+   {
+    "vendor": "hygraph",
+    "source": "list",
+    "url": "https://hygraph.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Fastly Content delivery network: caches and delivers content to your end users USA Always"
+   },
+   {
+    "vendor": "kaltura",
+    "source": "list",
+    "url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
+    "checked": "2026-12-21",
+    "says": "Content delivery network"
+   },
+   {
+    "vendor": "kandji",
+    "source": "list",
+    "url": "https://www.iru.com/legal/service-providers",
+    "checked": "2026-12-21",
+    "says": "Content Distribution Network"
+   },
+   {
+    "vendor": "launchdarkly",
+    "source": "list",
+    "url": "https://launchdarkly.com/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Fastly Privacy USA"
+   },
+   {
+    "vendor": "mongodb",
+    "source": "list",
+    "url": "https://www.mongodb.com/products/platform/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content Delivery Network for Support"
+   },
+   {
+    "vendor": "newrelic",
+    "source": "list",
+    "url": "https://newrelic.com/sub-processors",
+    "checked": "2026-12-21",
+    "says": "Traffic routing & TLS Termination"
+   },
+   {
+    "vendor": "nylas",
+    "source": "list",
+    "url": "https://www.nylas.com/security/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "CDN, Web Application Firewall / DDoS Protection"
+   },
+   {
+    "vendor": "revenuecat",
+    "source": "list",
+    "url": "https://www.revenuecat.com/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery and security service used to serve user requests, cache content, and protect against network attacks."
+   },
+   {
+    "vendor": "shortcut",
+    "source": "list",
+    "url": "https://www.shortcut.com/gdpr-subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Fastly Shortcut Content Delivery Network United States of America"
+   },
+   {
+    "vendor": "smartsheet",
+    "source": "list",
+    "url": "https://www.smartsheet.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Content delivery network"
+   },
+   {
+    "vendor": "uploadcare",
+    "source": "list",
+    "url": "https://uploadcare.com/about/sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Content delivery network"
+   },
+   {
+    "vendor": "upsun",
+    "source": "list",
+    "url": "https://upsun.com/trust-center/privacy/subprocessor-list/",
+    "checked": "2026-12-21",
+    "says": "CDN/WAF"
+   }
+  ],
+  "akamai": [
+   {
+    "vendor": "acquia",
+    "source": "list",
+    "url": "https://www.acquia.com/about-us/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Application security and performance"
+   },
+   {
+    "vendor": "brightcove",
+    "source": "list",
+    "url": "https://www.brightcove.com/legal/services-subprocessors",
+    "checked": "2026-12-21",
+    "says": "All"
+   },
+   {
+    "vendor": "cloudinary",
+    "source": "list",
+    "url": "https://cloudinary.com/trust/subprocessors",
+    "checked": "2026-12-21",
+    "says": "CDN"
+   },
+   {
+    "vendor": "configcat",
+    "source": "list",
+    "url": "https://configcat.com/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Cloud infrastructure services"
+   },
+   {
+    "vendor": "kaltura",
+    "source": "list",
+    "url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
+    "checked": "2026-12-21",
+    "says": "Content delivery network"
+   },
+   {
+    "vendor": "kaseya",
+    "source": "list",
+    "url": "https://www.kaseya.com/legal/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "Akamai Location(s)"
+   },
+   {
+    "vendor": "qualtrics",
+    "source": "list",
+    "url": "https://www.qualtrics.com/subprocessor-list/",
+    "checked": "2026-12-22",
+    "says": "Content delivery network and web application firewall for our web services."
+   },
+   {
+    "vendor": "snyk",
+    "source": "list",
+    "url": "https://snyk.io/policies/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "SnykContent Delivery Network provider - Snyk uses the CDN for managing user traffic on its products and services. Developer personal data may be included in the short term data cache for this service."
+   },
+   {
+    "vendor": "tailscale",
+    "source": "list",
+    "url": "https://tailscale.com/dpa-subprocessors",
+    "checked": "2026-12-21",
+    "says": "Cloud hosting provider for DERP servers (2)"
+   },
+   {
+    "vendor": "unity",
+    "source": "list",
+    "url": "https://unity.com/legal/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Akamai 1. Cloud Content Delivery"
+   },
+   {
+    "vendor": "vimeo",
+    "source": "list",
+    "url": "https://vimeo.com/legal/enterprise-terms/subprocessors",
+    "checked": "2026-12-21",
+    "says": "Akamai Technologies, Inc."
+   },
+   {
+    "vendor": "walkme",
+    "source": "list",
+    "url": "https://www.walkme.com/walkme-sub-processors/",
+    "checked": "2026-12-21",
+    "says": "Content delivery and web application firewall (WAF) services"
+   },
+   {
+    "vendor": "yotpo",
+    "source": "list",
+    "url": "https://www.yotpo.com/subprocessors/",
+    "checked": "2026-12-21",
+    "says": "CDN"
+   }
+  ]
+ }
+}
