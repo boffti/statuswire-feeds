@@ -1,0 +1,43 @@
+{
+ "id": "egnyte",
+ "domain": "egnyte.com",
+ "sources": [
+  {
+   "url": "https://www.egnyte.com/",
+   "read": "2026-12-22",
+   "sha256": "420ec884e85f49ef7b4bd6ec34fd8f6bc39834a61ff6c455d1e11f26b2e9a1c3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "23,000+ businesses use Egnyte to give AI the business context it needs, collaborate on massive files, and govern sensitive content on one secure platform.",
+  "quote": "23,000+ businesses use Egnyte to give AI the business context it needs, collaborate on massive files, and govern sensitive content on one secure platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://egnyte.com/",
+   "https://www.egnyte.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://egnyte.com/",
+   "https://www.egnyte.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://egnyte.com/",
+   "https://www.egnyte.com/llms.txt",
+   "https://www.egnyte.com/privacy-policy",
+   "https://www.egnyte.com/about-us",
+   "https://www.egnyte.com/sitemap.xml",
+   "https://www.egnyte.com/blog/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -37,6 +37,7 @@
  "providers": [
   {
    "name": "Algolia SAS",
+   "catalog": "algolia",
    "purpose": "Provides embedded search on Sketch website",
    "location": "EU",
    "from": "list",

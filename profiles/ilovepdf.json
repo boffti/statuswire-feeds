@@ -1,0 +1,179 @@
+{
+ "id": "ilovepdf",
+ "domain": "ilovepdf.com",
+ "sources": [
+  {
+   "url": "https://www.ilovepdf.com/",
+   "read": "2026-12-22",
+   "sha256": "cdf0434a6ae537a581faf50d6c6a68730291ebfe1480a487b680dadbc8ad3f6c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.ilovepdf.com/help/privacy/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "05de17d0abf67ae5f5705161325b42c5c81f9bdbf4ff99de1aa22249e361aac8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "iLovePDF is an online service to work with PDF files completely free and easy to use. Merge PDF, split PDF, compress PDF, office to PDF, PDF to JPG and more!",
+  "quote": "iLovePDF is an online service to work with PDF files completely free and easy to use. Merge PDF, split PDF, compress PDF, office to PDF, PDF to JPG and more!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ilovepdf.com/",
+   "https://www.ilovepdf.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ilovepdf.com/",
+   "https://www.ilovepdf.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Ireland Limited (Google Ad Manager)",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Google Ireland Limited (Google Ad Manager) iLovePDF iLoveSign iLoveIMG iLoveAPI Trackers; Usage Data Ireland Advertising services and campaign management Processing within EEA",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland Limited (Google Analytics 4)",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Google Ireland Limited (Google Analytics 4) iLovePDF iLoveSign iLoveIMG iLoveAPI Browser information; City; Device information; Latitude (of city); Longitude (of city); Number of Users; Session statistics Ireland Web analysis and traffic monitoring Processing within EEA",
+   "source": 1
+  },
+  {
+   "name": "PayPal Inc. / PayPal (Europe) S.à r.l. et Cie, S.C.A.",
+   "catalog": "paypal",
+   "purpose": "iLovePDF iLoveSign iLoveIMG Payment data; Billing information; Email address; Name",
+   "location": "Payment processing services",
+   "from": "list",
+   "quote": "PayPal Inc. / PayPal (Europe) S.à r.l. et Cie, S.C.A. iLovePDF iLoveSign iLoveIMG Payment data; Billing information; Email address; Name United States / Europe Payment processing services EU-U.S. Data Privacy Framework / SCCs",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. iLovePDF iLoveSign iLoveIMG iLoveAPI Payment data; Billing information; Email address; Name United States Payment processing services EU-U.S. Data Privacy Framework / SCCs",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) iLovePDF iLoveSign iLoveIMG iLoveAPI Error logs; Technical data; IP address; Browser information United States Application performance and error monitoring SCCs pursuant to Art. 46(2)(c) GDPR",
+   "source": 1
+  },
+  {
+   "name": "Intuit Inc. (Mailchimp)",
+   "purpose": "iLovePDF iLoveIMG iLoveAPI",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intuit Inc. (Mailchimp) iLovePDF iLoveIMG iLoveAPI Email address; Name; Usage data United States Email management and message sending EU-U.S. Data Privacy Framework / SCCs",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc. (Sendgrid)",
+   "catalog": "twilio",
+   "purpose": "iLoveSign",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. (Sendgrid) iLoveSign Email address; Name; Usage data United States Email management and message sending EU-U.S. Data Privacy Framework / SCCs",
+   "source": 1
+  },
+  {
+   "name": "Freshworks, Inc. (Freshdesk)",
+   "catalog": "freshdesk",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "United States",
+   "from": "list",
+   "quote": "Freshworks, Inc. (Freshdesk) iLovePDF iLoveSign iLoveIMG iLoveAPI Email address; Name; Support request content; Contact information United States Support and contact request management SCCs pursuant to Art. 46(2)(c) GDPR",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. iLovePDF iLoveSign iLoveIMG iLoveAPI IP address; Cookies; Traffic data; Content (in transit) United States Traffic optimization, distribution and security EU-U.S. Data Privacy Framework / SCCs",
+   "source": 1
+  },
+  {
+   "name": "Cloudscale.ch AG",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "Switzerland",
+   "from": "list",
+   "quote": "Cloudscale.ch AG iLovePDF iLoveSign iLoveIMG iLoveAPI Content; User files; Account data; Technical data Switzerland Cloud infrastructure and server hosting Adequacy Decision (Art. 45 GDPR)",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean, LLC",
+   "catalog": "digitalocean",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "DigitalOcean, LLC iLovePDF iLoveSign iLoveIMG iLoveAPI Account data; Technical data European Union / United States Cloud infrastructure and server hosting Processing within EEA / SCCs",
+   "source": 1
+  },
+  {
+   "name": "Hetzner Online GmbH",
+   "catalog": "hetzner",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "European Union (Germany)",
+   "from": "list",
+   "quote": "Hetzner Online GmbH iLovePDF iLoveSign iLoveIMG iLoveAPI Content; User files; Account data; Technical data European Union (Germany) Cloud infrastructure and server hosting Processing within EEA",
+   "source": 1
+  },
+  {
+   "name": "OVH Groupe SAS (OVHcloud)",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "European Union and other territories",
+   "from": "list",
+   "quote": "OVH Groupe SAS (OVHcloud) iLovePDF iLoveSign iLoveIMG iLoveAPI Content; User files; Account data; Technical data European Union and other territories Cloud infrastructure and server hosting Processing within EEA / SCCs",
+   "source": 1
+  },
+  {
+   "name": "OVH US LLC (OVHcloud)",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "United States",
+   "from": "list",
+   "quote": "OVH US LLC (OVHcloud) iLovePDF iLoveSign iLoveIMG iLoveAPI Content; User files; Account data; Technical data United States Cloud infrastructure and server hosting EU-U.S. Data Privacy Framework / SCCs",
+   "source": 1
+  },
+  {
+   "name": "The Constant Company, LLC (Vultr)",
+   "purpose": "iLovePDF iLoveSign iLoveIMG iLoveAPI",
+   "location": "European Union / United States and other territories",
+   "from": "list",
+   "quote": "The Constant Company, LLC (Vultr) iLovePDF iLoveSign iLoveIMG iLoveAPI Account data; Technical data European Union / United States and other territories Cloud computing and server hosting Processing within EEA / SCCs",
+   "source": 1
+  },
+  {
+   "name": "Open AI, LLC / OpenAI OpCo, LLC (OpenAI)",
+   "catalog": "openai",
+   "purpose": "AI Tools",
+   "location": "European Union / United States",
+   "from": "list",
+   "quote": "Open AI, LLC / OpenAI OpCo, LLC (OpenAI) AI Tools Content submitted for AI processing; Technical and usage data European Union / United States Artificial intelligence models and processing Processing within EEA / SCCs",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.ilovepdf.com/help/privacy/subprocessors"
+ }
+}

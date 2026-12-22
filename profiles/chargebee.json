@@ -219,6 +219,7 @@
   },
   {
    "name": "Yousign SAS",
+   "catalog": "yousign",
    "purpose": "Electronic signature service provider: It is used for managing electronic signatures on documents.",
    "location": "EU",
    "from": "list",

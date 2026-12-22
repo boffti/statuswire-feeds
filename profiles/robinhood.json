@@ -1,0 +1,54 @@
+{
+ "id": "robinhood",
+ "domain": "robinhood.com",
+ "sources": [
+  {
+   "url": "https://robinhood.com/us/en/",
+   "read": "2026-12-22",
+   "sha256": "b82f6027495c606c891a9e29de29a572b1708334139ba88d2fda53a682e85835",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Trade stocks on Robinhood with commission-free investing & advanced trading tools. Access fractional shares, real-time market data, and more. Terms and fees may apply.",
+  "quote": "Trade stocks on Robinhood with commission-free investing & advanced trading tools. Access fractional shares, real-time market data, and more. Terms and fees may apply.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://robinhood.com/",
+   "https://robinhood.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://robinhood.com/",
+   "https://robinhood.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://robinhood.com/",
+   "https://robinhood.com/llms.txt",
+   "https://robinhood.com/us/en/about/legal/",
+   "https://robinhood.com/us/en/support/articles/privacy-policy/",
+   "https://robinhood.com/us/en/about-us/",
+   "https://robinhood.com/sitemap.xml",
+   "https://robinhood.com/sitemap-stocks.xml",
+   "https://robinhood.com/sitemap-crypto.xml",
+   "https://robinhood.com/sitemap-prediction-markets.xml",
+   "https://robinhood.com/sitemap-learn.xml",
+   "https://robinhood.com/sitemap-newsroom.xml",
+   "https://robinhood.com/sitemap-policy.xml",
+   "https://robinhood.com/sitemap-marketing.xml",
+   "https://robinhood.com/sitemap-insta.xml",
+   "https://robinhood.com/sitemap-support.xml",
+   "https://docs.robinhood.com/sitemap.xml",
+   "https://sherwood.news/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

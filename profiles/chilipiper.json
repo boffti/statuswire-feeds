@@ -1,0 +1,52 @@
+{
+ "id": "chilipiper",
+ "domain": "chilipiper.com",
+ "sources": [
+  {
+   "url": "https://www.chilipiper.com/",
+   "read": "2026-12-22",
+   "sha256": "41f60307752dbc3ab7f4bca602bf0abaff08725bc75f1572d154c869b537f9cc",
+   "how": "home"
+  },
+  {
+   "url": "https://www.chilipiper.com/security",
+   "read": "2026-12-22",
+   "sha256": "591c2f01bc18f6dd365be32cf5da922f7090cdbb6984eff71acf33bfc0e590f8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Agents that recognize every visitor, answer their questions, route them to the right rep, book the meeting and follow up if they leave.",
+  "quote": "Agents that recognize every visitor, answer their questions, route them to the right rep, book the meeting and follow up if they leave.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://chilipiper.com/",
+   "https://www.chilipiper.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "prose",
+   "quote": "All in-transit data is encrypted with 256 bit SSL, and all our operations run on Google Cloud Platform and Kubernetes. 03 Physical security We follow the Google security model.",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Subprocessors and data handling The current subprocessor list, including Google Cloud Platform for app hosting and AWS for website hosting, plus our data retention and deletion procedures.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

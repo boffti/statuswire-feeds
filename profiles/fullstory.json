@@ -67,6 +67,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer service platform that supports customer interactions e.g. via email",
    "location": "United States",
    "from": "list",

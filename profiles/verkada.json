@@ -1,0 +1,43 @@
+{
+ "id": "verkada",
+ "domain": "verkada.com",
+ "sources": [
+  {
+   "url": "https://www.verkada.com/",
+   "read": "2026-12-22",
+   "sha256": "f63b1fe9ef2bbd3760c62a834aedd5e69e7f7b04b187d5243470f0034c7de840",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Modern, cloud-managed security cameras, access control, and smart building solutions in a single, fully integrated security system. Free 30-day trial. Easy setup.",
+  "quote": "Modern, cloud-managed security cameras, access control, and smart building solutions in a single, fully integrated security system. Free 30-day trial. Easy setup.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://verkada.com/",
+   "https://www.verkada.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://verkada.com/",
+   "https://www.verkada.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://verkada.com/",
+   "https://www.verkada.com/llms.txt",
+   "https://www.verkada.com/privacy-policy/",
+   "https://www.verkada.com/privacy-subprocessors/",
+   "https://www.verkada.com/trust/",
+   "https://www.verkada.com/about/"
+  ]
+ },
+ "lists": {}
+}

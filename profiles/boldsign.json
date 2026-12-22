@@ -1,0 +1,152 @@
+{
+ "id": "boldsign",
+ "domain": "boldsign.com",
+ "sources": [
+  {
+   "url": "https://boldsign.com/",
+   "read": "2026-12-22",
+   "sha256": "a62bf91b831acdb7c5e49a959038344c91b269162fa3753ef173c9971f9ee0d5",
+   "how": "home"
+  },
+  {
+   "url": "https://boldsign.com/subprocessors/",
+   "read": "2026-12-22",
+   "sha256": "0d963ac68360e13ffa7f97981cadf4e29e760254c3ceb903d904763a0f22e510",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Sign contracts securely with BoldSign! Send, track, and embed workflows easily. Power it up with our API, try it free today!",
+  "quote": "Sign contracts securely with BoldSign! Send, track, and embed workflows easily. Power it up with our API, try it free today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://boldsign.com/",
+   "https://boldsign.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud Computing Services",
+   "location": "United States, Netherlands, Canada, Australia",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud Computing Services Data hosting and application infrastructure services United States, Netherlands, Canada, Australia",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud Computing Services",
+   "location": "United States, Netherlands, Canada, Australia",
+   "from": "list",
+   "quote": "Google LLC Cloud Computing Services Data hosting, application infrastructure services, and Analytics United States, Netherlands, Canada, Australia",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Computing Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Computing Services Data hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Email service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Postmark Email service provider Sending transactional emails on behalf of the SaaS provider United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon SES",
+   "purpose": "Email service provider",
+   "location": "United States, Ireland, Canada, Australia",
+   "from": "list",
+   "quote": "Amazon SES Email service provider Sending transactional emails on behalf of the SaaS provider United States, Ireland, Canada, Australia",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Cloud Communications Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Cloud Communications Platform Sending text messages and phone calls on behalf of the SaaS provider United States",
+   "source": 1
+  },
+  {
+   "name": "Vonage",
+   "purpose": "Cloud Communications Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vonage Cloud Communications Platform Sending text messages and phone calls on behalf of the SaaS provider United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment Processing Processing payments and managing subscriptions United States",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Email service provider",
+   "location": "United States,Germany",
+   "from": "list",
+   "quote": "Mailgun Email service provider Sending transactional emails on behalf of the SaaS provider United States,Germany",
+   "source": 1
+  },
+  {
+   "name": "Azure OpenAI",
+   "catalog": "azure",
+   "purpose": "AI Platform Services",
+   "location": "United States, Netherlands",
+   "from": "list",
+   "quote": "Azure OpenAI AI Platform Services Processing AI capabilities within the BoldSign application United States, Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Vertex AI",
+   "catalog": "gcp",
+   "purpose": "AI Platform Services",
+   "location": "United States, Netherlands",
+   "from": "list",
+   "quote": "Google Cloud Vertex AI AI Platform Services Processing AI capabilities within the BoldSign application United States, Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Application Monitoring",
+   "location": "United States, Germany",
+   "from": "list",
+   "quote": "Sentry Application Monitoring Monitors system performance and ensures service reliability United States, Germany",
+   "source": 1
+  },
+  {
+   "name": "GBG IDology",
+   "purpose": "Identity Verification",
+   "location": "United States",
+   "from": "list",
+   "quote": "GBG IDology Identity Verification Knowledge-based authentication (KBA) for signer identity verification. Applicable only to users in the United States who enable Knowledge-Based Authentication (KBA) for signing. United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://boldsign.com/subprocessors/"
+ }
+}

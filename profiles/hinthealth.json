@@ -1,0 +1,43 @@
+{
+ "id": "hinthealth",
+ "domain": "hint.com",
+ "sources": [
+  {
+   "url": "https://www.hint.com/",
+   "read": "2026-12-22",
+   "sha256": "9cb58e92763698a0ce9d0d28c8509b71cc3e573b8495ae4ec5734cef9bfb7519",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Hint Health powers the growth of Direct Care with membership management software, a modern EMR, network solutions, and services that simplify operations and strengthen patient relationships.",
+  "quote": "Hint Health powers the growth of Direct Care with membership management software, a modern EMR, network solutions, and services that simplify operations and strengthen patient relationships.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hint.com/",
+   "https://www.hint.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hint.com/",
+   "https://www.hint.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hint.com/",
+   "https://www.hint.com/llms.txt",
+   "https://www.hint.com/privacy",
+   "https://www.hint.com/security",
+   "https://www.hint.com/company",
+   "https://www.hint.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

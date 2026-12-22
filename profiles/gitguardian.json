@@ -125,6 +125,7 @@
   },
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "purpose": "Product usage data visualization",
    "location": "United States",
    "from": "list",
@@ -158,6 +159,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Support Platform",
    "location": "United States & Europe",
    "from": "list",
@@ -166,6 +168,7 @@
   },
   {
    "name": "Coralogix",
+   "catalog": "coralogix",
    "purpose": "Observability (log analytics, monitoring, and error tracking)",
    "location": "Sweden",
    "from": "list",

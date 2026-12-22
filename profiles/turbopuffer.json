@@ -99,6 +99,7 @@
   },
   {
    "name": "TypeSafe AI, Inc.",
+   "catalog": "typesafeai",
    "purpose": "Model inference",
    "location": "United States",
    "from": "list",

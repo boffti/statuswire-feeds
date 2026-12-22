@@ -107,6 +107,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Zendesk is a customer support ticketing solution to manage and automate routing of inbound support requests.",
    "location": "United States",
    "from": "list",

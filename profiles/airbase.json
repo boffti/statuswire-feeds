@@ -1,0 +1,40 @@
+{
+ "id": "airbase",
+ "domain": "airbase.com",
+ "sources": [
+  {
+   "url": "https://www.airbase.com/",
+   "read": "2026-12-22",
+   "sha256": "a83d6c38f316d90d4684ce378c64de280619d8311427b6a729c509a522991c79",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Paylocity, a leader in cloud-based HR and payroll software solutions, has completed its acquisition of Airbase Inc. By integrating Airbase’s capabilities with Paylocity’s HCM platform, companies will be able to manage all payroll and non-payroll spend through a single system. This unified approach delivers real-time visibility, better planning, and stronger financial controls. Explore Paylocity Where",
+  "quote": "Paylocity, a leader in cloud-based HR and payroll software solutions, has completed its acquisition of Airbase Inc. By integrating Airbase’s capabilities with Paylocity’s HCM platform, companies will be able to manage all payroll and non-payroll spend through a single system. This unified approach delivers real-time visibility, better planning, and stronger financial controls. Explore Paylocity Where",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airbase.com/",
+   "https://www.airbase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airbase.com/",
+   "https://www.airbase.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airbase.com/",
+   "https://www.airbase.com/llms.txt",
+   "https://www.airbase.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

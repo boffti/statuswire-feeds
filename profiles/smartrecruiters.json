@@ -305,6 +305,7 @@
   },
   {
    "name": "Zendesk Inc. (formerly Smooch Technologies Inc.)",
+   "catalog": "zendesk",
    "purpose": "Used to power the sending and receiving of messages from the SmartPal platform to users and applicants.",
    "location": "The United States or the EEA as determined by a customer during implementation.",
    "from": "list",

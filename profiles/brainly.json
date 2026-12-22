@@ -1,0 +1,34 @@
+{
+ "id": "brainly",
+ "domain": "brainly.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://brainly.com/",
+   "https://www.brainly.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://brainly.com/",
+   "https://www.brainly.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://brainly.com/",
+   "https://www.brainly.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://brainly.com/",
+   "https://www.brainly.com/"
+  ]
+ },
+ "lists": {}
+}

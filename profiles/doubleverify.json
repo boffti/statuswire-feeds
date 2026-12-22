@@ -1,0 +1,43 @@
+{
+ "id": "doubleverify",
+ "domain": "doubleverify.com",
+ "sources": [
+  {
+   "url": "https://doubleverify.com/",
+   "read": "2026-12-22",
+   "sha256": "2e6653f3f9ecebe069f45a9ab715507d1237e904d3094ce7a67f6b25e77ec50c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "DV is the leading media effectiveness platform that leverages AI to drive superior outcomes for global brands.",
+  "quote": "DV is the leading media effectiveness platform that leverages AI to drive superior outcomes for global brands.",
+  "source": 0
+ },
+ "audience": {
+  "value": "DV is the leading media effectiveness platform that leverages AI to drive superior outcomes for global brands.",
+  "quote": "DV is the leading media effectiveness platform that leverages AI to drive superior outcomes for global brands.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://doubleverify.com/",
+   "https://doubleverify.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://doubleverify.com/",
+   "https://doubleverify.com/llms.txt",
+   "https://doubleverify.com/privacy-notice",
+   "https://trust.doubleverify.com/",
+   "https://trust.doubleverify.com/?itemName=data_privacy&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&product=rockerbox.&source=click",
+   "https://doubleverify.com/company/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.doubleverify.com/"
+ }
+}

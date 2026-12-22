@@ -308,6 +308,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Customer Success and Support Services",
    "location": "Argentina Australia Brazil Canada Japan Mexico Philippines Singapore United Kingdom United States",
    "from": "list",

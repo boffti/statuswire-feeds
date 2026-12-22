@@ -1,0 +1,47 @@
+{
+ "id": "metriport",
+ "domain": "metriport.com",
+ "sources": [
+  {
+   "url": "https://www.metriport.com/",
+   "read": "2026-12-22",
+   "sha256": "129dfde6745540f4c99a990e54ae667565f3a318571559bee7b9166ef9f0e41d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Complete real-time patient context from every source that matters - transformed into relevant intelligence for your care teams and their AI agents.",
+  "quote": "Complete real-time patient context from every source that matters - transformed into relevant intelligence for your care teams and their AI agents.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://metriport.com/",
+   "https://www.metriport.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://metriport.com/",
+   "https://www.metriport.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://metriport.com/",
+   "https://www.metriport.com/llms.txt",
+   "https://www.metriport.com/privacy-policy",
+   "https://security.metriport.com/",
+   "https://www.metriport.com/about",
+   "https://www.metriport.com/sitemap.xml",
+   "https://www.metriport.com/pages-sitemap.xml",
+   "https://www.metriport.com/posts-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://security.metriport.com/"
+ }
+}

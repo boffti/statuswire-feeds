@@ -50,6 +50,7 @@
   },
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "purpose": "Analytics on product use",
    "location": "USA",
    "from": "list",
@@ -219,6 +220,7 @@
   },
   {
    "name": "Singular Lab, Inc",
+   "catalog": "singular",
    "purpose": "Analytics on product use",
    "location": "USA",
    "from": "list",
@@ -340,6 +342,7 @@
   },
   {
    "name": "Brave",
+   "catalog": "brave",
    "purpose": "Application AI Functionality",
    "location": "USA",
    "from": "list",
@@ -458,6 +461,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer support communication (chat and email)",
    "location": "USA",
    "from": "list",

@@ -1,0 +1,39 @@
+{
+ "id": "remind",
+ "domain": "remind.com",
+ "sources": [
+  {
+   "url": "https://www.remind.com/",
+   "read": "2026-12-22",
+   "sha256": "a0ff3f69342f091d7281063900bc6129d0539d04c91b0807fd416fb028fa1b36",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Remind is a communication platform for teachers and for organizations outside of K-12 schools and districts, including youth organizations, sports programs, and nonprofits. K-12 schools and districts are served by ParentSquare.",
+  "quote": "Remind is a communication platform for teachers and for organizations outside of K-12 schools and districts, including youth organizations, sports programs, and nonprofits. K-12 schools and districts are served by ParentSquare.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Remind is a communication platform for teachers and for organizations outside of K-12 schools and districts, including youth organizations, sports programs, and nonprofits.",
+  "quote": "Remind is a communication platform for teachers and for organizations outside of K-12 schools and districts, including youth organizations, sports programs, and nonprofits.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://remind.com/",
+   "https://www.remind.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://remind.com/",
+   "https://www.remind.com/llms.txt",
+   "https://www.remind.com/about",
+   "https://www.remind.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

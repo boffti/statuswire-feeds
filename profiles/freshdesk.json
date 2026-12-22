@@ -1,0 +1,310 @@
+{
+ "id": "freshdesk",
+ "domain": "freshdesk.com",
+ "moved": "freshworks.com",
+ "sources": [
+  {
+   "url": "https://www.freshworks.com/freshdesk/",
+   "read": "2026-12-22",
+   "sha256": "222f64d2ac7d21dbb41e3781043308b0c0cde51590c3168709069daa4a9386d9",
+   "how": "home"
+  },
+  {
+   "url": "https://www.freshworks.com/privacy/sub-processor/",
+   "read": "2026-12-22",
+   "sha256": "03c03d7e8e3e23b1a5d375647fdd0d509a85171bf73909adfe67fe04da8f3e6a",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Boost agent productivity and deliver seamless customer experiences with Freshdesk, an AI-powered customer service solution with omnichannel ticketing and automated workflows.",
+  "quote": "Boost agent productivity and deliver seamless customer experiences with Freshdesk, an AI-powered customer service solution with omnichannel ticketing and automated workflows.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://freshdesk.com/",
+   "https://www.freshworks.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://freshdesk.com/",
+   "https://www.freshworks.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Primary cloud infrastructure provider for Freshworks, where all SaaS applications are hosted. Almost all data stored, processed and transmitted through Freshworks products and services resides on Amazon Web Services data centers.",
+   "location": "US, EU, AUS, IND, ME",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Primary cloud infrastructure provider for Freshworks, where all SaaS applications are hosted. Almost all data stored, processed and transmitted through Freshworks products and services resides on Amazon Web Services data centers. US, EU, AUS, IND, ME Freshdesk Freshchat Freshcaller Freshservice Freshsales Freshmarketer Freshteam Freshdesk Omni Freshsales Suite",
+   "source": 1
+  },
+  {
+   "name": "SendGrid, Inc.",
+   "purpose": "The service is not applicable for customers who configure an external mail service for sending and receiving emails via the product. All the other customers are served via Freshworks' native email service and SendGrid is used as a backup service provider to cover for any emergencies. This service can be disabled from the backend, if a customer wishes so.",
+   "location": "US",
+   "from": "list",
+   "quote": "SendGrid, Inc. The service is not applicable for customers who configure an external mail service for sending and receiving emails via the product. All the other customers are served via Freshworks' native email service and SendGrid is used as a backup service provider to cover for any emergencies. This service can be disabled from the backend, if a customer wishes so. US Freshdesk Freshchat",
+   "source": 1
+  },
+  {
+   "name": "SendGrid, Inc.",
+   "purpose": "SendGrid provides transactional email delivery services within FireHydrant.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "SendGrid, Inc. SendGrid provides transactional email delivery services within FireHydrant. US, EU FireHydrant",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.**",
+   "catalog": "twilio",
+   "purpose": "Twilio provides a platform to programmatically initiate and receive calls and SMS through Freshcaller.",
+   "location": "US",
+   "from": "list",
+   "quote": "Twilio Inc.** Twilio provides a platform to programmatically initiate and receive calls and SMS through Freshcaller. US Freshchat Freshcaller Freshsales Freshsales Suite Freshdesk Omni",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Twilio provides a platform to programmatically initiate and receive calls, SMS, or Whatsapp messaging through FireHydrant.",
+   "location": "US",
+   "from": "list",
+   "quote": "Twilio Inc. Twilio provides a platform to programmatically initiate and receive calls, SMS, or Whatsapp messaging through FireHydrant. US FireHydrant",
+   "source": 1
+  },
+  {
+   "name": "FullContact Inc.",
+   "purpose": "Customers who have an independent and active subscription with FullContact Inc. can integrate their account with the supported Freshworks products. This allows the customers to enrich the contacts that they maintain in our products with other social or publicly available information. Processing of data by FullContact Inc., is not covered under the Terms of Service and Privacy Policy of Freshworks Inc.",
+   "location": "US",
+   "from": "list",
+   "quote": "FullContact Inc. Customers who have an independent and active subscription with FullContact Inc. can integrate their account with the supported Freshworks products. This allows the customers to enrich the contacts that they maintain in our products with other social or publicly available information. Processing of data by FullContact Inc., is not covered under the Terms of Service and Privacy",
+   "source": 1
+  },
+  {
+   "name": "Rchilli Inc.",
+   "purpose": "RChilli is used in Freshteam to parse through resumes that are submitted on to populate the relevant fields that are built as part of the Applications Tracking System.",
+   "location": "US",
+   "from": "list",
+   "quote": "Rchilli Inc. RChilli is used in Freshteam to parse through resumes that are submitted on to populate the relevant fields that are built as part of the Applications Tracking System. US Freshteam",
+   "source": 1
+  },
+  {
+   "name": "Automattic Inc.",
+   "purpose": "Freshdesk offers Forums, which is a community on your customer service portal using which your customers could build an active discussion to find mutual solutions. Akismet is a spam filtering service that filters spam from comments, trackbacks, and contact form messages. We have implemented Akismet to secure the forum from being misused by spammers.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Automattic Inc. Freshdesk offers Forums, which is a community on your customer service portal using which your customers could build an active discussion to find mutual solutions. Akismet is a spam filtering service that filters spam from comments, trackbacks, and contact form messages. We have implemented Akismet to secure the forum from being misused by spammers. US, EU Freshdesk Freshdesk Omni",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies Inc.",
+   "catalog": "mailgun",
+   "purpose": "Mailgun is used by Freshsuccess as an email service provider to deliver bulk email campaigns that are triggered programmatically from the product as well as for sending individual emails to end-users.",
+   "location": "US",
+   "from": "list",
+   "quote": "Mailgun Technologies Inc. Mailgun is used by Freshsuccess as an email service provider to deliver bulk email campaigns that are triggered programmatically from the product as well as for sending individual emails to end-users. US Freshsuccess",
+   "source": 1
+  },
+  {
+   "name": "Appcues, Inc.",
+   "catalog": "appcues",
+   "purpose": "Appcues provides us the ability to provide quick and pertinent tours, tips, and tutorials for customers. These are typically used for new customers or when we publish new flagship features.",
+   "location": "US",
+   "from": "list",
+   "quote": "Appcues, Inc. Appcues provides us the ability to provide quick and pertinent tours, tips, and tutorials for customers. These are typically used for new customers or when we publish new flagship features. US Freshdesk Freshchat Freshcaller Freshsales Freshmarketer Freshteam Freshdesk Omni Freshsales Suite Freshsuccess",
+   "source": 1
+  },
+  {
+   "name": "Inline Manual Ltd.",
+   "purpose": "Inline Manual provides us the ability to provide quick and pertinent tours, tips, and tutorials for customers. These are typically used for new customers or when we publish new flagship features.",
+   "location": "US",
+   "from": "list",
+   "quote": "Inline Manual Ltd. Inline Manual provides us the ability to provide quick and pertinent tours, tips, and tutorials for customers. These are typically used for new customers or when we publish new flagship features. US Freshservice Freshrelease Freshdesk Omni Freshdesk",
+   "source": 1
+  },
+  {
+   "name": "Calendly, LLC",
+   "catalog": "calendly",
+   "purpose": "Calendly allows the user to book meetings with the Freshworks' teams for onboarding and setting up the account. It is also used to demo the product for customers. Calendly is a preferred way to interact live with Freshworks’ Sales rather than sharing their information via email or chat.",
+   "location": "US",
+   "from": "list",
+   "quote": "Calendly, LLC Calendly allows the user to book meetings with the Freshworks' teams for onboarding and setting up the account. It is also used to demo the product for customers. Calendly is a preferred way to interact live with Freshworks’ Sales rather than sharing their information via email or chat. US Freshdesk Freshservice Freshsales Freshmarketer Freshteam Freshdesk Omni Freshsales Suite",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Firebase Analytics helps us understand performance and usage metrics of our iOS and Android apps, thereby allowing us to optimize the apps performance to provide a better app experience for the users.",
+   "location": "US",
+   "from": "list",
+   "quote": "Google LLC Firebase Analytics helps us understand performance and usage metrics of our iOS and Android apps, thereby allowing us to optimize the apps performance to provide a better app experience for the users. US Freshdesk Freshchat Freshcaller Freshsales Freshmarketer Freshdesk Omni Freshsales Suite FireHydrant",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google Fonts is a catalog of open-source fonts and icons, which makes it easy to integrate expressive type and icons seamlessly.",
+   "location": "US",
+   "from": "list",
+   "quote": "Google LLC Google Fonts is a catalog of open-source fonts and icons, which makes it easy to integrate expressive type and icons seamlessly. US Freshdesk Freshdesk Omni",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google Translate offers translation of agent and customer interaction messages so that an Agent can provide support to an end-user who speaks a different language. This enables the agent to provide multilingual support.",
+   "location": "US, EU, AUS, IND",
+   "from": "list",
+   "quote": "Google LLC Google Translate offers translation of agent and customer interaction messages so that an Agent can provide support to an end-user who speaks a different language. This enables the agent to provide multilingual support. US, EU, AUS, IND Freshdesk Freshchat Freshsurvey Freshdesk Omni",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google Cloud Services and Google Vertex provide infrastructure and cloud computing services for FireHydrant including AI computing services using Anthropic Models.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Google LLC Google Cloud Services and Google Vertex provide infrastructure and cloud computing services for FireHydrant including AI computing services using Anthropic Models. US, EU FireHydrant",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Freshworks offers various AI functionalities using a combination of its own proprietary AI models and models derived from Microsoft Azure OpenAI. Users will have the ability to apply human oversight on the output derived from the AI services. Customers will have the ability to enable or disable the services via their admin console.",
+   "location": "US, EU, IND, AUS",
+   "from": "list",
+   "quote": "Microsoft Corporation Freshworks offers various AI functionalities using a combination of its own proprietary AI models and models derived from Microsoft Azure OpenAI. Users will have the ability to apply human oversight on the output derived from the AI services. Customers will have the ability to enable or disable the services via their admin console. US, EU, IND, AUS Freshdesk Freshchat",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Cosmos Database)",
+   "purpose": "Cosmos Data (Microsoft Corporation) is used by Freshworks to process customer activity events — such as messages received, conversations resolved, or assignments made — so they can be reflected in near real-time dashboards within the product, typically within a few minutes.",
+   "location": "US, EU, AUS, IND",
+   "from": "list",
+   "quote": "Microsoft Corporation (Cosmos Database) Cosmos Data (Microsoft Corporation) is used by Freshworks to process customer activity events — such as messages received, conversations resolved, or assignments made — so they can be reflected in near real-time dashboards within the product, typically within a few minutes. US, EU, AUS, IND Freshchat Freshdesk Omni",
+   "source": 1
+  },
+  {
+   "name": "Dropbox, Inc.****",
+   "catalog": "dropbox",
+   "purpose": "Share the quote for signature, the quote is sent for signature through DropboxSign. Only Opt out facility for the customers is not to send for signatory.",
+   "location": "US, EU, AUS",
+   "from": "list",
+   "quote": "Dropbox, Inc.**** Share the quote for signature, the quote is sent for signature through DropboxSign. Only Opt out facility for the customers is not to send for signatory. US, EU, AUS Freshsales Freshsales Suite Freshservice",
+   "source": 1
+  },
+  {
+   "name": "Workato Inc.",
+   "catalog": "workato",
+   "purpose": "Workato is an integration platform that will be used to build integrations between Freshworks products and other software. It is also a workflow automation provider. Through Workato connectors, Freshworks and customers can connect with multiple apps.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Workato Inc. Workato is an integration platform that will be used to build integrations between Freshworks products and other software. It is also a workflow automation provider. Through Workato connectors, Freshworks and customers can connect with multiple apps. US, EU Freshdesk Freshservice Freshchat Freshdesk Omni",
+   "source": 1
+  },
+  {
+   "name": "Merge API, Inc.",
+   "purpose": "Merge API is a platform which helps enable integration between freshworks products and other software applications. Freshworks and its customers can integrate to 3rd party applications via marketplace apps through Merge Connector API.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Merge API, Inc. Merge API is a platform which helps enable integration between freshworks products and other software applications. Freshworks and its customers can integrate to 3rd party applications via marketplace apps through Merge Connector API. US, EU Freshdesk Freshservice Freshservice MSP Freshdesk Omni",
+   "source": 1
+  },
+  {
+   "name": "Hertza L.L.C. D/B/A ZeroBounce",
+   "purpose": "Email platform service to solve for the new features being launched by Freshmarketer and Freshsales products. Used to improve customer's email marketing campaign, email validations",
+   "location": "EU",
+   "from": "list",
+   "quote": "Hertza L.L.C. D/B/A ZeroBounce Email platform service to solve for the new features being launched by Freshmarketer and Freshsales products. Used to improve customer's email marketing campaign, email validations EU Freshsales Freshmarketer Freshsales Suite",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc***",
+   "catalog": "cloudflare",
+   "purpose": "Cloudflare delivers services such as Web Application Firewall, DDoS (Distributed Denial-of-Service) Protection, a content delivery network (CDN), Malware protection and many other additional services to make freshworks products faster and more secure.",
+   "location": "US, EU, AUS, IND, ME",
+   "from": "list",
+   "quote": "Cloudflare, Inc*** Cloudflare delivers services such as Web Application Firewall, DDoS (Distributed Denial-of-Service) Protection, a content delivery network (CDN), Malware protection and many other additional services to make freshworks products faster and more secure. US, EU, AUS, IND, ME Freshdesk Freshchat Freshcaller Freshsuccess Freshservice Freshstatus Freshrelease Freshteam Freshsales",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Databricks is used to process and store Customer data within our data lake environment. It provides services to our customers for data storage and governance, scalable data transformations (ETL), machine learning workloads, and analytics operations",
+   "location": "US, EU, AUS, IND, ME",
+   "from": "list",
+   "quote": "Databricks, Inc. Databricks is used to process and store Customer data within our data lake environment. It provides services to our customers for data storage and governance, scalable data transformations (ETL), machine learning workloads, and analytics operations US, EU, AUS, IND, ME Freshdesk Freshchat Freshcaller Freshservice Freshsales Freshmarketer Freshteam Freshdesk Omni Freshsales Suite",
+   "source": 1
+  },
+  {
+   "name": "e6data Inc",
+   "purpose": "e6data provides a high-performance SQL query engine that runs on top of the analytics data lake platform. The service is used by Freshworks to provide the ability to support dynamic and on-the-go reporting and analytics features in its products.",
+   "location": "US, EU, AUS, IND, ME",
+   "from": "list",
+   "quote": "e6data Inc e6data provides a high-performance SQL query engine that runs on top of the analytics data lake platform. The service is used by Freshworks to provide the ability to support dynamic and on-the-go reporting and analytics features in its products. US, EU, AUS, IND, ME Freshdesk Freshchat Freshcaller Freshservice Freshsales Freshmarketer Freshteam Freshdesk Omni Freshsales Suite",
+   "source": 1
+  },
+  {
+   "name": "Wiz Inc.",
+   "catalog": "wiz",
+   "purpose": "Wiz is used to continuously scan and analyse cloud environments for risks,including Data Security Posture Management, vulnerability management, misconfigurations, and exposure detection. It provides visibility into workloads, data, and identities, enabling proactive identification and prioritization of security issues.",
+   "location": "US, EU, AUS, IND, ME",
+   "from": "list",
+   "quote": "Wiz Inc. Wiz is used to continuously scan and analyse cloud environments for risks,including Data Security Posture Management, vulnerability management, misconfigurations, and exposure detection. It provides visibility into workloads, data, and identities, enabling proactive identification and prioritization of security issues. US, EU, AUS, IND, ME Freshdesk Freshchat Freshcaller Freshservice",
+   "source": 1
+  },
+  {
+   "name": "Freshworks Technologies Private Limited",
+   "from": "list",
+   "quote": "Freshworks Technologies Private Limited India",
+   "source": 1
+  },
+  {
+   "name": "Freshworks Australia Pty. Ltd.",
+   "from": "list",
+   "quote": "Freshworks Australia Pty. Ltd. Australia",
+   "source": 1
+  },
+  {
+   "name": "Freshworks Technologies UK Ltd.",
+   "from": "list",
+   "quote": "Freshworks Technologies UK Ltd. United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Freshworks GmbH",
+   "from": "list",
+   "quote": "Freshworks GmbH Germany",
+   "source": 1
+  },
+  {
+   "name": "Freshworks SAS",
+   "from": "list",
+   "quote": "Freshworks SAS France",
+   "source": 1
+  },
+  {
+   "name": "Freshworks Technologies Pte. Ltd.",
+   "from": "list",
+   "quote": "Freshworks Technologies Pte. Ltd. Singapore",
+   "source": 1
+  },
+  {
+   "name": "Freshworks Technologies B.V.",
+   "from": "list",
+   "quote": "Freshworks Technologies B.V. Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Natero Ireland Limited",
+   "from": "list",
+   "quote": "Natero Ireland Limited Ireland",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.freshworks.com/privacy/sub-processor/"
+ }
+}

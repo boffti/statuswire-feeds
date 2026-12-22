@@ -1,0 +1,34 @@
+{
+ "id": "vitalsource",
+ "domain": "vitalsource.com",
+ "sources": [],
+ "does": {
+  "unknown": "refused",
+  "tried": [
+   "https://vitalsource.com/",
+   "https://www.vitalsource.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "refused",
+  "tried": [
+   "https://vitalsource.com/",
+   "https://www.vitalsource.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "refused",
+  "tried": [
+   "https://vitalsource.com/",
+   "https://www.vitalsource.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "refused",
+  "tried": [
+   "https://vitalsource.com/",
+   "https://www.vitalsource.com/"
+  ]
+ },
+ "lists": {}
+}

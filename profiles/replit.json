@@ -37,6 +37,7 @@
  "providers": [
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "purpose": "Analytics",
    "location": "USA",
    "from": "list",
@@ -70,6 +71,7 @@
   },
   {
    "name": "Brave Software, Inc.",
+   "catalog": "brave",
    "purpose": "Web search",
    "location": "USA",
    "from": "list",
@@ -290,6 +292,7 @@
   },
   {
    "name": "Name.com",
+   "catalog": "namecom",
    "purpose": "Domain registrar",
    "location": "USA",
    "from": "list",
@@ -464,6 +467,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer support",
    "location": "USA",
    "from": "list",

@@ -55,6 +55,7 @@
   },
   {
    "name": "Ubicloud, Inc.",
+   "catalog": "ubicloud",
    "purpose": "Cloud hosting and GPU compute services used to host and operate Zep's platform, including model inference.",
    "location": "United States",
    "from": "list",

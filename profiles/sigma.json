@@ -175,6 +175,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Support Request Ticketing",
    "from": "list",
    "quote": "Zendesk Support Request Ticketing USA",

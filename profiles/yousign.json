@@ -1,0 +1,335 @@
+{
+ "id": "yousign",
+ "domain": "yousign.com",
+ "moved": "youtrust.com",
+ "sources": [
+  {
+   "url": "https://youtrust.com/",
+   "read": "2026-12-22",
+   "sha256": "4a16cbca3c06b5114611ddb1e642c6b6adde092ecc4450bfb056de1489f5456f",
+   "how": "home"
+  },
+  {
+   "url": "https://youtrust.com/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "24e936e30c6c96868310a83853b01813a7b282325a0ff40816e2e95f38d7ce0f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Youtrust (ex Yousign) is a complete digital trust platform combining eSignature, identity verification and KYC services.",
+  "quote": "Youtrust (ex Yousign) is a complete digital trust platform combining eSignature, identity verification and KYC services.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://yousign.com/",
+   "https://youtrust.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "Signature électronique",
+  "quote": "Signature électronique",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Aircall (France)",
+   "catalog": "aircall",
+   "purpose": "Corporate telephone service",
+   "from": "list",
+   "quote": "Aircall (France) Corporate telephone service All Subscriber, User, prospect identification & contact data USA Data processing agreement and Data privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Apify (Czech Republic)",
+   "catalog": "apify",
+   "purpose": "Services for database acquisition and enrichment",
+   "from": "list",
+   "quote": "Apify (Czech Republic) Services for database acquisition and enrichment All Subscriber, User and Prospect' identification and contact data, professional activity data, connection and usage data USA Data processing agreement and Data privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Atlassian (USA)",
+   "catalog": "atlassian",
+   "purpose": "Collaborative tools suite for software development and project management",
+   "from": "list",
+   "quote": "Atlassian (USA) Collaborative tools suite for software development and project management All Identification and contact data of Subscribers USA Data processing agreement and Data privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Arkhineo (France)",
+   "purpose": "Electronic archiving services",
+   "from": "list",
+   "quote": "Arkhineo (France) Electronic archiving services All Signed Documents and audit trails and associated data France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Auth0 (USA)",
+   "catalog": "auth0",
+   "purpose": "Authentication services",
+   "from": "list",
+   "quote": "Auth0 (USA) Authentication services All Subscriber, User, prospect identification & contact data Ireland, Germany Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "AWS (Luxembourg)",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure and storage services",
+   "from": "list",
+   "quote": "AWS (Luxembourg) Cloud infrastructure and storage services All Subscriber, User, Signatory Personal data and Documents France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "BetterContact (France)",
+   "purpose": "Data aggregation services",
+   "from": "list",
+   "quote": "BetterContact (France) Data aggregation services All Subscriber, User identification & contact data USA Data processing agreement and Data privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Chargebee (USA)",
+   "catalog": "chargebee",
+   "purpose": "Subscription analytics & revenue recognition platform",
+   "from": "list",
+   "quote": "Chargebee (USA) Subscription analytics & revenue recognition platform All Subscriber & User identification & contact data Transaction data EU Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Clay (USA)",
+   "catalog": "clay",
+   "purpose": "Database management service",
+   "from": "list",
+   "quote": "Clay (USA) Database management service All Subscriber, User identification & contact data EU / USA Data processing agreement and Data privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Cobbai (USA)",
+   "purpose": "Business process automation solution",
+   "from": "list",
+   "quote": "Cobbai (USA) Business process automation solution All Subscriber identification & contact data Subscriber connection data France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Datadog (USA)",
+   "catalog": "datadog",
+   "purpose": "Cloud observability platform",
+   "from": "list",
+   "quote": "Datadog (USA) Cloud observability platform All Subscriber identification & contact data UE / USA Data processing agreement and Data privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Dust (USA)",
+   "purpose": "Solution that allows the creation of virtual assistants powered by AI",
+   "from": "list",
+   "quote": "Dust (USA) Solution that allows the creation of virtual assistants powered by AI All Subscriber, User, prospect identification & contact data Subscriber, User, prospect connection and usage data Ireland Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Esendex (United Kingdom)",
+   "purpose": "Text messaging services",
+   "from": "list",
+   "quote": "Esendex (United Kingdom) Text messaging services All Recipient contact data France Standard contractual clauses",
+   "source": 1
+  },
+  {
+   "name": "Gitlab (USA)",
+   "catalog": "gitlab",
+   "purpose": "DevOps Platform",
+   "from": "list",
+   "quote": "Gitlab (USA) DevOps Platform All Subscriber identification & contact data USA Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Google (USA)",
+   "purpose": "Cloud computing services",
+   "from": "list",
+   "quote": "Google (USA) Cloud computing services All Subscriber, User, prospect identification & contact data Europe Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace (USA)",
+   "catalog": "googleworkspace",
+   "purpose": "Cloud productivity suite for business communication and collaboration.",
+   "from": "list",
+   "quote": "Google Workspace (USA) Cloud productivity suite for business communication and collaboration. All Subscriber identification & contact data and as well as any Personal Data contained in the Documents imported by the Users. UE Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Hubspot (France)",
+   "catalog": "hubspot",
+   "purpose": "Marketing and sales services",
+   "from": "list",
+   "quote": "Hubspot (France) Marketing and sales services All Subscriber, User, prospect identification & contact data North America Data processing agreement, Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Infobip (France)",
+   "catalog": "infobip",
+   "purpose": "Text messaging & email services",
+   "from": "list",
+   "quote": "Infobip (France) Text messaging & email services All Recipient contact data Germany Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Intercom (Ireland)",
+   "catalog": "intercom",
+   "purpose": "Business messaging services",
+   "from": "list",
+   "quote": "Intercom (Ireland) Business messaging services All Subscriber, User, prospect identification & contact data Subscriber, User, prospect connection and usage data Ireland Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Kaspr (France)",
+   "purpose": "Database acquisition and enrichment services",
+   "from": "list",
+   "quote": "Kaspr (France) Database acquisition and enrichment services All Subscriber, User et Prospect dentification and contact data, professional activity data, connection and usage data France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Lemlist (France)",
+   "purpose": "Services that automate and monitor email communications with prospects",
+   "from": "list",
+   "quote": "Lemlist (France) Services that automate and monitor email communications with prospects All Subscriber, User, Prospect identification and contact data, professional activity data, connection and usage data UE / USA Data processing agreement, Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Mailjet (France)",
+   "catalog": "mailjet",
+   "purpose": "Email services",
+   "from": "list",
+   "quote": "Mailjet (France) Email services All Recipient identification and/or contact data Belgium, Germany Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure (Ireland)",
+   "catalog": "azure",
+   "purpose": "Cloud infrastructure and storage services",
+   "from": "list",
+   "quote": "Microsoft Azure (Ireland) Cloud infrastructure and storage services All Subscriber, User, Signatory Personal data and Documents France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Modjo (France)",
+   "purpose": "Conversational analysis services",
+   "from": "list",
+   "quote": "Modjo (France) Conversational analysis services All Subscriber, User, prospect identification & contact data EEA Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Netheos (France)",
+   "purpose": "Identity and digital document checking services",
+   "from": "list",
+   "quote": "Netheos (France) Identity and digital document checking services Advanced electronic signature & KYC Signatory identification & contact data, ID data and Extracted ID data France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "OVH (France)",
+   "purpose": "Cloud infrastructure and storage services",
+   "from": "list",
+   "quote": "OVH (France) Cloud infrastructure and storage services All Subscriber, User, Signatory Personal data and Documents France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Order to cash (France)",
+   "purpose": "Debt collection services",
+   "from": "list",
+   "quote": "Order to cash (France) Debt collection services All Subscriber identification & contact data EEA Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Pigment (France)",
+   "purpose": "Business planning platform services",
+   "from": "list",
+   "quote": "Pigment (France) Business planning platform services All Subscriber and User Identification and contact data Germany Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Recouvr'up (France)",
+   "purpose": "Debt collection services",
+   "from": "list",
+   "quote": "Recouvr'up (France) Debt collection services All Subscriber identification & contact data NC NC",
+   "source": 1
+  },
+  {
+   "name": "Salesforce (France)",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management services",
+   "from": "list",
+   "quote": "Salesforce (France) Customer relationship management services All Subscriber, User, prospect identification, contact, professional activity data, connection and usage data France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Segment (Ireland)",
+   "catalog": "segment",
+   "purpose": "Hub tool services",
+   "from": "list",
+   "quote": "Segment (Ireland) Hub tool services All Subscriber, User, prospect identification & contact data USA Data processing agreement Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Sentry (USA)",
+   "catalog": "sentry",
+   "purpose": "Subscribers identification and contact data",
+   "from": "list",
+   "quote": "Sentry (USA) Subscribers identification and contact data All Application error monitoring and performance monitoring tool for developers UE / USA Data Protection Agreement / Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "SisID (France, Germany)",
+   "purpose": "Anti-fraud solution to secure payments by verifying beneficiaries' bank details (IBAN/SIREN match)",
+   "from": "list",
+   "quote": "SisID (France, Germany) Anti-fraud solution to secure payments by verifying beneficiaries' bank details (IBAN/SIREN match) Verification service Identification and contact data, Financial data France, Germany Data Protection Agreement",
+   "source": 1
+  },
+  {
+   "name": "Snowflake (USA)",
+   "catalog": "snowflake",
+   "purpose": "Cloud data warehouse services",
+   "from": "list",
+   "quote": "Snowflake (USA) Cloud data warehouse services All Subscriber, User, prospect identification and contact data, professional activity data, connection and usage data, Transaction data EU Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Swisscom (Austria)",
+   "purpose": "Certificate authority services",
+   "from": "list",
+   "quote": "Swisscom (Austria) Certificate authority services Qualified electronic signature & e-seal Signatory identification & contact data, ID data & extracted ID data Switzerland Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Tink (Sweden)",
+   "catalog": "tink",
+   "purpose": "Open banking service",
+   "from": "list",
+   "quote": "Tink (Sweden) Open banking service Verification Service Identification and contact data, Financial data. EEA Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Trustpilot (Denmark)",
+   "catalog": "trustpilot",
+   "purpose": "Services for customer review requests by email",
+   "from": "list",
+   "quote": "Trustpilot (Denmark) Services for customer review requests by email All Identification and contact data, connection and Subscribers and Users usage data UE Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Ubble (France)",
+   "purpose": "Identity and digital document checking services",
+   "from": "list",
+   "quote": "Ubble (France) Identity and digital document checking services Advanced & qualified electronic signature & KYC Signatory identification & contact data, ID data & extracted ID data France Data processing agreement",
+   "source": 1
+  },
+  {
+   "name": "Upflow (France)",
+   "purpose": "Collection service",
+   "from": "list",
+   "quote": "Upflow (France) Collection service All Subscribers identification and contact data EEA Data Protection Agreement / SCCs",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://youtrust.com/subprocessors"
+ }
+}

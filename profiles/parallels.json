@@ -1,0 +1,106 @@
+{
+ "id": "parallels",
+ "domain": "parallels.com",
+ "sources": [
+  {
+   "url": "https://www.parallels.com/",
+   "read": "2026-12-22",
+   "sha256": "6e44335b2c94c95e4451feeebe6ac33f3121b376f8e0a829bd678b47f8233d7c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.parallels.com/about/legal/sub-processors/",
+   "read": "2026-12-22",
+   "sha256": "3feaa11ac17dc99bebd9e9f79c1774b03667327948a4d86326cf6c81b1390477",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Run Windows on Mac with Parallels, trusted by millions worldwide. Access Windows applications on Apple silicon Macs and deliver virtual apps, VDI, and secure digital workspaces.",
+  "quote": "Run Windows on Mac with Parallels, trusted by millions worldwide. Access Windows applications on Apple silicon Macs and deliver virtual apps, VDI, and secure digital workspaces.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Run Windows on Mac with Parallels, trusted by millions worldwide.",
+  "quote": "Run Windows on Mac with Parallels, trusted by millions worldwide.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Salesforce Inc",
+   "catalog": "salesforce",
+   "purpose": "Customer service management and communications",
+   "from": "list",
+   "quote": "Salesforce Inc The Landmark @ One Market St. Suite 300 San Francisco, CA 94105 USA Customer service management and communications",
+   "source": 1
+  },
+  {
+   "name": "7Cs Direct Inc.",
+   "purpose": "Outsourced customer support",
+   "from": "list",
+   "quote": "7Cs Direct Inc. 11121 Kuertzmill Dr Cincinnati, OH 45249 USA Outsourced customer support",
+   "source": 1
+  },
+  {
+   "name": "LogMeIn USA Inc.",
+   "purpose": "Customer support remote access tool",
+   "from": "list",
+   "quote": "LogMeIn USA Inc. 320 Summer Street Boston, MA 02210 USA Customer support remote access tool",
+   "source": 1
+  },
+  {
+   "name": "HRMall Inc. (IQ Backoffice)",
+   "purpose": "Order management, order submissions support and service, accounts payable and accounts receivable, cash management services",
+   "from": "list",
+   "quote": "HRMall Inc. (IQ Backoffice) 34th Street Corner, Lane A Unit 1701-2 Panorama Tower Taguig City, Philippines 1634 Order management, order submissions support and service, accounts payable and accounts receivable, cash management services",
+   "source": 1
+  },
+  {
+   "name": "Netsuite Inc.",
+   "catalog": "netsuite",
+   "purpose": "Financial systems and accounting",
+   "from": "list",
+   "quote": "Netsuite Inc. 500 Oracle Parkway Redwood Shores, CA 94065 USA Financial systems and accounting",
+   "source": 1
+  },
+  {
+   "name": "Bhavnaditya Accounting Order Services",
+   "purpose": "Outsourced customer support",
+   "from": "list",
+   "quote": "Bhavnaditya Accounting Order Services 2, 8 th Main, BEML Layout 5 th Stage 2 nd Phase R.R. Nagar, Bangalore, Karnataka 560098 India Outsourced customer support",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Hosting",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy L-1855 Luxembourg R.C.S. Luxembourg Registration Number: B186284 Hosting",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Ireland",
+   "purpose": "Hosting of MyAccount Data, with servers located in the Netherlands and Ireland",
+   "from": "list",
+   "quote": "Microsoft Ireland South County Business Park Leopardstown Dublin, D18 P521 Ireland Hosting of MyAccount Data, with servers located in the Netherlands and Ireland",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content Delivery Network (CDN), Web Application Firewall (WAF), DDoS protection, reverse proxy, and secure delivery of customer-facing services",
+   "from": "list",
+   "quote": "Cloudflare, Inc. 101 Townsend Street San Francisco, CA 94107 USA Content Delivery Network (CDN), Web Application Firewall (WAF), DDoS protection, reverse proxy, and secure delivery of customer-facing services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.parallels.com/products/desktop/trust-center/",
+  "subprocessors": "https://www.parallels.com/about/legal/sub-processors/"
+ }
+}

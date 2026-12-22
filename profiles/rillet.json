@@ -1,0 +1,40 @@
+{
+ "id": "rillet",
+ "domain": "rillet.com",
+ "sources": [
+  {
+   "url": "https://www.rillet.com/",
+   "read": "2026-12-22",
+   "sha256": "0b5be041d476cfe61b4135193b43b91b4c54cd6444af9df2e13c34a337860278",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Rillet is the agentic ERP for modern finance teams. Automate your general ledger, revenue recognition and reconciliations, and close in days, not weeks.",
+  "quote": "Rillet is the agentic ERP for modern finance teams. Automate your general ledger, revenue recognition and reconciliations, and close in days, not weeks.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Rillet is the agentic ERP for modern finance teams.",
+  "quote": "Rillet is the agentic ERP for modern finance teams.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rillet.com/",
+   "https://www.rillet.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rillet.com/",
+   "https://www.rillet.com/llms.txt",
+   "https://www.rillet.com/privacy-policy",
+   "https://www.rillet.com/about",
+   "https://www.rillet.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

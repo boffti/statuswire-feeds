@@ -1,0 +1,49 @@
+{
+ "id": "learnworlds",
+ "domain": "learnworlds.com",
+ "sources": [
+  {
+   "url": "https://www.learnworlds.com/",
+   "read": "2026-12-22",
+   "sha256": "5b8622ec0170f89287f1ff4fc2d4bf8ea3c76c515e1ab5272013a843d99d36c9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "LearnWorlds is the complete LMS software to build, deliver, and scale training programs. Trusted by 15,000+ learning businesses. Start free.",
+  "quote": "LearnWorlds is the complete LMS software to build, deliver, and scale training programs. Trusted by 15,000+ learning businesses. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 15,000+ learning businesses.",
+  "quote": "Trusted by 15,000+ learning businesses.",
+  "source": 0
+ },
+ "kind": {
+  "value": "EducationalApplication",
+  "quote": "EducationalApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://learnworlds.com/",
+   "https://www.learnworlds.com/llms.txt",
+   "https://www.learnworlds.com/privacy-policy/",
+   "https://www.learnworlds.com/company/",
+   "https://www.learnworlds.com/sitemap_index.xml",
+   "https://www.learnworlds.com/page-sitemap.xml",
+   "https://www.learnworlds.com/page_category-sitemap.xml",
+   "https://www.learnworlds.com/post-sitemap.xml",
+   "https://www.learnworlds.com/internal-post-sitemap.xml",
+   "https://www.learnworlds.com/webinar-sitemap.xml",
+   "https://www.learnworlds.com/integration-sitemap.xml",
+   "https://www.learnworlds.com/ebook-sitemap.xml",
+   "https://www.learnworlds.com/checklist-sitemap.xml",
+   "https://www.learnworlds.com/resource_template-sitemap.xml",
+   "https://www.learnworlds.com/expert-sitemap.xml",
+   "https://www.learnworlds.com/newsletter-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

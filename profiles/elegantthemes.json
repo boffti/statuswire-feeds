@@ -1,0 +1,42 @@
+{
+ "id": "elegantthemes",
+ "domain": "elegantthemes.com",
+ "sources": [
+  {
+   "url": "https://www.elegantthemes.com/",
+   "read": "2026-12-22",
+   "sha256": "e8193e081673a9aef994c6cba8b2cf108ac113869bd13d69bc3b13507e3aa966",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "WordPress Themes with Visual Drag & Drop Technology that empower a community of 974,872 customers. Home of Divi, the ultimate Visual Page Builder and Theme.",
+  "quote": "WordPress Themes with Visual Drag & Drop Technology that empower a community of 974,872 customers. Home of Divi, the ultimate Visual Page Builder and Theme.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://elegantthemes.com/",
+   "https://www.elegantthemes.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://elegantthemes.com/",
+   "https://www.elegantthemes.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://elegantthemes.com/",
+   "https://www.elegantthemes.com/llms.txt",
+   "https://www.elegantthemes.com/policy/privacy/",
+   "https://www.elegantthemes.com/about/",
+   "https://www.elegantthemes.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

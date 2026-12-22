@@ -55,6 +55,7 @@
   },
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "purpose": "User data analytics",
    "location": "USA",
    "from": "list",
@@ -258,6 +259,7 @@
   },
   {
    "name": "Mixmax",
+   "catalog": "mixmax",
    "purpose": "Scheduling and email automation",
    "location": "USA",
    "from": "list",

@@ -1,0 +1,38 @@
+{
+ "id": "zearn",
+ "domain": "zearn.org",
+ "sources": [
+  {
+   "url": "https://www.zearn.org/",
+   "read": "2026-12-22",
+   "sha256": "ad90b905e2b24101b3869872f459112445573dfc9146cb5917bc2d0dd36181ad",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Learning with Zearn helps math make sense. Students learn math with pictures, visual models, and real-life examples. Log in to your Zearn account.",
+  "quote": "Learning with Zearn helps math make sense. Students learn math with pictures, visual models, and real-life examples. Log in to your Zearn account.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Learning with Zearn helps math make sense.",
+  "quote": "Learning with Zearn helps math make sense.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zearn.org/",
+   "https://www.zearn.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zearn.org/",
+   "https://www.zearn.org/llms.txt",
+   "https://www.zearn.org/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

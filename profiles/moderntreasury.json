@@ -160,6 +160,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "from": "list",
    "quote": "Zendesk, Inc. 989 Market St",
    "source": 2

@@ -112,6 +112,7 @@
   },
   {
    "name": "Coralogix",
+   "catalog": "coralogix",
    "purpose": "Log Management",
    "location": "United States, Ireland",
    "from": "list",
@@ -426,6 +427,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Support",
    "location": "United States, EU",
    "from": "list",

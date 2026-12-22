@@ -1,0 +1,42 @@
+{
+ "id": "homeassistant",
+ "domain": "home-assistant.io",
+ "sources": [
+  {
+   "url": "https://www.home-assistant.io/",
+   "read": "2026-12-22",
+   "sha256": "d76e8d066be04b9c06f535d7588393d0a27764a28c9e6330cc6cbc698acbc2c4",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Open source home automation that puts local control and privacy first. Powered by a worldwide community of tinkerers and DIY enthusiasts. Perfect to run on a...",
+  "quote": "Open source home automation that puts local control and privacy first. Powered by a worldwide community of tinkerers and DIY enthusiasts. Perfect to run on a...",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://home-assistant.io/",
+   "https://www.home-assistant.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://home-assistant.io/",
+   "https://www.home-assistant.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://home-assistant.io/",
+   "https://www.home-assistant.io/llms.txt",
+   "https://www.home-assistant.io/privacy/",
+   "https://www.home-assistant.io/security/",
+   "https://www.home-assistant.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

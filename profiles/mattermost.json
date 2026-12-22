@@ -139,6 +139,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Cloud-based Customer Support Services",
    "location": "United States",
    "from": "list",

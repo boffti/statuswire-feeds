@@ -351,6 +351,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "All Twilio Products",
    "location": "United States The European Economic Area The United Kingdom Japan Australia",
    "from": "list",

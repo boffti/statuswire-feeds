@@ -1,0 +1,41 @@
+{
+ "id": "peardeck",
+ "domain": "peardeck.com",
+ "sources": [
+  {
+   "url": "https://www.peardeck.com/",
+   "read": "2026-12-22",
+   "sha256": "504f6e871863ba144b6f918da01d05a3d66c8a7bc6f467b2f4c8ec879895e4b7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Pear Deck Learning is a powerful ecosystem of education tools that assess progress, offer real-time feedback, and provide the differentiated instruction and gamified practice that keeps students engaged and excelling.",
+  "quote": "Pear Deck Learning is a powerful ecosystem of education tools that assess progress, offer real-time feedback, and provide the differentiated instruction and gamified practice that keeps students engaged and excelling.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://peardeck.com/",
+   "https://www.peardeck.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://peardeck.com/",
+   "https://www.peardeck.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://peardeck.com/",
+   "https://www.peardeck.com/llms.txt",
+   "https://www.peardeck.com/privacy",
+   "https://www.peardeck.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

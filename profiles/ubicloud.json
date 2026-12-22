@@ -1,0 +1,283 @@
+{
+ "id": "ubicloud",
+ "domain": "ubicloud.com",
+ "sources": [
+  {
+   "url": "https://www.ubicloud.com/",
+   "read": "2026-12-22",
+   "sha256": "d476f44dfd2cc568252c853b2545f05c37f5cc7322ec2ee6cbbf55bdc101c577",
+   "how": "home"
+  },
+  {
+   "url": "https://www.ubicloud.com/docs/about/sub-processors#customer-content-data",
+   "read": "2026-12-22",
+   "sha256": "9d24c303844042ea76f853a33d8bbe3293e373b052a24403973142c6186d0ca3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Ubicloud is an open source cloud that can run anywhere. Our cloud services include elastic compute, block storage, load balancer and firewall, managed Postgres, and GitHub Actions runners. You can self-host our software or use our managed service to reduce cloud costs by 3-10x.",
+  "quote": "Ubicloud is an open source cloud that can run anywhere. Our cloud services include elastic compute, block storage, load balancer and firewall, managed Postgres, and GitHub Actions runners. You can self-host our software or use our managed service to reduce cloud costs by 3-10x.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ubicloud.com/",
+   "https://www.ubicloud.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ubicloud.com/",
+   "https://www.ubicloud.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Hetzner",
+   "catalog": "hetzner",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "Germany and Finland",
+   "from": "list",
+   "quote": "Hetzner Infrastructure (server) and data hosting Germany and Finland EU",
+   "source": 1
+  },
+  {
+   "name": "Leaseweb Germany",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Leaseweb Germany Infrastructure (server) and data hosting Germany EU",
+   "source": 1
+  },
+  {
+   "name": "Latitude.sh",
+   "catalog": "latitudesh",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Latitude.sh Infrastructure (server) and data hosting Germany EU",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Infrastructure (server) and data hosting*",
+   "location": "EU",
+   "from": "list",
+   "quote": "AWS Infrastructure (server) and data hosting* EU EU",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Infrastructure (server) and data hosting*",
+   "location": "EU",
+   "from": "list",
+   "quote": "Google Cloud Infrastructure (server) and data hosting* EU EU",
+   "source": 1
+  },
+  {
+   "name": "Leaseweb US",
+   "purpose": "Infrastructure (server) and data hosting**",
+   "location": "USA",
+   "from": "list",
+   "quote": "Leaseweb US Infrastructure (server) and data hosting** USA US",
+   "source": 1
+  },
+  {
+   "name": "UAB Bacloud",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "EU",
+   "from": "list",
+   "quote": "UAB Bacloud Infrastructure (server) and data hosting EU EU",
+   "source": 1
+  },
+  {
+   "name": "Servernet Internet Limited",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "EU",
+   "from": "list",
+   "quote": "Servernet Internet Limited Infrastructure (server) and data hosting EU EU",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare R2",
+   "catalog": "cloudflare",
+   "purpose": "GitHub Actions cache",
+   "location": "EU",
+   "from": "list",
+   "quote": "Cloudflare R2 GitHub Actions cache EU EU",
+   "source": 1
+  },
+  {
+   "name": "BYOC - AWS",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "EU",
+   "from": "list",
+   "quote": "BYOC - AWS Infrastructure (server) and data hosting EU EU",
+   "source": 1
+  },
+  {
+   "name": "Leaseweb US",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Leaseweb US Infrastructure (server) and data hosting USA US",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Cloud Infrastructure (server) and data hosting USA US",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Infrastructure (server) and data hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "AWS Infrastructure (server) and data hosting USA US",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Ubicloud.com website’s domain manager",
+   "location": "Global",
+   "from": "list",
+   "quote": "Cloudflare Ubicloud.com website’s domain manager Global",
+   "source": 1
+  },
+  {
+   "name": "Crunchy Bridge",
+   "purpose": "Managed database provider",
+   "location": "EU",
+   "from": "list",
+   "quote": "Crunchy Bridge Managed database provider EU",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "purpose": "Third-party integration for Ubicloud managed runners for Github Actions",
+   "location": "Global",
+   "from": "list",
+   "quote": "GitHub Third-party integration for Ubicloud managed runners for Github Actions Global",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Ubicloud email and admin",
+   "location": "EU",
+   "from": "list",
+   "quote": "Google Workspace Ubicloud email and admin EU",
+   "source": 1
+  },
+  {
+   "name": "Heroku (Salesforce)",
+   "catalog": "heroku",
+   "purpose": "Cloud application platform",
+   "location": "EU",
+   "from": "list",
+   "quote": "Heroku (Salesforce) Cloud application platform EU",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "CRM Platform",
+   "location": "EU",
+   "from": "list",
+   "quote": "Hubspot CRM Platform EU",
+   "source": 1
+  },
+  {
+   "name": "Matomo",
+   "catalog": "matomo",
+   "purpose": "Marketing/web analytics",
+   "location": "EU",
+   "from": "list",
+   "quote": "Matomo Marketing/web analytics EU",
+   "source": 1
+  },
+  {
+   "name": "Mezmo",
+   "purpose": "Telemetry pipeline management",
+   "location": "Global",
+   "from": "list",
+   "quote": "Mezmo Telemetry pipeline management Global",
+   "source": 1
+  },
+  {
+   "name": "Pagerduty",
+   "purpose": "Incident notification services",
+   "location": "Global",
+   "from": "list",
+   "quote": "Pagerduty Incident notification services Global",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Email delivery platform",
+   "location": "Global",
+   "from": "list",
+   "quote": "Postmark Email delivery platform Global",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Collaboration & communication platform, including for customer support",
+   "location": "EU",
+   "from": "list",
+   "quote": "Slack Collaboration & communication platform, including for customer support EU",
+   "source": 1
+  },
+  {
+   "name": "Stacksync",
+   "purpose": "CRM Integration Provider",
+   "location": "EU & Switzerland",
+   "from": "list",
+   "quote": "Stacksync CRM Integration Provider EU & Switzerland",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processor",
+   "location": "Global",
+   "from": "list",
+   "quote": "Stripe Payment processor Global",
+   "source": 1
+  },
+  {
+   "name": "Webflow",
+   "catalog": "webflow",
+   "purpose": "Website hosting services",
+   "location": "Global",
+   "from": "list",
+   "quote": "Webflow Website hosting services Global",
+   "source": 1
+  },
+  {
+   "name": "Lemlist",
+   "purpose": "Sales engagement and outreach",
+   "location": "Global",
+   "from": "list",
+   "quote": "Lemlist Sales engagement and outreach Global",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.ubicloud.com/",
+  "subprocessors": "https://www.ubicloud.com/docs/about/sub-processors#customer-content-data"
+ }
+}

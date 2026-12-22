@@ -1,0 +1,43 @@
+{
+ "id": "nabla",
+ "domain": "nabla.com",
+ "sources": [
+  {
+   "url": "https://nabla.com/",
+   "read": "2026-12-22",
+   "sha256": "8b7c430260070b30c5a922114642444a1184241e504b62ed5fa143a8fb50ea70",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Nabla’s Clinical AI Layer brings ambient documentation, dictation, and coding support into Epic and all major EHRs, trusted by health organizations nationwide.",
+  "quote": "Nabla’s Clinical AI Layer brings ambient documentation, dictation, and coding support into Epic and all major EHRs, trusted by health organizations nationwide.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Nabla’s Clinical AI Layer brings ambient documentation, dictation, and coding support into Epic and all major EHRs, trusted by health organizations nationwide.",
+  "quote": "Nabla’s Clinical AI Layer brings ambient documentation, dictation, and coding support into Epic and all major EHRs, trusted by health organizations nationwide.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nabla.com/",
+   "https://nabla.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nabla.com/",
+   "https://nabla.com/llms.txt",
+   "https://nabla.com/privacy-policy",
+   "https://trust.nabla.com/#monitoring-ffa25b9b-2cee-42f1-8b62-9188bcd2438d",
+   "https://nabla.com/about-us",
+   "https://nabla.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.nabla.com/#monitoring-ffa25b9b-2cee-42f1-8b62-9188bcd2438d"
+ }
+}

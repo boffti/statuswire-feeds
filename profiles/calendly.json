@@ -202,6 +202,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer service communication tool",
    "location": "USA",
    "from": "list",

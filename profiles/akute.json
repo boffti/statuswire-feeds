@@ -1,0 +1,44 @@
+{
+ "id": "akute",
+ "domain": "akutehealth.com",
+ "sources": [
+  {
+   "url": "https://www.akutehealth.com/",
+   "read": "2026-12-22",
+   "sha256": "4d307096fb80a7e4eb144f3c7621ea5866f5181bdba55a852a82ea0ef0c9edcf",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Akute Health’s EHR is intuitive, scalable, and built for modern care. From Direct Primary & Specialty Care to Digital Health Clinics, get scheduling, charting, eRx, and messaging in one place. Designed for streamlining care.",
+  "quote": "Akute Health’s EHR is intuitive, scalable, and built for modern care. From Direct Primary & Specialty Care to Digital Health Clinics, get scheduling, charting, eRx, and messaging in one place. Designed for streamlining care.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://akutehealth.com/",
+   "https://www.akutehealth.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://akutehealth.com/",
+   "https://www.akutehealth.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://akutehealth.com/",
+   "https://www.akutehealth.com/llms.txt",
+   "https://trust.akutehealth.com/",
+   "https://www.akutehealth.com/about",
+   "https://www.akutehealth.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.akutehealth.com/"
+ }
+}

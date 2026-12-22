@@ -183,6 +183,7 @@
   },
   {
    "name": "RocketReach",
+   "catalog": "rocketreach",
    "purpose": "A data enrichment provider.",
    "location": "United States",
    "from": "list",
@@ -259,6 +260,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer support communications.",
    "location": "United States",
    "from": "list",

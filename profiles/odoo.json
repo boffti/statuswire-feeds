@@ -1,0 +1,47 @@
+{
+ "id": "odoo",
+ "domain": "odoo.com",
+ "sources": [
+  {
+   "url": "https://www.odoo.com/",
+   "read": "2026-12-22",
+   "sha256": "b1422f21b461103bc7468acbacdf9ed198d93fc73a2c101698d558318a94abfc",
+   "how": "home"
+  },
+  {
+   "url": "https://www.odoo.com/privacy",
+   "read": "2026-12-22",
+   "sha256": "80ebfaf7fd3cfef12104fa0608c10745e00e63c9ae727d748b03eb88e1e5abcf",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "From ERP to CRM, eCommerce and CMS. Download Odoo or use it in the cloud. Grow your business with one platform of fully integrated apps.",
+  "quote": "From ERP to CRM, eCommerce and CMS. Download Odoo or use it in the cloud. Grow your business with one platform of fully integrated apps.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://odoo.com/",
+   "https://www.odoo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://odoo.com/",
+   "https://www.odoo.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "from": "prose",
+   "quote": "Free Trial Session Recording Free trial sesssions recording data is processed by FullStory (see our Service Providers ) in Google Cloud data centers located in the United States.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

@@ -1,0 +1,34 @@
+{
+ "id": "aternos",
+ "domain": "aternos.org",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://aternos.org/",
+   "https://www.aternos.org/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://aternos.org/",
+   "https://www.aternos.org/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://aternos.org/",
+   "https://www.aternos.org/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://aternos.org/",
+   "https://www.aternos.org/"
+  ]
+ },
+ "lists": {}
+}

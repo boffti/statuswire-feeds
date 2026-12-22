@@ -1,0 +1,44 @@
+{
+ "id": "socure",
+ "domain": "socure.com",
+ "sources": [
+  {
+   "url": "https://www.socure.com/",
+   "read": "2026-12-22",
+   "sha256": "762fd224f176eadc4901abbd934dedc1dda2d5d41729bdfedef994ac2d6bff19",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Socure is the leading AI-powered identity verification platform trusted by 6,000+ customers to verify consumers, businesses, & employees with confidence.",
+  "quote": "Socure is the leading AI-powered identity verification platform trusted by 6,000+ customers to verify consumers, businesses, & employees with confidence.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Socure is the leading AI-powered identity verification platform trusted by 6,000+ customers to verify consumers, businesses, & employees with confidence.",
+  "quote": "Socure is the leading AI-powered identity verification platform trusted by 6,000+ customers to verify consumers, businesses, & employees with confidence.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://socure.com/",
+   "https://www.socure.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://socure.com/",
+   "https://www.socure.com/llms.txt",
+   "https://www.socure.com/policies",
+   "https://trust.socure.com/",
+   "https://trust.socure.com/?itemName=endpoint_security&source_page=%2Fproducts%2Fportfolio-scrub&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://www.socure.com/security",
+   "https://www.socure.com/company"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.socure.com/"
+ }
+}

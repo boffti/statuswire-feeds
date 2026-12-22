@@ -37,6 +37,7 @@
  "providers": [
   {
    "name": "Amplitude, Inc.",
+   "catalog": "amplitude",
    "purpose": "Snyk uses Amplitude to obtain usage analytics in relation to its products and services. To compile these analytics, Amplitude may access personal data relating to a user’s use of Snyk’s services, their features and functionality. Snyk uses these analytics to optimize and improve its offerings.",
    "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
    "from": "list",

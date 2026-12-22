@@ -1,0 +1,44 @@
+{
+ "id": "jane",
+ "domain": "jane.app",
+ "sources": [
+  {
+   "url": "https://jane.app/",
+   "read": "2026-12-22",
+   "sha256": "f692e0676cd85c963f36e4ce3a364692c05246249dc6dd178c045b57f84eac1f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Jane is an online platform for health and wellness practitioners that makes it simple to book, chart, schedule, bill and get paid.",
+  "quote": "Jane is an online platform for health and wellness practitioners that makes it simple to book, chart, schedule, bill and get paid.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jane.app/",
+   "https://jane.app/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jane.app/",
+   "https://jane.app/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jane.app/",
+   "https://jane.app/llms.txt",
+   "https://jane.app/legal/privacy-notice",
+   "https://jane.app/about",
+   "https://jane.app/sitemap.xml",
+   "https://jane.app/sitemap/core.xml",
+   "https://jane.app/sitemap/cms.xml"
+  ]
+ },
+ "lists": {}
+}

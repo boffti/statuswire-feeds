@@ -1,0 +1,45 @@
+{
+ "id": "vecteezy",
+ "domain": "vecteezy.com",
+ "sources": [
+  {
+   "url": "https://www.vecteezy.com/",
+   "read": "2026-12-22",
+   "sha256": "26c587106fa258476130fe19b2d939f079f7893efe6598de1c81130b11928e10",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Explore millions of royalty free vectors, images, stock photos and videos! Get the perfect background, graphic, clipart, picture or drawing for your design.",
+  "quote": "Explore millions of royalty free vectors, images, stock photos and videos! Get the perfect background, graphic, clipart, picture or drawing for your design.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vecteezy.com/",
+   "https://www.vecteezy.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vecteezy.com/",
+   "https://www.vecteezy.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vecteezy.com/",
+   "https://www.vecteezy.com/llms.txt",
+   "https://www.vecteezy.com/privacy",
+   "https://trust.vecteezy.com/",
+   "https://www.vecteezy.com/about",
+   "https://www.vecteezy.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.vecteezy.com/"
+ }
+}

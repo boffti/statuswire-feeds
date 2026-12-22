@@ -1,0 +1,52 @@
+{
+ "id": "semanticscholar",
+ "domain": "semanticscholar.org",
+ "sources": [
+  {
+   "url": "https://www.semanticscholar.org/",
+   "read": "2026-12-22",
+   "sha256": "69e299d72b183722ebe332a87690c064050931993fb529f3b38828191f711880",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Semantic Scholar uses groundbreaking AI and engineering to understand the semantics of scientific literature to help Scholars discover relevant research.",
+  "quote": "Semantic Scholar uses groundbreaking AI and engineering to understand the semantics of scientific literature to help Scholars discover relevant research.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://semanticscholar.org/",
+   "https://www.semanticscholar.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://semanticscholar.org/",
+   "https://www.semanticscholar.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://semanticscholar.org/",
+   "https://www.semanticscholar.org/llms.txt",
+   "https://www.semanticscholar.org/about",
+   "https://www.semanticscholar.org/sitemap_author_index.xml",
+   "https://www.semanticscholar.org/sitemap_paper_index.xml",
+   "https://www.semanticscholar.org/sitemap_topic_index.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000000.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000001.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000002.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000003.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000004.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000005.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000006.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000007.xml",
+   "https://www.semanticscholar.org/sitemap-author-0000008.xml"
+  ]
+ },
+ "lists": {}
+}

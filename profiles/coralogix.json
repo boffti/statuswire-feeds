@@ -1,0 +1,42 @@
+{
+ "id": "coralogix",
+ "domain": "coralogix.com",
+ "sources": [
+  {
+   "url": "https://coralogix.com/",
+   "read": "2026-12-22",
+   "sha256": "3459e899d4db816ab18808a9e3e29ad182a50e9228233132403d059f271cfc3c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Coralogix keeps every log, metric, trace and security event in your own cloud, in open formats, and queries it in place for engineers and AI agents.",
+  "quote": "Coralogix keeps every log, metric, trace and security event in your own cloud, in open formats, and queries it in place for engineers and AI agents.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Coralogix keeps every log, metric, trace and security event in your own cloud, in open formats, and queries it in place for engineers and AI agents.",
+  "quote": "Coralogix keeps every log, metric, trace and security event in your own cloud, in open formats, and queries it in place for engineers and AI agents.",
+  "source": 0
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://coralogix.com/",
+   "https://coralogix.com/llms.txt",
+   "https://coralogix.com/legal/data-processing-agreement/",
+   "https://coralogix.com/legal/authorized-sub-processors/",
+   "https://coralogix.com/legal/privacy-policy/",
+   "https://trust.coralogix.com/",
+   "https://coralogix.com/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.coralogix.com/"
+ }
+}

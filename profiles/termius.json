@@ -1,0 +1,39 @@
+{
+ "id": "termius",
+ "domain": "termius.com",
+ "sources": [
+  {
+   "url": "https://termius.com/",
+   "read": "2026-12-22",
+   "sha256": "a4e6d257bcd84320ee2d0455167a8e10b19207303c6bbd9388c9beaa6c486ef2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Termius is a modern SSH client for Mac, Windows, Linux, iOS, and Android. Connect with one click from any device.",
+  "quote": "Termius is a modern SSH client for Mac, Windows, Linux, iOS, and Android. Connect with one click from any device.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://termius.com/",
+   "https://termius.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://termius.com/",
+   "https://termius.com/llms.txt",
+   "https://termius.com/security",
+   "https://termius.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

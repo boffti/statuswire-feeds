@@ -1,0 +1,42 @@
+{
+ "id": "healthgorilla",
+ "domain": "healthgorilla.com",
+ "sources": [
+  {
+   "url": "https://healthgorilla.com/",
+   "read": "2026-12-22",
+   "sha256": "e042c80572e966a86eb22ca062465f62d5a197b70a38b06fcf8d8430451e2608",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Health Gorilla, a designated Qualified Health Information Network under TEFCA, provides interoperability solutions delivering secure, real-time access to deduplicated, AI-ready health data. Health Gorilla supports EHR vendors, value-based care organizations, and digital health innovators with data-driven workflows that enable more informed, connected, and efficient care.",
+  "quote": "Health Gorilla, a designated Qualified Health Information Network under TEFCA, provides interoperability solutions delivering secure, real-time access to deduplicated, AI-ready health data. Health Gorilla supports EHR vendors, value-based care organizations, and digital health innovators with data-driven workflows that enable more informed, connected, and efficient care.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://healthgorilla.com/",
+   "https://healthgorilla.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://healthgorilla.com/",
+   "https://healthgorilla.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://healthgorilla.com/",
+   "https://healthgorilla.com/llms.txt",
+   "https://healthgorilla.com/home/company/health-data-security",
+   "https://healthgorilla.com/home/company/about",
+   "https://healthgorilla.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,163 @@
+{
+ "id": "capsule",
+ "domain": "capsulecrm.com",
+ "sources": [
+  {
+   "url": "https://capsulecrm.com/",
+   "read": "2026-12-22",
+   "sha256": "e0b342ca3c39b5fa8d22adeed250b18a46ed760edc14f82bc6df02db88513b4a",
+   "how": "home"
+  },
+  {
+   "url": "https://capsulecrm.com/dpa/subprocessors/",
+   "read": "2026-12-22",
+   "sha256": "365b6b90d5e7bfe60c7ed86c142eecbe2cba8c92452de1fb1f2c63251d7fa7e3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Simple yet powerful CRM. Join over 10,000 global businesses and discover an easier way to manage contacts, sales and grow lasting relationships.",
+  "quote": "Simple yet powerful CRM. Join over 10,000 global businesses and discover an easier way to manage contacts, sales and grow lasting relationships.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://capsulecrm.com/",
+   "https://capsulecrm.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://capsulecrm.com/",
+   "https://capsulecrm.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc",
+   "catalog": "aws",
+   "purpose": "Hosting Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc Hosting Services Customer entered data (e.g.contacts, cases, opportunities, tasks, history, configuration), application logs USA DPF Encryption of data in transit and at rest. Encryption key stored in the EU. DPA Security AWS Compliance contact 410 Terry Avenue North, Seattle, WA 98109-5210, USA",
+   "source": 1
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Email Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Inc. Email Services Content of communications between a customer and Capsule support. Data subject emails USA DPF Encryption of data in transit and at rest for Google Cloud Platform and Google Workspace. External Encryption Key storage outside of Google‘s technical infrastructure. DPA Data Processing Amendment Data Transfer Mechanisms https://cloud.google.com/ Googleplex. 1600 Amphitheatre",
+   "source": 1
+  },
+  {
+   "name": "Helpscout PBC (Trello)",
+   "catalog": "trello",
+   "purpose": "Help desk services for customer support queries",
+   "location": "USA",
+   "from": "list",
+   "quote": "Helpscout PBC (Trello) Help desk services for customer support queries Content of communications between a customer and Capsule support USA SCCs Data is encrypted at rest, including 3rd party keys stored by Apps. DPA [email] 100 City Hall Plaza, 5th Floor; Boston, MA 02108, USA",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc. (Sendgrid)",
+   "catalog": "twilio",
+   "purpose": "Cloud email service provider used for some system emails sent by Capsule to customers",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Inc. (Sendgrid) Cloud email service provider used for some system emails sent by Capsule to customers Contact profiles, cases and opportunities (where using the export by email function). Task summaries. USA DPF Data is encrypted at rest and in transit. Technical Measures Security [email] 1801 California St, FL 5, Denver, CO 80202, USA",
+   "source": 1
+  },
+  {
+   "name": "SolarWinds Worldwide LLC",
+   "purpose": "Services for aggregating application logs to help monitor the performance of the Service",
+   "location": "USA",
+   "from": "list",
+   "quote": "SolarWinds Worldwide LLC Services for aggregating application logs to help monitor the performance of the Service Application logs, email addresses, subject lines from emails USA SCCs Data is encrypted at rest and in transit. Security DPA [email] 7171 Southwest Parkway, Building 400 Austin, Texas, USA",
+   "source": 1
+  },
+  {
+   "name": "CapsuleCRM Inc.",
+   "purpose": "Customer support services",
+   "location": "USA",
+   "from": "list",
+   "quote": "CapsuleCRM Inc. Customer support services Customer name, Content of communications between a customer and Capsule support. USA DPF Data is encrypted at rest and in transit. DPA Security [email] 11845 W Olympic Blvd, Suite 1100, West Tower, 11th Floor, Los Angeles. CA90064",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io Inc",
+   "catalog": "pendo",
+   "purpose": "App guidance and product experience enhancement services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pendo.io Inc App guidance and product experience enhancement services No personal data is processed on Pendo USA SCCs Data is encrypted at rest and in transit Security https://www.pendo.io/ 150 Fayetteville St., 14th floor, Raleigh NC 27601, USA",
+   "source": 1
+  },
+  {
+   "name": "APIHub Inc (Clearbit)",
+   "catalog": "clearbit",
+   "purpose": "Business enrichment and Contact enrichment",
+   "location": "USA",
+   "from": "list",
+   "quote": "APIHub Inc (Clearbit) Business enrichment and Contact enrichment Email Address of stored records, website address of the stored organisation USA SCCs Data is encrypted at rest and in transit [email] 90 Sheridan St. in San Francisco, California, 94103, USA",
+   "source": 1
+  },
+  {
+   "name": "DataDog Inc",
+   "catalog": "datadog",
+   "purpose": "Services for aggregating application logs to help monitor the performance of the Service",
+   "location": "USA",
+   "from": "list",
+   "quote": "DataDog Inc Services for aggregating application logs to help monitor the performance of the Service Application logs, email addresses, subject lines from emails USA DPF Data is encrypted at rest and in transit Security DPA [email] New York, NY 10018 USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI LLC",
+   "catalog": "openai",
+   "purpose": "AI processing services for summarization, content generation, insights, and other AI-enabled features.",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI LLC AI processing services for summarization, content generation, insights, and other AI-enabled features. Customer entered data (e.g. email drafts, contacts, history, projects, opportunities, tasks) USA SCCs Data is encrypted at rest and in transit. DPA [email] 3180 18th St., San Francisco, CA 94110, USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC (Anthropic Ireland, Limited contracts for UK/EEA customers)",
+   "catalog": "anthropic",
+   "purpose": "AI tooling for implementation and support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic, PBC (Anthropic Ireland, Limited contracts for UK/EEA customers) AI tooling for implementation and support Content of communications between a customer and Capsule support. USA SCCs, with the UK Addendum Encryption in transit and at rest. Data isn't used to train models. Limited retention. [email] San Francisco, CA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse for analysing support queries",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Inc. Data warehouse for analysing support queries Content of communications between a customer and Capsule support. USA DPF Encryption in transit and at rest. Access controlled by roles [email] Suite 3A, 106 East Babcock Street, Bozeman, MT 59715, USA",
+   "source": 1
+  },
+  {
+   "name": "Omni Analytics Inc.",
+   "purpose": "Business analytics including AI-assisted analysis",
+   "location": "USA",
+   "from": "list",
+   "quote": "Omni Analytics Inc. Business analytics including AI-assisted analysis Content of communications between a customer and Capsule support. USA DPF Encryption in transit and at rest. Customer data kept separate by tenant. SOC 2 Type II and an annual pen test. AI providers don't keep prompts or outputs and don't use them to train models [email] 375 Alabama St, Ste 350, San Francisco, CA 94110,",
+   "source": 1
+  },
+  {
+   "name": "Grafana Labs Inc.",
+   "purpose": "Collecting application logs, metrics and traces to monitor performance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Grafana Labs Inc. Collecting application logs, metrics and traces to monitor performance Application logs, traces, email addresses, email subject lines USA SCCs (Modules 2/3), with the UK Addendum Encryption in transit and at rest. Audited at least once a year by an independent third party. Will try to redirect government data requests to us and notify us first [email] 165 Broadway,",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://capsulecrm.com/dpa/subprocessors/"
+ }
+}

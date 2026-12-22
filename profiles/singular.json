@@ -1,0 +1,46 @@
+{
+ "id": "singular",
+ "domain": "singular.net",
+ "sources": [
+  {
+   "url": "https://www.singular.net/",
+   "read": "2026-12-22",
+   "sha256": "28b444145e83758029aaeddf13d159dc175b16ce22ba78921e5529f856319ae3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Unify your marketing data, measure true ROI, and unlock actionable insights with Singular’s AI-powered attribution and analytics platform",
+  "quote": "Unify your marketing data, measure true ROI, and unlock actionable insights with Singular’s AI-powered attribution and analytics platform",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://singular.net/",
+   "https://www.singular.net/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://singular.net/",
+   "https://www.singular.net/llms.txt",
+   "https://www.singular.net/data-security-privacy/",
+   "https://www.singular.net/about-us/",
+   "https://www.singular.net/sitemap_index.xml",
+   "https://www.singular.net/page-sitemap.xml",
+   "https://www.singular.net/post-sitemap.xml",
+   "https://www.singular.net/case-study-sitemap.xml",
+   "https://www.singular.net/podcast-sitemap.xml",
+   "https://www.singular.net/webinar-sitemap.xml",
+   "https://www.singular.net/glossary-term-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

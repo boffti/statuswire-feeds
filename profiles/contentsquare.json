@@ -185,6 +185,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Customer support and ticketing services",
    "location": "San Francisco, USA",
    "from": "list",

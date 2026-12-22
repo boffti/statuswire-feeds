@@ -1,0 +1,41 @@
+{
+ "id": "adguard",
+ "domain": "adguard.com",
+ "sources": [
+  {
+   "url": "https://adguard.com/en/welcome.html",
+   "read": "2026-12-22",
+   "sha256": "23de29f4dbac49677a48f9832920bce0e5126287d4394e2122b023b14bb97383",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AdGuard is the best way to get rid of annoying ads and online tracking and protect your computer from malware. Make your web surfing fast, safe and ad-free",
+  "quote": "AdGuard is the best way to get rid of annoying ads and online tracking and protect your computer from malware. Make your web surfing fast, safe and ad-free",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://adguard.com/",
+   "https://adguard.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "SecurityApplication",
+  "quote": "SecurityApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://adguard.com/",
+   "https://adguard.com/llms.txt",
+   "https://adguard.com/en/data-processing-agreement.html",
+   "https://adguard.com/website-privacy.html?_plc=en",
+   "https://adguard.com/sitemap.xml",
+   "https://adguard.com/blog-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

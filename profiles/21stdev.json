@@ -1,0 +1,41 @@
+{
+ "id": "21stdev",
+ "domain": "21st.dev",
+ "sources": [
+  {
+   "url": "https://21st.dev/",
+   "read": "2026-12-22",
+   "sha256": "efec132a0d221b27a2a5a3939024458c3bfef254bb619dd6a73786cf0b863431",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "12,000+ hand-crafted React and Tailwind CSS components, templates, and shadcn themes by real design engineers. Preview live, install with one command — for you and your AI agent.",
+  "quote": "12,000+ hand-crafted React and Tailwind CSS components, templates, and shadcn themes by real design engineers. Preview live, install with one command — for you and your AI agent.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://21st.dev/",
+   "https://21st.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://21st.dev/",
+   "https://21st.dev/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://21st.dev/",
+   "https://21st.dev/llms.txt",
+   "https://21st.dev/privacy",
+   "https://21st.dev/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

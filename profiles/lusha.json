@@ -46,6 +46,7 @@
   },
   {
    "name": "Amplitude, Inc.",
+   "catalog": "amplitude",
    "purpose": "User Analytics and Session Recording",
    "location": "Germany",
    "from": "list",
@@ -80,6 +81,7 @@
   },
   {
    "name": "Coralogix Ltd.",
+   "catalog": "coralogix",
    "purpose": "Log Analytics Platform.",
    "location": "Germany",
    "from": "list",

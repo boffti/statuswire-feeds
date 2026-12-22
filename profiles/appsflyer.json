@@ -61,6 +61,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "location": "EU/USA",
    "from": "list",
    "quote": "Zendesk Support service (ticketing system) EU/USA",

@@ -1,0 +1,47 @@
+{
+ "id": "hypixel",
+ "domain": "hypixel.net",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hypixel.net/",
+   "https://hypixel.net/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hypixel.net/",
+   "https://hypixel.net/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hypixel.net/",
+   "https://hypixel.net/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hypixel.net/",
+   "https://hypixel.net/llms.txt",
+   "https://hypixel.net/privacy",
+   "https://hypixel.net/sitemap.xml",
+   "https://hypixel.net/sitemap-1.xml",
+   "https://hypixel.net/sitemap-2.xml",
+   "https://hypixel.net/sitemap-3.xml",
+   "https://hypixel.net/sitemap-4.xml",
+   "https://hypixel.net/sitemap-5.xml",
+   "https://hypixel.net/sitemap-6.xml",
+   "https://hypixel.net/sitemap-7.xml",
+   "https://hypixel.net/sitemap-8.xml",
+   "https://hypixel.net/sitemap-9.xml",
+   "https://hypixel.net/sitemap-10.xml",
+   "https://hypixel.net/sitemap-11.xml"
+  ]
+ },
+ "lists": {}
+}

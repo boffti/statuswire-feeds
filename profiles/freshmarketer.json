@@ -1,0 +1,34 @@
+{
+ "id": "freshmarketer",
+ "domain": "freshmarketer.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshmarketer.com/",
+   "https://www.freshmarketer.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshmarketer.com/",
+   "https://www.freshmarketer.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshmarketer.com/",
+   "https://www.freshmarketer.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshmarketer.com/",
+   "https://www.freshmarketer.com/"
+  ]
+ },
+ "lists": {}
+}

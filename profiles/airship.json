@@ -62,6 +62,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Technical Support Platform Provider",
    "location": "USA with Binding Corporate Rules in place",
    "from": "list",
@@ -196,6 +197,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Technical Support Platform Provider",
    "location": "USA with Binding Corporate Rules in place",
    "from": "list",

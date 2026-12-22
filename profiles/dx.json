@@ -1,0 +1,93 @@
+{
+ "id": "dx",
+ "domain": "getdx.com",
+ "sources": [
+  {
+   "url": "https://getdx.com/",
+   "read": "2026-12-22",
+   "sha256": "40a4f50434351893a5e999c5c834553f4a0b7089c2826644d86aad967caf20f8",
+   "how": "home"
+  },
+  {
+   "url": "https://getdx.com/subprocessors/",
+   "read": "2026-12-22",
+   "sha256": "4e78f9fea934051803da101854bc0e1a63faf6af9af117d3f8c59316c03d156f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Designed by leading researchers, DX helps organizations measure developer productivity, improve with data, and navigate the shift to AI-augmented engineering.",
+  "quote": "Designed by leading researchers, DX helps organizations measure developer productivity, improve with data, and navigate the shift to AI-augmented engineering.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Designed by leading researchers, DX helps organizations measure developer productivity, improve with data, and navigate the shift to AI-augmented engineering.",
+  "quote": "Designed by leading researchers, DX helps organizations measure developer productivity, improve with data, and navigate the shift to AI-augmented engineering.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getdx.com/",
+   "https://getdx.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud services provider United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "WAF",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. WAF United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC.",
+   "purpose": "Email, file storage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC. Email, file storage United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc. (Heroku)",
+   "catalog": "salesforce",
+   "purpose": "Cloud services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. (Heroku) Cloud services provider United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Cloud database provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake, Inc. Cloud database provider United States",
+   "source": 1
+  },
+  {
+   "name": "WorkOS, Inc.",
+   "catalog": "workos",
+   "purpose": "SCIM provisioning",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS, Inc. SCIM provisioning United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://getdx.com/subprocessors/"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "udemy",
+ "domain": "udemy.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://udemy.com/",
+   "https://www.udemy.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://udemy.com/",
+   "https://www.udemy.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://udemy.com/",
+   "https://www.udemy.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://udemy.com/",
+   "https://www.udemy.com/"
+  ]
+ },
+ "lists": {}
+}

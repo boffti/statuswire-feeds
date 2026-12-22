@@ -1,0 +1,52 @@
+{
+ "id": "scribd",
+ "domain": "scribd.com",
+ "sources": [
+  {
+   "url": "https://www.scribd.com/",
+   "read": "2026-12-22",
+   "sha256": "325482cd348315270bfcd3be5281b877f285f45674e48239aa5b74fb0e5fc071",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Get to the source. Specialized knowledge on any topic, and answers you won’t find anywhere else. Home to the world’s documents, 300M+ and counting.",
+  "quote": "Get to the source. Specialized knowledge on any topic, and answers you won’t find anywhere else. Home to the world’s documents, 300M+ and counting.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scribd.com/",
+   "https://www.scribd.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scribd.com/",
+   "https://www.scribd.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scribd.com/",
+   "https://www.scribd.com/llms.txt",
+   "https://support.scribd.com/hc/en-us/articles/210129366-Global-Privacy-Policy",
+   "https://sitemaps.scribd.com/docs_de_index.xml",
+   "https://sitemaps.scribd.com/docs_en_index.xml",
+   "https://sitemaps.scribd.com/docs_es_index.xml",
+   "https://sitemaps.scribd.com/docs_fr_index.xml",
+   "https://sitemaps.scribd.com/docs_id_index.xml",
+   "https://sitemaps.scribd.com/docs_other_index.xml",
+   "https://sitemaps.scribd.com/docs_pt_index.xml",
+   "https://sitemaps.scribd.com/docs_ro_index.xml",
+   "https://sitemaps.scribd.com/docs_ru_index.xml",
+   "https://sitemaps.scribd.com/users_index.xml",
+   "https://sitemaps.scribd.com/docs/de/0.xml",
+   "https://sitemaps.scribd.com/docs/de/1.xml"
+  ]
+ },
+ "lists": {}
+}

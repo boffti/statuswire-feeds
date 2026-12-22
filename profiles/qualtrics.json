@@ -1,0 +1,670 @@
+{
+ "id": "qualtrics",
+ "domain": "qualtrics.com",
+ "sources": [
+  {
+   "url": "https://www.qualtrics.com/",
+   "read": "2026-12-22",
+   "sha256": "872cad6c6f6a25caf99c5b9f240a119a976babc5f70513c0be582c5c8498684f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.qualtrics.com/subprocessor-list/",
+   "read": "2026-12-22",
+   "sha256": "44191746ea48667bdbf7573deeb74e6ae26320f3729bc3be1d47325191255d9a",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Simulate customer and employee experiences before they happen, predict what comes next, and take intelligent action that drives better outcomes.",
+  "quote": "Simulate customer and employee experiences before they happen, predict what comes next, and take intelligent action that drives better outcomes.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qualtrics.com/",
+   "https://www.qualtrics.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qualtrics.com/",
+   "https://www.qualtrics.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure / hosting services and storage, including backups. Software delivery and associated services.",
+   "from": "list",
+   "quote": "Amazon Web Services 410 Terry Avenue North, Seattle, WA, 98109, USA Infrastructure / hosting services and storage, including backups. Software delivery and associated services. Yes",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Infrastructure to streamline data ingestion, schematization assessment, and management.",
+   "from": "list",
+   "quote": "Databricks, Inc. 160 Spear Street, Suite 1300, San Francisco, CA, 94105, USA Infrastructure to streamline data ingestion, schematization assessment, and management. Yes for Customer Journey Orchestration and Analytics services only",
+   "source": 1
+  },
+  {
+   "name": "Genesys",
+   "purpose": "Contact center support services.",
+   "from": "list",
+   "quote": "Genesys 1302 El Camino Real, Suite 300, Menlo Park, CA 94025, USA Contact center support services. Yes",
+   "source": 1
+  },
+  {
+   "name": "IBM Cloud",
+   "catalog": "ibmcloud",
+   "purpose": "Data hosting facilities.",
+   "from": "list",
+   "quote": "IBM Cloud 1 New Orchard Road, Armonk, NY, 10504, USA Data hosting facilities. Yes for XM Discover and Qualtrics Connect only",
+   "source": 1
+  },
+  {
+   "name": "InfoCepts, LLC",
+   "purpose": "Customer Service Centers for Support.",
+   "from": "list",
+   "quote": "InfoCepts, LLC 11/1 I.T. Park, Parsodi, Nagpur, 440022, India Customer Service Centers for Support. Yes for XM Discover and Qualtrics Connect only",
+   "source": 1
+  },
+  {
+   "name": "Wiz",
+   "catalog": "wiz",
+   "purpose": "Cloud security management.",
+   "from": "list",
+   "quote": "Wiz One Manhattan West, 57th Floor New York, NY 10001 Cloud security management. Yes",
+   "source": 1
+  },
+  {
+   "name": "Akamai",
+   "catalog": "akamai",
+   "purpose": "Content delivery network and web application firewall for our web services.",
+   "from": "list",
+   "quote": "Akamai 145 Broadway, Cambridge, MA, 02142, USA Content delivery network and web application firewall for our web services. Yes",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network and web application firewall for our web services.",
+   "from": "list",
+   "quote": "Cloudflare 101 Townsend Street, San Francisco, CA, 94107, USA Content delivery network and web application firewall for our web services. Yes",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "AI capabilities, including generative AI, data scrubbing services, translation services and transcription services.",
+   "from": "list",
+   "quote": "Amazon Web Services 410 Terry Avenue North, Seattle, WA, 98109, USA AI capabilities, including generative AI, data scrubbing services, translation services and transcription services.",
+   "source": 1
+  },
+  {
+   "name": "Boomi LP",
+   "catalog": "boomi",
+   "purpose": "Data transfers, integrations and automations.",
+   "from": "list",
+   "quote": "Boomi LP 1400 Liberty Ridge Drive, Chesterbrook, PA, 19087, USA Data transfers, integrations and automations.",
+   "source": 1
+  },
+  {
+   "name": "Born Digital s.r.o.",
+   "purpose": "Voice-to-text translation software.",
+   "from": "list",
+   "quote": "Born Digital s.r.o. Eberlova 1483/3, 155 00 Prague, Czech Republic Voice-to-text translation software.",
+   "source": 1
+  },
+  {
+   "name": "CollabIP, Inc. dba Tethr",
+   "purpose": "Speech-to-text data collection.",
+   "from": "list",
+   "quote": "CollabIP, Inc. dba Tethr 9606 North Mopac Expy Bldg 1, Suite 110, Austin, TX, 78759, USA Speech-to-text data collection.",
+   "source": 1
+  },
+  {
+   "name": "Drieam LLC",
+   "purpose": "Learning management system integration.",
+   "from": "list",
+   "quote": "Drieam LLC 447 Broadway 2ND Floor, APT 831, New York City, NY, USA Learning management system integration.",
+   "source": 1
+  },
+  {
+   "name": "FullStory, Inc.",
+   "catalog": "fullstory",
+   "purpose": "Website session replay and website analytics software.",
+   "from": "list",
+   "quote": "FullStory, Inc. 1745 Peachtree St. NE, Suite G, Atlanta, GA, 30309, USA Website session replay and website analytics software.",
+   "source": 1
+  },
+  {
+   "name": "IVR Technology Group, LLC",
+   "purpose": "Automated Voice Surveys.",
+   "from": "list",
+   "quote": "IVR Technology Group, LLC 65 Lawrence Bell Drive, Suite 102, Amherst, NY, 14221, USA Automated Voice Surveys.",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "AI capabilities, including translation services.",
+   "from": "list",
+   "quote": "Google, LLC 1600 Amphitheatre Parkway, Mountain View, CA, 94043, USA AI capabilities, including translation services.",
+   "source": 1
+  },
+  {
+   "name": "Imperium, LLC",
+   "purpose": "Improves fraud detection (“ballot stuffing”) by assessing respondent metadata to determine the likelihood that the same respondent is answering repeatedly.",
+   "from": "list",
+   "quote": "Imperium, LLC 53 Riverside Ave, Westport, CT, 06880, USA Improves fraud detection (“ballot stuffing”) by assessing respondent metadata to determine the likelihood that the same respondent is answering repeatedly.",
+   "source": 1
+  },
+  {
+   "name": "InterOperability Bidco, Inc., dba Rhapsody",
+   "purpose": "Healthcare systems and applications integration.",
+   "from": "list",
+   "quote": "InterOperability Bidco, Inc., dba Rhapsody 100 High Street Suite 1560, Boston, MA, 02110, USA Healthcare systems and applications integration.",
+   "source": 1
+  },
+  {
+   "name": "Merge",
+   "purpose": "Data transfers, integrations and automations.",
+   "from": "list",
+   "quote": "Merge 415 Mission Street, WeWork, Floor 37, San Francisco, CA 94105, USA Data transfers, integrations and automations.",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "AI capabilities, including generative AI and translation services. Microsoft Azure – VDI environment for support purposes – Limited to specific customers where agreed in an order form.",
+   "from": "list",
+   "quote": "Microsoft Corporation One Microsoft Way, Redmond, WA, 98052, USA AI capabilities, including generative AI and translation services. Microsoft Azure – VDI environment for support purposes – Limited to specific customers where agreed in an order form.",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI capabilities, including generative AI.",
+   "from": "list",
+   "quote": "OpenAI, LLC 548 Market Street PMB 97273, San Francisco, CA, 94104, USA AI capabilities, including generative AI.",
+   "source": 1
+  },
+  {
+   "name": "Quantum Metric, Inc.",
+   "catalog": "quantummetric",
+   "purpose": "Website session replay and website analytics software.",
+   "from": "list",
+   "quote": "Quantum Metric, Inc. 10807 New Allegiance Drive, Ste. 155, Colorado Springs, CO, 80921, USA Website session replay and website analytics software.",
+   "source": 1
+  },
+  {
+   "name": "Ratings MD, LLC",
+   "purpose": "Patient feedback collection, doctor and hospital Google Reviews software.",
+   "from": "list",
+   "quote": "Ratings MD, LLC 3423 Piedmont Rd., Atlanta, GA, 30305, USA Patient feedback collection, doctor and hospital Google Reviews software.",
+   "source": 1
+  },
+  {
+   "name": "Respondent.io",
+   "purpose": "Qualitative panel recruiting platform.",
+   "from": "list",
+   "quote": "Respondent.io PO Box 4668 #57891, New York, NY 10163, USA Qualitative panel recruiting platform.",
+   "source": 1
+  },
+  {
+   "name": "Twilio Ireland Limited",
+   "catalog": "twilio",
+   "purpose": "Enables users to send surveys via SMS.",
+   "from": "list",
+   "quote": "Twilio Ireland Limited 25-28 North Wall Quay, Dublin 1, Ireland Enables users to send surveys via SMS.",
+   "source": 1
+  },
+  {
+   "name": "Voxpopme, Inc.",
+   "purpose": "Video capture and analytics capabilities for recorded videos.",
+   "from": "list",
+   "quote": "Voxpopme, Inc. 4610 S Ulster Street, Suite 150, Denver, CO, 80237, USA Video capture and analytics capabilities for recorded videos.",
+   "source": 1
+  },
+  {
+   "name": "Wilmac Business Equipment Co., Inc.",
+   "purpose": "Voice recording and analytics capabilities.",
+   "from": "list",
+   "quote": "Wilmac Business Equipment Co., Inc. 73 State Street, Rochester, NY, 14614, USA Voice recording and analytics capabilities.",
+   "source": 1
+  },
+  {
+   "name": "Acceleration Strategy (ASI)",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Acceleration Strategy (ASI) 33 Yonge St Suite 900, Toronto, ON M5E 1G4 Phone: (416) 649-6000 Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Acorn Marketing & Research Consultants (International) Limited",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Acorn Marketing & Research Consultants (International) Limited Unit 906-909, 9/F, Island Place Tower, 510 Kings Road, Hong Kong Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "ACT XM",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "ACT XM Level 10, 580 George Street, Sydney, 2000, NSW, Australia Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "AKT",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "AKT 26 Harokmim St., Azrieli Center, Holon, Israel Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "ALA Consulting",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "ALA Consulting 30870 Falkirk Dr., Westlake, OH, 44145, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Altudo Consultancy Services Pvt. Ltd",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Altudo Consultancy Services Pvt. Ltd KH-71, Post Bagrola, Sector – 8, Dwarka, New Delhi, 110077, India Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Appen Butler Hill Inc.",
+   "purpose": "Translation service.",
+   "from": "list",
+   "quote": "Appen Butler Hill Inc. 12131 113th Ave NE, Suite #100, Kirkland, WA, 98034, USA Translation service.",
+   "source": 1
+  },
+  {
+   "name": "Assist Digital S.p.A.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Assist Digital S.p.A. Via Angelo Inganni, 93 – Milan 20147, Italy Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Automated Data Processing Technicians Inc., dba ADAPT Inc.",
+   "purpose": "Survey processing services.",
+   "from": "list",
+   "quote": "Automated Data Processing Technicians Inc., dba ADAPT Inc. 5610 Rowland Road, Suite 160, Minnetonka, MN, 55343 USA Survey processing services.",
+   "source": 1
+  },
+  {
+   "name": "B3Intelligence Ltd.",
+   "purpose": "Data scrubbing services (available via Research Services only).",
+   "from": "list",
+   "quote": "B3Intelligence Ltd. 503-100 Sheppard Avenue East, Toronto ON M2N6N5, Canada Data scrubbing services (available via Research Services only).",
+   "source": 1
+  },
+  {
+   "name": "BearingPoint France SAS",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "BearingPoint France SAS 1 Passerelle des Reflets 92913 Paris la Défense Cedex, France Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Capgemini Brasil S.A",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Capgemini Brasil S.A Alameda Grajau, 60 14o, 15o E 16o Andares, Alphaville, Barueri, Sao Paulo, 06454-050, Brazil Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Capventis",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Capventis Building 4, Cherrywood Business Park, Dublin. D18 K7W4, Ireland Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "commonFont, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "commonFont, LLC 220 W Lamme St, Suite 2A, Bozeman, MT, 59715, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Damato Services, LLC, dba Safeway Shredding",
+   "purpose": "Document shredding services (CAHPS Programmes only).",
+   "from": "list",
+   "quote": "Damato Services, LLC, dba Safeway Shredding 48141 West Road, Wixom, MI, 48393, USA Document shredding services (CAHPS Programmes only).",
+   "source": 1
+  },
+  {
+   "name": "Davidson",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Davidson Level 12, 240 Queen Street, Brisbane 4000 Queensland, Australia Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Employee Pulsecheck, t/a Karian & Box",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Employee Pulsecheck, t/a Karian & Box 1st Floor, 22 Lendal, York North Yorkshire, YO1 8AA, UK Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Ernst & Young LLP",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Ernst & Young LLP 5 Times Square, New York, NY, 10036, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Escalent Inc.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Escalent Inc. 17430 College Parkway, Livonia, MI, 48152, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Exture Inc.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Exture Inc. VORT Shibuya 10F, 3-26-17, Shibuya, Shibuya-ku, Tokyo 150-0002, Japan Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Fabric Consulting, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Fabric Consulting, LLC 27 Lexington Ln., Staten Island, NY, 10308, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Farlinium, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Farlinium, LLC 1350 Beverly Rd, Suite 115-294, McLean, VA, 22101, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Feedback Works Ltd.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Feedback Works Ltd. Brightwell Grange, Britwell Road, Slough, SL1 8DF, UK Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "FP Horak Company",
+   "purpose": "Survey printing and distribution services. (CAHPS Programmes only).",
+   "from": "list",
+   "quote": "FP Horak Company 527 W Morley Dr., Saginaw, MI, 48601, USA Survey printing and distribution services. (CAHPS Programmes only).",
+   "source": 1
+  },
+  {
+   "name": "Hesplora Srl",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Hesplora Srl Viale Augusto Righi 43, Florence, Italy Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Huron Consulting Group, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Huron Consulting Group, LLC 550 W. Van Buren Street, Chicago, IL, 60607, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Infosys Ltd.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Infosys Ltd. 44, Electronic City, Hosur Road Bangalore 560 010, India Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Ipsos America Inc.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Ipsos America Inc. 200 Park Avenue, 11th Floor, New York, NY 10016, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Ipsos Pty Ltd.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Ipsos Pty Ltd. 1 Level 1 459 Little Collins Street, Melbourne VIC 3000, Australia Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "IZO",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "IZO NATEA Business Park. Avenida de la Industria, 4. Edif. 2 3º – 28108. Alcobendas, Madrid, Spain Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "K2 Partnering Solutions do Brasil Consultoria em Tecnologia da Informação LTDA.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "K2 Partnering Solutions do Brasil Consultoria em Tecnologia da Informação LTDA. Avenue Francisco Matarazzo, n. 1500, 20th floor, City of São Paulo, State of São Paulo, Brazil Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Kantar Group",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Kantar Group Vivo Building, 30 Stamford St, London, SE1 9LQ, UK Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Korn Ferry",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Korn Ferry 1900 Avenue of the Stars, Suite 1500, Los Angeles, CA, 90067, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Mercer",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Mercer 1166 Avenue of the Americas, New York, NY, 10036, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Newmeasures, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Newmeasures, LLC PO Box 1168, Niwot, CO, 80544, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Nippon Information and Communications Corporation",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Nippon Information and Communications Corporation St. Luke’s Garden Tower 15F, 8-1 Akashi-cho, Chuoku, Tokyo, 104-0044, Japan Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "NTT Data Spain",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "NTT Data Spain Camino Fuente de la Mora 1, 28050, Madrid, Spain Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "PeachTree",
+   "purpose": "Address verification. (Available to US customers only).",
+   "from": "list",
+   "quote": "PeachTree 2905 Premiere Pkwy Ste 200, Duluth, GA, 30097-5275, USA Address verification. (Available to US customers only).",
+   "source": 1
+  },
+  {
+   "name": "Peirano y Compañía Consultores Asociados Limitada (Lateral Unit)",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Peirano y Compañía Consultores Asociados Limitada (Lateral Unit) Hernando de Aguirre 162, of. 805, Providencia, Santiago de Chile Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Perceptive Group Ltd",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Perceptive Group Ltd 100 College Hill, Freemans Bay, Auckland 1011, New Zealand Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Q&People",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Q&People Room 715, Korea Business Center, 309 Seocho-dong, Seocho-gu, Seoul, South Korea Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Red Pepper Software, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Red Pepper Software, LLC 2436 W 700 S STE 202, Pleasant Grove, UT, 84062, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Roundarch Isobar",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Roundarch Isobar 515 N. State Street, Chicago, IL, 60654, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Savanta Group, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Savanta Group, LLC 666 Third Ave, 7th Floor, New York, NY, 10017, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Seidor Consulting SL",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Seidor Consulting SL C. de Pujades, 350, 2º planta, 08019 Barcelona, Spain Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "SMT Consultoria e Solucoes em Technologia Ltda",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "SMT Consultoria e Solucoes em Technologia Ltda Rua Ministro Orozimbo Nonato, 215, 6 andar, salas 13 e 15, Vila da Serra, Nova Lima/MG, CEP: 34006-053, Brazil Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Solpac Co. Ltd.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Solpac Co. Ltd. Kurosaki Building 8F, 4-1-4 Roppongi, Minato Ku, Tokyo, Japan Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Sovanta AG",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Sovanta AG Mittermaierstraße 31, 69115 Heidelberg, Germany Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "SplitPin",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "SplitPin 5a Iliffe Yard, London, SE17 3QA, UK Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Stratégie Organisation & Méthode SOM Inc.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Stratégie Organisation & Méthode SOM Inc. 3340 rue de La Pérade, Québec, G1X 2L7 Canada Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Tatung System Technologies Inc.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Tatung System Technologies Inc. 22 Chungshan N, Rd., 3rd SEC., Taipei, 104, Taiwan Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Teresa Monroe",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Teresa Monroe 440 chemin de saint martin – 13090 Aix en Provence – France Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Texas Market Research Group, LLC dba Reconnaissance Market Research (ReconMR)",
+   "purpose": "Telephone surveys. (Available to US customers only)",
+   "from": "list",
+   "quote": "Texas Market Research Group, LLC dba Reconnaissance Market Research (ReconMR) 135 S. Guadalupe, San Marcos, TX, 78666, USA Telephone surveys. (Available to US customers only)",
+   "source": 1
+  },
+  {
+   "name": "TTEC Digital, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "TTEC Digital, LLC 9197 South Peoria Street, Englewood, CO, 80112, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Ugam Solutions Private Limited",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Ugam Solutions Private Limited 6th Floor, “B” Wing, Prism Towers, Malad Link Road Gogregaon (West), Mumbai- 400 062, India Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Ugam Solutions, Inc.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Ugam Solutions, Inc. 300 East 59th Street, #1902, New York, NY, 10022, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Voce",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Voce Cra 48 A # 16 sur 86 – Of 502 Medellín, Colombia Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Walker Information Inc.",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Walker Information Inc. 8940 River Crossing Blvd., Indianapolis, IN, 46240, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Workforce Science Associates",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Workforce Science Associates 6001 Yankee Hill Road, Lincoln, NE, 68516, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Y2 Analytics, LLC",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Y2 Analytics, LLC 250 E 200 S 16th Floor, Salt Lake City, UT, 84111, USA Implementation and professional services.",
+   "source": 1
+  },
+  {
+   "name": "Zill Consulting Ltd",
+   "purpose": "Implementation and professional services.",
+   "from": "list",
+   "quote": "Zill Consulting Ltd 1 Tower Avenue, Rathgar Dublin, D06 ET22, Ireland Implementation and professional services.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.qualtrics.com/subprocessor-list/"
+ }
+}

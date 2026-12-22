@@ -1,0 +1,52 @@
+{
+ "id": "highspot",
+ "domain": "highspot.com",
+ "sources": [
+  {
+   "url": "https://www.highspot.com/",
+   "read": "2026-12-22",
+   "sha256": "2078e9a537eb9720db636c5d8d0e9c55bd9d0d0e38be77455b7a74dc88d8a601",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Highspot by Seismic helps go-to-market teams turn GTM intelligence into action and reinforce effective revenue execution with AI.",
+  "quote": "Highspot by Seismic helps go-to-market teams turn GTM intelligence into action and reinforce effective revenue execution with AI.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Highspot by Seismic helps go-to-market teams turn GTM intelligence into action and reinforce effective revenue execution with AI.",
+  "quote": "Highspot by Seismic helps go-to-market teams turn GTM intelligence into action and reinforce effective revenue execution with AI.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://highspot.com/",
+   "https://www.highspot.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://highspot.com/",
+   "https://www.highspot.com/llms.txt",
+   "https://www.highspot.com/privacy/",
+   "https://www.highspot.com/trust/",
+   "https://www.highspot.com/product/security/",
+   "https://www.highspot.com/sitemap.xml",
+   "https://www.highspot.com/page-sitemap.xml",
+   "https://www.highspot.com/post-sitemap.xml",
+   "https://www.highspot.com/post-sitemap2.xml",
+   "https://www.highspot.com/hs-author-sitemap.xml",
+   "https://www.highspot.com/case_study-sitemap.xml",
+   "https://www.highspot.com/ebook-sitemap.xml",
+   "https://www.highspot.com/podcast-sitemap.xml",
+   "https://www.highspot.com/resource-sitemap.xml",
+   "https://www.highspot.com/category-sitemap.xml",
+   "https://www.highspot.com/marketplace-category-sitemap.xml",
+   "https://www.highspot.com/marketplace-partner-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

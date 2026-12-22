@@ -86,6 +86,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Support",
    "location": "United States",
    "from": "list",

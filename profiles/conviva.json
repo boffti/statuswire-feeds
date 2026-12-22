@@ -1,0 +1,134 @@
+{
+ "id": "conviva",
+ "domain": "conviva.com",
+ "moved": "conviva.ai",
+ "sources": [
+  {
+   "url": "https://www.conviva.ai/",
+   "read": "2026-12-22",
+   "sha256": "60c8563323019c917c8c0b0cddac7544dda1ab76521566ba82334252663e5d6c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.conviva.ai/conviva-subprocessors",
+   "read": "2026-12-22",
+   "sha256": "cf61b57baa45e18f3d27be3b5ba4e06a78f5a07dd4978ecaa545f53f505d97f5",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Conviva is the Quality of Experience platform for AI agents and streaming. Real-time agent analytics reveal what customers experience and what drives outcomes.",
+  "quote": "Conviva is the Quality of Experience platform for AI agents and streaming. Real-time agent analytics reveal what customers experience and what drives outcomes.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://conviva.com/",
+   "https://www.conviva.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://conviva.com/",
+   "https://www.conviva.ai/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting services",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. 410 Terry Avenue North Seattle, WA 98109 USA Hosting services",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "SaaS document management service",
+   "from": "list",
+   "quote": "Box, Inc. 900 Jefferson Avenue Redwood City, CA 94063 USA SaaS document management service",
+   "source": 1
+  },
+  {
+   "name": "Coralogix Ltd.",
+   "catalog": "coralogix",
+   "purpose": "Logging, analytics, and observability platform services",
+   "from": "list",
+   "quote": "Coralogix Ltd. 77 Sleeper Street Boston, MA 02210 USA Logging, analytics, and observability platform services",
+   "source": 1
+  },
+  {
+   "name": "DataBricks, Inc.",
+   "purpose": "Unified analytics platform services",
+   "from": "list",
+   "quote": "DataBricks, Inc. 2030 Addison Avenue Suite 610 Berkeley, CA 94704 USA Unified analytics platform services",
+   "source": 1
+  },
+  {
+   "name": "DocuSign, Inc.",
+   "purpose": "SaaS document management services",
+   "from": "list",
+   "quote": "DocuSign, Inc. 221 Main Street Suite 1000 San Francisco, CA 94105 USA SaaS document management services",
+   "source": 1
+  },
+  {
+   "name": "Gong.io, Inc.",
+   "catalog": "gong",
+   "purpose": "Communications services",
+   "from": "list",
+   "quote": "Gong.io, Inc. 201 Spear Street 13 th Floor San Francisco, CA 94105 USA Communications services",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "BigQuery enterprise data warehouse services, hosting services, communication services, AI services, and data visualization services",
+   "from": "list",
+   "quote": "Google LLC 1600 Amphitheater Parkway Mountain View, CA 94043 USA BigQuery enterprise data warehouse services, hosting services, communication services, AI services, and data visualization services",
+   "source": 1
+  },
+  {
+   "name": "Okta, Inc.",
+   "purpose": "Identity management and authentication services",
+   "from": "list",
+   "quote": "Okta, Inc. 301 Brannan Street Suite 100 San Francisco, CA 94107 USA Identity management and authentication services",
+   "source": 1
+  },
+  {
+   "name": "OneTrust LLC",
+   "purpose": "Privacy management database services",
+   "from": "list",
+   "quote": "OneTrust LLC 1200 Abernathy Rd NE Suite 300 Atlanta, GA 30328 USA Privacy management database services",
+   "source": 1
+  },
+  {
+   "name": "Perint Sarimba, Inc.",
+   "purpose": "Integration services",
+   "from": "list",
+   "quote": "Perint Sarimba, Inc. 42329 Osgood Road Suite B Fremont, CA 94539 USA Integration services",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer Relationship Management (CRM) database services and support ticketing process",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. One Market Street Suite 300 San Francisco, CA 94105 USA Customer Relationship Management (CRM) database services and support ticketing process",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Communications services",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. 500 Howard Street San Francisco, CA 94105 USA Communications services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.conviva.ai/trust-center",
+  "subprocessors": "https://www.conviva.ai/conviva-subprocessors"
+ }
+}

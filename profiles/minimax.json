@@ -1,0 +1,39 @@
+{
+ "id": "minimax",
+ "domain": "minimax.io",
+ "sources": [
+  {
+   "url": "https://www.minimax.io/",
+   "read": "2026-12-22",
+   "sha256": "be55354236a3e3198aaff889642fb4206615f32cdb5578814203043bef6b845c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Building AGI with our mission Intelligence with Everyone. Global leader in multi-modal models and AI-native products with over 300 million users.",
+  "quote": "Building AGI with our mission Intelligence with Everyone. Global leader in multi-modal models and AI-native products with over 300 million users.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://minimax.io/",
+   "https://www.minimax.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "MultimediaApplication",
+  "quote": "MultimediaApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://minimax.io/",
+   "https://www.minimax.io/llms.txt",
+   "https://code.minimax.io/about",
+   "https://www.minimax.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

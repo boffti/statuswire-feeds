@@ -1,0 +1,48 @@
+{
+ "id": "fern",
+ "domain": "buildwithfern.com",
+ "sources": [
+  {
+   "url": "https://buildwithfern.com/",
+   "read": "2026-12-22",
+   "sha256": "8225d6e2faebad216aba17a589d07f11438095ca4bf241247b978565455f29a3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Start with OpenAPI. Generate SDKs in multiple languages, interactive API documentation, and an agent-first CLI.",
+  "quote": "Start with OpenAPI. Generate SDKs in multiple languages, interactive API documentation, and an agent-first CLI.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buildwithfern.com/",
+   "https://buildwithfern.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buildwithfern.com/",
+   "https://buildwithfern.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buildwithfern.com/",
+   "https://buildwithfern.com/llms.txt",
+   "https://buildwithfern.com/privacy-policy",
+   "https://buildwithfern.com/trust",
+   "https://buildwithfern.com/sitemap.xml",
+   "https://buildwithfern.com/learn/sitemap.xml",
+   "https://buildwithfern.com/learn/sitemap-en.xml",
+   "https://buildwithfern.com/learn/sitemap-zh.xml",
+   "https://buildwithfern.com/learn/sitemap-ja.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://buildwithfern.com/trust"
+ }
+}

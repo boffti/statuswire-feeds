@@ -1,0 +1,34 @@
+{
+ "id": "freshservice",
+ "domain": "freshservice.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshservice.com/",
+   "https://www.freshservice.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshservice.com/",
+   "https://www.freshservice.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshservice.com/",
+   "https://www.freshservice.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshservice.com/",
+   "https://www.freshservice.com/"
+  ]
+ },
+ "lists": {}
+}

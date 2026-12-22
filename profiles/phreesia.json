@@ -1,0 +1,46 @@
+{
+ "id": "phreesia",
+ "domain": "phreesia.com",
+ "sources": [
+  {
+   "url": "https://www.phreesia.com/",
+   "read": "2026-12-22",
+   "sha256": "e0a815568d4efd42cbc9877a66d7c7e14873ff1f20c4276f37bb3240eb4f590a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Phreesia's patient intake software helps 4,700+ healthcare organizations increase revenue, reduce no-shows and end front-desk chaos. Get a demo today.",
+  "quote": "Phreesia's patient intake software helps 4,700+ healthcare organizations increase revenue, reduce no-shows and end front-desk chaos. Get a demo today.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Phreesia's patient intake software helps 4,700+ healthcare organizations increase revenue, reduce no-shows and end front-desk chaos.",
+  "quote": "Phreesia's patient intake software helps 4,700+ healthcare organizations increase revenue, reduce no-shows and end front-desk chaos.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phreesia.com/",
+   "https://www.phreesia.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phreesia.com/",
+   "https://www.phreesia.com/llms.txt",
+   "https://www.phreesia.com/privacy-policy/",
+   "https://www.phreesia.com/sitemap_index.xml",
+   "https://www.phreesia.com/page-sitemap.xml",
+   "https://www.phreesia.com/post-sitemap.xml",
+   "https://www.phreesia.com/client_story-sitemap.xml",
+   "https://www.phreesia.com/press_release-sitemap.xml",
+   "https://www.phreesia.com/roi_calculator-sitemap.xml",
+   "https://www.phreesia.com/resource-sitemap.xml",
+   "https://www.phreesia.com/content-author-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

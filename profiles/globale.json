@@ -1,0 +1,44 @@
+{
+ "id": "globale",
+ "domain": "global-e.com",
+ "sources": [
+  {
+   "url": "https://www.global-e.com/",
+   "read": "2026-12-22",
+   "sha256": "34a87bb4a59a8afe6fedc836427338a082d9d7b500c5ffd9b78be97e8778d4b0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Global-e is a global e-commerce platform that turns international traffic into sales with local currencies, payments, duties and returns in 200+ markets.",
+  "quote": "Global-e is a global e-commerce platform that turns international traffic into sales with local currencies, payments, duties and returns in 200+ markets.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://global-e.com/",
+   "https://www.global-e.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://global-e.com/",
+   "https://www.global-e.com/llms.txt",
+   "https://www.global-e.com/privacy-policy/",
+   "https://www.global-e.com/about/",
+   "https://www.global-e.com/sitemap_index.xml",
+   "https://www.global-e.com/page-sitemap.xml",
+   "https://www.global-e.com/careers-sitemap.xml",
+   "https://www.global-e.com/knowledge-center-sitemap.xml",
+   "https://www.global-e.com/success-stories-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

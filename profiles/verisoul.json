@@ -1,0 +1,45 @@
+{
+ "id": "verisoul",
+ "domain": "verisoul.ai",
+ "sources": [
+  {
+   "url": "https://www.verisoul.ai/",
+   "read": "2026-12-22",
+   "sha256": "7c045c04e0f00e682301b86e78fd5490b356a51d80d0d9643bd94a2cb78a0fa1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Invisibly catch duplicate accounts, AI bots, and fraud. Customize decisions without engineering resources. Verify user identity with AI agents. All in one platform.",
+  "quote": "Invisibly catch duplicate accounts, AI bots, and fraud. Customize decisions without engineering resources. Verify user identity with AI agents. All in one platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://verisoul.ai/",
+   "https://www.verisoul.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://verisoul.ai/",
+   "https://www.verisoul.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://verisoul.ai/",
+   "https://www.verisoul.ai/llms.txt",
+   "https://policies.verisoul.ai/privacy.html",
+   "https://trust.verisoul.ai/subprocessors",
+   "https://trust.verisoul.ai/",
+   "https://www.verisoul.ai/company"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.verisoul.ai/"
+ }
+}

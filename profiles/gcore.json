@@ -1,0 +1,54 @@
+{
+ "id": "gcore",
+ "domain": "gcore.com",
+ "sources": [
+  {
+   "url": "https://gcore.com/",
+   "read": "2026-12-22",
+   "sha256": "5a21c4ed6a008c7c3eb397d19e3df95b139b34525db64099d19ff5577934e527",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Launch faster, stay protected, and scale on your terms with Gcore. Run cloud, edge, security, and AI on EU-owned infrastructure built for real traffic.",
+  "quote": "Launch faster, stay protected, and scale on your terms with Gcore. Run cloud, edge, security, and AI on EU-owned infrastructure built for real traffic.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gcore.com/",
+   "https://gcore.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gcore.com/",
+   "https://gcore.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gcore.com/",
+   "https://gcore.com/llms.txt",
+   "https://gcore.com/legal",
+   "https://gcore.com/legal?tab=privacy_policy",
+   "https://gcore.com/about",
+   "https://gcore.com/sitemap.xml",
+   "https://gcore.com/docs/sitemap.xml",
+   "https://gcore.com/sitemap-main.xml",
+   "https://gcore.com/sitemap-de-main.xml",
+   "https://gcore.com/sitemap-ko-main.xml",
+   "https://gcore.com/sitemap-blog.xml",
+   "https://gcore.com/sitemap-de-blog.xml",
+   "https://gcore.com/sitemap-ko-blog.xml",
+   "https://gcore.com/sitemap-inside-gcore.xml",
+   "https://gcore.com/sitemap-de-inside-gcore.xml",
+   "https://gcore.com/sitemap-ko-inside-gcore.xml",
+   "https://gcore.com/sitemap-learning.xml"
+  ]
+ },
+ "lists": {}
+}

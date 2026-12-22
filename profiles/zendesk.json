@@ -1,0 +1,51 @@
+{
+ "id": "zendesk",
+ "domain": "zendesk.com",
+ "sources": [
+  {
+   "url": "https://www.zendesk.com/",
+   "read": "2026-12-22",
+   "sha256": "c7155b93675121a30e31a3db35e187d66986777db470b118f3576de6256ef0ef",
+   "how": "home"
+  },
+  {
+   "url": "https://www.zendesk.com/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "929ca75c3df3ac031b9a5478e8f9ba9cff1a7983fd2118275f5463c70c239ad4",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.zendesk.com/trust-center/",
+   "read": "2026-12-22",
+   "sha256": "08ff3701bcbbb19370192a10a582216c44850e76da5dad748856618b8e113692",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Move beyond deflection with AI agents that resolve issues end-to-end. Improve service quality, speed, and scale. Start your free trial.",
+  "quote": "Move beyond deflection with AI agents that resolve issues end-to-end. Improve service quality, speed, and scale. Start your free trial.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Powering over 20,000 AI customers and counting",
+  "quote": "Powering over 20,000 AI customers and counting",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Cloud Security Cloud & Network Infrastructure We host Service Data primarily in Amazon Web Services (AWS) data centers that are certified as ISO 27001, PCI DSS Service Provider Level 1, and SOC 2 compliant.",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://www.zendesk.com/trust-center/"
+ }
+}

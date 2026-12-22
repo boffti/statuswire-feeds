@@ -1,0 +1,44 @@
+{
+ "id": "tasklet",
+ "domain": "tasklet.ai",
+ "sources": [
+  {
+   "url": "https://tasklet.ai/",
+   "read": "2026-12-22",
+   "sha256": "b0707027c836ad47f7b5b3e83c8ca6a7a67b608b098cfc5961d6b5f27e85eaa0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build agents you can trust with real 24x7 responsibilities. Your whole team messages them like coworkers in Slack, Teams, email, and text.",
+  "quote": "Build agents you can trust with real 24x7 responsibilities. Your whole team messages them like coworkers in Slack, Teams, email, and text.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tasklet.ai/",
+   "https://tasklet.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tasklet.ai/",
+   "https://tasklet.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tasklet.ai/",
+   "https://tasklet.ai/llms.txt",
+   "https://tasklet.ai/privacy-policy",
+   "https://trust.tasklet.ai/",
+   "https://tasklet.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.tasklet.ai/"
+ }
+}

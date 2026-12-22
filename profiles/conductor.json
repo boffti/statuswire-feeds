@@ -1,0 +1,46 @@
+{
+ "id": "conductor",
+ "domain": "conductor.com",
+ "sources": [
+  {
+   "url": "https://www.conductor.com/",
+   "read": "2026-12-22",
+   "sha256": "2f0a811524bd5435a37cd8a084b583cc384743eee317403c3a4e4c1993cf4349",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Win in AI search with enterprise AEO + SEO intelligence, AI content generation, 24/7 website monitoring, native LLM apps, and turnkey agents in Conductor.",
+  "quote": "Win in AI search with enterprise AEO + SEO intelligence, AI content generation, 24/7 website monitoring, native LLM apps, and turnkey agents in Conductor.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://conductor.com/",
+   "https://www.conductor.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://conductor.com/",
+   "https://www.conductor.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://conductor.com/",
+   "https://www.conductor.com/llms.txt",
+   "https://www.conductor.com/legal/privacy-policy/",
+   "https://www.conductor.com/security/",
+   "https://www.conductor.com/about/",
+   "https://www.conductor.com/sitemap.xml",
+   "https://www.conductor.com/docs/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.conductor.com/security/"
+ }
+}

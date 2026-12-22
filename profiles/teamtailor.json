@@ -1,0 +1,54 @@
+{
+ "id": "teamtailor",
+ "domain": "teamtailor.com",
+ "sources": [
+  {
+   "url": "https://www.teamtailor.com/en/",
+   "read": "2026-12-22",
+   "sha256": "cef1217af66d1abf00fa6b1190806f5dce0cf11474b1e25cf29b66142f65b32e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Everything you need for hiring people. Made smarter with AI and better with people.",
+  "quote": "Everything you need for hiring people. Made smarter with AI and better with people.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://teamtailor.com/",
+   "https://www.teamtailor.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://teamtailor.com/",
+   "https://www.teamtailor.com/llms.txt",
+   "https://www.teamtailor.com/en/privacy-policy/",
+   "https://trust.teamtailor.com/",
+   "https://www.teamtailor.com/en/about/",
+   "https://www.teamtailor.com/sitemap-index.xml",
+   "https://www.teamtailor.com/sitemap-en.xml",
+   "https://www.teamtailor.com/sitemap-en-us.xml",
+   "https://www.teamtailor.com/sitemap-da.xml",
+   "https://www.teamtailor.com/sitemap-de.xml",
+   "https://www.teamtailor.com/sitemap-es.xml",
+   "https://www.teamtailor.com/sitemap-fi.xml",
+   "https://www.teamtailor.com/sitemap-fr.xml",
+   "https://www.teamtailor.com/sitemap-it.xml",
+   "https://www.teamtailor.com/sitemap-nl.xml",
+   "https://www.teamtailor.com/sitemap-no.xml",
+   "https://www.teamtailor.com/sitemap-pt.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.teamtailor.com/"
+ }
+}

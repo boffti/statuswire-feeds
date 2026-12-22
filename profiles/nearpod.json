@@ -1,0 +1,45 @@
+{
+ "id": "nearpod",
+ "domain": "nearpod.com",
+ "sources": [
+  {
+   "url": "https://nearpod.com/",
+   "read": "2026-12-22",
+   "sha256": "eea82b02c15e3c806eb9f4947e6fe0971459018b05e1aa8062429ac699e52419",
+   "how": "home"
+  },
+  {
+   "url": "https://nearpod.com/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "4c4be1438c16cb8106557e6d6d78e619b5902e39300de48e38baa1de1e09407f",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Create active learning experiences students can’t wait to be a part of.",
+  "quote": "Create active learning experiences students can’t wait to be a part of.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Nearpod is an interactive teaching platform that helps K-12 and higher education teachers create engaging, data-driven lessons.",
+  "quote": "Nearpod is an interactive teaching platform that helps K-12 and higher education teachers create engaging, data-driven lessons.",
+  "source": 1
+ },
+ "kind": {
+  "value": "EducationApplication",
+  "quote": "EducationApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nearpod.com/",
+   "https://nearpod.com/llms.txt",
+   "https://nearpod.com/about",
+   "https://nearpod.com/sitemap.xml",
+   "https://cf.nearpod.com/neareducation/new/sitemap/sitemap.xml",
+   "https://nearpod.com/sitemap_marketing.xml"
+  ]
+ },
+ "lists": {}
+}

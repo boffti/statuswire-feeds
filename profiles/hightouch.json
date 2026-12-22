@@ -1,0 +1,45 @@
+{
+ "id": "hightouch",
+ "domain": "hightouch.com",
+ "sources": [
+  {
+   "url": "https://hightouch.com/",
+   "read": "2026-12-22",
+   "sha256": "d0e6ca51acd4f524a5c40249acb3677cf856e46d74f982d8ee491da80aaf73ac",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Hightouch is the Agentic Marketing Platform powered by the industry-leading Composable CDP: AI marketing that actually knows your brand, customers, and business.",
+  "quote": "Hightouch is the Agentic Marketing Platform powered by the industry-leading Composable CDP: AI marketing that actually knows your brand, customers, and business.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hightouch.com/",
+   "https://hightouch.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hightouch.com/",
+   "https://hightouch.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hightouch.com/",
+   "https://hightouch.com/llms.txt",
+   "https://hightouch.com/privacy-policy",
+   "https://hightouch.com/platform/security",
+   "https://hightouch.com/about",
+   "https://hightouch.com/sitemap.xml",
+   "https://hightouch.com/server-sitemap.xml",
+   "https://hightouch.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

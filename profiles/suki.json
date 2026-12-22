@@ -1,0 +1,45 @@
+{
+ "id": "suki",
+ "domain": "suki.ai",
+ "sources": [
+  {
+   "url": "https://www.suki.ai/",
+   "read": "2026-12-22",
+   "sha256": "732f69a081186746020886fe7ba177f418137af2bdd46b677a30ad1f066c8114",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Suki's Ambient Clinical Intelligence platform automates clinical documentation, reducing burnout and giving clinicians more time with their patients.",
+  "quote": "Suki's Ambient Clinical Intelligence platform automates clinical documentation, reducing burnout and giving clinicians more time with their patients.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://suki.ai/",
+   "https://www.suki.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://suki.ai/",
+   "https://www.suki.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://suki.ai/",
+   "https://www.suki.ai/llms.txt",
+   "https://www.suki.ai/privacy-policy/",
+   "https://trust.suki.ai/",
+   "https://www.suki.ai/about/",
+   "https://www.suki.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.suki.ai/"
+ }
+}

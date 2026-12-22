@@ -1,0 +1,47 @@
+{
+ "id": "datawrapper",
+ "domain": "datawrapper.de",
+ "sources": [
+  {
+   "url": "https://www.datawrapper.de/",
+   "read": "2026-12-22",
+   "sha256": "a0b199dc6acbaa153a122fdfbeecb5c66ffd11371fec131ef777aa924b274e14",
+   "how": "home"
+  },
+  {
+   "url": "https://www.datawrapper.de/security",
+   "read": "2026-12-22",
+   "sha256": "c0ea88f4f0601952ab458476e124ed4b500694316e6c1dfb2a64f839103e1716",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Create interactive, responsive & beautiful data visualizations with the online tool Datawrapper — no code required.",
+  "quote": "Create interactive, responsive & beautiful data visualizations with the online tool Datawrapper — no code required.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datawrapper.de/",
+   "https://www.datawrapper.de/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datawrapper.de/",
+   "https://www.datawrapper.de/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Because all of our infrastructure and data sits in not one, but two AWS datacenters (Frankfurt and Stockholm), Datawrapper will continue to run even if one of the datacenters goes down.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

@@ -171,6 +171,7 @@
   },
   {
    "name": "Fern",
+   "catalog": "fern",
    "purpose": "Documentation engine",
    "location": "United States",
    "from": "list",

@@ -1,0 +1,46 @@
+{
+ "id": "vim",
+ "domain": "getvim.com",
+ "moved": "getvim.ai",
+ "sources": [
+  {
+   "url": "https://www.getvim.ai/",
+   "read": "2026-12-22",
+   "sha256": "6c5deec4a29627d88fe1c834efa073e4fb133fce4f5e11ae55b2ce6fbc8b7347",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Agentic AI for the healthcare enterprise. Vim connects the systems, data and teams you already have and puts AI agents to work across them on one platform.",
+  "quote": "Agentic AI for the healthcare enterprise. Vim connects the systems, data and teams you already have and puts AI agents to work across them on one platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getvim.com/",
+   "https://www.getvim.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getvim.com/",
+   "https://www.getvim.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getvim.com/",
+   "https://www.getvim.ai/llms.txt",
+   "https://www.getvim.ai/privacy-policy",
+   "https://www.getvim.ai/trust-center",
+   "https://www.getvim.ai/about",
+   "https://www.getvim.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.getvim.ai/trust-center"
+ }
+}

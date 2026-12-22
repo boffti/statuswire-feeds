@@ -1,0 +1,41 @@
+{
+ "id": "jazzhr",
+ "domain": "jazzhr.com",
+ "sources": [
+  {
+   "url": "https://www.jazzhr.com/",
+   "read": "2026-12-22",
+   "sha256": "04b16fd489cfc7ff667a3a21e96e2154348153520d3a4a62f83d05a6cc602dda",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "JazzHR is powerful, user-friendly, and affordable recruiting software built to help small to medium-sized businesses hire smarter and faster.",
+  "quote": "JazzHR is powerful, user-friendly, and affordable recruiting software built to help small to medium-sized businesses hire smarter and faster.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jazzhr.com/",
+   "https://www.jazzhr.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jazzhr.com/",
+   "https://www.jazzhr.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jazzhr.com/",
+   "https://www.jazzhr.com/llms.txt",
+   "https://www.jazzhr.com/security",
+   "https://www.jazzhr.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

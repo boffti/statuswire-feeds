@@ -71,6 +71,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Zendesk provides a cloud-based system for tracking and solving customer support tickets.",
    "location": "United States",
    "from": "list",

@@ -1,0 +1,45 @@
+{
+ "id": "ciscoumbrella",
+ "domain": "umbrella.com",
+ "moved": "umbrella.cisco.com",
+ "sources": [
+  {
+   "url": "https://umbrella.cisco.com/",
+   "read": "2026-12-22",
+   "sha256": "5c42d6119d8f81635a7669654c6b6d0b0b983b974a17a6dd6565e36328227403",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cisco's enterprise network security provides advanced protection on a unified, cloud-delivered solution designed for the modern workplace.",
+  "quote": "Cisco's enterprise network security provides advanced protection on a unified, cloud-delivered solution designed for the modern workplace.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://umbrella.com/",
+   "https://umbrella.cisco.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://umbrella.com/",
+   "https://umbrella.cisco.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://umbrella.com/",
+   "https://umbrella.cisco.com/llms.txt",
+   "https://umbrella.cisco.com/sitemap_index.xml",
+   "https://umbrella.cisco.com/page-sitemap.xml",
+   "https://umbrella.cisco.com/post-sitemap.xml",
+   "https://umbrella.cisco.com/umbrella-landing-sitemap.xml",
+   "https://umbrella.cisco.com/category-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

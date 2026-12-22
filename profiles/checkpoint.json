@@ -1,0 +1,46 @@
+{
+ "id": "checkpoint",
+ "domain": "checkpoint.com",
+ "sources": [
+  {
+   "url": "https://www.checkpoint.com/",
+   "read": "2026-12-22",
+   "sha256": "9c5812a2a3788765bd49c5dd4eff820442e0094b6b430b5f2baad32417c41830",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Check Point Software Technologies Ltd. is a leading provider of cyber security solutions to corporate enterprises and governments globally.",
+  "quote": "Check Point Software Technologies Ltd. is a leading provider of cyber security solutions to corporate enterprises and governments globally.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://checkpoint.com/",
+   "https://www.checkpoint.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://checkpoint.com/",
+   "https://www.checkpoint.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://checkpoint.com/",
+   "https://www.checkpoint.com/llms.txt",
+   "https://www.checkpoint.com/legal/",
+   "https://www.checkpoint.com/privacy/",
+   "https://www.checkpoint.com/trust-point/",
+   "https://www.checkpoint.com/about-us/",
+   "https://www.checkpoint.com/sitemap_index.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.checkpoint.com/trust-point/"
+ }
+}

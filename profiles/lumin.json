@@ -1,0 +1,51 @@
+{
+ "id": "lumin",
+ "domain": "luminpdf.com",
+ "sources": [
+  {
+   "url": "https://www.luminpdf.com/",
+   "read": "2026-12-22",
+   "sha256": "3a87378d01892940730bd07752cf78c476e1e2eac66fbf6a310a92eaf2a34edd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Automate agreements from draft to signature through one secure platform. Document creation, editing, and eSignatures trusted by 140+ million users worldwide.",
+  "quote": "Automate agreements from draft to signature through one secure platform. Document creation, editing, and eSignatures trusted by 140+ million users worldwide.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Document creation, editing, and eSignatures trusted by 140+ million users worldwide.",
+  "quote": "Document creation, editing, and eSignatures trusted by 140+ million users worldwide.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://luminpdf.com/",
+   "https://www.luminpdf.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://luminpdf.com/",
+   "https://www.luminpdf.com/llms.txt",
+   "https://www.luminpdf.com/privacy-policy",
+   "https://www.luminpdf.com/security",
+   "https://www.luminpdf.com/sitemap-index.xml",
+   "https://www.luminpdf.com/sitemap-0.xml",
+   "https://www.luminpdf.com/sitemap-prismic-0.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/others.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/category-0.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/category-1.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/category-2.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/template-0.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/template-1.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/template-2.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/template-3.xml",
+   "https://www.luminpdf.com/form-templates/sitemap/template-4.xml"
+  ]
+ },
+ "lists": {}
+}

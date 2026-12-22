@@ -44,6 +44,7 @@
   },
   {
    "name": "Algolia, Inc.",
+   "catalog": "algolia",
    "from": "list",
    "quote": "Algolia, Inc. 3790 El Camino Real, Unit #518, Palo Alto, CA 94306 algolia.com",
    "source": 1
@@ -124,6 +125,7 @@
   },
   {
    "name": "TypeSafe AI, Inc.",
+   "catalog": "typesafeai",
    "from": "list",
    "quote": "TypeSafe AI, Inc. 255 California Street, #1300, San Francisco, CA 94117 https://typesafe.ai/",
    "source": 1

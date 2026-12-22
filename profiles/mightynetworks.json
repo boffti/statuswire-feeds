@@ -1,0 +1,46 @@
+{
+ "id": "mightynetworks",
+ "domain": "mightynetworks.com",
+ "moved": "onmighty.com",
+ "sources": [
+  {
+   "url": "https://www.onmighty.com/",
+   "read": "2026-12-22",
+   "sha256": "3cfab85ec8f5c97e2d36853fb79ac5aee1148d5af845cadadf746053c5674eee",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Mighty (Mighty Networks): our Hosts earned $650M in 2026. These results are no accident. Discover how you can build a community that people love.",
+  "quote": "Mighty (Mighty Networks): our Hosts earned $650M in 2026. These results are no accident. Discover how you can build a community that people love.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mightynetworks.com/",
+   "https://www.onmighty.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mightynetworks.com/",
+   "https://www.onmighty.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mightynetworks.com/",
+   "https://www.onmighty.com/llms.txt",
+   "https://www.onmighty.com/about",
+   "https://www.onmighty.com/sitemap-index.xml",
+   "https://www.onmighty.com/communities-sitemap.xml",
+   "https://www.onmighty.com/sitemap-0.xml",
+   "https://www.onmighty.com/communities-sitemap-pages.xml",
+   "https://www.onmighty.com/communities-sitemap-listings-1.xml"
+  ]
+ },
+ "lists": {}
+}

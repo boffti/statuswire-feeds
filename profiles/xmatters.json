@@ -97,6 +97,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Zendesk is used to track and communicate all customer interaction with the technical support team. Publishing external knowledgebase articles for customers to view and manage content. Manage internal incident handling. Provisioning new and current customers. Manage customer access requests.",
    "location": "United States",
    "from": "list",

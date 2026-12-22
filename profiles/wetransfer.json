@@ -1,0 +1,42 @@
+{
+ "id": "wetransfer",
+ "domain": "wetransfer.com",
+ "sources": [
+  {
+   "url": "https://wetransfer.com/",
+   "read": "2026-12-22",
+   "sha256": "b5de7a038d65675a04c82e9195faabfcb11862b4317833f33135aa0c71d2b784",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Send large files fast and free. Verify your email to start — recipients download without an account.",
+  "quote": "Send large files fast and free. Verify your email to start — recipients download without an account.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wetransfer.com/",
+   "https://wetransfer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wetransfer.com/",
+   "https://wetransfer.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wetransfer.com/",
+   "https://wetransfer.com/llms.txt",
+   "https://wetransfer.com/sitemap.xml",
+   "https://wetransfer.com/sitemap-general.xml",
+   "https://wetransfer.com/resources/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

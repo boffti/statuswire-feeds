@@ -3,7 +3,7 @@
 // in a browser and in a check against a saved sample.
 import { type Feed, type Item, parseFeed, plain, readFeed, type State } from "./parse.ts";
 
-export type Via = "feed" | "statuspage" | "betterstack" | "posthog" | "ohdear" | "google" | "slack" | "heroku" | "m365" | "azure" | "azuredevops" | "salesforce" | "apple";
+export type Via = "feed" | "statuspage" | "betterstack" | "posthog" | "ohdear" | "google" | "slack" | "heroku" | "m365" | "azure" | "azuredevops" | "salesforce" | "apple" | "zendesk" | "algolia" | "adobe" | "amplitude" | "docusign";
 // `page` is the vendor's public status page, for formats that give no link of their own.
 export type Adapter = { accept: string; read(body: string, page?: string): Item[] };
 
@@ -474,6 +474,199 @@ export function appleItems(body: string, page = ""): Item[] {
   }));
 }
 
+// Zendesk's /api/ssp/incidents.json?days_back=N (JSON:API): the last N days of incidents, open ones included, each
+// naming the services it touches in `included`. A status other than "resolved" is open.
+// ponytail: planned maintenance is a separate list (/api/ssp/maintenance_incidents) and is not read yet.
+type ZdIncident = { id?: string; attributes?: { name?: string; impact?: string; postmortem?: string | null; startedAt?: string; maintResolvesAt?: string | null; status?: string; resolvedAt?: string | null }; relationships?: { incidentServices?: { data?: { id?: string }[] } } };
+export function zendeskItems(body: string, page = ""): Item[] {
+  const j = JSON.parse(body) as { data?: ZdIncident[]; included?: { id?: string; type?: string; attributes?: { serviceName?: string; serviceParentId?: number | null } }[] };
+  if (!j || !Array.isArray(j.data)) throw new Error("Not a Zendesk incident list");
+  const services = new Map(arr<NonNullable<typeof j.included>[number]>(j.included).filter((x) => x.type === "incidentService").map((x) => [x.id, x.attributes ?? {}]));
+  return newest(j.data.map((e): Item => {
+    const a = e.attributes ?? {};
+    const done = a.status === "resolved";
+    const kind = a.maintResolvesAt ? "maintenance" : "incident";
+    // Top-level services only: a child ("Admin function") is a part of its parent ("Workforce Management").
+    const parts = [...new Set(arr<{ id?: string }>(e.relationships?.incidentServices?.data).map((r) => services.get(r.id)).filter((x) => x && x.serviceParentId == null).map((x) => x!.serviceName).filter((n): n is string => typeof n === "string"))];
+    const start = when(a.startedAt);
+    return {
+      id: e.id ?? "",
+      title: a.name ?? "",
+      link: a.postmortem || page,
+      date: done ? when(a.resolvedAt ?? undefined, a.startedAt) : start,
+      summary: "",
+      update: "",
+      phase: done ? "Resolved" : words(a.status || "Active"),
+      state: done ? "ok" : kind,
+      kind,
+      upcoming: false,
+      start,
+      ...(done && { end: when(a.resolvedAt ?? undefined, a.startedAt) }),
+      steps: [],
+      ...said(a.impact),
+      ...(parts.length && { parts }),
+    };
+  }));
+}
+
+// Algolia's /2/status/service/all/period/current: one word for the whole service ("operational" when fine) and the
+// downtime under way. Anything but "operational" is an incident under that word, never read as fine.
+// ponytail: no titles or updates in this file; the incident list (/3/public/incidents) was empty when this was
+// written, so its shape is unknown. Read it too once an entry has been seen.
+export function algoliaItems(body: string, page = ""): Item[] {
+  const j = JSON.parse(body) as Record<string, { status?: string; downtime_periods?: { s?: number; e?: number }[] }>;
+  if (!j || typeof j !== "object" || typeof j.global?.status !== "string") throw new Error("Not an Algolia status file");
+  return newest(Object.entries(j).flatMap(([area, v]): Item[] => {
+    if (!v || v.status === "operational") return [];
+    const open = arr<{ s?: number; e?: number }>(v.downtime_periods).filter((d) => typeof d.s === "number" && !d.e);
+    // The file gives no start of its own when no downtime is listed: the day keeps the entry steady between reads.
+    const start = open.length ? new Date(Math.min(...open.map((d) => d.s!))) : new Date(new Date().toISOString().slice(0, 10));
+    const name = area === "global" ? "Algolia" : area;
+    const text = `The status page reports "${words(String(v.status))}"`;
+    return [{ id: area, title: `${name}: ${words(String(v.status))}`, link: page, date: start, summary: text, update: text, phase: words(String(v.status)), state: "incident", kind: "incident", upcoming: false, start, steps: [], impact: String(v.status), ...(area !== "global" && { parts: [area] }) }];
+  }));
+}
+
+// Adobe's StatusEvents file (data.status.adobe.com), what status.adobe.com itself reads: incidents and maintenance
+// across every Adobe product (Acrobat Sign, Marketo Engage, Commerce, Workfront, ...), each product with its own
+// history of updates. Texts are tokens, looked up in the English messages the file carries. An incident is open
+// while any product's newest update is "Discovery" or "Opened"; a word not seen before is not read as fine.
+// ponytail: the file is about 6 MB, mostly the same messages in 19 languages. It answers "not modified" to the
+// reader's conditional request while nothing is open, so most reads are small.
+type AdHist = { status?: string; severity?: string; messageToken?: string; titleToken?: string; messageTime?: number; statusTime?: number; scheduledDate?: number; startedOn?: number; completedOn?: number };
+type AdProduct = { name?: string; startedOn?: number; endedOn?: number; history?: Record<string, AdHist> };
+type AdEvent = { id?: string; status?: string; scheduledDate?: number; startedOn?: number; completedOn?: number; products?: Record<string, AdProduct> };
+const ADOBE_INCIDENT = new Set(["Discovery", "Opened", "Closed", "Dismissed"]);
+const ADOBE_MAINTENANCE = new Set(["Scheduled", "Started", "Completed", "Canceled", "Cancelled"]);
+export function adobeItems(body: string, page = ""): Item[] {
+  type Msgs = { en?: Record<string, { textMessage?: string }> };
+  const j = JSON.parse(body) as { incidentEvent?: { incidents?: Record<string, AdEvent>; messages?: Msgs }; maintenanceEvent?: { maintenance?: Record<string, AdEvent>; messages?: Msgs } };
+  if (!j || !j.incidentEvent?.incidents || !j.maintenanceEvent?.maintenance) throw new Error("Not an Adobe status file");
+  const sec = (n?: number) => new Date((n ?? 0) * 1000);
+  const read = (kind: "incident" | "maintenance", e: AdEvent, msgs: Msgs | undefined): Item => {
+    const say = (t?: string) => (t && msgs?.en?.[t]?.textMessage) || "";
+    const products = Object.values(e.products ?? {});
+    const all = products.flatMap((p) => Object.entries(p.history ?? {}).map(([t, h]) => ({ at: sec(h.messageTime ?? h.statusTime ?? Number(t)), h, p })));
+    all.sort((a, b) => a.at.getTime() - b.at.getTime());
+    const latest = products.map((p) => Object.entries(p.history ?? {}).sort(([a], [b]) => Number(b) - Number(a))[0]?.[1]).filter((h): h is AdHist => !!h);
+    const known = kind === "incident" ? ADOBE_INCIDENT : ADOBE_MAINTENANCE;
+    for (const w of [e.status, ...latest.map((h) => h.status)]) if (w !== undefined && !known.has(w)) throw new Error(`Adobe says "${w}" for ${e.id}`);
+    const parts = [...new Set(products.map((p) => p.name).filter((n): n is string => typeof n === "string"))];
+    const last = all.at(-1);
+    const text = cut(say(last?.h.messageToken));
+    let state: State, phase: string, upcoming = false, start: Date, end: Date | undefined;
+    if (kind === "incident") {
+      const open = latest.some((h) => h.status === "Discovery" || h.status === "Opened");
+      const starts = products.flatMap((p) => (p.startedOn ? [p.startedOn] : []));
+      const ends = products.flatMap((p) => (p.endedOn ? [p.endedOn] : []));
+      start = starts.length ? sec(Math.min(...starts)) : (all[0]?.at ?? new Date(0));
+      state = open ? "incident" : "ok";
+      phase = open ? (latest.some((h) => h.status === "Opened") ? "Opened" : "Discovery") : latest.every((h) => h.status === "Dismissed") ? "Dismissed" : "Resolved";
+      end = open ? undefined : ends.length ? sec(Math.max(...ends)) : (last?.at ?? start);
+    } else {
+      const w = e.status ?? latest[0]?.status ?? "";
+      const done = /^(Completed|Cancell?ed)$/.test(w);
+      start = sec(e.startedOn || e.scheduledDate);
+      upcoming = !done && w !== "Started" && start.getTime() > Date.now();
+      state = done || upcoming ? "ok" : "maintenance";
+      phase = w;
+      end = done ? sec(e.completedOn || undefined) : undefined;
+      if (end && !e.completedOn) end = last?.at ?? start;
+    }
+    const sev = latest.map((h) => h.severity).find(Boolean);
+    const shown = parts.length > 3 ? `${parts.slice(0, 3).join(", ")} and ${parts.length - 3} more` : parts.join(", ");
+    return {
+      id: e.id ?? "",
+      title: [shown, kind === "maintenance" ? "Maintenance" : sev ? `${sev} issue` : "Issue"].filter(Boolean).join(": "),
+      link: page,
+      date: upcoming ? start : (last?.at ?? start),
+      summary: text,
+      update: text,
+      phase,
+      state,
+      kind,
+      upcoming,
+      start,
+      ...(end && { end }),
+      steps: all.map(({ at, h, p }) => ({ at, phase: h.status ?? "", text: [p.name, say(h.messageToken)].filter(Boolean).join(": ") })),
+      ...(sev && { impact: sev }),
+      ...(parts.length && { parts }),
+    };
+  };
+  return newest([
+    ...Object.values(j.incidentEvent.incidents).map((e) => read("incident", e, j.incidentEvent!.messages)),
+    ...Object.values(j.maintenanceEvent.maintenance).map((e) => read("maintenance", e, j.maintenanceEvent!.messages)),
+  ]);
+}
+
+// Amplitude's /api/incidents/history: recent incidents, open ones included, each with its updates. Times are UTC
+// without a zone ("2026-12-16 22:33:54"), as the page's own code reads them. One with `scheduled_for` is maintenance.
+type Amp = { id?: number | string; title?: string; current_status?: string; severity?: string; created_at?: string; resolved_at?: string | null; scheduled_for?: string | null; scheduled_until?: string | null; affected_components?: { name?: string }[]; updates?: { body?: string; posted_status?: string; posted_at?: string }[] };
+export function amplitudeItems(body: string, page = ""): Item[] {
+  const j = JSON.parse(body) as { incidents?: Amp[] };
+  if (!j || !Array.isArray(j.incidents)) throw new Error("Not an Amplitude incident list");
+  const utc = (s?: string | null) => (s ? new Date(s.replace(" ", "T") + "Z") : undefined);
+  return newest(j.incidents.map((e): Item => {
+    const ups = arr<NonNullable<Amp["updates"]>[number]>(e.updates).map((u) => ({ at: utc(u.posted_at) ?? new Date(0), phase: words(u.posted_status), text: (u.body ?? "").replace(/\s+/g, " ").trim() })).sort((a, b) => a.at.getTime() - b.at.getTime());
+    const kind = e.scheduled_for ? "maintenance" : "incident";
+    const done = /^(resolved|completed)$/.test(e.current_status ?? "");
+    const start = utc(e.scheduled_for) ?? utc(e.created_at) ?? new Date(0);
+    const upcoming = kind === "maintenance" && !done && start.getTime() > Date.now();
+    const last = ups.at(-1);
+    return {
+      id: String(e.id ?? ""),
+      title: e.title ?? "",
+      link: page && e.id != null ? `${page.replace(/\/+$/, "")}/incidents/${e.id}` : page,
+      date: upcoming ? start : (last?.at ?? start),
+      summary: cut(last?.text ?? ""),
+      update: cut(last?.text ?? ""),
+      phase: done ? (kind === "maintenance" ? "Completed" : "Resolved") : upcoming ? "Scheduled" : words(e.current_status),
+      state: done || upcoming ? "ok" : kind,
+      kind,
+      upcoming,
+      start,
+      ...(done && { end: utc(e.resolved_at) ?? utc(e.scheduled_until) ?? last?.at ?? start }),
+      steps: ups,
+      ...said(e.severity),
+      ...names<{ name?: string }>(e.affected_components, (c) => c?.name),
+    };
+  }));
+}
+
+// Docusign's incidents.json (health.docusign.com/production/1ds/ssg/apps/health/dynamic/), what its status page
+// reads: incidents, maintenance and releases from the last six months, each with its updates. Finished when it
+// says resolved, completed or canceled; a planned one that is "scheduled" is announced, not begun.
+type Ds = { id?: string; title?: string; status?: string; impact?: string; type?: string; isPlanned?: boolean; beginsAt?: string | null; endsAt?: string | null; startedAt?: string | null; resolvedAt?: string | null; createdAt?: string; updatedAt?: string; components?: { name?: string }[]; events?: { body?: string; status?: string; displayAt?: string; createdAt?: string }[] };
+export function docusignItems(body: string, page = ""): Item[] {
+  const j = JSON.parse(body) as { incidents?: Ds[] };
+  if (!j || !Array.isArray(j.incidents)) throw new Error("Not a Docusign incident list");
+  return newest(j.incidents.map((e): Item => {
+    const ups = arr<NonNullable<Ds["events"]>[number]>(e.events).map((u) => ({ at: when(u.displayAt, u.createdAt), phase: words(u.status), text: (u.body ?? "").replace(/\s+/g, " ").trim() })).sort((a, b) => a.at.getTime() - b.at.getTime());
+    const kind = e.type === "incident" || (!e.type && !e.isPlanned) ? "incident" : "maintenance"; // a release is planned work too
+    const done = /^(resolved|completed|canceled|cancelled)$/.test(e.status ?? "");
+    const upcoming = !done && e.status === "scheduled";
+    const start = when(kind === "maintenance" ? (e.beginsAt ?? undefined) : undefined, e.startedAt ?? undefined, e.createdAt);
+    const last = ups.at(-1);
+    return {
+      id: e.id ?? "",
+      title: e.title ?? "",
+      link: page,
+      date: upcoming ? start : (last?.at ?? when(e.updatedAt, e.createdAt)),
+      summary: cut(last?.text ?? ""),
+      update: cut(last?.text ?? ""),
+      phase: words(e.status),
+      state: done || upcoming ? "ok" : kind,
+      kind,
+      upcoming,
+      start,
+      ...(done && { end: when(e.resolvedAt ?? undefined, e.endsAt ?? undefined, last?.at.toISOString(), e.updatedAt) }),
+      steps: ups,
+      ...said(e.impact),
+      ...names<{ name?: string }>(e.components, (c) => c?.name),
+    };
+  }));
+}
+
 const JSON_ONLY = "application/json, */*;q=0.1";
 export const ADAPTERS: Record<Via, Adapter> = {
   feed: { accept: "application/atom+xml, application/rss+xml, application/xml, text/xml, */*;q=0.1", read: (body) => readFeed(body).items },
@@ -489,6 +682,11 @@ export const ADAPTERS: Record<Via, Adapter> = {
   azuredevops: { accept: JSON_ONLY, read: azureDevopsItems },
   salesforce: { accept: JSON_ONLY, read: salesforceItems },
   apple: { accept: "application/json, text/javascript, */*;q=0.1", read: appleItems },
+  zendesk: { accept: JSON_ONLY, read: zendeskItems },
+  algolia: { accept: JSON_ONLY, read: algoliaItems },
+  adobe: { accept: JSON_ONLY, read: adobeItems },
+  amplitude: { accept: JSON_ONLY, read: amplitudeItems },
+  docusign: { accept: JSON_ONLY, read: docusignItems },
 };
 
 // For the dashboard, which reads in a browser and wants a Feed.

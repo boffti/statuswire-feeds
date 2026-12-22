@@ -238,6 +238,7 @@
   },
   {
    "name": "Zendesk Services and support",
+   "catalog": "zendesk",
    "purpose": "Services and support",
    "location": "US",
    "from": "list",

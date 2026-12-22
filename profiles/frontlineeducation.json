@@ -1,0 +1,52 @@
+{
+ "id": "frontlineeducation",
+ "domain": "frontlineeducation.com",
+ "sources": [
+  {
+   "url": "https://www.frontlineeducation.com/",
+   "read": "2026-12-22",
+   "sha256": "d8d2b4df705c9653d9bbff42c03b221bb63bcf7d9cd10df39b8cdf0a51e008ff",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "With Frontline, every day is easier. Frontline gives your teachers, staff, and administrators all of the tools they need, all in one place.",
+  "quote": "With Frontline, every day is easier. Frontline gives your teachers, staff, and administrators all of the tools they need, all in one place.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://frontlineeducation.com/",
+   "https://www.frontlineeducation.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://frontlineeducation.com/",
+   "https://www.frontlineeducation.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://frontlineeducation.com/",
+   "https://www.frontlineeducation.com/llms.txt",
+   "https://www.frontlineeducation.com/pages/privacy-policy/",
+   "https://www.frontlineeducation.com/sitemap_index.xml",
+   "https://www.frontlineeducation.com/page-sitemap.xml",
+   "https://www.frontlineeducation.com/page_type-sitemap.xml",
+   "https://www.frontlineeducation.com/post-sitemap.xml",
+   "https://www.frontlineeducation.com/frontline-calculator-sitemap.xml",
+   "https://www.frontlineeducation.com/case-study-sitemap.xml",
+   "https://www.frontlineeducation.com/certification-sitemap.xml",
+   "https://www.frontlineeducation.com/ebook-sitemap.xml",
+   "https://www.frontlineeducation.com/guide-sitemap.xml",
+   "https://www.frontlineeducation.com/infographic-sitemap.xml",
+   "https://www.frontlineeducation.com/k12-lens-sitemap.xml",
+   "https://www.frontlineeducation.com/team-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

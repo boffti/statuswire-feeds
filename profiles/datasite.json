@@ -1,0 +1,101 @@
+{
+ "id": "datasite",
+ "domain": "datasite.com",
+ "sources": [
+  {
+   "url": "https://www.datasite.com/en",
+   "read": "2026-12-22",
+   "sha256": "310d8e225cf9c6c19ac38b381c265bc84c3a2812d7d0487c37c00e1bf66b2844",
+   "how": "home"
+  },
+  {
+   "url": "https://www.datasite.com/en/legal/sub-processors",
+   "read": "2026-12-22",
+   "sha256": "b0495a6c758f7f4bc6dae308c99e90128e58cb37a21d69301bfa9460bf6728b5",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "At Datasite, our virtual data rooms (VDRs) help dealmakers around the world close more deals faster. Request a free demo today!",
+  "quote": "At Datasite, our virtual data rooms (VDRs) help dealmakers around the world close more deals faster. Request a free demo today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datasite.com/",
+   "https://www.datasite.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datasite.com/",
+   "https://www.datasite.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Corporation - EMEA & APAC Customer projects",
+   "purpose": "Cloud-based Data Center*",
+   "from": "list",
+   "quote": "Microsoft Corporation - EMEA & APAC Customer projects Cloud-based Data Center* Germany West Central – Frankfurt (DR Germany North – Berlin)",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation - Australia Customer projects",
+   "purpose": "Cloud-based Data Center*",
+   "from": "list",
+   "quote": "Microsoft Corporation - Australia Customer projects Cloud-based Data Center* Australia East - New South Wales (DR Australia Southeast - Victoria)",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation - Americas Customer projects - Canada Customer projects",
+   "purpose": "Cloud-based Data Center*",
+   "from": "list",
+   "quote": "Microsoft Corporation - Americas Customer projects - Canada Customer projects Cloud-based Data Center* East US2 - Virginia (DR Central US - Iowa) Canada East – Toronto (DR Canada Central – Quebec)**",
+   "source": 1
+  },
+  {
+   "name": "Harman Connected Services Corporation India Pvt. Ltd",
+   "purpose": "Application Support",
+   "from": "list",
+   "quote": "Harman Connected Services Corporation India Pvt. Ltd Application Support India",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI services",
+   "from": "list",
+   "quote": "OpenAI AI services Americas projects - United States EMEA, APAC and Australia projects - EU",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Semantic Search",
+   "from": "list",
+   "quote": "Google Cloud Platform Semantic Search Americas projects - United States EMEA, APAC, Australia projects - EU",
+   "source": 1
+  },
+  {
+   "name": "Blueflame AI, LLC (a Datasite affiliate)",
+   "purpose": "AI Services",
+   "from": "list",
+   "quote": "Blueflame AI, LLC (a Datasite affiliate) AI Services Americas projects - United States EMEA, APAC, Australia projects - EU***",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io, Inc.",
+   "catalog": "pendo",
+   "purpose": "Agent Analytics",
+   "from": "list",
+   "quote": "Pendo.io, Inc. Agent Analytics United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.datasite.com/en/legal/sub-processors"
+ }
+}

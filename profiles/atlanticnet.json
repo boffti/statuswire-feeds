@@ -1,0 +1,42 @@
+{
+ "id": "atlanticnet",
+ "domain": "atlantic.net",
+ "sources": [
+  {
+   "url": "https://www.atlantic.net/",
+   "read": "2026-12-22",
+   "sha256": "b3b34620496b8727f1230100c36fc96409b7d18f469d12ffacb2a07cee78af8e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Secure cloud, VPS, dedicated, GPU, and HIPAA-compliant hosting from Atlantic.Net. Trusted since 1994, with 8 data center regions and a 100% uptime SLA.",
+  "quote": "Secure cloud, VPS, dedicated, GPU, and HIPAA-compliant hosting from Atlantic.Net. Trusted since 1994, with 8 data center regions and a 100% uptime SLA.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://atlantic.net/",
+   "https://www.atlantic.net/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://atlantic.net/",
+   "https://www.atlantic.net/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://atlantic.net/",
+   "https://www.atlantic.net/llms.txt",
+   "https://www.atlantic.net/privacy-policy/",
+   "https://www.atlantic.net/about-us/",
+   "https://www.atlantic.net/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

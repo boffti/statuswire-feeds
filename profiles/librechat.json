@@ -1,0 +1,41 @@
+{
+ "id": "librechat",
+ "domain": "librechat.ai",
+ "sources": [
+  {
+   "url": "https://www.librechat.ai/",
+   "read": "2026-12-22",
+   "sha256": "28659bab7fa9c1120e6351c99f35ee9c7eed453303f906b9a884303971cfea84",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "LibreChat brings together all your AI conversations in one unified, customizable interface.",
+  "quote": "LibreChat brings together all your AI conversations in one unified, customizable interface.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://librechat.ai/",
+   "https://www.librechat.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://librechat.ai/",
+   "https://www.librechat.ai/llms.txt",
+   "https://www.librechat.ai/privacy",
+   "https://www.librechat.ai/about",
+   "https://www.librechat.ai/sitemap.xml",
+   "https://www.librechat.ai/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

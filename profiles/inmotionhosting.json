@@ -1,0 +1,34 @@
+{
+ "id": "inmotionhosting",
+ "domain": "inmotionhosting.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://inmotionhosting.com/",
+   "https://www.inmotionhosting.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://inmotionhosting.com/",
+   "https://www.inmotionhosting.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://inmotionhosting.com/",
+   "https://www.inmotionhosting.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://inmotionhosting.com/",
+   "https://www.inmotionhosting.com/"
+  ]
+ },
+ "lists": {}
+}

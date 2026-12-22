@@ -1,0 +1,101 @@
+{
+ "id": "podia",
+ "domain": "podia.com",
+ "sources": [
+  {
+   "url": "https://www.podia.com/",
+   "read": "2026-12-22",
+   "sha256": "df3f650417c727d8a45fa3e93c77dfce94dfa0d30eeabb977d0abe99fc8490a5",
+   "how": "home"
+  },
+  {
+   "url": "https://www.podia.com/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "107fbdf84bef70eb3b4d818723d39b14f5a81fa5d2a48e195042bc55a52c4a4e",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Sell courses, host your community, and email your list from one place. 15,000+ creators, $900M+ earned. Try Podia free for 14 days.",
+  "quote": "Sell courses, host your community, and email your list from one place. 15,000+ creators, $900M+ earned. Try Podia free for 14 days.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Courses, community, email, and products in one place, for creators who believe the human stuff still matters.",
+  "quote": "Courses, community, email, and products in one place, for creators who believe the human stuff still matters.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (United States): Cloud hosting and file storage",
+   "source": 1
+  },
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "from": "list",
+   "quote": "Heroku (Salesforce) (United States): Application hosting",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare (United States): Content delivery, video hosting, and security",
+   "source": 1
+  },
+  {
+   "name": "ActiveCampaign",
+   "catalog": "activecampaign",
+   "from": "list",
+   "quote": "Postmark (ActiveCampaign) (United States): Transactional email",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe (United States): Payment processing",
+   "source": 1
+  },
+  {
+   "name": "PayPal",
+   "catalog": "paypal",
+   "from": "list",
+   "quote": "PayPal (United States): Payment processing",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom (United States): Customer support messaging",
+   "source": 1
+  },
+  {
+   "name": "RudderStack",
+   "catalog": "rudderstack",
+   "from": "list",
+   "quote": "Rudderstack (United States): Product analytics",
+   "source": 1
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "from": "list",
+   "quote": "Metabase (United States): Internal reporting",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.podia.com/subprocessors"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "thousandeyes",
+ "domain": "thousandeyes.com",
+ "sources": [
+  {
+   "url": "https://www.thousandeyes.com/",
+   "read": "2026-12-22",
+   "sha256": "0082752ba6a271e23a20de071035ab3a7abb51704787f5726f687b96920fe273",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cisco ThousandEyes empowers organizations to assure every digital experience across every network, everywhere, every time.",
+  "quote": "Cisco ThousandEyes empowers organizations to assure every digital experience across every network, everywhere, every time.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://thousandeyes.com/",
+   "https://www.thousandeyes.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://thousandeyes.com/",
+   "https://www.thousandeyes.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://thousandeyes.com/",
+   "https://www.thousandeyes.com/llms.txt",
+   "https://www.thousandeyes.com/legal/",
+   "https://www.thousandeyes.com/cisco-privacy/",
+   "https://www.thousandeyes.com/trust/",
+   "https://www.thousandeyes.com/about/"
+  ]
+ },
+ "lists": {}
+}

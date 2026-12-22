@@ -1,0 +1,53 @@
+{
+ "id": "coinmarketcap",
+ "domain": "coinmarketcap.com",
+ "sources": [
+  {
+   "url": "https://coinmarketcap.com/",
+   "read": "2026-12-22",
+   "sha256": "4a8b9245acf2a13f03610cd063e16c43adcc55c86aede030293ec724d3458675",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Top cryptocurrency prices and charts, listed by market capitalization. Free access to current and historic data for Bitcoin and thousands of altcoins.",
+  "quote": "Top cryptocurrency prices and charts, listed by market capitalization. Free access to current and historic data for Bitcoin and thousands of altcoins.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coinmarketcap.com/",
+   "https://coinmarketcap.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coinmarketcap.com/",
+   "https://coinmarketcap.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coinmarketcap.com/",
+   "https://coinmarketcap.com/llms.txt",
+   "https://coinmarketcap.com/legal/privacy/",
+   "https://coinmarketcap.com/about/",
+   "https://s3.coinmarketcap.com/sitemap/sitemap.xml",
+   "https://s3.coinmarketcap.com/sitemap/sitemap-CDP.xml",
+   "https://s3.coinmarketcap.com/sitemap/sitemap-CDPHistoricalData.xml",
+   "https://s3.coinmarketcap.com/sitemap/sitemap-Category.xml",
+   "https://s3.coinmarketcap.com/sitemap/sitemap-TopStoriesArticle.xml",
+   "https://s3.coinmarketcap.com/sitemap/sitemap-convertPage.xml",
+   "https://s3.coinmarketcap.com/sitemap/sitemap-homePage.xml",
+   "https://s3.coinmarketcap.com/sitemap/sitemap-rwa.xml",
+   "https://s3.coinmarketcap.com/sitemap/sitemap-api_page.xml",
+   "https://s3.coinmarketcap.com/sitemap/ar/sitemap-index.xml",
+   "https://s3.coinmarketcap.com/sitemap/ar-latn/sitemap-index.xml",
+   "https://s3.coinmarketcap.com/sitemap/bg/sitemap-index.xml"
+  ]
+ },
+ "lists": {}
+}

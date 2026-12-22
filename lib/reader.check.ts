@@ -382,6 +382,68 @@ import { appleItems, salesforceItems } from "./adapters.ts";
   console.log("suite adapters: all checks passed");
 }
 
+// Pages with a data file of their own, each against a saved real answer (December 2026; Adobe's and Docusign's cut
+// to a few entries), then edited for what the day's sample can't show. HIG-333, HIG-363.
+import { adobeItems, algoliaItems, amplitudeItems, docusignItems, zendeskItems } from "./adapters.ts";
+{
+  const sample = (name: string) => readFileSync(new URL(`./samples/${name}`, import.meta.url), "utf8");
+  const edit = (name: string, change: (j: any) => void) => { const j = JSON.parse(sample(name)); change(j); return JSON.stringify(j); }; // eslint-disable-line @typescript-eslint/no-explicit-any
+  const notJson = (read: (b: string) => unknown) => { assert.throws(() => read("<html>Access denied</html>")); assert.throws(() => read('{"error":"nope"}')); };
+
+  // Zendesk: two finished incidents; services are named by their top level, a child service is left out.
+  const zd = zendeskItems(sample("zendesk-incidents.json"), "https://status.zendesk.com");
+  assert.deepEqual(zd.map((i) => [i.id, i.state, i.parts, i.end?.toISOString()]), [["10735", "ok", ["Workforce Management"], "2026-12-15T13:40:00.000Z"], ["10727", "ok", ["Sunshine Conversations"], "2026-12-14T07:52:06.000Z"]]);
+  assert.equal(rowFrom("zendesk", zd).state, "ok");
+  const zdOpen = rowFrom("zendesk", zendeskItems(edit("zendesk-incidents.json", (j) => Object.assign(j.data[0].attributes, { status: "investigating", resolvedAt: null }))));
+  assert.deepEqual([zdOpen.state, zdOpen.open.map((o) => [o.title, o.phase])], ["incident", [["WFM is down - not loading", "Investigating"]]]);
+  assert.equal(rowFrom("zendesk", zendeskItems(edit("zendesk-incidents.json", (j) => (j.data[1].attributes.status = "something new")))).state, "incident"); // not read as fine
+  notJson(zendeskItems);
+
+  // Algolia: "operational" on the day. Any other word is an incident; its downtime gives the start.
+  assert.deepEqual(algoliaItems(sample("algolia-current.json")), []);
+  const al = algoliaItems(edit("algolia-current.json", (j) => (j.global = { status: "degraded", downtime_periods: [{ s: Date.parse("2026-12-21T10:00:00Z") }] })), "https://status.algolia.com");
+  assert.deepEqual(al.map((i) => [i.title, i.state, i.start.toISOString()]), [["Algolia: Degraded", "incident", "2026-12-21T10:00:00.000Z"]]);
+  assert.equal(algoliaItems(edit("algolia-current.json", (j) => (j.global.status = "wobbly")))[0].state, "incident");
+  notJson(algoliaItems);
+
+  // Adobe: five finished incidents and four finished maintenance windows, each product named as a part.
+  const ad = adobeItems(sample("adobe-events.json"), "https://status.adobe.com");
+  assert.equal(ad.length, 9);
+  assert.ok(ad.every((i) => i.state === "ok" && i.parts?.length && i.end));
+  const aj = ad.find((i) => i.id === "202612210049")!;
+  assert.deepEqual([aj.title, aj.phase, aj.start.toISOString(), aj.end!.toISOString()], ["Adobe Journey Optimizer: Trivial issue", "Resolved", "2026-12-21T22:18:19.000Z", "2026-12-21T22:45:00.000Z"]);
+  assert.ok(aj.steps.every((s) => (s.text ?? "").startsWith("Adobe Journey Optimizer: ") && (s.text ?? "").length > 30)); // the English text, not a token
+  assert.equal(rowFrom("adobe", ad).state, "ok");
+  const opened = (j: any) => { const p: any = Object.values(j.incidentEvent.incidents["202612210049"].products)[0]; const t = String(Date.parse("2026-12-23T00:00:00Z") / 1000); p.history[t] = { ...Object.values(p.history)[0] as object, status: "Opened", messageTime: Number(t) }; }; // eslint-disable-line @typescript-eslint/no-explicit-any
+  const adOpen = rowFrom("adobe", adobeItems(edit("adobe-events.json", opened)));
+  assert.deepEqual([adOpen.state, adOpen.open.map((o) => o.phase)], ["incident", ["Opened"]]);
+  const started = (j: any) => { const m: any = Object.values(j.maintenanceEvent.maintenance)[0]; m.status = "Started"; }; // eslint-disable-line @typescript-eslint/no-explicit-any
+  assert.equal(rowFrom("adobe", adobeItems(edit("adobe-events.json", started))).state, "maintenance");
+  assert.throws(() => adobeItems(edit("adobe-events.json", (j) => (Object.values(j.maintenanceEvent.maintenance as Record<string, any>)[0].status = "Wobbly"))), /Wobbly/); // eslint-disable-line @typescript-eslint/no-explicit-any
+  notJson(adobeItems);
+
+  // Amplitude: eight finished incidents, times in UTC as the page reads them.
+  const am = amplitudeItems(sample("amplitude-history.json"), "https://status.amplitude.com");
+  assert.deepEqual([am.length, am[0].id, am[0].start.toISOString(), am[0].end!.toISOString(), am[0].link, am[0].steps.map((s) => s.phase)], [8, "641", "2026-12-16T22:33:54.000Z", "2026-12-16T23:49:05.000Z", "https://status.amplitude.com/incidents/641", ["Investigating", "Monitoring", "Resolved"]]);
+  assert.equal(rowFrom("amplitude", am).state, "ok");
+  const amOpen = rowFrom("amplitude", amplitudeItems(edit("amplitude-history.json", (j) => Object.assign(j.incidents[0], { current_status: "identified", resolved_at: null }))));
+  assert.deepEqual([amOpen.state, amOpen.open[0].phase], ["incident", "Identified"]);
+  const amPlanned = rowFrom("amplitude", amplitudeItems(edit("amplitude-history.json", (j) => Object.assign(j.incidents[1], { current_status: "investigating", scheduled_for: "2099-01-01 00:00:00" }))));
+  assert.deepEqual([amPlanned.state, amPlanned.planned.length], ["ok", 1]);
+  notJson(amplitudeItems);
+
+  // Docusign: one maintenance under way on the day, one release announced, the rest finished or canceled.
+  const ds = docusignItems(sample("docusign-incidents.json"), "https://health.docusign.com/status");
+  const row = rowFrom("docusign", ds);
+  assert.deepEqual([row.state, row.open.map((o) => o.kind), row.planned.length], ["maintenance", ["maintenance"], 1]);
+  assert.deepEqual(ds.filter((i) => i.kind === "incident").map((i) => i.state), ["ok", "ok", "ok"]);
+  assert.ok(ds.some((i) => i.phase === "Canceled" && i.state === "ok"));
+  const dsOpen = rowFrom("docusign", docusignItems(edit("docusign-incidents.json", (j) => { const i = j.incidents.find((x: any) => x.type === "incident"); i.status = "investigating"; }))); // eslint-disable-line @typescript-eslint/no-explicit-any
+  assert.equal(dsOpen.state, "incident");
+  notJson(docusignItems);
+  console.log("data-file adapters: all checks passed");
+}
+
 // Fastly (StatusCast): plain sentences, one feed entry per update, no status word in front. HIG-362.
 {
   assert.equal(classify("Rome (FCO) Maintenance", "The scheduled maintenance has been completed."), "ok"); // "scheduled" inside a finished notice

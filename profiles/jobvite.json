@@ -1,0 +1,42 @@
+{
+ "id": "jobvite",
+ "domain": "jobvite.com",
+ "sources": [
+  {
+   "url": "https://www.jobvite.com/",
+   "read": "2026-12-22",
+   "sha256": "4206e3b7504044d1e4223007faa3d802f5c6f8c1504dc24f82acaea392bb15fc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Jobvite delivers a comprehensive talent acquisition suite to help enterprise companies attract, engage, hire, and retain the best talent.",
+  "quote": "Jobvite delivers a comprehensive talent acquisition suite to help enterprise companies attract, engage, hire, and retain the best talent.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jobvite.com/",
+   "https://www.jobvite.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jobvite.com/",
+   "https://www.jobvite.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jobvite.com/",
+   "https://www.jobvite.com/llms.txt",
+   "https://www.jobvite.com/security",
+   "https://www.jobvite.com/company",
+   "https://www.jobvite.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

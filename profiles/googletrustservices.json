@@ -1,0 +1,40 @@
+{
+ "id": "googletrustservices",
+ "domain": "pki.goog",
+ "sources": [
+  {
+   "url": "https://pki.goog/",
+   "read": "2026-12-22",
+   "sha256": "15f2d836844a0429ae395a3fab68b4865d97c51c1e38d9d92bfe00e9d6451553",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Google Trust Services",
+  "quote": "Google Trust Services",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pki.goog/",
+   "https://pki.goog/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pki.goog/",
+   "https://pki.goog/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pki.goog/",
+   "https://pki.goog/llms.txt",
+   "https://pki.goog/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

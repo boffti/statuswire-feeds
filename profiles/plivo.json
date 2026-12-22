@@ -55,6 +55,7 @@
   },
   {
    "name": "Zendesk, Inc.",
+   "catalog": "zendesk",
    "purpose": "Platform Services",
    "location": "USA",
    "from": "list",

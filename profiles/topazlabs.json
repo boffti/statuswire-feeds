@@ -1,0 +1,41 @@
+{
+ "id": "topazlabs",
+ "domain": "topazlabs.com",
+ "sources": [
+  {
+   "url": "https://www.topazlabs.com/",
+   "read": "2026-12-22",
+   "sha256": "b7b8268ceff271c7f2c7bb2e757f840936d5b235ba1d2195232c1ab3e7b6ae2b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Photo and video enhancement software powered by deep learning gets you the best image quality available for noise reduction, sharpening, upscaling, and more.",
+  "quote": "Photo and video enhancement software powered by deep learning gets you the best image quality available for noise reduction, sharpening, upscaling, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://topazlabs.com/",
+   "https://www.topazlabs.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://topazlabs.com/",
+   "https://www.topazlabs.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://topazlabs.com/",
+   "https://www.topazlabs.com/llms.txt",
+   "https://www.topazlabs.com/privacy",
+   "https://www.topazlabs.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,51 @@
+{
+ "id": "adobe",
+ "domain": "adobe.com",
+ "sources": [
+  {
+   "url": "https://www.adobe.com/",
+   "read": "2026-12-22",
+   "sha256": "17de2c3ae5a94f89a2ded49bd23fa4138dd624b18ccefff8d23e0f0119ed1b85",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Adobe is changing the world through digital experiences. We help our customers create, deliver and optimize content and applications.",
+  "quote": "Adobe is changing the world through digital experiences. We help our customers create, deliver and optimize content and applications.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://adobe.com/",
+   "https://www.adobe.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://adobe.com/",
+   "https://www.adobe.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://adobe.com/",
+   "https://www.adobe.com/llms.txt",
+   "https://www.adobe.com/creativecloud/sitemap-index.xml",
+   "https://www.adobe.com/acrobat/sitemap-index.xml",
+   "https://www.adobe.com/home-sitemap.xml",
+   "https://www.adobe.com/plans-catalog-sitemap.xml",
+   "https://www.adobe.com/learn/sitemap_index.xml",
+   "https://www.adobe.com/express/sitemap-index.xml",
+   "https://www.adobe.com/naver.index.xml",
+   "https://www.adobe.com/edu/sitemap-index.xml",
+   "https://www.adobe.com/ae_en/cc-shared/assets/sitemap.xml",
+   "https://www.adobe.com/be_en/cc-shared/assets/sitemap.xml",
+   "https://www.adobe.com/gr_en/cc-shared/assets/sitemap.xml",
+   "https://www.adobe.com/hk_en/cc-shared/assets/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

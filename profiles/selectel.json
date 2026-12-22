@@ -1,0 +1,54 @@
+{
+ "id": "selectel",
+ "domain": "selectel.ru",
+ "sources": [
+  {
+   "url": "https://selectel.ru/",
+   "read": "2026-12-22",
+   "sha256": "df22a41a523d21f6061f41c376043229fa8b3c7f1c6750df22058cc77093f8e5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Арендуйте IT-инфраструктуру в дата-центрах Москвы и Петербурга. Комплексные IaaS и PaaS-решения для разных категорий бизнеса: от индивидуальных предпринимателей до крупных корпораций",
+  "quote": "Арендуйте IT-инфраструктуру в дата-центрах Москвы и Петербурга. Комплексные IaaS и PaaS-решения для разных категорий бизнеса: от индивидуальных предпринимателей до крупных корпораций",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://selectel.ru/",
+   "https://selectel.ru/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://selectel.ru/",
+   "https://selectel.ru/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://selectel.ru/",
+   "https://selectel.ru/llms.txt",
+   "https://files.selectel.ru/docs/ru/personal-data-processing-and-protection-policy.pdf",
+   "https://selectel.ru/about/security/",
+   "https://selectel.ru/about/company/",
+   "https://selectel.ru/sitemap.xml",
+   "https://selectel.ru/blog/sitemap_index.xml",
+   "https://selectel.ru/sitemap-pages.xml",
+   "https://selectel.ru/sitemap-pages-v3.xml",
+   "https://selectel.ru/sitemap-news.xml",
+   "https://selectel.ru/sitemap-press.xml",
+   "https://selectel.ru/sitemap-success-stories.xml",
+   "https://selectel.ru/sitemap-vacancies.xml",
+   "https://selectel.ru/blog/page-sitemap.xml",
+   "https://selectel.ru/blog/post-sitemap.xml",
+   "https://selectel.ru/blog/post-sitemap2.xml",
+   "https://selectel.ru/blog/post-sitemap3.xml"
+  ]
+ },
+ "lists": {}
+}

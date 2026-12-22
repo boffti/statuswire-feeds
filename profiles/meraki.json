@@ -1,0 +1,53 @@
+{
+ "id": "meraki",
+ "domain": "meraki.com",
+ "moved": "cisco.com",
+ "sources": [
+  {
+   "url": "https://www.cisco.com/site/us/en/about/corporate-strategy-office/acquisitions/meraki/index.html",
+   "read": "2026-12-22",
+   "sha256": "17356c88832377c2f7c8ebdf3b9469904796116189fdce23898717917a3d37ea",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cisco Meraki is now on Cisco.com, so it's even easier to find cloud networking solutions that make hybrid workplaces safer, smarter, and more secure.",
+  "quote": "Cisco Meraki is now on Cisco.com, so it's even easier to find cloud networking solutions that make hybrid workplaces safer, smarter, and more secure.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://meraki.com/",
+   "https://www.cisco.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://meraki.com/",
+   "https://www.cisco.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://meraki.com/",
+   "https://www.cisco.com/llms.txt",
+   "https://www.cisco.com/site/us/en/about/legal/privacy.html",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_ar_ae_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_ar_eg_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_ar_qa_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_ar_sa_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_az_az_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_bg_bg_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_bs_ba_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_cs_cz_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_da_dk_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_de_at_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_de_ch_index.xml",
+   "https://www.cisco.com/web/sitemap/www_cisco_com_de_de_index.xml"
+  ]
+ },
+ "lists": {}
+}

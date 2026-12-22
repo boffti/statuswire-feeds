@@ -1,0 +1,44 @@
+{
+ "id": "mathworks",
+ "domain": "mathworks.com",
+ "sources": [
+  {
+   "url": "https://www.mathworks.com/",
+   "read": "2026-12-22",
+   "sha256": "9f4fad21d4ed6ad32e1ef9cc2ae72eac5ceda24f584991b7e505d419a02d51d1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "MathWorks develops, sells, and supports MATLAB and Simulink products.",
+  "quote": "MathWorks develops, sells, and supports MATLAB and Simulink products.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mathworks.com/",
+   "https://www.mathworks.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mathworks.com/",
+   "https://www.mathworks.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mathworks.com/",
+   "https://www.mathworks.com/llms.txt",
+   "https://www.mathworks.com/company/trust-center/privacy-policy.html?s_tid=gf_priv",
+   "https://www.mathworks.com/company/trust-center.html?s_tid=gf_tc",
+   "https://www.mathworks.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.mathworks.com/company/trust-center.html?s_tid=gf_tc"
+ }
+}

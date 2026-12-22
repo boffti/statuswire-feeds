@@ -206,6 +206,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Management",
    "location": "United States",
    "from": "list",

@@ -1,0 +1,47 @@
+{
+ "id": "latitudesh",
+ "domain": "latitude.sh",
+ "sources": [
+  {
+   "url": "https://www.latitude.sh/",
+   "read": "2026-12-22",
+   "sha256": "624a9a1feb36e158aa9c6ce2c3e3a856845d4f7c3a07ede5bbdd596ad79a43e6",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Deploy globally, scale easily, and build on the cloud that enables AI-native companies to thrive.",
+  "quote": "Deploy globally, scale easily, and build on the cloud that enables AI-native companies to thrive.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://latitude.sh/",
+   "https://www.latitude.sh/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://latitude.sh/",
+   "https://www.latitude.sh/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "refused",
+  "tried": [
+   "https://latitude.sh/",
+   "https://www.latitude.sh/llms.txt",
+   "https://www.latitude.sh/legal/dpa",
+   "https://trust.latitude.sh/subprocessors",
+   "https://www.latitude.sh/legal/privacy",
+   "https://trust.latitude.sh/",
+   "https://www.latitude.sh/legal/security",
+   "https://www.latitude.sh/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.latitude.sh/"
+ }
+}

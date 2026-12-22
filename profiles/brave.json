@@ -1,0 +1,53 @@
+{
+ "id": "brave",
+ "domain": "brave.com",
+ "sources": [
+  {
+   "url": "https://brave.com/",
+   "read": "2026-12-22",
+   "sha256": "809d906dd19b29ee6bd6ea8783f2ddb7240c9510cf0431554276e1a6093da637",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The Brave browser is a fast, private and secure web browser for PC, Mac and mobile. Download now to enjoy a faster ad-free browsing experience that saves data and battery life by blocking tracking software.",
+  "quote": "The Brave browser is a fast, private and secure web browser for PC, Mac and mobile. Download now to enjoy a faster ad-free browsing experience that saves data and battery life by blocking tracking software.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brave.com/",
+   "https://brave.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brave.com/",
+   "https://brave.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brave.com/",
+   "https://brave.com/llms.txt",
+   "https://brave.com/privacy-features/",
+   "https://brave.com/about/",
+   "https://brave.com/sitemap.xml",
+   "https://brave.com/en/sitemap.xml",
+   "https://brave.com/ja/sitemap.xml",
+   "https://brave.com/zh/sitemap.xml",
+   "https://brave.com/ko/sitemap.xml",
+   "https://brave.com/de/sitemap.xml",
+   "https://brave.com/fr/sitemap.xml",
+   "https://brave.com/es/sitemap.xml",
+   "https://brave.com/da/sitemap.xml",
+   "https://brave.com/it/sitemap.xml",
+   "https://brave.com/pt-br/sitemap.xml",
+   "https://brave.com/sv/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

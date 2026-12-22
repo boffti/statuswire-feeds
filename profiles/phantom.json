@@ -1,0 +1,55 @@
+{
+ "id": "phantom",
+ "domain": "phantom.app",
+ "moved": "phantom.com",
+ "sources": [
+  {
+   "url": "https://phantom.com/",
+   "read": "2026-12-22",
+   "sha256": "cec91488655c36dd23832478272d6e3c6bda9c20f67235a2654894d7c6ece320",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The self-custodial wallet for trading predictions, perps, and tokens across Solana, Ethereum, Bitcoin, Robinhood, HyperEVM, and more.",
+  "quote": "The self-custodial wallet for trading predictions, perps, and tokens across Solana, Ethereum, Bitcoin, Robinhood, HyperEVM, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phantom.app/",
+   "https://phantom.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phantom.app/",
+   "https://phantom.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phantom.app/",
+   "https://phantom.com/llms.txt",
+   "https://phantom.com/privacy",
+   "https://phantom.com/security",
+   "https://phantom.com/about",
+   "https://phantom.com/sitemap.xml",
+   "https://phantom.com/tokens/noindex-sitemap.xml",
+   "https://phantom.com/sitemap-0.xml",
+   "https://phantom.com/apps/sitemap.xml",
+   "https://phantom.com/tokens/solana/sitemap.xml",
+   "https://phantom.com/tokens/ethereum/sitemap.xml",
+   "https://phantom.com/tokens/bitcoin/sitemap.xml",
+   "https://phantom.com/tokens/base/sitemap.xml",
+   "https://phantom.com/tokens/robinhood/sitemap.xml",
+   "https://phantom.com/tokens/solana/noindex-sitemap.xml",
+   "https://phantom.com/tokens/ethereum/noindex-sitemap.xml",
+   "https://phantom.com/tokens/polygon/noindex-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

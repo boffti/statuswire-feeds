@@ -1,0 +1,35 @@
+{
+ "id": "imgur",
+ "domain": "imgur.com",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imgur.com/",
+   "https://imgur.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imgur.com/",
+   "https://imgur.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imgur.com/",
+   "https://imgur.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imgur.com/",
+   "https://imgur.com/llms.txt",
+   "https://imgur.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,53 @@
+{
+ "id": "eset",
+ "domain": "eset.com",
+ "sources": [
+  {
+   "url": "https://www.eset.com/us/",
+   "read": "2026-12-22",
+   "sha256": "eb0f1e7f1ff953b4739a15459cdf112f125e6f8de8ff67725edb2fd257d9da3c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Best IT security solutions for your home and business devices. Try ESET antivirus and internet security solutions for Windows, Android, Mac or Linux OS.",
+  "quote": "Best IT security solutions for your home and business devices. Try ESET antivirus and internet security solutions for Windows, Android, Mac or Linux OS.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://eset.com/",
+   "https://www.eset.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://eset.com/",
+   "https://www.eset.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://eset.com/",
+   "https://www.eset.com/llms.txt",
+   "https://www.eset.com/us/home/digital-privacy-protection/",
+   "https://www.eset.com/us/about/",
+   "https://www.eset.com/za/sitemap.xml",
+   "https://www.eset.com/vn/sitemap.xml",
+   "https://www.eset.com/vn-en/sitemap.xml",
+   "https://www.eset.com/ve/sitemap.xml",
+   "https://www.eset.com/ua/sitemap.xml",
+   "https://www.eset.com/uy/sitemap.xml",
+   "https://www.eset.com/us/sitemap.xml",
+   "https://www.eset.com/uk/sitemap.xml",
+   "https://www.eset.com/tr/sitemap.xml",
+   "https://www.eset.com/az/sitemap.xml",
+   "https://www.eset.com/th-en/sitemap.xml",
+   "https://www.eset.com/th/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

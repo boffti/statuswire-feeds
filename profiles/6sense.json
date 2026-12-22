@@ -1,0 +1,34 @@
+{
+ "id": "6sense",
+ "domain": "6sense.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://6sense.com/",
+   "https://www.6sense.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://6sense.com/",
+   "https://www.6sense.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://6sense.com/",
+   "https://www.6sense.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://6sense.com/",
+   "https://www.6sense.com/"
+  ]
+ },
+ "lists": {}
+}

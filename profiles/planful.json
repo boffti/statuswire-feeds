@@ -1,0 +1,157 @@
+{
+ "id": "planful",
+ "domain": "planful.com",
+ "sources": [
+  {
+   "url": "https://planful.com/",
+   "read": "2026-12-22",
+   "sha256": "bb179a949ae9bf92a644b30ce91458fc41d05b224d07051a3169b4dffd69f444",
+   "how": "home"
+  },
+  {
+   "url": "https://planful.com/legal/sub-processors/",
+   "read": "2026-12-22",
+   "sha256": "fa51be8f28c1ec61f8aeda228415400b377d96e0b50672ec86e9b0dad2d850d4",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Achieve peak financial performance with Planful. Empower your team to plan confidently, adapt quickly, and make informed decisions with AI-powered trusted, explainable intelligence—all in one secure, collaborative platform.",
+  "quote": "Achieve peak financial performance with Planful. Empower your team to plan confidently, adapt quickly, and make informed decisions with AI-powered trusted, explainable intelligence—all in one secure, collaborative platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://planful.com/",
+   "https://planful.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://planful.com/",
+   "https://planful.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Anthropic PBC *",
+   "catalog": "anthropic",
+   "purpose": "AI-assisted processing of Customer Data in support of professional services, implementation, and technical support engagements (applies only where a Client’s data is submitted to the service by Planful personnel in the course of a services or support engagement). Customer Data is not used to train Anthropic’s models.",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Anthropic PBC * AI-assisted processing of Customer Data in support of professional services, implementation, and technical support engagements (applies only where a Client’s data is submitted to the service by Planful personnel in the course of a services or support engagement). Customer Data is not used to train Anthropic’s models. San Francisco, CA United States",
+   "source": 1
+  },
+  {
+   "name": "AWS Inc. (US, Canada, UK, Ireland)",
+   "catalog": "aws",
+   "purpose": "Hosting of Financial Planning Services",
+   "location": "Northern Virginia, Oregon, Calgary, Toronto, London, Dublin, Sydney",
+   "from": "list",
+   "quote": "AWS Inc. (US, Canada, UK, Ireland) Hosting of Financial Planning Services Northern Virginia, Oregon, Calgary, Toronto, London, Dublin, Sydney United States, Canada*, United Kingdom, Ireland, Australia",
+   "source": 1
+  },
+  {
+   "name": "AWS Inc. (US, Canada, EU)",
+   "catalog": "aws",
+   "purpose": "Hosting of Marketing Planning Services",
+   "location": "Northern Virginia, Oregon, Calgary, Toronto, Dublin, Frankfurt",
+   "from": "list",
+   "quote": "AWS Inc. (US, Canada, EU) Hosting of Marketing Planning Services Northern Virginia, Oregon, Calgary, Toronto, Dublin, Frankfurt United States, Canada*, Ireland, Germany",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Hosting of Financial Planning Services",
+   "location": "Sydney, Melbourne",
+   "from": "list",
+   "quote": "Microsoft Azure Hosting of Financial Planning Services Sydney, Melbourne Australia",
+   "source": 1
+  },
+  {
+   "name": "Digital Realty",
+   "purpose": "Hosting (US Data only) of Financial Planning Services",
+   "location": "Northern California",
+   "from": "list",
+   "quote": "Digital Realty Hosting (US Data only) of Financial Planning Services Northern California United States",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io Inc.",
+   "catalog": "pendo",
+   "purpose": "In product communications and survey for Financial Planning Services",
+   "location": "San Francisco, CA / Hyderabad",
+   "from": "list",
+   "quote": "Pendo.io Inc. In product communications and survey for Financial Planning Services San Francisco, CA / Hyderabad United States, India",
+   "source": 1
+  },
+  {
+   "name": "NetSuite",
+   "catalog": "netsuite",
+   "purpose": "Data Management (only applicable when Client purchases the integration)",
+   "location": "San Francisco, CA /Hyderabad",
+   "from": "list",
+   "quote": "NetSuite Data Management (only applicable when Client purchases the integration) San Francisco, CA /Hyderabad United States, India",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Support Ticketing",
+   "location": "San Francisco, CA /Hyderabad",
+   "from": "list",
+   "quote": "Salesforce Support Ticketing San Francisco, CA /Hyderabad United States, India",
+   "source": 1
+  },
+  {
+   "name": "Gainsight",
+   "catalog": "gainsight",
+   "purpose": "Product Usage Analytics and in product engagement",
+   "location": "San Francisco, CA /Hyderabad",
+   "from": "list",
+   "quote": "Gainsight Product Usage Analytics and in product engagement San Francisco, CA /Hyderabad United States, India",
+   "source": 1
+  },
+  {
+   "name": "Trend Micro",
+   "purpose": "Cloud Security for Marketing Planning Services",
+   "location": "Northern Virginia, Oregon, Dublin, Frankfurt",
+   "from": "list",
+   "quote": "Trend Micro Cloud Security for Marketing Planning Services Northern Virginia, Oregon, Dublin, Frankfurt United States, Ireland, Germany",
+   "source": 1
+  },
+  {
+   "name": "Boomi*",
+   "catalog": "boomi",
+   "purpose": "Data Integration Services for Financial Planning Services",
+   "location": "Northern California, Northern Virginia, London, Dublin, Sydney, Melbourne",
+   "from": "list",
+   "quote": "Boomi* *Boomi is only a sub-processor for Clients who purchased Boomi connectors with their Planful subscription Data Integration Services for Financial Planning Services Northern California, Northern Virginia, London, Dublin, Sydney, Melbourne United States, United Kingdom, Ireland, Australia",
+   "source": 1
+  },
+  {
+   "name": "OpenAI L.L.C.",
+   "catalog": "openai",
+   "purpose": "Machine Learning/AI Data Processing for Financial Planning Services (only applies to customers using AI Features)",
+   "location": "San Francisco, CA /Hyderabad",
+   "from": "list",
+   "quote": "OpenAI L.L.C. Machine Learning/AI Data Processing for Financial Planning Services (only applies to customers using AI Features) San Francisco, CA /Hyderabad United States, India",
+   "source": 1
+  },
+  {
+   "name": "Document360 Limited",
+   "purpose": "Machine Learning/AI Data Processing for Financial Planning Services (only applies to customers using AI Features)",
+   "location": "San Francisco, CA /Hyderabad",
+   "from": "list",
+   "quote": "Document360 Limited Machine Learning/AI Data Processing for Financial Planning Services (only applies to customers using AI Features) San Francisco, CA /Hyderabad United States, India",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.planful.com/",
+  "subprocessors": "https://planful.com/legal/sub-processors/"
+ }
+}

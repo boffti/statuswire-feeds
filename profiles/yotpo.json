@@ -101,6 +101,7 @@
   },
   {
    "name": "Coralogix, Inc.",
+   "catalog": "coralogix",
    "purpose": "Log aggregation and correlation",
    "location": "Israel",
    "from": "list",

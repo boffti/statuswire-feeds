@@ -88,6 +88,7 @@
   },
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "purpose": "Product Analytics",
    "location": "United States, Germany",
    "from": "list",

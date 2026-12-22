@@ -58,6 +58,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "Customer Support / Ticketing",
    "location": "Global",
    "from": "list",
@@ -75,6 +76,7 @@
   },
   {
    "name": "Adobe Marketo Engage",
+   "catalog": "adobe",
    "purpose": "Marketing Automation",
    "location": "Global",
    "from": "list",
@@ -243,6 +245,7 @@
   },
   {
    "name": "Sardine",
+   "catalog": "sardine",
    "purpose": "Fraud Prevention",
    "location": "Global",
    "from": "list",

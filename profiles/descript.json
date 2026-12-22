@@ -318,6 +318,7 @@
   },
   {
    "name": "Amplitude",
+   "catalog": "amplitude",
    "location": "US",
    "from": "list",
    "quote": "Amplitude Engineering Amplitude privacy policy: https://amplitude.com/privacy (opens in new tab) US",
@@ -370,6 +371,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "location": "US",
    "from": "list",
    "quote": "Zendesk Support Zendesk privacy policy: https://www.zendesk.com/company/agreements-and-terms/privacy-notice/ (opens in new tab) US",

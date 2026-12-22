@@ -1,0 +1,34 @@
+{
+ "id": "nexusmods",
+ "domain": "nexusmods.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://nexusmods.com/",
+   "https://www.nexusmods.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://nexusmods.com/",
+   "https://www.nexusmods.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://nexusmods.com/",
+   "https://www.nexusmods.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://nexusmods.com/",
+   "https://www.nexusmods.com/"
+  ]
+ },
+ "lists": {}
+}

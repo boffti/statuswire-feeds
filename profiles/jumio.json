@@ -1,0 +1,47 @@
+{
+ "id": "jumio",
+ "domain": "jumio.com",
+ "sources": [
+  {
+   "url": "https://www.jumio.com/",
+   "read": "2026-12-22",
+   "sha256": "6863fe434389050652a2b7eb1cb52ba728f86e39ca6615776089624845c142aa",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Go beyond one-time ID checks. Identity verification, risk signals, and AML screening, powered by the Jumio Identity Graph, to stop fraud and stay compliant.",
+  "quote": "Go beyond one-time ID checks. Identity verification, risk signals, and AML screening, powered by the Jumio Identity Graph, to stop fraud and stay compliant.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jumio.com/",
+   "https://www.jumio.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jumio.com/",
+   "https://www.jumio.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jumio.com/",
+   "https://www.jumio.com/llms.txt",
+   "https://www.jumio.com/privacy-center/",
+   "https://www.jumio.com/about/",
+   "https://www.jumio.com/sitemap_index.xml",
+   "https://www.jumio.com/page-sitemap.xml",
+   "https://www.jumio.com/post-sitemap.xml",
+   "https://www.jumio.com/press-release-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.jumio.com/privacy-center/"
+ }
+}

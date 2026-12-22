@@ -150,6 +150,7 @@
   },
   {
    "name": "Docusign",
+   "catalog": "docusign",
    "purpose": "Service for storing signed documents",
    "location": "United States of America",
    "from": "list",

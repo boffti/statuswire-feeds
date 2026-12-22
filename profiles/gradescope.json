@@ -1,0 +1,41 @@
+{
+ "id": "gradescope",
+ "domain": "gradescope.com",
+ "sources": [
+  {
+   "url": "https://www.gradescope.com/",
+   "read": "2026-12-22",
+   "sha256": "471f018e6962a38f5c27090ce2ab983809ab083486fa0123d3599b37f6df44e8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Save time grading your existing paper-based assignments and see exactly what your students learned, for free.",
+  "quote": "Save time grading your existing paper-based assignments and see exactly what your students learned, for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gradescope.com/",
+   "https://www.gradescope.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gradescope.com/",
+   "https://www.gradescope.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gradescope.com/",
+   "https://www.gradescope.com/llms.txt",
+   "https://www.gradescope.com/privacy",
+   "https://www.gradescope.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

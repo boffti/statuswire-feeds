@@ -209,6 +209,7 @@
   },
   {
    "name": "Mixmax, Inc.",
+   "catalog": "mixmax",
    "purpose": "Sales engagement platform for Gmail",
    "location": "USA",
    "from": "list",
@@ -243,6 +244,7 @@
   },
   {
    "name": "Hightouch",
+   "catalog": "hightouch",
    "purpose": "Data activation platform",
    "location": "EU",
    "from": "list",
@@ -387,6 +389,7 @@
   },
   {
    "name": "Rillet",
+   "catalog": "rillet",
    "purpose": "ERP platform",
    "location": "USA",
    "from": "list",

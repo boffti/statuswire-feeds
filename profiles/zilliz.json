@@ -91,6 +91,7 @@
   },
   {
    "name": "Zendesk",
+   "catalog": "zendesk",
    "purpose": "User support services for troubleshooting product issues",
    "location": "US",
    "from": "list",

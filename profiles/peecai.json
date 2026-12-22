@@ -1,0 +1,40 @@
+{
+ "id": "peecai",
+ "domain": "peec.ai",
+ "sources": [
+  {
+   "url": "https://peec.ai/",
+   "read": "2026-12-22",
+   "sha256": "f1cf90b8bf54164811de36363c048ea090f76014e8a84dfdc473e8fa7df28ee3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Peec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended.",
+  "quote": "Peec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Peec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended.",
+  "quote": "Peec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://peec.ai/",
+   "https://peec.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://peec.ai/",
+   "https://peec.ai/llms.txt",
+   "https://peec.ai/legal/data-processing-agreement/v2026-10-19",
+   "https://peec.ai/legal/privacy-policy/v2026-11-19",
+   "https://peec.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

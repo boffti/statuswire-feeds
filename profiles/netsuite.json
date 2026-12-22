@@ -1,0 +1,51 @@
+{
+ "id": "netsuite",
+ "domain": "netsuite.com",
+ "sources": [
+  {
+   "url": "https://www.netsuite.com/portal/home.shtml",
+   "read": "2026-12-22",
+   "sha256": "c527e30a7368c2b858086d683ff1b8c86e2f7408efaa06ed369e627b2108c7e3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "NetSuite is the #1 AI Cloud ERP combining financials, CRM, accounting, inventory management, and more with built-in AI to simplify work and turn data into action.",
+  "quote": "NetSuite is the #1 AI Cloud ERP combining financials, CRM, accounting, inventory management, and more with built-in AI to simplify work and turn data into action.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://netsuite.com/",
+   "https://www.netsuite.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://netsuite.com/",
+   "https://www.netsuite.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://netsuite.com/",
+   "https://www.netsuite.com/llms.txt",
+   "https://www.netsuite.com/sitemap-index.xml",
+   "https://www.netsuite.com/sitemap.xml",
+   "https://www.netsuite.com/sitemap-fr.xml",
+   "https://www.netsuite.com/sitemap-it.xml",
+   "https://www.netsuite.com/sitemap-in.xml",
+   "https://www.netsuite.com/sitemap-es.xml",
+   "https://www.netsuite.com/sitemap-br.xml",
+   "https://www.netsuite.com/sitemap-nz.xml",
+   "https://www.netsuite.com/sitemap-vn.xml",
+   "https://www.netsuite.com/sitemap-id.xml",
+   "https://www.netsuite.com/sitemap-th.xml",
+   "https://www.netsuite.com/sitemap-articles.xml"
+  ]
+ },
+ "lists": {}
+}

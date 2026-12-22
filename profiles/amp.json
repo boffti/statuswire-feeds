@@ -1,0 +1,178 @@
+{
+ "id": "amp",
+ "domain": "ampcode.com",
+ "sources": [
+  {
+   "url": "https://ampcode.com/",
+   "read": "2026-12-22",
+   "sha256": "dbfa4e8e488766b9d35fd02d3669d9e4d980c5049d2dcdf2b7a3a5e2e6f00179",
+   "how": "home"
+  },
+  {
+   "url": "https://ampcode.com/security/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "c1af49a28d384763f7d09a1296afc406a1da392cff20674643024c005faf03cc",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Amp is a coding agent built for the frontier. Run agents in orbs or on your machine, work as a team in Spaces, and follow along on every device.",
+  "quote": "Amp is a coding agent built for the frontier. Run agents in orbs or on your machine, work as a team in Spaces, and follow along on every device.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ampcode.com/",
+   "https://ampcode.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (Bedrock)",
+   "catalog": "aws",
+   "purpose": "Runs Anthropic Claude models for LLM inference on Amazon Bedrock.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services (Bedrock) Runs Anthropic Claude models for LLM inference on Amazon Bedrock. United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Runs Claude models for the majority of Amp’s LLM inference.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Runs Claude models for the majority of Amp’s LLM inference. United States",
+   "source": 1
+  },
+  {
+   "name": "Apple",
+   "purpose": "Delivers iOS and macOS push notifications via Apple Push Notification service (APNs).",
+   "location": "Global",
+   "from": "list",
+   "quote": "Apple Delivers iOS and macOS push notifications via Apple Push Notification service (APNs). Global",
+   "source": 1
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "purpose": "Runs hosted open-weight models for LLM inference.",
+   "location": "Global",
+   "from": "list",
+   "quote": "Baseten Runs hosted open-weight models for LLM inference. Global",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Delivers transactional and notification emails and relays encrypted WebRTC traffic (TURN) for Terminal and Desktop sessions.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Delivers transactional and notification emails and relays encrypted WebRTC traffic (TURN) for Terminal and Desktop sessions. United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Hosts primary infrastructure for ampcode.com, thread and attachment storage, Amp Boxes, Gemini Enterprise Agent Platform (Vertex AI) inference, and Android push notifications (FCM).",
+   "location": "United States (hosting and storage); Global (Vertex AI and push)",
+   "from": "list",
+   "quote": "Google Cloud Hosts primary infrastructure for ampcode.com, thread and attachment storage, Amp Boxes, Gemini Enterprise Agent Platform (Vertex AI) inference, and Android push notifications (FCM). United States (hosting and storage); Global (Vertex AI and push)",
+   "source": 1
+  },
+  {
+   "name": "LiveKit",
+   "catalog": "livekit",
+   "purpose": "Relays real-time audio, video, screen sharing, and screen annotations for Space calls (Huddles).",
+   "location": "United States",
+   "from": "list",
+   "quote": "LiveKit Relays real-time audio, video, screen sharing, and screen annotations for Space calls (Huddles). United States",
+   "source": 1
+  },
+  {
+   "name": "Meta",
+   "purpose": "Runs Muse models for LLM inference.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Meta Runs Muse models for LLM inference. United States",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "purpose": "Runs ephemeral cloud virtual machines, snapshots, and serverless sandboxes for Amp-hosted orbs.",
+   "location": "Global",
+   "from": "list",
+   "quote": "Modal Runs ephemeral cloud virtual machines, snapshots, and serverless sandboxes for Amp-hosted orbs. Global",
+   "source": 1
+  },
+  {
+   "name": "Namespace",
+   "catalog": "namespace",
+   "purpose": "Runs disposable US-based macOS virtual machines for macOS Satellites .",
+   "location": "United States (compute); Global (tenant metadata)",
+   "from": "list",
+   "quote": "Namespace Runs disposable US-based macOS virtual machines for macOS Satellites . United States (compute); Global (tenant metadata)",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Runs GPT models for LLM inference, speech transcription, live voice, and image generation.",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Runs GPT models for LLM inference, speech transcription, live voice, and image generation. United States",
+   "source": 1
+  },
+  {
+   "name": "Parallel",
+   "purpose": "Powers agent web search and web page retrieval with zero data retention.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Parallel Powers agent web search and web page retrieval with zero data retention. United States",
+   "source": 1
+  },
+  {
+   "name": "Pierre",
+   "purpose": "Hosts Git repositories for Amp-hosted projects, plugins, skills, documents, and thread diff snapshots via Code Storage.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pierre Hosts Git repositories for Amp-hosted projects, plugins, skills, documents, and thread diff snapshots via Code Storage. United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Delivers thread mention, comment, and notification messages to connected Slack workspaces and supports customer communications in shared channels.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Delivers thread mention, comment, and notification messages to connected Slack workspaces and supports customer communications in shared channels. United States",
+   "source": 1
+  },
+  {
+   "name": "SpaceXAI",
+   "purpose": "Runs Grok models for LLM inference.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SpaceXAI Runs Grok models for LLM inference. United States",
+   "source": 1
+  },
+  {
+   "name": "TypeSafe",
+   "purpose": "Runs the Jev decision model for fast classification tasks such as ordering diff files and suggesting next actions.",
+   "location": "United States",
+   "from": "list",
+   "quote": "TypeSafe Runs the Jev decision model for fast classification tasks such as ordering diff files and suggesting next actions. United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://ampcode.com/security/subprocessors"
+ }
+}

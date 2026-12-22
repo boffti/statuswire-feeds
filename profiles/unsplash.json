@@ -1,0 +1,51 @@
+{
+ "id": "unsplash",
+ "domain": "unsplash.com",
+ "sources": [
+  {
+   "url": "https://unsplash.com/",
+   "read": "2026-12-22",
+   "sha256": "8d017b00488acd6bbae798679194c8a0f6ddefe24bdca0f2dc6993ce1ff210d9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Beautiful, free images and photos that you can download and use for any project. Better than any royalty free or stock photos.",
+  "quote": "Beautiful, free images and photos that you can download and use for any project. Better than any royalty free or stock photos.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unsplash.com/",
+   "https://unsplash.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unsplash.com/",
+   "https://unsplash.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unsplash.com/",
+   "https://unsplash.com/llms.txt",
+   "https://sitemaps.unsplash.com/sitemaps/searches/de/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/searchable/de/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/promoted/de/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/static/en/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/landing_pages/en/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/collections/en/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/illustration_searches/en/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/searches/en/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/searchable/en/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/promoted/en/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/searches/es/sitemap.xml",
+   "https://sitemaps.unsplash.com/sitemaps/searchable/es/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

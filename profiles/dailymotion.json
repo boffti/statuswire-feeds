@@ -1,0 +1,51 @@
+{
+ "id": "dailymotion",
+ "domain": "dailymotion.com",
+ "sources": [
+  {
+   "url": "https://www.dailymotion.com/llms.txt",
+   "read": "2026-12-22",
+   "sha256": "07bef2452c7cfcc99d2cbf811b942cb8d4f4e844dd11e958229cf844053483d1",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "The home for videos that matter - A global video platform where you can discover, watch, and share content that enriches and inspires",
+  "quote": "The home for videos that matter - A global video platform where you can discover, watch, and share content that enriches and inspires",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dailymotion.com/",
+   "https://www.dailymotion.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dailymotion.com/",
+   "https://www.dailymotion.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dailymotion.com/",
+   "https://www.dailymotion.com/llms.txt",
+   "https://www.dailymotion.com/map-videos-latest.xml",
+   "https://www.dailymotion.com/map-videos-default-strategic.xml",
+   "https://www.dailymotion.com/map-videos-default-partner.xml",
+   "https://www.dailymotion.com/map-videos-default-user.xml",
+   "https://www.dailymotion.com/map-channels-strategic.xml",
+   "https://www.dailymotion.com/map-pages-default.xml",
+   "https://www.dailymotion.com/map-videos-default-heuristic.xml",
+   "https://www.dailymotion.com/map-videos-latest-heuristic.xml",
+   "https://www.dailymotion.com/map-corners-default.xml",
+   "https://www.dailymotion.com/map-videos-latest-000000.xml.gz",
+   "https://www.dailymotion.com/map-videos-latest-000001.xml.gz",
+   "https://www.dailymotion.com/map-videos-latest-000002.xml.gz"
+  ]
+ },
+ "lists": {}
+}
