@@ -17,6 +17,12 @@ const empty = await ask("/v1/current.json", bucket());
 assert.deepEqual([empty.status, empty.headers.get("retry-after")], [503, "60"]); // nothing published yet is not "all fine"
 const snap = await ask("/v1/current.json", bucket('{"v":1}'));
 assert.deepEqual([snap.status, await snap.text(), snap.headers.get("content-type"), snap.headers.get("access-control-allow-origin"), snap.headers.get("cache-control")], [200, '{"v":1}', "application/json; charset=utf-8", "*", "public, max-age=30"]);
+// The dependency map is served whole, from the files deployed with the code: every link has its source.
+const deps = (await (await ask("/v1/dependencies.json", bucket())).json()) as { v: number; providers: Record<string, { vendor: string; url: string; checked: string }[]> };
+assert.equal(deps.v, 1);
+assert.ok(deps.providers.aws.length > 0 && Object.values(deps.providers).flat().every((l) => l.url && l.checked));
+const graph = (await (await ask("/v1/graph.json", bucket())).json()) as typeof deps;
+assert.ok(graph.v === 1 && graph.providers.stripe.length > 0 && Object.values(graph.providers).flat().every((l) => l.url && l.checked));
 const list = (await (await ask("/v1/vendors.json", bucket())).json()) as { v: number; vendors: Record<string, unknown>[] };
 assert.ok(list.v === 1 && list.vendors.length > 300);
 assert.deepEqual([...new Set(list.vendors.flatMap(Object.keys))].sort(), ["category", "domain", "id", "logo", "name", "number", "page"]); // where to look, not how we read it
