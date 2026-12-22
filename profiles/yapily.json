@@ -1,0 +1,127 @@
+{
+ "id": "yapily",
+ "domain": "yapily.com",
+ "sources": [
+  {
+   "url": "https://www.yapily.com/",
+   "read": "2026-12-21",
+   "sha256": "21bd8c3d5574655eb32addb97e06337e9c56cb10073f1fb36dcdc525fad42863",
+   "how": "home"
+  },
+  {
+   "url": "https://www.yapily.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "96d8d5c594f5eda765d5f3af152b904c27ef125101c93815c57c9f452b986764",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Connect to thousands of banks across 19 countries in minutes through Yapily's open banking API. Access data, process payments, and much more. What will you build?",
+  "quote": "Connect to thousands of banks across 19 countries in minutes through Yapily's open banking API. Access data, process payments, and much more. What will you build?",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://yapily.com/",
+   "https://www.yapily.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://yapily.com/",
+   "https://www.yapily.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "ComplyAdvantage (IVXS UK Limited)",
+   "purpose": "Transaction monitoring software provider for payment transactions (PIS) provided to Yapily Connect customers.",
+   "location": "EEA",
+   "from": "list",
+   "quote": "ComplyAdvantage (IVXS UK Limited) Transaction monitoring software provider for payment transactions (PIS) provided to Yapily Connect customers. EEA",
+   "source": 1
+  },
+  {
+   "name": "Ondato",
+   "purpose": "Identity verification and KYB compliance",
+   "location": "Netherlands, Ireland",
+   "from": "list",
+   "quote": "Ondato Identity verification and KYB compliance Netherlands, Ireland",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform, Google LLC",
+   "catalog": "gcp",
+   "purpose": "Cloud storage of Yapily platform, data and services",
+   "location": "London, UK, with back-up in Belgium, EEA",
+   "from": "list",
+   "quote": "Google Cloud Platform, Google LLC Cloud storage of Yapily platform, data and services London, UK, with back-up in Belgium, EEA https://policies.google.com/privacy?hl=en-US",
+   "source": 1
+  },
+  {
+   "name": "Invers",
+   "purpose": "Transaction data enrichment services",
+   "location": "Netherlands, EEA",
+   "from": "list",
+   "quote": "Invers Transaction data enrichment services Netherlands, EEA",
+   "source": 1
+  },
+  {
+   "name": "Salesforce UK Limited",
+   "catalog": "salesforce",
+   "purpose": "Internal customer management solution",
+   "location": "London, UK",
+   "from": "list",
+   "quote": "Salesforce UK Limited Internal customer management solution London, UK",
+   "source": 1
+  },
+  {
+   "name": "Ntropy Network Inc.",
+   "purpose": "API package and Transaction data enrichment services",
+   "location": "Delaware, USA",
+   "from": "list",
+   "quote": "Ntropy Network Inc. API package and Transaction data enrichment services Delaware, USA For processing outside of the UK and EEA, Yapily has entered into standard contractual terms with Ntropy as the appropriate safeguard for international transfer",
+   "source": 1
+  },
+  {
+   "name": "Plain (Not Just Tickets Limited)",
+   "catalog": "plain",
+   "purpose": "B2B Customer Support Platform,",
+   "location": "EEA",
+   "from": "list",
+   "quote": "Plain (Not Just Tickets Limited) B2B Customer Support Platform, EEA",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc",
+   "catalog": "posthog",
+   "purpose": "Product-analytics and session-replay platform.",
+   "location": "EEA",
+   "from": "list",
+   "quote": "PostHog, Inc Product-analytics and session-replay platform. EEA",
+   "source": 1
+  },
+  {
+   "name": "Vitally, Inc",
+   "purpose": "A Customer Success Platform, providing personalised interactions through increased productivity, visibility, and collaboration",
+   "location": "Global",
+   "from": "list",
+   "quote": "Vitally, Inc A Customer Success Platform, providing personalised interactions through increased productivity, visibility, and collaboration Global For processing outside of the UK and EEA, Yapily has entered into standard contractual terms with Vitally as the appropriate safeguard for international transfer",
+   "source": 1
+  },
+  {
+   "name": "Gong.io",
+   "catalog": "gong",
+   "purpose": "A Customer Relationship Management (CRM) Platform for Sales, Marketing and Customer Success",
+   "location": "EU, US and Israel",
+   "from": "list",
+   "quote": "Gong.io A Customer Relationship Management (CRM) Platform for Sales, Marketing and Customer Success EU, US and Israel For processing outside of the UK and EEA, Yapily has entered into standard contractual terms with Gong.io as the appropriate safeguard for international transfer",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.yapily.com/legal/subprocessors"
+ }
+}

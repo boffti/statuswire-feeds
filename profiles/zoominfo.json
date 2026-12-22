@@ -1,0 +1,306 @@
+{
+ "id": "zoominfo",
+ "domain": "zoominfo.com",
+ "sources": [
+  {
+   "url": "https://www.zoominfo.com/",
+   "read": "2026-12-21",
+   "sha256": "59086ea819e1f08b1e92260d1c29f74167d6ee995a75b1f6608fbe4280abbe5d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.zoominfo.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "a6a95208dcf4ec5903fb87d1aa1c1b804a95580b1937ad2799515f837a5142ff",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "ZoomInfo is the all-in-one AI GTM platform: the GTM data layer trusted by over half the Fortune 500. Buy it as GTM One or build on it with GTM.ai.",
+  "quote": "ZoomInfo is the all-in-one AI GTM platform: the GTM data layer trusted by over half the Fortune 500. Buy it as GTM One or build on it with GTM.ai.",
+  "source": 0
+ },
+ "audience": {
+  "value": "ZoomInfo is the all-in-one AI GTM platform: the GTM data layer trusted by over half the Fortune 500.",
+  "quote": "ZoomInfo is the all-in-one AI GTM platform: the GTM data layer trusted by over half the Fortune 500.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "1Mind AI, Inc.",
+   "purpose": "Virtual AI chatbot services",
+   "location": "USA",
+   "from": "list",
+   "quote": "1Mind AI, Inc. USA Virtual AI chatbot services https://www.1mind.com/ 67 Molino Ave. Mill Valley, CA 94941",
+   "source": 1
+  },
+  {
+   "name": "Adjiva Pte. Ltd. (aka DeltaX)",
+   "purpose": "Digital advertising services",
+   "location": "Singapore",
+   "from": "list",
+   "quote": "Adjiva Pte. Ltd. (aka DeltaX) Singapore Digital advertising services https://deltax.com/ 68 Circular Rd. #02-01 Singapore 049422",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and infrastructure provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. USA Cloud hosting and infrastructure provider https://aws.amazon.com 440 Terry Avenue N Seattle, WA 98109",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Generative AI services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic, PBC USA Generative AI services https://www.anthropic.com/ 548 Market St. PMB 90375 San Francisco, CA 94104",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Document hosting and delivery services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Box, Inc. USA Document hosting and delivery services https://www.box.com 900 Jefferson Avenue Redwood City, CA 94063",
+   "source": 1
+  },
+  {
+   "name": "Catamorphic Co., dba LaunchDarkly",
+   "purpose": "Feature management and testing services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Catamorphic Co., dba LaunchDarkly USA Feature management and testing services https://launchdarkly.com/ 1999 Harrison Street Suite 1100 Oakland, CA 94612",
+   "source": 1
+  },
+  {
+   "name": "Confluent, Inc.",
+   "catalog": "confluent",
+   "purpose": "Data streaming services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Confluent, Inc. USA Data streaming services https://www.confluent.io/ 899 West Evelyn Ave. Mountain View, CA 94041",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Data warehouse services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Databricks, Inc. USA Data warehouse services https://www.databricks.com/ 160 Spear Street 13th Floor San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "FiveTran Inc.",
+   "purpose": "Data movement solution",
+   "location": "USA",
+   "from": "list",
+   "quote": "FiveTran Inc. USA Data movement solution https://www.fivetran.com/ 1221 Broadway, Ste. 2400 Oakland, CA 94612",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. dba Sentry",
+   "catalog": "sentry",
+   "purpose": "Application error monitoring services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Functional Software, Inc. dba Sentry USA Application error monitoring services https://sentry.io/ 45 Fremont Street, 8th Floor San Francisco, CA 94105-2250",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud hosting and infrastructure services; Generative AI services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC USA Cloud hosting and infrastructure services; Generative AI services https://www.google.com/ 1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "source": 1
+  },
+  {
+   "name": "Groq, Inc.",
+   "catalog": "groq",
+   "purpose": "AI services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Groq, Inc. USA AI services www.groq.com 2700 Zanker Road, Suite 150 San Jose, CA 95134",
+   "source": 1
+  },
+  {
+   "name": "Kombo Technologies LLC",
+   "purpose": "Customer API and connection services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Kombo Technologies LLC USA Customer API and connection services www.kombo.dev/ 169 Madison Ave. New York, NY 10016",
+   "source": 1
+  },
+  {
+   "name": "LangChain Inc.",
+   "purpose": "AI development and observability services",
+   "location": "USA",
+   "from": "list",
+   "quote": "LangChain Inc. USA AI development and observability services https://www.langchain.com/ 42 Decatur St. San Francisco, CA 94103",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies Inc.",
+   "catalog": "mailgun",
+   "purpose": "Email communication services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailgun Technologies Inc. USA Email communication services www.mailgun.com 112 E. Pecan Street #1135 San Antonio, TX 78205",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel, Inc.",
+   "catalog": "mixpanel",
+   "purpose": "Product and user analytics services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mixpanel, Inc. USA Product and user analytics services https://mixpanel.com/home/ Pier1, Bay 2 The Embarcadero San Francisco, CA 94111",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Database services",
+   "location": "USA",
+   "from": "list",
+   "quote": "MongoDB, Inc. USA Database services https://www.mongodb.com/ 1633 Broadway 38th Floor New York NY 10019",
+   "source": 1
+  },
+  {
+   "name": "Okta, Inc.",
+   "purpose": "Authentication and access management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Okta, Inc. USA Authentication and access management https://www.okta.com/ 100 First Street San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "Generative AI services",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC USA Generative AI services https://openai.com/ 1455 Third Street San Francisco, CA 94158",
+   "source": 1
+  },
+  {
+   "name": "Pusher Limited",
+   "catalog": "pusher",
+   "purpose": "Real-time messaging services",
+   "location": "UK",
+   "from": "list",
+   "quote": "Pusher Limited UK Real-time messaging services https://pusher.com/ 3 More London Riverside 4th Floor London, UK, SE1 2AQ",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce, Inc. USA Customer relationship management https://www.salesforce.com/ The Landmark at One Market Suite 300 San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "Segment.io, Inc.",
+   "catalog": "segment",
+   "purpose": "Customer data platform and analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Segment.io, Inc. USA Customer data platform and analytics https://segment.com/ 101 Spear Street Floor 1 San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "SingleStore, Inc.",
+   "catalog": "singlestore",
+   "purpose": "Database services; Analytics services",
+   "location": "USA",
+   "from": "list",
+   "quote": "SingleStore, Inc. USA Database services; Analytics services https://www.singlestore.com/ 388 Market St., Ste. 860 San Francisco, CA 94111",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Collaboration and messaging services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Technologies, LLC USA Collaboration and messaging services https://slack.com/ 500 Howard Street San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse solution",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake, Inc. USA Data warehouse solution https://www.snowflake.com/ 106 E Babcock Street Bozeman, MT 59715",
+   "source": 1
+  },
+  {
+   "name": "The Trade Desk, Inc.",
+   "purpose": "Digital advertising services",
+   "location": "USA",
+   "from": "list",
+   "quote": "The Trade Desk, Inc. USA Digital advertising services https://www.thetradedesk.com/ 42 N. Chestnut Street Ventura, CA 93001",
+   "source": 1
+  },
+  {
+   "name": "Transloadit-II GmbH",
+   "purpose": "File processing and security services",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Transloadit-II GmbH Germany File processing and security services https://transloadit.com/ Friedrichstr. 171 10117 Berlin, Germany",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc. (Sendgrid)",
+   "catalog": "twilio",
+   "purpose": "SMS notification provider for 2 Factor Authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Inc. (Sendgrid) USA SMS notification provider for 2 Factor Authentication https://www.twilio.com/ 101 Spear Street 5th Floor San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "Wasabi Technologies LLC",
+   "catalog": "wasabi",
+   "purpose": "Data storage",
+   "location": "USA",
+   "from": "list",
+   "quote": "Wasabi Technologies LLC USA Data storage https://wasabi.com/ 111 Huntington Avenue Suite 2900 Boston, MA 02199",
+   "source": 1
+  },
+  {
+   "name": "Clickagy, LLC",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Service.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clickagy, LLC USA Provision of technical services, support services, and supporting the provision, management and maintenance of the Service.",
+   "source": 1
+  },
+  {
+   "name": "NeverBounce, LLC",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Service.",
+   "location": "USA",
+   "from": "list",
+   "quote": "NeverBounce, LLC USA Provision of technical services, support services, and supporting the provision, management and maintenance of the Service.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.zoominfo.com/trust-center",
+  "subprocessors": "https://www.zoominfo.com/legal/subprocessors"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "id": "teamwork",
+ "domain": "teamwork.com",
+ "sources": [
+  {
+   "url": "https://www.teamwork.com/",
+   "read": "2026-12-21",
+   "sha256": "b5930b19a99b7600fcdd784389dba5fc63170c1c53a0cbfe500eae493df7b688",
+   "how": "home"
+  },
+  {
+   "url": "https://www.teamwork.com/legal/teamwork-com-ai-sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "47f20e1f74e0c10b0b5ad8914d839b471c1a9d6902b6b946f5ab508d70a5c64a",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Teamwork.com is the PSA platform that leverages AI to manage projects, optimize resources, forecast capacity, and give teams real-time visibility into performance and profitability.",
+  "quote": "Teamwork.com is the PSA platform that leverages AI to manage projects, optimize resources, forecast capacity, and give teams real-time visibility into performance and profitability.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://teamwork.com/",
+   "https://www.teamwork.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "ProjectManagementApplication, ResourceManagementSoftware",
+  "quote": "ProjectManagementApplication, ResourceManagementSoftware",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI Large language model services",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic Large language model services",
+   "source": 1
+  },
+  {
+   "name": "Limited",
+   "from": "list",
+   "quote": "Limited to necessary input data",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.teamwork.com/trust-center/",
+  "subprocessors": "https://www.teamwork.com/legal/teamwork-com-ai-sub-processors/"
+ }
+}

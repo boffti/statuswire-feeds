@@ -1,0 +1,57 @@
+{
+ "id": "gemini",
+ "domain": "gemini.com",
+ "sources": [
+  {
+   "url": "https://www.gemini.com/",
+   "read": "2026-12-21",
+   "sha256": "122b99cd343230b655060acdb5f612a4119aee43933ac50d2e411cc7ea8f3d64",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The crypto super app for trading, predicting, and earning. Buy 90+ cryptos, trade prediction markets, and earn with staking and the Gemini Credit Card.",
+  "quote": "The crypto super app for trading, predicting, and earning. Buy 90+ cryptos, trade prediction markets, and earn with staking and the Gemini Credit Card.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gemini.com/",
+   "https://www.gemini.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gemini.com/",
+   "https://www.gemini.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gemini.com/",
+   "https://www.gemini.com/llms.txt",
+   "https://www.gemini.com/legal/privacy-policy",
+   "https://www.gemini.com/trust-center",
+   "https://www.gemini.com/security",
+   "https://www.gemini.com/about",
+   "https://www.gemini.com/sitemap.xml",
+   "https://www.gemini.com/sitemap-global.xml",
+   "https://www.gemini.com/sitemap-converter.xml",
+   "https://www.gemini.com/sitemap-en-sg.xml",
+   "https://www.gemini.com/sitemap-pages.xml",
+   "https://www.gemini.com/sitemap-blog.xml",
+   "https://www.gemini.com/sitemap-cryptopedia.xml",
+   "https://www.gemini.com/sitemap-prices.xml",
+   "https://www.gemini.com/sitemap-predictions.xml",
+   "https://www.gemini.com/sitemap-converter-usd.xml",
+   "https://www.gemini.com/sitemap-converter-eur.xml",
+   "https://www.gemini.com/sitemap-converter-aud.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.gemini.com/trust-center"
+ }
+}

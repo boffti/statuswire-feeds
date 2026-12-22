@@ -1,0 +1,41 @@
+{
+ "id": "preset",
+ "domain": "preset.io",
+ "sources": [
+  {
+   "url": "https://preset.io/",
+   "read": "2026-12-21",
+   "sha256": "3f2c90be9a3f150f6c942b4c7d503b81b162080e12320d9b0e0b53c704e73be8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AI-native BI built on Apache Superset™: dashboards, embedded analytics, self-serve exploration and conversational AI, governed for teams and their AI agents.",
+  "quote": "AI-native BI built on Apache Superset™: dashboards, embedded analytics, self-serve exploration and conversational AI, governed for teams and their AI agents.",
+  "source": 0
+ },
+ "audience": {
+  "value": "AI-native BI built on Apache Superset™: dashboards, embedded analytics, self-serve exploration and conversational AI, governed for teams and their AI agents.",
+  "quote": "AI-native BI built on Apache Superset™: dashboards, embedded analytics, self-serve exploration and conversational AI, governed for teams and their AI agents.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://preset.io/",
+   "https://preset.io/llms.txt",
+   "https://preset.io/trust-and-security/",
+   "https://preset.io/Preset-Sub-Processors.pdf",
+   "https://trust.preset.io/",
+   "https://preset.io/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.preset.io/"
+ }
+}

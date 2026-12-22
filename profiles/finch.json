@@ -1,0 +1,43 @@
+{
+ "id": "finch",
+ "domain": "tryfinch.com",
+ "sources": [
+  {
+   "url": "https://www.tryfinch.com/",
+   "read": "2026-12-21",
+   "sha256": "2116f93921b81615ee924a6d77c54f8830e10a2d2d9e98974ceea9c461a382e1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Streamline employer onboarding, operations, and administration with one platform for all your HRIS and payroll integrations. Integrate with 250+ systems through Finch.",
+  "quote": "Streamline employer onboarding, operations, and administration with one platform for all your HRIS and payroll integrations. Integrate with 250+ systems through Finch.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tryfinch.com/",
+   "https://www.tryfinch.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tryfinch.com/",
+   "https://www.tryfinch.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tryfinch.com/",
+   "https://www.tryfinch.com/llms.txt",
+   "https://www.tryfinch.com/legal/privacy",
+   "https://www.tryfinch.com/company/security",
+   "https://www.tryfinch.com/company/about",
+   "https://www.tryfinch.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

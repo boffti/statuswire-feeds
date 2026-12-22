@@ -1,0 +1,43 @@
+{
+ "id": "retellai",
+ "domain": "retellai.com",
+ "sources": [
+  {
+   "url": "https://www.retellai.com/",
+   "read": "2026-12-21",
+   "sha256": "73c4fed9f3f71795aeac69ceb5bf8362feb8d23c6ac7172d62141ba5ef070aa8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build and test AI voice agents for inbound and outbound calls. Book appointments, update Salesforce or HubSpot during calls, and transfer callers to your team.",
+  "quote": "Build and test AI voice agents for inbound and outbound calls. Book appointments, update Salesforce or HubSpot during calls, and transfer callers to your team.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://retellai.com/",
+   "https://www.retellai.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://retellai.com/",
+   "https://www.retellai.com/llms.txt",
+   "https://www.retellai.com/legal/privacy-policy",
+   "https://trust.retellai.com/subprocessors",
+   "https://trust.retellai.com/",
+   "https://www.retellai.com/about-us"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.retellai.com/"
+ }
+}

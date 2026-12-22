@@ -1,0 +1,1155 @@
+{
+ "id": "blackboard",
+ "domain": "blackboard.com",
+ "sources": [
+  {
+   "url": "https://www.blackboard.com/",
+   "read": "2026-12-21",
+   "sha256": "8ff6cba50d96f401c746b31843808f1c6c90f5b350e0b96a4961a94b30139ef5",
+   "how": "home"
+  },
+  {
+   "url": "https://www.blackboard.com/trust-center/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "6b74059ef22436a4702db1e3e63276b36d4681f3982e3c5ca9715b8509b5ab71",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Discover Blackboard's AI-powered LMS designed for higher education, businesses, and government - enabling personalized learning, accessibility, and better outcomes worldwide. Contact us!",
+  "quote": "Discover Blackboard's AI-powered LMS designed for higher education, businesses, and government - enabling personalized learning, accessibility, and better outcomes worldwide. Contact us!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://blackboard.com/",
+   "https://www.blackboard.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://blackboard.com/",
+   "https://www.blackboard.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Microsoft (Azure)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) United States Data center",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services (AWS)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) United States Data center",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Mailgun Technologies, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. United States Email Delivery",
+   "source": 1
+  },
+  {
+   "name": "Kiss Metrics (Usage Analytics)",
+   "purpose": "Kiss Metrics (Usage Analytics)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kiss Metrics (Usage Analytics) United States Usage Analytics",
+   "source": 1
+  },
+  {
+   "name": "Google (Analytics)",
+   "purpose": "Google (Analytics)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google (Analytics) United States Usage Analytics",
+   "source": 1
+  },
+  {
+   "name": "Dyn (Oracle)",
+   "purpose": "Dyn (Oracle)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Dyn (Oracle) United States Email Delivery",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Cloudflare",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare United States DNS, Caching, Security",
+   "source": 1
+  },
+  {
+   "name": "Cloudmersive",
+   "purpose": "Cloudmersive",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudmersive United States Document Conversion",
+   "source": 1
+  },
+  {
+   "name": "Appcues",
+   "catalog": "appcues",
+   "purpose": "Appcues",
+   "location": "United States",
+   "from": "list",
+   "quote": "Appcues United States User onboarding, adoption, engagement, and feedback",
+   "source": 1
+  },
+  {
+   "name": "Honeycomb",
+   "catalog": "honeycomb",
+   "purpose": "Honeycomb",
+   "location": "United States",
+   "from": "list",
+   "quote": "Honeycomb United States Usage Analytics",
+   "source": 1
+  },
+  {
+   "name": "SQLGrease",
+   "purpose": "SQLGrease",
+   "location": "United States",
+   "from": "list",
+   "quote": "SQLGrease United States SQL Analytics",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Microsoft (Azure)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) United States Hosting Provider",
+   "source": 1
+  },
+  {
+   "name": "Sinch",
+   "catalog": "sinch",
+   "purpose": "Sinch",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sinch United States Email Delivery",
+   "source": 1
+  },
+  {
+   "name": "ABBYY (FineReader)",
+   "purpose": "ABBYY (FineReader)",
+   "location": "United States",
+   "from": "list",
+   "quote": "ABBYY (FineReader) United States OCR engine for PDF alternative text conversions",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services (AWS)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) United States Hosting provider, text-to-speech conversion, translated conversion, and AI functionalities",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel",
+   "catalog": "mixpanel",
+   "purpose": "Mixpanel",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mixpanel United States Reporting support",
+   "source": 1
+  },
+  {
+   "name": "Check Point Software Technologies",
+   "purpose": "Check Point Software Technologies",
+   "location": "United States",
+   "from": "list",
+   "quote": "Check Point Software Technologies United States Information security services",
+   "source": 1
+  },
+  {
+   "name": "WeLocalize, Inc.",
+   "purpose": "WeLocalize, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "WeLocalize, Inc. United States Translation services",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Microsoft (Azure)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) United States Immersive reader / alternative conversion",
+   "source": 1
+  },
+  {
+   "name": "Cyxtera",
+   "purpose": "Cyxtera",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cyxtera United States Data center",
+   "source": 1
+  },
+  {
+   "name": "Inflectra",
+   "purpose": "Inflectra",
+   "location": "United States",
+   "from": "list",
+   "quote": "Inflectra United States Testing",
+   "source": 1
+  },
+  {
+   "name": "Logic Monitor",
+   "purpose": "Logic Monitor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Logic Monitor United States Monitoring",
+   "source": 1
+  },
+  {
+   "name": "Splunk",
+   "purpose": "Splunk",
+   "location": "United States",
+   "from": "list",
+   "quote": "Splunk United States Application/server logs",
+   "source": 1
+  },
+  {
+   "name": "Mongo DB",
+   "purpose": "Mongo DB",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mongo DB United States Database",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure) (Data Center)",
+   "catalog": "azure",
+   "purpose": "Microsoft (Azure) (Data Center)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) (Data Center) United States Hosting Provider",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS) (Data Center)",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services (AWS) (Data Center)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) (Data Center) United States Data center",
+   "source": 1
+  },
+  {
+   "name": "Kiss Metrics",
+   "purpose": "Kiss Metrics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kiss Metrics United States Usage Analytics",
+   "source": 1
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Google Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Inc. United States Usage Analytics",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft United States Datacenter/hosting",
+   "source": 1
+  },
+  {
+   "name": "SMS Magic",
+   "purpose": "SMS Magic",
+   "location": "United States",
+   "from": "list",
+   "quote": "SMS Magic United States Text messaging",
+   "source": 1
+  },
+  {
+   "name": "Telesign",
+   "purpose": "Telesign",
+   "location": "United States",
+   "from": "list",
+   "quote": "Telesign United States Text messaging",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Sendgrid",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid United States Email delivery",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft United States Datacenter",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Mailgun Technologies, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. United States Email delivery",
+   "source": 1
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Google Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Inc. United States Usage analytics",
+   "source": 1
+  },
+  {
+   "name": "Cloudfare",
+   "purpose": "Cloudfare",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudfare United States DNS, caching, security",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Microsoft United Kingdom Hosting",
+   "source": 1
+  },
+  {
+   "name": "Clickatell",
+   "purpose": "Clickatell",
+   "location": "United States",
+   "from": "list",
+   "quote": "Clickatell United States Text messaging",
+   "source": 1
+  },
+  {
+   "name": "Gecko Engage",
+   "purpose": "Gecko Engage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gecko Engage United States API consumer",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Microsoft (Azure)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) United States Hosting provider",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services (AWS)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) United States Data Center",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services (AWS)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) United States Hosting provider",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "SendGrid",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid United States Email Delivery",
+   "source": 1
+  },
+  {
+   "name": "CloudFlare",
+   "purpose": "CloudFlare",
+   "location": "United States",
+   "from": "list",
+   "quote": "CloudFlare United States Caching, Security",
+   "source": 1
+  },
+  {
+   "name": "Stackify",
+   "purpose": "Stackify",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stackify United States Monitoring",
+   "source": 1
+  },
+  {
+   "name": "CloudAMQP",
+   "catalog": "cloudamqp",
+   "purpose": "CloudAMQP",
+   "location": "United States",
+   "from": "list",
+   "quote": "CloudAMQP United States Monitoring/alerting",
+   "source": 1
+  },
+  {
+   "name": "EDM/Chamaeleon",
+   "purpose": "EDM/Chamaeleon",
+   "location": "Hungary",
+   "from": "list",
+   "quote": "EDM/Chamaeleon Hungary Email editor",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Google",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google United States Usage Analytics",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "purpose": "LaunchDarkly",
+   "location": "United States",
+   "from": "list",
+   "quote": "LaunchDarkly United States Feature flag manager",
+   "source": 1
+  },
+  {
+   "name": "IronPDF",
+   "purpose": "IronPDF",
+   "location": "United States",
+   "from": "list",
+   "quote": "IronPDF United States PDF generator",
+   "source": 1
+  },
+  {
+   "name": "Sinch",
+   "catalog": "sinch",
+   "purpose": "Sinch",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sinch United States Email delivery",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft United States Data center/hosting",
+   "source": 1
+  },
+  {
+   "name": "Wiz Inc.",
+   "catalog": "wiz",
+   "purpose": "Wiz Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Wiz Inc. United States Security assessments",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Computing, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Snowflake Computing, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Computing, Inc. United States Data warehousing",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Microsoft (Azure)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) United States Data Center",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services - AWS",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services - AWS",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services - AWS United States Hosting provider for cloud-based products",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Cloudflare, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. United States Content delivery provider",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Microsoft (Azure)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) United States O365/SharePoint, security applications and AI functionalities",
+   "source": 1
+  },
+  {
+   "name": "NetApp",
+   "purpose": "NetApp",
+   "location": "United States",
+   "from": "list",
+   "quote": "NetApp United States Storage provider",
+   "source": 1
+  },
+  {
+   "name": "Sentrion",
+   "purpose": "Sentrion",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentrion United States Learn email",
+   "source": 1
+  },
+  {
+   "name": "CrowdStrike",
+   "purpose": "CrowdStrike",
+   "location": "United States",
+   "from": "list",
+   "quote": "CrowdStrike United States Sensor Agents on EC2 Instances",
+   "source": 1
+  },
+  {
+   "name": "Global Grid for Learning (GG4L)",
+   "purpose": "Global Grid for Learning (GG4L)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Global Grid for Learning (GG4L) United States Private data exchange",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "purpose": "LaunchDarkly",
+   "location": "United States",
+   "from": "list",
+   "quote": "LaunchDarkly United States Feature Management",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft United States Data center",
+   "source": 1
+  },
+  {
+   "name": "Wiz Inc.",
+   "catalog": "wiz",
+   "purpose": "Wiz Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Wiz Inc. United States Cloud Security",
+   "source": 1
+  },
+  {
+   "name": "Green Shades Software, LLC",
+   "purpose": "Green Shades Software, LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "Green Shades Software, LLC United States Payroll statutory reporting",
+   "source": 1
+  },
+  {
+   "name": "Symmetry Software LLC",
+   "purpose": "Symmetry Software LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "Symmetry Software LLC United States Local tax jurisdiction",
+   "source": 1
+  },
+  {
+   "name": "Dell Boomi",
+   "purpose": "Dell Boomi",
+   "location": "United States and UK",
+   "from": "list",
+   "quote": "Dell Boomi United States and UK Integrations and MDM",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "SendGrid",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid United States Mail campaigns",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services",
+   "location": "United States, Ireland, and Australia",
+   "from": "list",
+   "quote": "Amazon Web Services United States, Ireland, and Australia Elastic Compute Cloud",
+   "source": 1
+  },
+  {
+   "name": "Kalibera AS",
+   "purpose": "Kalibera AS",
+   "location": "Norway",
+   "from": "list",
+   "quote": "Kalibera AS Norway Chat integration",
+   "source": 1
+  },
+  {
+   "name": "Flexera",
+   "purpose": "Flexera",
+   "location": "United States",
+   "from": "list",
+   "quote": "Flexera United States Cloud infrastructure management",
+   "source": 1
+  },
+  {
+   "name": "Logic Monitor",
+   "purpose": "Logic Monitor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Logic Monitor United States Monitoring and analysis",
+   "source": 1
+  },
+  {
+   "name": "Full Measure",
+   "purpose": "Full Measure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Full Measure United States Web service client integrations",
+   "source": 1
+  },
+  {
+   "name": "Gecko Engage",
+   "purpose": "Gecko Engage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gecko Engage United States Web service client integrations through SMS",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft United States Data Center",
+   "source": 1
+  },
+  {
+   "name": "Communication Business Avenue, Inc (f/k/a Café x)",
+   "purpose": "Communication Business Avenue, Inc (f/k/a Café x)",
+   "location": "Japan",
+   "from": "list",
+   "quote": "Communication Business Avenue, Inc (f/k/a Café x) Japan Platform automations",
+   "source": 1
+  },
+  {
+   "name": "The Portal Connector",
+   "purpose": "The Portal Connector",
+   "location": "Canada",
+   "from": "list",
+   "quote": "The Portal Connector Canada Content management",
+   "source": 1
+  },
+  {
+   "name": "Telesign",
+   "purpose": "Telesign",
+   "location": "United States",
+   "from": "list",
+   "quote": "Telesign United States SMS services",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Microsoft (Azure)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) United States Data center, AI functionalities",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "SendGrid",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid United States Email delivery service",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Cloudflare",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare United States DNS, caching, security",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Sendgrid",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid United States Email delivery service",
+   "source": 1
+  },
+  {
+   "name": "Pagerduty",
+   "purpose": "Pagerduty",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pagerduty United States Client alerts",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "SendGrid",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid United States Messaging/Emails",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Twilio",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio United States Messaging/SMS",
+   "source": 1
+  },
+  {
+   "name": "IT Labs LLC",
+   "purpose": "IT Labs LLC",
+   "location": "North Macedonia",
+   "from": "list",
+   "quote": "IT Labs LLC North Macedonia Deployment and technical support",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft United States Hosting provider",
+   "source": 1
+  },
+  {
+   "name": "iATS",
+   "purpose": "iATS",
+   "location": "United States",
+   "from": "list",
+   "quote": "iATS United States Payment integration",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services (AWS)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) United States AWS Connect services",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Microsoft",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft United States Power BI",
+   "source": 1
+  },
+  {
+   "name": "Avaya",
+   "purpose": "Avaya",
+   "location": "United States",
+   "from": "list",
+   "quote": "Avaya United States Engagement / Enrollment and Call Recording",
+   "source": 1
+  },
+  {
+   "name": "SmartSheet",
+   "purpose": "SmartSheet",
+   "location": "United States",
+   "from": "list",
+   "quote": "SmartSheet United States Project management toolset",
+   "source": 1
+  },
+  {
+   "name": "Pentaho (on-permise)",
+   "purpose": "Pentaho (on-permise)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pentaho (on-permise) United States ETL Tool - Used for user uploads in to SmartView",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "Zapier",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zapier United States Allows client to send data to Salesforce in real-time",
+   "source": 1
+  },
+  {
+   "name": "Check Point",
+   "purpose": "Information security monitoring services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Check Point United States Information security monitoring services",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Security applications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft United States Security applications",
+   "source": 1
+  },
+  {
+   "name": "Palo Alto",
+   "purpose": "Information security services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Palo Alto United States Information security services",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com",
+   "catalog": "salesforce",
+   "purpose": "CRM and client support applications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce.com United States CRM and client support applications",
+   "source": 1
+  },
+  {
+   "name": "Service-now.com",
+   "purpose": "Client support issue and change management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Service-now.com United States Client support issue and change management",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Client support issue and change management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk United States Client support issue and change management",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Status of Anthology services, maintenance announcements",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian United States Status of Anthology services, maintenance announcements",
+   "source": 1
+  },
+  {
+   "name": "Auth0 Inc.",
+   "catalog": "auth0",
+   "purpose": "Identity broker service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Auth0 Inc. United States Identity broker service",
+   "source": 1
+  },
+  {
+   "name": "Cloudfare",
+   "purpose": "Content delivery provider, DNS, WAF",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudfare United States Content delivery provider, DNS, WAF",
+   "source": 1
+  },
+  {
+   "name": "Deque Systems Inc.",
+   "purpose": "Accessibility Assessments",
+   "location": "United States",
+   "from": "list",
+   "quote": "Deque Systems Inc. United States Accessibility Assessments",
+   "source": 1
+  },
+  {
+   "name": "DXC Technology India Private Limited (f/k/a CSC Technologies India Pyt Ltd.)",
+   "purpose": "Product development support",
+   "location": "United States",
+   "from": "list",
+   "quote": "DXC Technology India Private Limited (f/k/a CSC Technologies India Pyt Ltd.) United States Product development support",
+   "source": 1
+  },
+  {
+   "name": "Globant LLC",
+   "purpose": "Product development support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Globant LLC United States Product development support",
+   "source": 1
+  },
+  {
+   "name": "I-Link Solutions, Inc.",
+   "purpose": "BI and Analytics support",
+   "location": "United States",
+   "from": "list",
+   "quote": "I-Link Solutions, Inc. United States BI and Analytics support",
+   "source": 1
+  },
+  {
+   "name": "Informatica LLC",
+   "purpose": "Data Integration and Management Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Informatica LLC United States Data Integration and Management Services",
+   "source": 1
+  },
+  {
+   "name": "Level Access (f/k/a SSB BART Group)",
+   "purpose": "Accessibility Assessments",
+   "location": "United States",
+   "from": "list",
+   "quote": "Level Access (f/k/a SSB BART Group) United States Accessibility Assessments",
+   "source": 1
+  },
+  {
+   "name": "Looker Data Sciences, Inc.",
+   "purpose": "BI and Analytics support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Looker Data Sciences, Inc. United States BI and Analytics support",
+   "source": 1
+  },
+  {
+   "name": "Toptal, LLC",
+   "purpose": "Staff augmentation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Toptal, LLC United States Staff augmentation",
+   "source": 1
+  },
+  {
+   "name": "Jenkins",
+   "purpose": "Build engineering",
+   "location": "United States",
+   "from": "list",
+   "quote": "Jenkins United States Build engineering",
+   "source": 1
+  },
+  {
+   "name": "Octopus",
+   "purpose": "Deployments",
+   "location": "United States",
+   "from": "list",
+   "quote": "Octopus United States Deployments",
+   "source": 1
+  },
+  {
+   "name": "Globalscape EFT",
+   "purpose": "SFTP Tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Globalscape EFT United States SFTP Tool",
+   "source": 1
+  },
+  {
+   "name": "PDFTools",
+   "purpose": "PDF optimizer tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "PDFTools United States PDF optimizer tool",
+   "source": 1
+  },
+  {
+   "name": "DBVisit",
+   "purpose": "Backups",
+   "location": "United States",
+   "from": "list",
+   "quote": "DBVisit United States Backups",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "Product analytics service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo United States Product analytics service",
+   "source": 1
+  },
+  {
+   "name": "Akari",
+   "purpose": "Akari Product",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Akari Australia Akari Product",
+   "source": 1
+  },
+  {
+   "name": "AST CaptionSync",
+   "purpose": "CaptionSync product",
+   "location": "United States",
+   "from": "list",
+   "quote": "AST CaptionSync United States CaptionSync product",
+   "source": 1
+  },
+  {
+   "name": "EAC",
+   "purpose": "EAC Visual Data product",
+   "location": "United States",
+   "from": "list",
+   "quote": "EAC United States EAC Visual Data product",
+   "source": 1
+  },
+  {
+   "name": "Eesysoft",
+   "purpose": "Eesysoft products/services",
+   "location": "The Netherlands",
+   "from": "list",
+   "quote": "Eesysoft The Netherlands Eesysoft products/services",
+   "source": 1
+  },
+  {
+   "name": "Genius SIS",
+   "purpose": "Genius SIS product",
+   "location": "United States",
+   "from": "list",
+   "quote": "Genius SIS United States Genius SIS product",
+   "source": 1
+  },
+  {
+   "name": "Kaltura",
+   "catalog": "kaltura",
+   "purpose": "Kaltura products",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kaltura United States Kaltura products",
+   "source": 1
+  },
+  {
+   "name": "Pyramid Analytics",
+   "purpose": "Pyramid Analytics product",
+   "location": "The Netherlands",
+   "from": "list",
+   "quote": "Pyramid Analytics The Netherlands Pyramid Analytics product",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "Anthology Adopt powered by Pendo",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo United States Anthology Adopt powered by Pendo",
+   "source": 1
+  },
+  {
+   "name": "HSI Workplace Compliance Solutions",
+   "purpose": "EHS Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "HSI Workplace Compliance Solutions United States EHS Platform",
+   "source": 1
+  },
+  {
+   "name": "Navengage",
+   "purpose": "App offering with Anthology Engage product",
+   "location": "United States",
+   "from": "list",
+   "quote": "Navengage United States App offering with Anthology Engage product",
+   "source": 1
+  },
+  {
+   "name": "Givepulse",
+   "purpose": "Community/volunteer engagement tool paired with Anthology Engage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Givepulse United States Community/volunteer engagement tool paired with Anthology Engage",
+   "source": 1
+  },
+  {
+   "name": "Togetherall",
+   "purpose": "Mental health solution",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Togetherall United Kingdom Mental health solution",
+   "source": 1
+  },
+  {
+   "name": "K16 Solutions",
+   "purpose": "Conversion and migration services",
+   "location": "United States",
+   "from": "list",
+   "quote": "K16 Solutions United States Conversion and migration services",
+   "source": 1
+  },
+  {
+   "name": "GG4L",
+   "purpose": "SIS connection",
+   "location": "United States",
+   "from": "list",
+   "quote": "GG4L United States SIS connection",
+   "source": 1
+  },
+  {
+   "name": "Class",
+   "purpose": "Class & Collaborate offerings",
+   "location": "United States",
+   "from": "list",
+   "quote": "Class United States Class & Collaborate offerings",
+   "source": 1
+  },
+  {
+   "name": "Cengage",
+   "purpose": "Provides services independently to client and/or client users and as such is generally deemed a controller/business or separate data processor acting on behalf of client. For the limited personal information processed to enable the integration between Anthology and Cengage services, however, Cengage is considered a Sub-processor.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cengage United States Provides services independently to client and/or client users and as such is generally deemed a controller/business or separate data processor acting on behalf of client. For the limited personal information processed to enable the integration between Anthology and Cengage services, however, Cengage is considered a Sub-processor.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.blackboard.com/trust-center",
+  "subprocessors": "https://www.blackboard.com/trust-center/sub-processors"
+ }
+}

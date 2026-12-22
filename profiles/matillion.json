@@ -1,0 +1,43 @@
+{
+ "id": "matillion",
+ "domain": "matillion.com",
+ "sources": [
+  {
+   "url": "https://www.matillion.com/",
+   "read": "2026-12-21",
+   "sha256": "cb87daa5aa8eb48c16377686692cf7350da3181f77bbc6c11172019246e7cb4f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Trusted by 1,200+ customers for 15 years, Matillion powers data integration and ETL. Meet Maia, the agentic data team that scales with demand, not headcount.",
+  "quote": "Trusted by 1,200+ customers for 15 years, Matillion powers data integration and ETL. Meet Maia, the agentic data team that scales with demand, not headcount.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 1,200+ customers for 15 years, Matillion powers data integration and ETL.",
+  "quote": "Trusted by 1,200+ customers for 15 years, Matillion powers data integration and ETL.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://matillion.com/",
+   "https://www.matillion.com/llms.txt",
+   "https://www.matillion.com/legal",
+   "https://www.matillion.com/legal/privacy-policy",
+   "https://www.matillion.com/trust-center",
+   "https://www.matillion.com/security",
+   "https://www.matillion.com/about",
+   "https://www.matillion.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.matillion.com/trust-center"
+ }
+}

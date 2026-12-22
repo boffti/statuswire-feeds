@@ -1,0 +1,47 @@
+{
+ "id": "atlan",
+ "domain": "atlan.com",
+ "sources": [
+  {
+   "url": "https://atlan.com/",
+   "read": "2026-12-21",
+   "sha256": "4d1ce0ae129458bbcee106fd1cb61787ec6364a6a1d6f7051eb7072d81e40e0f",
+   "how": "home"
+  },
+  {
+   "url": "https://atlan.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "ad614f65da88eab8b271c65480966dcee17a717a94ed90dc145b2aec22ea437e",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "The missing context layer for enterprise AI. Atlan gives every AI agent the data graph, business logic, and governance to act on trusted data.",
+  "quote": "The missing context layer for enterprise AI. Atlan gives every AI agent the data graph, business logic, and governance to act on trusted data.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by Nasdaq, Autodesk, GitLab, and 500+ enterprise data teams globally.",
+  "quote": "Trusted by Nasdaq, Autodesk, GitLab, and 500+ enterprise data teams globally.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://atlan.com/",
+   "https://atlan.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://atlan.com/",
+   "https://atlan.com/llms.txt",
+   "https://atlan.com/docs/atlan-data-processing-agreement.pdf",
+   "https://atlan.com/privacy-policy/",
+   "https://atlan.com/about/",
+   "https://atlan.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,42 @@
+{
+ "id": "beehiiv",
+ "domain": "beehiiv.com",
+ "sources": [
+  {
+   "url": "https://www.beehiiv.com/",
+   "read": "2026-12-21",
+   "sha256": "cdb4953bda535d9f716298578bb83fe67855a9efecc22ec69285e2e5886488ea",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "beehiiv is the newsletter platform built for creators, publishers, and businesses. Grow, publish, and monetize your audience in one place.",
+  "quote": "beehiiv is the newsletter platform built for creators, publishers, and businesses. Grow, publish, and monetize your audience in one place.",
+  "source": 0
+ },
+ "audience": {
+  "value": "beehiiv is the newsletter platform built for creators, publishers, and businesses.",
+  "quote": "beehiiv is the newsletter platform built for creators, publishers, and businesses.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://beehiiv.com/",
+   "https://www.beehiiv.com/llms.txt",
+   "https://www.beehiiv.com/privacy",
+   "https://www.beehiiv.com/about",
+   "https://www.beehiiv.com/sitemap-index.xml",
+   "https://www.beehiiv.com/sitemap-llm.xml",
+   "https://www.beehiiv.com/sitemap.xml",
+   "https://www.beehiiv.com/sitemap-blog.xml",
+   "https://www.beehiiv.com/sitemap-support.xml"
+  ]
+ },
+ "lists": {}
+}

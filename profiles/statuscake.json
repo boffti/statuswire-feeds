@@ -1,0 +1,144 @@
+{
+ "id": "statuscake",
+ "domain": "statuscake.com",
+ "sources": [
+  {
+   "url": "https://www.statuscake.com/",
+   "read": "2026-12-21",
+   "sha256": "0bbf954e746cd85d921ba0f2982d2ed5d8cf28546442e9d791d5e52a46d72950",
+   "how": "home"
+  },
+  {
+   "url": "https://www.statuscake.com/gdpr-statuscake-data-processing-agreement/",
+   "read": "2026-12-22",
+   "sha256": "c45e1a94dd23a7740998ac088c3786c68b573b718ad106b974ec4ca01fd24974",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Website Monitoring solution that drives revenue & keeps you online. Track your uptime, page speed, domain, server, & SSL certificates.",
+  "quote": "Website Monitoring solution that drives revenue & keeps you online. Track your uptime, page speed, domain, server, & SSL certificates.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://statuscake.com/",
+   "https://www.statuscake.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://statuscake.com/",
+   "https://www.statuscake.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "DigitalOcean",
+   "catalog": "digitalocean",
+   "purpose": "Cloud hosting & infrastructure",
+   "from": "list",
+   "quote": "Cloud hosting & infrastructure DigitalOcean Hosted service data, which may include personal data",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform (GCP)",
+   "catalog": "gcp",
+   "purpose": "Cloud hosting & infrastructure",
+   "from": "list",
+   "quote": "Cloud hosting & infrastructure Google Cloud Platform (GCP) Hosted service data, which may include personal data",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud hosting & infrastructure",
+   "from": "list",
+   "quote": "Cloud hosting & infrastructure Amazon Web Services (AWS) Hosted service data, which may include personal data",
+   "source": 1
+  },
+  {
+   "name": "SparkPost",
+   "catalog": "sparkpost",
+   "purpose": "Email delivery",
+   "from": "list",
+   "quote": "Email delivery SparkPost Email addresses, message content, delivery metadata",
+   "source": 1
+  },
+  {
+   "name": "Mailchimp",
+   "purpose": "Email delivery",
+   "from": "list",
+   "quote": "Email delivery Mailchimp Email addresses, subscription preferences, campaign metadata",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "from": "list",
+   "quote": "Payment processing Stripe Billing contact details and transaction metadata",
+   "source": 1
+  },
+  {
+   "name": "PayPal",
+   "catalog": "paypal",
+   "purpose": "Payment processing",
+   "from": "list",
+   "quote": "Payment processing PayPal Billing contact details and transaction metadata",
+   "source": 1
+  },
+  {
+   "name": "Google Analytics",
+   "purpose": "Analytics",
+   "from": "list",
+   "quote": "Analytics Google Analytics Usage data, IP address, device and browser information",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel",
+   "catalog": "mixpanel",
+   "purpose": "Analytics",
+   "from": "list",
+   "quote": "Analytics Mixpanel Usage and interaction data, identifiers",
+   "source": 1
+  },
+  {
+   "name": "Hotjar",
+   "catalog": "hotjar",
+   "purpose": "Analytics",
+   "from": "list",
+   "quote": "Analytics Hotjar Usage data, interaction data, device information",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Customer support",
+   "from": "list",
+   "quote": "Customer support Intercom Contact details, support communications, usage metadata",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "SMS delivery",
+   "from": "list",
+   "quote": "SMS delivery Twilio Telephone numbers, message delivery metadata",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Statuspage",
+   "catalog": "atlassian",
+   "purpose": "Status communications",
+   "from": "list",
+   "quote": "Status communications Atlassian Statuspage Service status communications data",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.statuscake.com/gdpr-statuscake-data-processing-agreement/"
+ }
+}

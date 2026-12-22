@@ -1,0 +1,51 @@
+{
+ "id": "shipstation",
+ "domain": "shipstation.com",
+ "sources": [
+  {
+   "url": "https://www.shipstation.com/",
+   "read": "2026-12-21",
+   "sha256": "c86a1f2b3cfbd6f16097a47aa5a9fa13284e0758bdec5363392256ffae2211a6",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Import, manage and ship your orders with ShipStation. Our shipping software will save you time and money on eCommerce order fulfillment.",
+  "quote": "Import, manage and ship your orders with ShipStation. Our shipping software will save you time and money on eCommerce order fulfillment.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://shipstation.com/",
+   "https://www.shipstation.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://shipstation.com/",
+   "https://www.shipstation.com/llms.txt",
+   "https://www.shipstation.com/privacy-policy",
+   "https://www.shipstation.com/about-us/",
+   "https://www.shipstation.com/sitemap_index.xml",
+   "https://www.shipstation.com/en-gb/sitemap_index.xml",
+   "https://www.shipstation.com/en-au/sitemap_index.xml",
+   "https://www.shipstation.com/en-ca/sitemap_index.xml",
+   "https://www.shipstation.com/page-sitemap.xml",
+   "https://www.shipstation.com/shipshape_page-sitemap.xml",
+   "https://www.shipstation.com/post-sitemap.xml",
+   "https://www.shipstation.com/shipshow_session-sitemap.xml",
+   "https://www.shipstation.com/events-sitemap.xml",
+   "https://www.shipstation.com/partners-sitemap.xml",
+   "https://www.shipstation.com/press-sitemap.xml",
+   "https://www.shipstation.com/stories-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

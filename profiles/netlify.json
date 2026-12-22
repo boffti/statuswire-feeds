@@ -1,0 +1,43 @@
+{
+ "id": "netlify",
+ "domain": "netlify.com",
+ "sources": [
+  {
+   "url": "https://www.netlify.com/",
+   "read": "2026-12-21",
+   "sha256": "bc5edfdac1c0289fbac8dc01637d6025fb91ec8794c344de47892eecf1a218ea",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Start with a prompt, agent, or code. Netlify gives you everything you need to create, share, and run your app at any scale.",
+  "quote": "Start with a prompt, agent, or code. Netlify gives you everything you need to create, share, and run your app at any scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://netlify.com/",
+   "https://www.netlify.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://netlify.com/",
+   "https://www.netlify.com/llms.txt",
+   "https://www.netlify.com/privacy/",
+   "https://www.netlify.com/trust-center/",
+   "https://www.netlify.com/trust-center/subprocessors.xml",
+   "https://www.netlify.com/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.netlify.com/trust-center/"
+ }
+}

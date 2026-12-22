@@ -1,0 +1,44 @@
+{
+ "id": "fibery",
+ "domain": "fibery.io",
+ "moved": "fibery.com",
+ "sources": [
+  {
+   "url": "https://fibery.com/",
+   "read": "2026-12-21",
+   "sha256": "1ded2b10c0bee1e5280ea762597b1c08c2b02dab3b909bc35b87b465efe56a5f",
+   "how": "home"
+  },
+  {
+   "url": "https://fibery.com/security",
+   "read": "2026-12-21",
+   "sha256": "20616b3728e3b73c257e683b9bf829f9d65e15638572796cfe24942ba021262d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Fibery is a work platform that replaces scattered tools and connects teams. Chosen by nerds, appreciated by everyone.",
+  "quote": "Fibery is a work platform that replaces scattered tools and connects teams. Chosen by nerds, appreciated by everyone.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Chosen by nerds, appreciated by everyone.",
+  "quote": "Chosen by nerds, appreciated by everyone.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Our servers are hosted on Amazon Web Services platform.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

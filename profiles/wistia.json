@@ -1,0 +1,43 @@
+{
+ "id": "wistia",
+ "domain": "wistia.com",
+ "sources": [
+  {
+   "url": "https://wistia.com/",
+   "read": "2026-12-21",
+   "sha256": "e8b7d2e5e8af50b30fbf463f07db8c1aff09147c0fe859d449816a98ffb77281",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Wistia is the complete video and webinar platform for business. Host with an ad-free player, run webinars, record and edit, and measure what drives impact.",
+  "quote": "Wistia is the complete video and webinar platform for business. Host with an ad-free player, run webinars, record and edit, and measure what drives impact.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wistia.com/",
+   "https://wistia.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wistia.com/",
+   "https://wistia.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wistia.com/",
+   "https://wistia.com/llms.txt",
+   "https://wistia.com/privacy-ai",
+   "https://wistia.com/about",
+   "https://wistia.com/sitemap.xml",
+   "https://wistia.com/sitemap-storefront.xml"
+  ]
+ },
+ "lists": {}
+}

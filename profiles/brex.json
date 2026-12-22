@@ -1,0 +1,41 @@
+{
+ "id": "brex",
+ "domain": "brex.com",
+ "sources": [
+  {
+   "url": "https://www.brex.com/",
+   "read": "2026-12-21",
+   "sha256": "d8da3c0521b6b9a4425f132d4d2c22182fd979706d515522efc7d33bda176af2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Simplify expense management with Brex's finance platform. From company cards to banking, Brex helps you drive growth, automate processes, & earn more.",
+  "quote": "Simplify expense management with Brex's finance platform. From company cards to banking, Brex helps you drive growth, automate processes, & earn more.",
+  "source": 0
+ },
+ "audience": {
+  "value": "From company cards to banking, Brex helps you drive growth, automate processes, & earn more.",
+  "quote": "From company cards to banking, Brex helps you drive growth, automate processes, & earn more.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brex.com/",
+   "https://www.brex.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brex.com/",
+   "https://www.brex.com/llms.txt",
+   "https://privacy.brex.com/",
+   "https://www.brex.com/trust",
+   "https://www.brex.com/about",
+   "https://www.brex.com/sitemap/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

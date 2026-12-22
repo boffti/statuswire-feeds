@@ -1,0 +1,45 @@
+{
+ "id": "superhuman",
+ "domain": "superhuman.com",
+ "sources": [
+  {
+   "url": "https://superhuman.com/",
+   "read": "2026-12-21",
+   "sha256": "1293a1bd53a56c692f3cc1f03d9d4d602679084ce23387a4c23f16a9c072bea7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Superhuman is the AI productivity suite that gives you superpowers everywhere you work. So you can be more creative, strategic, and impactful.",
+  "quote": "Superhuman is the AI productivity suite that gives you superpowers everywhere you work. So you can be more creative, strategic, and impactful.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://superhuman.com/",
+   "https://superhuman.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://superhuman.com/",
+   "https://superhuman.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://superhuman.com/",
+   "https://superhuman.com/llms.txt",
+   "https://superhuman.com/legal/privacy-policy",
+   "https://superhuman.com/legal/trust",
+   "https://superhuman.com/company/about",
+   "https://superhuman.com/sitemap_index.xml",
+   "https://help.superhuman.com/hc/sitemap.xml",
+   "https://help.superhuman.com/hc/en-us/articles/46242262227341-Does-Grammarly-use-subprocessors"
+  ]
+ },
+ "lists": {}
+}

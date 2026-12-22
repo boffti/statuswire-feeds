@@ -1,0 +1,46 @@
+{
+ "id": "mistral",
+ "domain": "mistral.ai",
+ "sources": [
+  {
+   "url": "https://mistral.ai/",
+   "read": "2026-12-21",
+   "sha256": "431c929d2f88f56a28b953377a82622a956922dbcbbdcc402170b23c2f88d5a3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
+  "quote": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mistral.ai/",
+   "https://mistral.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mistral.ai/",
+   "https://mistral.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://mistral.ai/",
+   "https://mistral.ai/llms.txt",
+   "https://legal.mistral.ai/terms/data-processing-addendum",
+   "https://trust.mistral.ai/subprocessors",
+   "https://legal.mistral.ai/terms/privacy-policy?language=en-US",
+   "https://trust.mistral.ai/",
+   "https://mistral.ai/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.mistral.ai/"
+ }
+}

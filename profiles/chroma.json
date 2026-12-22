@@ -1,0 +1,181 @@
+{
+ "id": "chroma",
+ "domain": "trychroma.com",
+ "sources": [
+  {
+   "url": "https://www.trychroma.com/",
+   "read": "2026-12-21",
+   "sha256": "17e29aedda500adada85ca06d862019671a8bad173c7a724da533cafcd4de667",
+   "how": "home"
+  },
+  {
+   "url": "https://www.trychroma.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "5ec9586f42748dd8875c3fd9389357223c35e0a034e3604f17e89333183f3d7f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Open-source search infrastructure for AI",
+  "quote": "Open-source search infrastructure for AI",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trychroma.com/",
+   "https://www.trychroma.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trychroma.com/",
+   "https://www.trychroma.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud Infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloud Infrastructure Amazon Web Services (AWS) Security , Privacy , Trust Center USA",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform (GCP)",
+   "catalog": "gcp",
+   "purpose": "Cloud Infrastructure",
+   "location": "EU",
+   "from": "list",
+   "quote": "Cloud Infrastructure Google Cloud Platform (GCP) Security , Privacy , Trust Center EU",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Web Hosting",
+   "location": "Processing performed at the data center closest to the end user. View regions",
+   "from": "list",
+   "quote": "Web Hosting Vercel Security , Privacy , Trust Center Processing performed at the data center closest to the end user. View regions",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "Authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Authentication WorkOS Security , Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "AI Services OpenAI Security , Privacy , Trust Center USA",
+   "source": 1
+  },
+  {
+   "name": "Google Gemini",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "AI Services Google Gemini Security , Privacy , Trust Center USA",
+   "source": 1
+  },
+  {
+   "name": "MorphLLM",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "AI Services MorphLLM Security , Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "VoyageAI",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "AI Services VoyageAI Privacy , Trust Center USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Payment Processing Stripe Security , Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "purpose": "Payment Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Payment Analytics Orb Security , Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Product Analytics",
+   "location": "USA & EU",
+   "from": "list",
+   "quote": "Product Analytics PostHog Security , Privacy USA & EU",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Customer Communication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Customer Communication Slack Security , Privacy , Trust Center USA",
+   "source": 1
+  },
+  {
+   "name": "Loops",
+   "catalog": "loops",
+   "purpose": "Email Marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Email Marketing Loops Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Email Processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Email Processing Postmark Security , Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "purpose": "Compute Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Compute Services Modal Security , Privacy USA",
+   "source": 1
+  },
+  {
+   "name": "Datalab",
+   "purpose": "Document Processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Document Processing Datalab Privacy USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.trychroma.com/subprocessors"
+ }
+}

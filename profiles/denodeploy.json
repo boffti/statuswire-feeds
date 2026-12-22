@@ -1,0 +1,42 @@
+{
+ "id": "denodeploy",
+ "domain": "deno.com",
+ "sources": [
+  {
+   "url": "https://deno.com/",
+   "read": "2026-12-21",
+   "sha256": "73ecf51aafd2f4621c96c39c49e82d6e87e759aff4cd3b4914778457880dc2ab",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "A drop-in JavaScript runtime with built-in TypeScript, npm support, and security by default. Run your existing Node project on Deno with no setup.",
+  "quote": "A drop-in JavaScript runtime with built-in TypeScript, npm support, and security by default. Run your existing Node project on Deno with no setup.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deno.com/",
+   "https://deno.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deno.com/",
+   "https://deno.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deno.com/",
+   "https://deno.com/llms.txt",
+   "https://docs.deno.com/deploy/privacy_policy/",
+   "https://docs.deno.com/runtime/fundamentals/security/",
+   "https://deno.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

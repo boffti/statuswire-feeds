@@ -1,0 +1,35 @@
+{
+ "id": "linkedin",
+ "domain": "linkedin.com",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://linkedin.com/",
+   "https://linkedin.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://linkedin.com/",
+   "https://linkedin.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://linkedin.com/",
+   "https://linkedin.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://linkedin.com/",
+   "https://linkedin.com/llms.txt",
+   "https://linkedin.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

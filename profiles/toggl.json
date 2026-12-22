@@ -1,0 +1,119 @@
+{
+ "id": "toggl",
+ "domain": "toggl.com",
+ "sources": [
+  {
+   "url": "https://toggl.com/",
+   "read": "2026-12-21",
+   "sha256": "f7f73571a59f0896c104575414850e1390bea072f11690bd3b586edca027a72a",
+   "how": "home"
+  },
+  {
+   "url": "https://toggl.com/legal/sub-processor-list",
+   "read": "2026-12-21",
+   "sha256": "85aa392b37a99b8d24ed77f04db465923524aa711ee88397e3da9eab2c7439fc",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "The best time tracker and capacity planning software. Track employee time, plan capacity, manage tasks and projects, and calculate profitability. Try for free.",
+  "quote": "The best time tracker and capacity planning software. Track employee time, plan capacity, manage tasks and projects, and calculate profitability. Try for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://toggl.com/",
+   "https://toggl.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Crisp IM SAS",
+   "purpose": "Customer support and messaging",
+   "location": "France",
+   "from": "list",
+   "quote": "Crisp IM SAS Customer support and messaging France",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Application monitoring and error tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) Application monitoring and error tracking United States",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Application analysis services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, LLC Application analysis services United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Cloud infrastructure (IaaS) and AI inference services (Vertex AI)",
+   "location": "Ireland (entity), Belgium and United States (data, depending on applicable service and region)",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited Cloud infrastructure (IaaS) and AI inference services (Vertex AI) Ireland (entity), Belgium and United States (data, depending on applicable service and region)",
+   "source": 1
+  },
+  {
+   "name": "Hex Technologies Inc.",
+   "catalog": "hex",
+   "purpose": "Data analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hex Technologies Inc. Data analysis United States",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc.",
+   "catalog": "posthog",
+   "purpose": "Analytics provider",
+   "location": "United States (entity) / Germany (data)",
+   "from": "list",
+   "quote": "PostHog, Inc. Analytics provider United States (entity) / Germany (data)",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies Limited",
+   "catalog": "slack",
+   "purpose": "Messaging and workflow services",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Slack Technologies Limited Messaging and workflow services Ireland",
+   "source": 1
+  },
+  {
+   "name": "Stripe Payments Europe, Limited.",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Stripe Payments Europe, Limited. Payment processing Ireland",
+   "source": 1
+  },
+  {
+   "name": "Twilio Ireland Limited (Twilio SendGrid)",
+   "catalog": "twilio",
+   "purpose": "Cloud-based email services",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Twilio Ireland Limited (Twilio SendGrid) Cloud-based email services Ireland OpenAI Ireland, Limited Cloud-based large language model services Ireland (entity) Anthropic Ireland, Limited Cloud-based large language model services Ireland (entity)",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://toggl.com/legal/sub-processor-list"
+ }
+}

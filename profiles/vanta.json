@@ -1,0 +1,47 @@
+{
+ "id": "vanta",
+ "domain": "vanta.com",
+ "sources": [
+  {
+   "url": "https://www.vanta.com/",
+   "read": "2026-12-21",
+   "sha256": "2cba567ca83ce6e2f5bfc17b0ada4b833cb5c805a7b278b90f3a300c9e75c47e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of months.",
+  "quote": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of months.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vanta.com/",
+   "https://www.vanta.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vanta.com/",
+   "https://www.vanta.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://vanta.com/",
+   "https://www.vanta.com/llms.txt",
+   "https://www.vanta.com/legal",
+   "https://trust.vanta.com/subprocessors",
+   "https://www.vanta.com/legal/privacy",
+   "https://www.vanta.com/products/trust-center",
+   "https://www.vanta.com/company/security",
+   "https://www.vanta.com/company/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.vanta.com/products/trust-center"
+ }
+}

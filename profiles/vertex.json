@@ -1,0 +1,60 @@
+{
+ "id": "vertex",
+ "domain": "vertexinc.com",
+ "sources": [
+  {
+   "url": "https://www.vertexinc.com/",
+   "read": "2026-12-21",
+   "sha256": "1d8909ecbe4742e496c7ce54bbd970df3c232222a68f63cb0eb806c445b3f286",
+   "how": "home"
+  },
+  {
+   "url": "https://www.vertexinc.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "4ce060e6b218c397f74fbdcd8d2e8c58170a49082fb0ecfc0556634bd981eb38",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "The Decision-to-Defense™ global indirect tax and compliance company, helping enterprises prove and improve outcomes from determination to defense.",
+  "quote": "The Decision-to-Defense™ global indirect tax and compliance company, helping enterprises prove and improve outcomes from determination to defense.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Vertex, Inc. provides indirect tax software and services for businesses: tax determination, compliance and reporting, e-invoicing, and tax data insights, with integrations for ERP systems such as SAP, Oracle and Microsoft Dynamics 365.",
+  "quote": "Vertex, Inc. provides indirect tax software and services for businesses: tax determination, compliance and reporting, e-invoicing, and tax data insights, with integrations for ERP systems such as SAP, Oracle and Microsoft Dynamics 365.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vertexinc.com/",
+   "https://www.vertexinc.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vertexinc.com/",
+   "https://www.vertexinc.com/llms.txt",
+   "https://www.vertexinc.com/vertex-privacy-policy",
+   "https://trust.vertexinc.com/",
+   "https://www.vertexinc.com/company/about-us",
+   "https://www.vertexinc.com/sitemap.xml",
+   "https://www.vertexinc.com/en-gb/sitemap.xml",
+   "https://www.vertexinc.com/de-de/sitemap.xml",
+   "https://www.vertexinc.com/pt-br/sitemap.xml",
+   "https://www.vertexinc.com/fr-fr/sitemap.xml",
+   "https://www.vertexinc.com/es-es/sitemap.xml",
+   "https://www.vertexinc.com/sitemap-pages.xml",
+   "https://www.vertexinc.com/en-gb/sitemap-platform.xml",
+   "https://www.vertexinc.com/en-gb/sitemap-solutions.xml",
+   "https://www.vertexinc.com/en-gb/sitemap-pages.xml",
+   "https://www.vertexinc.com/en-gb/sitemap-resources.xml",
+   "https://www.vertexinc.com/en-gb/sitemap-media.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.vertexinc.com/"
+ }
+}

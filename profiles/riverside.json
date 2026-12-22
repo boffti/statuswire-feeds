@@ -1,0 +1,167 @@
+{
+ "id": "riverside",
+ "domain": "riverside.fm",
+ "moved": "riverside.com",
+ "sources": [
+  {
+   "url": "https://riverside.com/",
+   "read": "2026-12-21",
+   "sha256": "f7a202c1ad559f133bd06e1553fab4bc84bc9e5c1b83c2d5ed80a2a3b6a1966e",
+   "how": "home"
+  },
+  {
+   "url": "https://riverside.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "4a6898afd1c39c5728abb9e29f6230eabc116051f689dad63e093b8ea5211d04",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Riverside is your online studio for high-quality podcast and video recording and editing. Powered by AI, built for human conversations. Get started for free.",
+  "quote": "Riverside is your online studio for high-quality podcast and video recording and editing. Powered by AI, built for human conversations. Get started for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://riverside.fm/",
+   "https://riverside.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://riverside.fm/",
+   "https://riverside.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud storage",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud storage USA https://aws.amazon.com/compliance/sub-processors/",
+   "source": 1
+  },
+  {
+   "name": "Auphonic GmbH",
+   "purpose": "Audio enhancement",
+   "location": "Austria",
+   "from": "list",
+   "quote": "Auphonic GmbH Audio enhancement Austria https://auphonic.com/subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Services",
+   "catalog": "gcp",
+   "purpose": "Cloud computing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Cloud Services Cloud computing USA https://cloud.google.com/terms/subprocessors?hl=en",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Database program",
+   "location": "USA",
+   "from": "list",
+   "quote": "MongoDB, Inc. Database program USA https://www.mongodb.com/products/platform/trust/subprocessors",
+   "source": 1
+  },
+  {
+   "name": "OpenAI Opco, LLC",
+   "catalog": "openai",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI Opco, LLC AI Services USA https://openai.com/policies/sub-processor-list/",
+   "source": 1
+  },
+  {
+   "name": "Lunaweb GmbH d/b/a CloudConvert",
+   "purpose": "File conversions",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Lunaweb GmbH d/b/a CloudConvert File conversions Germany",
+   "source": 1
+  },
+  {
+   "name": "Eleven Labs Inc.",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Eleven Labs Inc. AI Services USA https://compliance.elevenlabs.io/subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Hedra, Inc.",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hedra, Inc. AI Services USA",
+   "source": 1
+  },
+  {
+   "name": "Mellis, Inc. d/b/a/ Pika",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mellis, Inc. d/b/a/ Pika AI Services USA",
+   "source": 1
+  },
+  {
+   "name": "HeyGen Technology Inc.",
+   "catalog": "heygen",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "HeyGen Technology Inc. AI Services USA https://security.heygen.com/#subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Fal.ai",
+   "catalog": "fal",
+   "purpose": "AI Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fal.ai AI Services USA https://trust.fal.ai/subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Subsidiary and Support & Service Providers",
+   "from": "list",
+   "quote": "Subsidiary and Support & Service Providers Type of Service Location",
+   "source": 1
+  },
+  {
+   "name": "EMAPTA Versatile Services, Inc.",
+   "from": "list",
+   "quote": "EMAPTA Versatile Services, Inc. Customer support Philippines",
+   "source": 1
+  },
+  {
+   "name": "RiversideFM Ltd.",
+   "from": "list",
+   "quote": "RiversideFM Ltd. Research and development Israel",
+   "source": 1
+  },
+  {
+   "name": "RiversideFM Cyprus Ltd.",
+   "from": "list",
+   "quote": "RiversideFM Cyprus Ltd. Payment processing Cyprus",
+   "source": 1
+  },
+  {
+   "name": "RiversideFM CA Inc.",
+   "from": "list",
+   "quote": "RiversideFM CA Inc. Sales Canada",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://riverside.com/subprocessors"
+ }
+}

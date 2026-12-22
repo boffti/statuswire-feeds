@@ -1,0 +1,159 @@
+{
+ "id": "retool",
+ "domain": "retool.com",
+ "sources": [
+  {
+   "url": "https://retool.com/",
+   "read": "2026-12-21",
+   "sha256": "d750f78029b062afaeccb2fa581ff85d956a7403a66e0ef7fe8bdfce6bf822c4",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.retool.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "9a3a4f94cc8a65985144ada4be8e4eea8e55bc901c2bb9eaabf99d86dce32151",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Build, deploy, and manage internal tools with Retool's unified engine. Connect to any database, API, or LLM. Leverage AI throughout your business.",
+  "quote": "Build, deploy, and manage internal tools with Retool's unified engine. Connect to any database, API, or LLM. Leverage AI throughout your business.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://retool.com/",
+   "https://retool.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://retool.com/",
+   "https://retool.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Offerings",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Offerings Third-party hosting provider United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Workflows (Retool Cloud)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Workflows (Retool Cloud) Third-party hosting provider for queries and workflow caching United States",
+   "source": 1
+  },
+  {
+   "name": "Temporal Technologies, Inc.",
+   "catalog": "temporal",
+   "purpose": "Workflows (Self-Hosted Offerings)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Temporal Technologies, Inc. Workflows (Self-Hosted Offerings) Third-party hosting provider for workflow orchestration if electing to use Retool-managed Temporal Cloud United States",
+   "source": 1
+  },
+  {
+   "name": "Temporal Technologies, Inc.",
+   "catalog": "temporal",
+   "purpose": "Workflows (Retool Cloud)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Temporal Technologies, Inc. Workflows (Retool Cloud) Third-party hosting provider for Workflow orchestration United States",
+   "source": 1
+  },
+  {
+   "name": "Neon, Inc.",
+   "catalog": "neon",
+   "purpose": "Retool Database (Self-Serve Customers)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Neon, Inc. Retool Database (Self-Serve Customers) Third-party hosting provider United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Cloud Offerings",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Cloud Offerings DDoS protection services United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "Third-Party Model Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, LLC Retool AI (Agents, Assist) Third-Party Model Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Third-Party Model Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC Retool AI (Agents, Assist) Third-Party Model Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Baseten Labs, Inc.",
+   "catalog": "baseten",
+   "purpose": "Third-Party infrastructure provider for open-source models",
+   "location": "United States",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. Retool AI (Agents) Third-Party infrastructure provider for open-source models United States",
+   "source": 1
+  },
+  {
+   "name": "AlphaAI Technologies Inc. dba Tavily",
+   "purpose": "Third-Party web search provider for LLMs",
+   "location": "United States",
+   "from": "list",
+   "quote": "AlphaAI Technologies Inc. dba Tavily Retool AI (Agents) Third-Party web search provider for LLMs United States",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Third-Party data store for managing Agent logs",
+   "location": "United States",
+   "from": "list",
+   "quote": "ClickHouse, Inc. Retool AI (Agents) Third-Party data store for managing Agent logs United States",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs, Inc.",
+   "catalog": "pylon",
+   "purpose": "Third-party service provider of customer support tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. Third-party service provider of customer support tools United States",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies Inc.",
+   "catalog": "mailgun",
+   "purpose": "Third-party service provider for sending Retool Email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Technologies Inc. Third-party service provider for sending Retool Email United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.retool.com/",
+  "subprocessors": "https://docs.retool.com/legal/subprocessors"
+ }
+}

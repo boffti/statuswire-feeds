@@ -1,0 +1,46 @@
+{
+ "id": "zoom",
+ "domain": "zoom.us",
+ "moved": "zoom.com",
+ "sources": [
+  {
+   "url": "https://www.zoom.com/",
+   "read": "2026-12-21",
+   "sha256": "56d1fd4726547da4658530a51e2bd6b06e5527242ae48fa58a25ecc69784d19f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Modernize workflows with Zoom's trusted collaboration tools: including video meetings, Zoom Chat, VoIP phone, webinars, whiteboard, contact center, and events.",
+  "quote": "Modernize workflows with Zoom's trusted collaboration tools: including video meetings, Zoom Chat, VoIP phone, webinars, whiteboard, contact center, and events.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zoom.us/",
+   "https://www.zoom.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zoom.us/",
+   "https://www.zoom.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://zoom.us/",
+   "https://www.zoom.com/llms.txt",
+   "https://explore.zoom.us/en/subprocessors/",
+   "https://www.zoom.com/en/products/ai-assistant/resources/privacy-security/",
+   "https://www.zoom.com/en/trust/",
+   "https://www.zoom.com/en/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.zoom.com/en/trust/"
+ }
+}

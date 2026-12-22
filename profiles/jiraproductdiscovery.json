@@ -1,0 +1,441 @@
+{
+ "id": "jiraproductdiscovery",
+ "domain": "atlassian.com",
+ "sources": [
+  {
+   "url": "https://www.atlassian.com/",
+   "read": "2026-12-21",
+   "sha256": "cf5457e9b8d6f4a0141015bb9454c60ce9b7337cc70643176fa4200e61580ece",
+   "how": "home"
+  },
+  {
+   "url": "https://www.atlassian.com/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "581b94609907bcd41855775ff165e2acc927728a417a410f429129439d3a0487",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Atlassian's team collaboration software like Jira, Confluence and Trello help teams organize, discuss, and complete shared work.",
+  "quote": "Atlassian's team collaboration software like Jira, Confluence and Trello help teams organize, discuss, and complete shared work.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://atlassian.com/",
+   "https://www.atlassian.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "ProjectManagementApplication",
+  "quote": "ProjectManagementApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud hosting provider Content delivery network provider Provision of Atlassian support",
+   "location": "EEA (Sweden, Ireland and Germany), Switzerland, UK, Canada, Australia, Singapore, South Korea, USA, India, Japan, Brazil If you’ve enabled Atlassian’s Data Residency feature, certain (in-scope) data is hosted in your chosen region. For details on supported regions and how Data Residency works, see Data Residency: Manage Where Your Data is Hosted and Understand data residency .",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Admin Atlassian Analytics Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Data Lake Focus Insights Jira Align Jira Cloud (including Jira Software and Jira Work Managemenxt) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Loom Opsgenie Platform Apps",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud hosting provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. DX Cloud hosting provider Customer Personal Data created by customer and stored in DX USA AWS Compliance Programs",
+   "source": 1
+  },
+  {
+   "name": "Clumio, Inc.",
+   "purpose": "Backup solutions provider for Amazon Simple Storage Service (S3), DynamoDB, and SQL stores",
+   "location": "EEA (Sweden, Ireland and Germany), Switzerland, UK, Canada, Australia, Singapore, South Korea, USA, India, Japan, Brazil",
+   "from": "list",
+   "quote": "Clumio, Inc. Admin Atlassian Analytics Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Data Lake Focus Insights Jira Align Jira Cloud (including Jira Software and Jira Work Management) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Opsgenie Platform Apps (Goals, Projects,",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Infrastructure provider to enable customer data querying, and analytics product features",
+   "location": "USA",
+   "from": "list",
+   "quote": "Databricks, Inc. Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Talent Infrastructure provider to enable customer data querying, and analytics product features Customer Personal Data created by customer and stored in Applicable Cloud Products USA Security & Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Infrastructure provider to enable End User Personal Data querying and analytics features for Forge Apps.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Databricks, Inc. Forge Infrastructure provider to enable End User Personal Data querying and analytics features for Forge Apps. End User Personal Data created by developers and stored in Forge USA Security & Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "File storage",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC DX File storage Customer Personal Data created by customer and stored in DX USA Google Privacy Terms & Security Measures",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Cloud hosting provider",
+   "location": "USA, Australia, Netherlands",
+   "from": "list",
+   "quote": "Microsoft Corporation Jira Align Cloud hosting provider Customer Personal Data created by customer and stored in Applicable Cloud Products USA, Australia, Netherlands Microsoft Trust Center",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Cloud hosting provider for JSM Chat (formerly Halp)",
+   "location": "USA",
+   "from": "list",
+   "quote": "MongoDB, Inc. Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Cloud hosting provider for JSM Chat (formerly Halp) Customer Personal Data created by customer and stored in Applicable Cloud Products USA Trust Center",
+   "source": 1
+  },
+  {
+   "name": "NetApp, Inc.",
+   "purpose": "Cloud hosting provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "NetApp, Inc. Bitbucket Cloud (including Bitbucket Pipelines) Cloud hosting provider Customer Personal Data created by customer and stored in Applicable Cloud Products USA NetApp SaaS Backup",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Cloud database provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake, Inc. DX Cloud database provider Customer Personal Data created by customer and stored in DX USA Snowflake Security Addendum",
+   "source": 1
+  },
+  {
+   "name": "Cantab Research Ltd (trading as Speechmatics)",
+   "purpose": "Speech-to-text transcription of Loom recordings",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cantab Research Ltd (trading as Speechmatics) Loom Speech-to-text transcription of Loom recordings Customer Personal Data created by customer and stored in Loom, including audio from Loom recordings USA Speechmatics Security",
+   "source": 1
+  },
+  {
+   "name": "WorkOS, Inc.",
+   "catalog": "workos",
+   "purpose": "SCIM provisioning",
+   "location": "USA",
+   "from": "list",
+   "quote": "WorkOS, Inc. DX SCIM provisioning Customer Personal Data created by customer and stored in DX USA WorkOS Security",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Communications technology provider for product notifications",
+   "location": "USA, EEA",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. Compass Jira Cloud (including Jira Software and Jira Work Management) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Opsgenie Statuspage Communications technology provider for product notifications Customer Personal Data created by customer, in particular, personal data contained in product notice",
+   "source": 1
+  },
+  {
+   "name": "Mailchimp",
+   "purpose": "Communications technology provider for product notifications and video sharing over email",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailchimp Loom Communications technology provider for product notifications and video sharing over email Customer Personal Data created by customer, in particular, personal data contained in product notice communications and user-initiated shared video recordings including associated comments and email messages USA Mailchimp Security",
+   "source": 1
+  },
+  {
+   "name": "MessageBird USA, Inc. (d/b/a Bird)",
+   "catalog": "messagebird",
+   "purpose": "Communications technology provider for product notifications",
+   "location": "USA, EEA",
+   "from": "list",
+   "quote": "MessageBird USA, Inc. (d/b/a Bird) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Jira Cloud (including Jira Software and Jira Work Management) Statuspage Trello Communications technology provider for product notifications Customer Personal Data created by customer, in particular, personal data contained in product notice communications USA, EEA Bird Security Overview",
+   "source": 1
+  },
+  {
+   "name": "MessageBird USA, Inc, (d/b/a Bird)",
+   "catalog": "messagebird",
+   "purpose": "Communications technology provider for product notifications",
+   "location": "USA, EEA",
+   "from": "list",
+   "quote": "MessageBird USA, Inc, (d/b/a Bird) Forge Communications technology provider for product notifications End User Personal Data created by developers and stored in Forge USA, EEA Bird Security Overview",
+   "source": 1
+  },
+  {
+   "name": "Meta Platforms, Inc. (WhatsApp LLC)",
+   "purpose": "Communications technology provider for WhatsApp messaging in CSM omnichannel support",
+   "location": "EEA (Denmark, Ireland, Sweden), USA",
+   "from": "list",
+   "quote": "Meta Platforms, Inc. (WhatsApp LLC) Customer Service Management Communications technology provider for WhatsApp messaging in CSM omnichannel support Customer Personal Data, in particular, personal data contained in WhatsApp messages exchanged between customer's end users and customer's agents (including AI agents), such as phone numbers, message content, voice, and attachments EEA (Denmark,",
+   "source": 1
+  },
+  {
+   "name": "Vonage APIs (formerly Nexmo, Inc.)",
+   "purpose": "Communications technology provider",
+   "location": "USA, UK, Singapore",
+   "from": "list",
+   "quote": "Vonage APIs (formerly Nexmo, Inc.) JSM (Operations) Opsgenie Communications technology provider Customer Personal Data created by customer, in particular, personal data contained in text and voice communications USA, UK, Singapore Vonage Security & Trust",
+   "source": 1
+  },
+  {
+   "name": "OneSignal",
+   "catalog": "onesignal",
+   "purpose": "Communications technology provider for mobile product notifications and video sharing",
+   "location": "USA",
+   "from": "list",
+   "quote": "OneSignal Loom Communications technology provider for mobile product notifications and video sharing Customer Personal Data created by customer, in particular, personal data contained in product notice communications and user-initiated shared video recordings including associated comments and SMS/MMS messages USA Data and Security Questions",
+   "source": 1
+  },
+  {
+   "name": "Plivo, Inc.",
+   "catalog": "plivo",
+   "purpose": "Communications technology provider for product notifications",
+   "location": "USA",
+   "from": "list",
+   "quote": "Plivo, Inc. Statuspage Communications technology provider for product notifications Customer Personal Data created by customer, in particular, personal data contained in product notice communications USA Security for Cloud Communications",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Communications technology provider for product notifications and omnichannel support features for Customer Service Management (CSM)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Inc. Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Jira Cloud (including Jira Software and Jira Work Management) Jira Service Management (JSM, Customer Service Management Jira Product Discovery Opsgenie Statuspage Trello Communications technology provider for product notifications and omnichannel support features for Customer Service Management (CSM) Customer",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Communications technology provider for product notifications",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Inc. Forge Communications technology provider for product notifications End User Personal Data created by developers and stored in Forge USA Twilio Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Ltd.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network provider",
+   "location": "Customer traffic is processed globally at the data center closest to the end user.",
+   "from": "list",
+   "quote": "Cloudflare, Ltd. Atlassian Guard (Access/Guard family) Confluence Cloud Jira Align Content delivery network provider Customer Personal Data created by customer and stored in Applicable Cloud Products Customer traffic is processed globally at the data center closest to the end user. Certifications and Compliance Resources",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Ltd.",
+   "catalog": "cloudflare",
+   "purpose": "Hosting, edge proxy, and authentication services for the Atlassian MCP server",
+   "location": "Customer traffic is processed globally at the data center closest to the end user.",
+   "from": "list",
+   "quote": "Cloudflare, Ltd. Atlassian Cloud Products accessed through the Atlassian MCP server (Jira, Confluence, Compass, Jira Service Management, Bitbucket, Teamwork Graph) Hosting, edge proxy, and authentication services for the Atlassian MCP server Customer Personal Data created by customer and stored in Applicable Cloud Products, as transmitted in requests to and responses from the Atlassian MCP server,",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Ltd.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network provider",
+   "location": "Customer traffic is processed globally at the data center closest to the end user.",
+   "from": "list",
+   "quote": "Cloudflare, Ltd. Forge Content delivery network provider End User Personal Data created by developers and stored in Forge Customer traffic is processed globally at the data center closest to the end user. Certifications and Compliance Resources",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Ltd.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network provider",
+   "location": "Customer traffic is processed globally at the data center closest to the end user.",
+   "from": "list",
+   "quote": "Cloudflare, Ltd. DX Content delivery network provider Customer Personal Data created by customer and stored in DX Customer traffic is processed globally at the data center closest to the end user. Certifications and Compliance Resources",
+   "source": 1
+  },
+  {
+   "name": "e-Core Soluções em Tecnologia da Informação Ltda.",
+   "purpose": "Customer service, support, and cloud migration service provider",
+   "location": "Brazil, Mexico",
+   "from": "list",
+   "quote": "e-Core Soluções em Tecnologia da Informação Ltda. Admin Atlassian Analytics Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Data Lake Focus Insights Jira Align Jira Cloud (including Jira Software and Jira Work Management) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Loom",
+   "source": 1
+  },
+  {
+   "name": "Infosys Limited",
+   "purpose": "Customer service, support, and cloud migration service provider",
+   "location": "US, Canada, Mexico, and India",
+   "from": "list",
+   "quote": "Infosys Limited Admin Atlassian Analytics Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Data Lake Focus Insights Jira Align Jira Cloud (including Jira Software and Jira Work Management) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Loom Opsgenie Platform Apps (Goals,",
+   "source": 1
+  },
+  {
+   "name": "SoftServe, Inc.",
+   "purpose": "Customer service, outsourced engineering and technical support",
+   "location": "Bulgaria, Poland, USA",
+   "from": "list",
+   "quote": "SoftServe, Inc. Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Jira Cloud (including Jira Software and Jira Work Management) Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Jira Product Discovery Statuspage Customer service, outsourced engineering and technical support Customer Personal Data created by customer and stored in",
+   "source": 1
+  },
+  {
+   "name": "SoftServe, Inc.",
+   "purpose": "Customer service, outsourced engineering and technical support",
+   "location": "Bulgaria, Poland, USA",
+   "from": "list",
+   "quote": "SoftServe, Inc. Forge Customer service, outsourced engineering and technical support End User Personal Data created by developers and stored in Forge Bulgaria, Poland, USA Access only through Atlassian managed laptops and systems",
+   "source": 1
+  },
+  {
+   "name": "Telus, Inc.",
+   "purpose": "Customer service",
+   "location": "Romania",
+   "from": "list",
+   "quote": "Telus, Inc. Admin Atlassian Analytics Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Data Lake Focus Insights Jira Align Jira Cloud (including Jira Software and Jira Work Management) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Loom Opsgenie Platform Apps (Goals,",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. (AWS Bedrock)",
+   "catalog": "aws",
+   "purpose": "Generative AI services provider for Generative AI features",
+   "location": "USA, EEA (Germany, Sweden, Italy, Spain, Ireland, France), South Africa, Japan, South Korea, India, Singapore, Australia, Indonesia, Canada, Switzerland, UK, Bahrain, Mexico, Brazil",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS Bedrock) All Atlassian Cloud Products with Rovo enabled Generative AI services provider for Generative AI features Customer Personal Data created by customer and stored in Applicable Cloud Products USA, EEA (Germany, Sweden, Italy, Spain, Ireland, France), South Africa, Japan, South Korea, India, Singapore, Australia, Indonesia, Canada, Switzerland, UK, Bahrain,",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. (AWS Bedrock)",
+   "catalog": "aws",
+   "purpose": "Provision of Atlassian support Maintenance of service, safety, and security",
+   "location": "USA, EEA (Germany, Sweden, Italy, Spain, Ireland, France), South Africa, Japan, South Korea, India, Singapore, Australia, Indonesia, Canada, Switzerland, UK, Bahrain, Mexico, Brazil",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS Bedrock) Admin Atlassian Analytics Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Data Lake Focus Insights Jira Align Jira Cloud (including Jira Software and Jira Work Management) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Loom Opsgenie",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. (AWS Bedrock)",
+   "catalog": "aws",
+   "purpose": "Generative AI services provider for Generative AI developer features",
+   "location": "USA, EEA (Germany, Sweden, Italy, Spain, Ireland, France), South Africa, Japan, South Korea, India, Singapore, Australia, Indonesia, Canada, Switzerland, UK, Bahrain, Mexico, Brazil",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS Bedrock) Forge Generative AI services provider for Generative AI developer features End User Personal Data processed by Forge Apps USA, EEA (Germany, Sweden, Italy, Spain, Ireland, France), South Africa, Japan, South Korea, India, Singapore, Australia, Indonesia, Canada, Switzerland, UK, Bahrain, Mexico, Brazil AWS Compliance Programs",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. (AWS Bedrock)",
+   "catalog": "aws",
+   "purpose": "Generative AI services provider for Generative AI features",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS Bedrock) DX Generative AI services provider for Generative AI features Customer Personal Data created by customer and stored in DX USA AWS Compliance Programs",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Vertex AI)",
+   "catalog": "vertex",
+   "purpose": "Generative AI services provider for Generative AI features",
+   "location": "USA, EEA (Belgium, Netherlands, Finland), Singapore, Taiwan",
+   "from": "list",
+   "quote": "Google LLC (Vertex AI) All Atlassian Cloud Products with Rovo enabled Generative AI services provider for Generative AI features Customer Personal Data created by customer and stored in Applicable Cloud Products USA, EEA (Belgium, Netherlands, Finland), Singapore, Taiwan Google Privacy Terms & Security Measures",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Vertex AI)",
+   "catalog": "vertex",
+   "purpose": "Provision of Atlassian support Maintenance of service, safety, and security",
+   "location": "USA, EEA (Belgium, Netherlands, Finland), Singapore, Taiwan",
+   "from": "list",
+   "quote": "Google LLC (Vertex AI) Admin Atlassian Analytics Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Data Lake Focus Insights Jira Align Jira Cloud (including Jira Software and Jira Work Management) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Loom Opsgenie Platform Apps",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Infrastructure provider for machine learning development, processing and training",
+   "location": "USA",
+   "from": "list",
+   "quote": "Databricks, Inc. Admin Atlassian Analytics Atlassian Guard (Access/Guard family) Bitbucket Cloud (including Bitbucket Pipelines) Compass Confluence Cloud Data Lake Focus Insights Jira Cloud (including Jira Software and Jira Work Management) Jira Product Discovery Jira Service Management Cloud (including Assets, JSM Chat/Assist, and JSM Operations) Loom Opsgenie Platform Apps (Goals, Projects,",
+   "source": 1
+  },
+  {
+   "name": "Lakeside Software LLC",
+   "purpose": "Device telemetry, analytics, and remediation provider for Proactive Service Management",
+   "location": "Australia, Canada, EU (France, Germany, Sweden), India, UK",
+   "from": "list",
+   "quote": "Lakeside Software LLC Jira Service Management Cloud Device telemetry, analytics, and remediation provider for Proactive Service Management Customer Personal Data collected from customer’s managed devices, in particular, device and user identifiers, IP addresses, and other telemetry data Australia, Canada, EU (France, Germany, Sweden), India, UK Trust Center",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "Generative AI services provider for Generative AI features Provision of Atlassian support",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. All Atlassian Cloud Products with Rovo enabled; Loom AI Generative AI services provider for Generative AI features Provision of Atlassian support Customer Personal Data created by customer and stored in Applicable Cloud Products, or shared with Atlassian during the provision of support USA Security & Trust",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc. (Twilio-Segment)",
+   "catalog": "twilio",
+   "purpose": "Data analytics service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Inc. (Twilio-Segment) Loom Data analytics service Customer Personal Data created by customer and stored in Applicable Cloud Products USA Segment Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Typesafe AI, Inc.",
+   "purpose": "Generative AI services provider for Generative AI features",
+   "location": "USA",
+   "from": "list",
+   "quote": "Typesafe AI, Inc. All Atlassian Cloud Products with Rovo enabled Generative AI services provider for Generative AI features Customer Personal Data created by customer and stored in Applicable Cloud Products USA Typesafe Trust Center",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. USA",
+   "source": 1
+  },
+  {
+   "name": "Crowd Strike",
+   "location": "USA",
+   "from": "list",
+   "quote": "Crowd Strike USA",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC USA",
+   "source": 1
+  },
+  {
+   "name": "Okta, Inc.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Okta, Inc. USA",
+   "source": 1
+  },
+  {
+   "name": "Tenable Holdings, Inc.",
+   "catalog": "tenable",
+   "location": "USA",
+   "from": "list",
+   "quote": "Tenable Holdings, Inc. USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.atlassian.com/trust",
+  "subprocessors": "https://www.atlassian.com/legal/sub-processors"
+ }
+}

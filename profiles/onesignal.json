@@ -1,0 +1,51 @@
+{
+ "id": "onesignal",
+ "domain": "onesignal.com",
+ "sources": [
+  {
+   "url": "https://onesignal.com/",
+   "read": "2026-12-21",
+   "sha256": "3805d333ec23018230196b52b78f931c2b575837d31816a1fa9a0f4dd3320ba7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The world's leader for mobile push notifications, web push, SMS, email and in-app messaging. Trusted by 2 million+ businesses to send 12 billion+ messages per…",
+  "quote": "The world's leader for mobile push notifications, web push, SMS, email and in-app messaging. Trusted by 2 million+ businesses to send 12 billion+ messages per…",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 2 million+ businesses to send 12 billion+ messages per…",
+  "quote": "Trusted by 2 million+ businesses to send 12 billion+ messages per…",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://onesignal.com/",
+   "https://onesignal.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://onesignal.com/",
+   "https://onesignal.com/llms.txt",
+   "https://onesignal.com/privacy",
+   "https://onesignal.com/about",
+   "https://onesignal.com/sitemaps-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-section-companyEvents-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-section-companyEventsIndex-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-section-featureLandingPages-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-section-homepage-1-sitemap.xml",
+   "https://onesignal.com/blog/sitemap-pages.xml",
+   "https://onesignal.com/sitemaps-1-section-careers-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-section-caseStudiesIndex-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-section-caseStudies-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-categorygroup-caseStudyChannel-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-categorygroup-caseStudyIndustry-1-sitemap.xml",
+   "https://onesignal.com/sitemaps-1-categorygroup-caseStudyRegion-1-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

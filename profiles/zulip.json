@@ -1,0 +1,107 @@
+{
+ "id": "zulip",
+ "domain": "zulip.com",
+ "sources": [
+  {
+   "url": "https://zulip.com/",
+   "read": "2026-12-21",
+   "sha256": "3562dbc31e0cb7d88d762c30b16fc8e204c305c3eca6d895c51b0d1b3a24e7bf",
+   "how": "home"
+  },
+  {
+   "url": "https://zulip.com/policies/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "24134350ac2a2c0dbdfb640a161a32b4f9014766c835f591d8f07ce19142becc",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Zulip is an organized team chat app for distributed teams of all sizes.",
+  "quote": "Zulip is an organized team chat app for distributed teams of all sizes.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zulip.com/",
+   "https://zulip.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zulip.com/",
+   "https://zulip.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. for cloud infrastructure.",
+   "source": 1
+  },
+  {
+   "name": "Apple, Inc.",
+   "from": "list",
+   "quote": "Apple, Inc. for push notifications.",
+   "source": 1
+  },
+  {
+   "name": "Automattic, Inc.",
+   "from": "list",
+   "quote": "Automattic, Inc. d/b/a Gravatar for users without an uploaded avatar or Zulip default avatar.",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean",
+   "catalog": "digitalocean",
+   "from": "list",
+   "quote": "DigitalOcean, LLC for cloud infrastructure.",
+   "source": 1
+  },
+  {
+   "name": "FrontApp, Inc.",
+   "from": "list",
+   "quote": "FrontApp, Inc. for customer support.",
+   "source": 1
+  },
+  {
+   "name": "Functional Software",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Functional Software, Inc. d/b/a Sentry for error tracking.",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC for cloud infrastructure and services.",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. for email processing.",
+   "source": 1
+  },
+  {
+   "name": "PagerDuty, Inc.",
+   "from": "list",
+   "quote": "PagerDuty, Inc. for cloud operations.",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe, Inc. for payment processing.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://zulip.com/policies/subprocessors"
+ }
+}

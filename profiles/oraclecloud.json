@@ -1,0 +1,34 @@
+{
+ "id": "oraclecloud",
+ "domain": "oracle.com",
+ "sources": [],
+ "does": {
+  "unknown": "refused",
+  "tried": [
+   "https://oracle.com/",
+   "https://www.oracle.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "refused",
+  "tried": [
+   "https://oracle.com/",
+   "https://www.oracle.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "refused",
+  "tried": [
+   "https://oracle.com/",
+   "https://www.oracle.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "refused",
+  "tried": [
+   "https://oracle.com/",
+   "https://www.oracle.com/"
+  ]
+ },
+ "lists": {}
+}

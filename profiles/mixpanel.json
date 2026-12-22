@@ -1,0 +1,126 @@
+{
+ "id": "mixpanel",
+ "domain": "mixpanel.com",
+ "sources": [
+  {
+   "url": "https://mixpanel.com/home/",
+   "read": "2026-12-21",
+   "sha256": "bf5f98aff5133012dcd8f19c92598f43c46e1158af882e95d50e7fb25feac13f",
+   "how": "home"
+  },
+  {
+   "url": "https://mixpanel.com/legal/subprocessor-list/",
+   "read": "2026-12-21",
+   "sha256": "0a4f26b2b67048a87922f7452f3a0bf43c8c62e87777d12e23ab3107525ad1ae",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Mixpanel is the product intelligence platform for the AI era, combining analytics, session replay, experiments, feature flags, and AI-powered insights.",
+  "quote": "Mixpanel is the product intelligence platform for the AI era, combining analytics, session replay, experiments, feature flags, and AI-powered insights.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mixpanel.com/",
+   "https://mixpanel.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Anthropic, Inc.",
+   "catalog": "anthropic",
+   "purpose": "Anthropic provides generalized artificial intelligence services to Mixpanel. Anthropic processes Personal Information on behalf of Mixpanel to the extent necessary to provide these services, but such data is not used by Anthropic to train its models. Mixpanel AI features may be disabled based on customer selections.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic, Inc. Anthropic provides generalized artificial intelligence services to Mixpanel. Anthropic processes Personal Information on behalf of Mixpanel to the extent necessary to provide these services, but such data is not used by Anthropic to train its models. Mixpanel AI features may be disabled based on customer selections. USA",
+   "source": 1
+  },
+  {
+   "name": "Braintrust Data, Inc.",
+   "catalog": "braintrust",
+   "purpose": "Braintrust provides services that support artificial intelligence features in our Application Services. Braintrust is used for monitoring and analyzing AI interactions and system behavior, to debug and improve the quality, reliability, and safety of our responses. Braintrust processes Personal Information on behalf of Mixpanel to the extent necessary to provide these services, but it is not used to train any artificial intelligence models. Mixpanel’s AI-supported features may be disabled based on Customer selections.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Braintrust Data, Inc. Braintrust provides services that support artificial intelligence features in our Application Services. Braintrust is used for monitoring and analyzing AI interactions and system behavior, to debug and improve the quality, reliability, and safety of our responses. Braintrust processes Personal Information on behalf of Mixpanel to the extent necessary to provide these",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google Cloud Platform (“GCP”) provides infrastructure and storage of Customer Content, Personal Information, and hosts Mixpanel’s Analytics platform. We also use GCP for crash reporting, DNS, backup storage, disaster recovery, and other infrastructure that supports the Application Services. Data hosting location is based on Customer selections.",
+   "location": "USA EU (Netherlands Finland Belgium Germany) India",
+   "from": "list",
+   "quote": "Google LLC Google Cloud Platform (“GCP”) provides infrastructure and storage of Customer Content, Personal Information, and hosts Mixpanel’s Analytics platform. We also use GCP for crash reporting, DNS, backup storage, disaster recovery, and other infrastructure that supports the Application Services. Data hosting location is based on Customer selections. USA EU (Netherlands Finland Belgium",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google Vertex AI provides generalized artificial intelligence services to Mixpanel. Google Vertex AI processes Personal Information on behalf of Mixpanel to the extent necessary to provide these services, but it is not used to train Google’s models. Mixpanel AI features may be disabled based on Customer selections.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Google Vertex AI provides generalized artificial intelligence services to Mixpanel. Google Vertex AI processes Personal Information on behalf of Mixpanel to the extent necessary to provide these services, but it is not used to train Google’s models. Mixpanel AI features may be disabled based on Customer selections. USA",
+   "source": 1
+  },
+  {
+   "name": "HubSpot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "HubSpot provides customer relationship management services.",
+   "location": "USA",
+   "from": "list",
+   "quote": "HubSpot, Inc. HubSpot provides customer relationship management services. USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI L.L.C.",
+   "catalog": "openai",
+   "purpose": "OpenAI provides generalized artificial intelligence services to Mixpanel that support artificial intelligence features in our Application Services. OpenAI processes Personal Information on behalf of Mixpanel to the extent necessary to provide these services, but it is not used to train OpenAI’s models. Mixpanel’s AI-supported features may be disabled based on Customer selections.",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI L.L.C. OpenAI provides generalized artificial intelligence services to Mixpanel that support artificial intelligence features in our Application Services. OpenAI processes Personal Information on behalf of Mixpanel to the extent necessary to provide these services, but it is not used to train OpenAI’s models. Mixpanel’s AI-supported features may be disabled based on Customer selections. USA",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs, Inc.",
+   "catalog": "pylon",
+   "purpose": "Pylon provides Mixpanel with a customer account administration and support platform. Pylon receives limited access to customer names, emails, and basic customer support information about servicing customer accounts.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. Pylon provides Mixpanel with a customer account administration and support platform. Pylon receives limited access to customer names, emails, and basic customer support information about servicing customer accounts. USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Snowflake may provide storage, where customers elect to use Mixpanel’s warehouse connectors or ETL tools. (for customers using specific features in connection with their own instance of Snowflake only)",
+   "location": "Location of Customer’s Snowflake instance, as indicated by Customer",
+   "from": "list",
+   "quote": "Snowflake Inc. Snowflake may provide storage, where customers elect to use Mixpanel’s warehouse connectors or ETL tools. (for customers using specific features in connection with their own instance of Snowflake only) Location of Customer’s Snowflake instance, as indicated by Customer",
+   "source": 1
+  },
+  {
+   "name": "Statisfy, Inc.",
+   "purpose": "Statisfy provides customer success management software.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Statisfy, Inc. Statisfy provides customer success management software. USA",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer, Inc.",
+   "purpose": "Turbopuffer provides a serverless vector database used in connection with artificial intelligence features in our Application Services. Mixpanel’s AI-supported features may be disabled based on Customer selections. Data hosting location is based on customer selections.",
+   "location": "USA EU India",
+   "from": "list",
+   "quote": "Turbopuffer, Inc. Turbopuffer provides a serverless vector database used in connection with artificial intelligence features in our Application Services. Mixpanel’s AI-supported features may be disabled based on Customer selections. Data hosting location is based on customer selections. USA EU India",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://mixpanel.com/legal/subprocessor-list/"
+ }
+}

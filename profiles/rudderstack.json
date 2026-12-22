@@ -1,0 +1,47 @@
+{
+ "id": "rudderstack",
+ "domain": "rudderstack.com",
+ "sources": [
+  {
+   "url": "https://www.rudderstack.com/",
+   "read": "2026-12-21",
+   "sha256": "a307cba52343ea9bc7a5410f05915f6e72af99d5fda3cdd9070433dca149f75c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.rudderstack.com/security/",
+   "read": "2026-12-21",
+   "sha256": "852b1e326ff1fe3bf44a000c1556f6efaf2399383a6836e25f9e5a7c0523e7d3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "RudderStack brings agentic power to the entire customer data lifecycle. Collect, unify, activate, and govern your data from one warehouse-native platform.",
+  "quote": "RudderStack brings agentic power to the entire customer data lifecycle. Collect, unify, activate, and govern your data from one warehouse-native platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rudderstack.com/",
+   "https://www.rudderstack.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rudderstack.com/",
+   "https://www.rudderstack.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Our Data Processing Addendum lists our subprocessors and lets you choose the AWS region that hosts your data.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

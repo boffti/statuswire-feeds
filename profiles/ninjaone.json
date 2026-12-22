@@ -1,0 +1,119 @@
+{
+ "id": "ninjaone",
+ "domain": "ninjaone.com",
+ "sources": [
+  {
+   "url": "https://www.ninjaone.com/",
+   "read": "2026-12-21",
+   "sha256": "f763610e7b1e9eca86ecf66020f9327fbace2fe99a1a959698f1aef952a4f714",
+   "how": "home"
+  },
+  {
+   "url": "https://trust.ninjaone.com/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "17239d16df37eeb2a3e7ce8ff152038f406c3f6f5e291ecc357fa3254c82af07",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "NinjaOne is a leader in Secure IT Operations with agentic AI that finds root causes, fixes risk within your policies, and verifies results on every endpoint.",
+  "quote": "NinjaOne is a leader in Secure IT Operations with agentic AI that finds root causes, fixes risk within your policies, and verifies results on every endpoint.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ninjaone.com/",
+   "https://www.ninjaone.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ninjaone.com/",
+   "https://www.ninjaone.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud infrastructure/hosting",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic Enterprise AI services for technical support",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "from": "list",
+   "quote": "Atlassian Support case tracking and collaboration",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud Platform (GCP) Cloud services and fraud prevention",
+   "source": 1
+  },
+  {
+   "name": "Panther",
+   "catalog": "panther",
+   "from": "list",
+   "quote": "Panther Labs Security information and event management",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "from": "list",
+   "quote": "Databricks Data warehousing",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "from": "list",
+   "quote": "Pendo Usage analytics",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry Troubleshooting and debugging",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare Web application firewall",
+   "source": 1
+  },
+  {
+   "name": "Dropmysite Pte Ltd",
+   "from": "list",
+   "quote": "Dropmysite Pte Ltd Singapore",
+   "source": 1
+  },
+  {
+   "name": "Close",
+   "catalog": "close",
+   "from": "list",
+   "quote": "Close PDF Viewer",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trustpage.ninjaone.com/",
+  "subprocessors": "https://trust.ninjaone.com/subprocessors/"
+ }
+}

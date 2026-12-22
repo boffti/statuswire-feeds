@@ -1,0 +1,47 @@
+{
+ "id": "gather",
+ "domain": "gather.town",
+ "sources": [
+  {
+   "url": "https://www.gather.town/",
+   "read": "2026-12-21",
+   "sha256": "3b8e895dc11ae13ee4ceccafd5664c7420b5f022f950e42af615d7d58befac13",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Gather is a virtual workspace that feels refreshingly human. Meet, chat, and interact like your remote team is in person.",
+  "quote": "Gather is a virtual workspace that feels refreshingly human. Meet, chat, and interact like your remote team is in person.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gather.town/",
+   "https://www.gather.town/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gather.town/",
+   "https://www.gather.town/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gather.town/",
+   "https://www.gather.town/llms.txt",
+   "https://www.gather.town/legal",
+   "https://www.gather.town/security",
+   "https://www.gather.town/about",
+   "https://www.gather.town/sitemap.xml",
+   "https://www.gather.town/sitemap_en.xml",
+   "https://www.gather.town/sitemap_pt-BR.xml",
+   "https://www.gather.town/sitemap_ja-JP.xml",
+   "https://www.gather.town/sitemap_es.xml"
+  ]
+ },
+ "lists": {}
+}

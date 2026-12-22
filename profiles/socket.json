@@ -1,0 +1,57 @@
+{
+ "id": "socket",
+ "domain": "socket.dev",
+ "sources": [
+  {
+   "url": "https://socket.dev/",
+   "read": "2026-12-21",
+   "sha256": "0400ab27f4cd1d25e0de5254c748c4a354510691bcb1391c62009bcad4c0d80f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Socket fights vulnerabilities and provides visibility, defense-in-depth, and proactive supply chain protection for JavaScript, Python, and Go dependen...",
+  "quote": "Socket fights vulnerabilities and provides visibility, defense-in-depth, and proactive supply chain protection for JavaScript, Python, and Go dependen...",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://socket.dev/",
+   "https://socket.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://socket.dev/",
+   "https://socket.dev/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://socket.dev/",
+   "https://socket.dev/llms.txt",
+   "https://socket.dev/privacy",
+   "https://trust.socket.dev/",
+   "https://socket.dev/blog/category/security",
+   "https://socket.dev/about",
+   "https://socket.dev/sitemap.xml",
+   "https://socket.dev/blog/security-news-sitemap.xml",
+   "https://socket.dev/sitemap-0.xml",
+   "https://socket.dev/sitemap-1.xml",
+   "https://socket.dev/sitemap-2.xml",
+   "https://socket.dev/sitemap-3.xml",
+   "https://socket.dev/sitemap-4.xml",
+   "https://socket.dev/sitemap-5.xml",
+   "https://socket.dev/sitemap-6.xml",
+   "https://socket.dev/sitemap-7.xml",
+   "https://socket.dev/sitemap-8.xml",
+   "https://socket.dev/sitemap-9.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.socket.dev/"
+ }
+}

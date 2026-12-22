@@ -1,0 +1,47 @@
+{
+ "id": "celigo",
+ "domain": "celigo.com",
+ "sources": [
+  {
+   "url": "https://www.celigo.com/",
+   "read": "2026-12-21",
+   "sha256": "c5ebb663dc10338a8b7988903f2bb2b9542fe716a4c2065b11f80a5ea83152c8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build, run, and govern automation on one platform. Connect apps, data, and AI workflows securely at any scale.",
+  "quote": "Build, run, and govern automation on one platform. Connect apps, data, and AI workflows securely at any scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://celigo.com/",
+   "https://www.celigo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://celigo.com/",
+   "https://www.celigo.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://celigo.com/",
+   "https://www.celigo.com/llms.txt",
+   "https://www.celigo.com/legal/",
+   "https://www.celigo.com/privacy/",
+   "https://trust.celigo.com/",
+   "https://trust.celigo.com/?itemUid=769a2c91-a3b1-40fc-aba1-e6aa3d572852&source=click",
+   "https://www.celigo.com/platform/security/",
+   "https://www.celigo.com/about-us/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.celigo.com/"
+ }
+}

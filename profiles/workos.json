@@ -1,0 +1,45 @@
+{
+ "id": "workos",
+ "domain": "workos.com",
+ "sources": [
+  {
+   "url": "https://workos.com/",
+   "read": "2026-12-21",
+   "sha256": "08f5b92f5b54df68751ad86d60c508f3ce99ca5452341f0badd3b4699b87ad53",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Developer APIs/SDKs for Enterprise Ready features like Single Sign-On, Directory Sync, Audit Logging, and more. Get started for free.",
+  "quote": "Developer APIs/SDKs for Enterprise Ready features like Single Sign-On, Directory Sync, Audit Logging, and more. Get started for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workos.com/",
+   "https://workos.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workos.com/",
+   "https://workos.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://workos.com/",
+   "https://workos.com/llms.txt",
+   "https://trust.workos.com/",
+   "https://workos.com/security",
+   "https://workos.com/legal/subprocessors",
+   "https://workos.com/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.workos.com/"
+ }
+}

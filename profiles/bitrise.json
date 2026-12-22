@@ -1,0 +1,41 @@
+{
+ "id": "bitrise",
+ "domain": "bitrise.io",
+ "sources": [
+  {
+   "url": "https://bitrise.io/",
+   "read": "2026-12-21",
+   "sha256": "fb996cd3531a5ee180b21c117cb34399dd25523741ad83c683f9a568dd7a9544",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Streamline your mobile development process with Bitrise. The Mobile DevOps platform that helps you build, test, and deploy your apps quickly and reliably.",
+  "quote": "Streamline your mobile development process with Bitrise. The Mobile DevOps platform that helps you build, test, and deploy your apps quickly and reliably.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The Mobile DevOps platform that helps you build, test, and deploy your apps quickly and reliably.",
+  "quote": "The Mobile DevOps platform that helps you build, test, and deploy your apps quickly and reliably.",
+  "source": 0
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bitrise.io/",
+   "https://bitrise.io/llms.txt",
+   "https://bitrise.io/legal",
+   "https://bitrise.io/legal/privacy-policy",
+   "https://bitrise.io/security",
+   "https://bitrise.io/about",
+   "https://bitrise.io/sitemap.xml",
+   "https://bitrise.io/sitemap-pages.xml"
+  ]
+ },
+ "lists": {}
+}

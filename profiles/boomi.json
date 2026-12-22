@@ -1,0 +1,52 @@
+{
+ "id": "boomi",
+ "domain": "boomi.com",
+ "sources": [
+  {
+   "url": "https://boomi.com/",
+   "read": "2026-12-21",
+   "sha256": "eee8655478b28521e615ee4f21cffccd69df14dca966891e3e01c7e3ad43a7f0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Turn complexity into endless possibility with Boomi, a single platform that integrates applications, APIs, data, and AI agents.",
+  "quote": "Turn complexity into endless possibility with Boomi, a single platform that integrates applications, APIs, data, and AI agents.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://boomi.com/",
+   "https://boomi.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://boomi.com/",
+   "https://boomi.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://boomi.com/",
+   "https://boomi.com/llms.txt",
+   "https://boomi.com/privacy/",
+   "https://boomi.com/company/",
+   "https://boomi.com/sitemap.xml",
+   "https://boomi.com/page-sitemap.xml",
+   "https://boomi.com/podcast-sitemap.xml",
+   "https://boomi.com/marketo-sitemap.xml",
+   "https://boomi.com/boomiworld-sitemap.xml",
+   "https://boomi.com/blog-sitemap.xml",
+   "https://boomi.com/blog-sitemap2.xml",
+   "https://boomi.com/customer-sitemap.xml",
+   "https://boomi.com/resource-library-sitemap.xml",
+   "https://boomi.com/resource-library-sitemap2.xml",
+   "https://boomi.com/resource-library-sitemap3.xml"
+  ]
+ },
+ "lists": {}
+}

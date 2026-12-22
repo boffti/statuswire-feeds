@@ -1,0 +1,42 @@
+{
+ "id": "groove",
+ "domain": "groovehq.com",
+ "moved": "helply.com",
+ "sources": [
+  {
+   "url": "https://helply.com/",
+   "read": "2026-12-21",
+   "sha256": "6729308cc121289bbe5a9d497eed6bebcaf9a46f7958384aa86ca488ac5467b6",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Helply (formerly Groove) is the AI-native helpdesk that learns your business, then drafts replies, flags bugs and keeps your knowledge base current.",
+  "quote": "Helply (formerly Groove) is the AI-native helpdesk that learns your business, then drafts replies, flags bugs and keeps your knowledge base current.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://groovehq.com/",
+   "https://helply.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://groovehq.com/",
+   "https://helply.com/llms.txt",
+   "https://helply.com/privacy",
+   "https://trust.helply.com/subprocessors",
+   "https://helply.com/trust",
+   "https://helply.com/about"
+  ]
+ },
+ "lists": {}
+}

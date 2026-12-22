@@ -1,0 +1,46 @@
+{
+ "id": "brevo",
+ "domain": "brevo.com",
+ "sources": [
+  {
+   "url": "https://www.brevo.com/",
+   "read": "2026-12-21",
+   "sha256": "45bb7e43c81a1b444f79404b696a08a33e85bf1fcd6e8bd8bf0dc19687ebe5d0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Brevo is the most intuitive all-in-one customer engagement platform: email and SMS marketing, automation, CRM, live chat, and transactional email. Try it free.",
+  "quote": "Brevo is the most intuitive all-in-one customer engagement platform: email and SMS marketing, automation, CRM, live chat, and transactional email. Try it free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brevo.com/",
+   "https://www.brevo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "MarketingApplication",
+  "quote": "MarketingApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brevo.com/",
+   "https://www.brevo.com/llms.txt",
+   "https://www.brevo.com/legal/privacypolicy/",
+   "https://www.brevo.com/company/about/",
+   "https://www.brevo.com/sitemap.xml",
+   "https://www.brevo.com/sitemap_en.xml",
+   "https://www.brevo.com/sitemap_es.xml",
+   "https://www.brevo.com/sitemap_pt.xml",
+   "https://www.brevo.com/sitemap_it.xml",
+   "https://www.brevo.com/sitemap_fr.xml",
+   "https://www.brevo.com/sitemap_de.xml"
+  ]
+ },
+ "lists": {}
+}

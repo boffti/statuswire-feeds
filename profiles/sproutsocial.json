@@ -1,0 +1,53 @@
+{
+ "id": "sproutsocial",
+ "domain": "sproutsocial.com",
+ "sources": [
+  {
+   "url": "https://sproutsocial.com/",
+   "read": "2026-12-21",
+   "sha256": "aa3dd68b534ef3600305b78902a14bf32cf430125b1f9ec009ee608ea9d3b24e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Maximize your social ROI with Sprout Social, trusted by 30k+ brands. Power everything from publishing and engagement to analytics and influencer marketing. Try 30 days free.",
+  "quote": "Maximize your social ROI with Sprout Social, trusted by 30k+ brands. Power everything from publishing and engagement to analytics and influencer marketing. Try 30 days free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Maximize your social ROI with Sprout Social, trusted by 30k+ brands.",
+  "quote": "Maximize your social ROI with Sprout Social, trusted by 30k+ brands.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sproutsocial.com/",
+   "https://sproutsocial.com/llms.txt",
+   "https://sproutsocial.com/legal/privacy-policy/",
+   "https://sproutsocial.com/trust-center/",
+   "https://sproutsocial.com/security/",
+   "https://sproutsocial.com/about/",
+   "https://sproutsocial.com/nextsitemap.xml",
+   "https://sproutsocial.com/insights/sitemap_index.xml",
+   "https://sproutsocial.com/insights/video-sitemap.xml",
+   "https://sproutsocial.com/nextsitemap-0.xml",
+   "https://sproutsocial.com/insights/page-sitemap.xml",
+   "https://sproutsocial.com/insights/post-sitemap.xml",
+   "https://sproutsocial.com/insights/post-sitemap2.xml",
+   "https://sproutsocial.com/insights/casestudies-sitemap.xml",
+   "https://sproutsocial.com/insights/guides-sitemap.xml",
+   "https://sproutsocial.com/insights/index-sitemap.xml",
+   "https://sproutsocial.com/insights/interactive-sitemap.xml",
+   "https://sproutsocial.com/insights/press-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://sproutsocial.com/trust-center/"
+ }
+}

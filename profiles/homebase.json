@@ -1,0 +1,48 @@
+{
+ "id": "homebase",
+ "domain": "joinhomebase.com",
+ "sources": [
+  {
+   "url": "https://www.joinhomebase.com/",
+   "read": "2026-12-21",
+   "sha256": "b037a9617714888babac4b8e2c110f5a6b8a8c0c1257e80c31791d8a0d4ce6b0",
+   "how": "home"
+  },
+  {
+   "url": "https://www.joinhomebase.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "a6cb7c8268dbfdcc795f267b9e82624dda4d1a3a9c20eb4740951c587d14ba1b",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Build schedules, track time, run payroll and hire in one easy app. 150,000+ small businesses use Homebase to manage hourly teams. Get started for free!",
+  "quote": "Build schedules, track time, run payroll and hire in one easy app. 150,000+ small businesses use Homebase to manage hourly teams. Get started for free!",
+  "source": 0
+ },
+ "audience": {
+  "value": "Homebase is complete team management for small businesses that run on hourly work: employee scheduling, time clocks, timesheets, payroll, hiring and onboarding, team communication, and HR and compliance, in one app on web, iOS and Android.",
+  "quote": "Homebase is complete team management for small businesses that run on hourly work: employee scheduling, time clocks, timesheets, payroll, hiring and onboarding, team communication, and HR and compliance, in one app on web, iOS and Android.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://joinhomebase.com/",
+   "https://www.joinhomebase.com/llms.txt",
+   "https://www.joinhomebase.com/privacy",
+   "https://trust.joinhomebase.com/",
+   "https://trust.joinhomebase.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://www.joinhomebase.com/security",
+   "https://www.joinhomebase.com/about-us"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.joinhomebase.com/"
+ }
+}

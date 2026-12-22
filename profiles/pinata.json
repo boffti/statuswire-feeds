@@ -1,0 +1,42 @@
+{
+ "id": "pinata",
+ "domain": "pinata.cloud",
+ "sources": [
+  {
+   "url": "https://pinata.cloud/",
+   "read": "2026-12-21",
+   "sha256": "f9f89a79fe97a86814f92ff66928749611f56c7a60ba8c3f84c66655e0120a17",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Easily manage your IPFS files to upload, serve, and index files across the IPFS network.",
+  "quote": "Easily manage your IPFS files to upload, serve, and index files across the IPFS network.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pinata.cloud/",
+   "https://pinata.cloud/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pinata.cloud/",
+   "https://pinata.cloud/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pinata.cloud/",
+   "https://pinata.cloud/llms.txt",
+   "https://pinata.cloud/terms#privacy-policy",
+   "https://pinata.cloud/about",
+   "https://pinata.cloud/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

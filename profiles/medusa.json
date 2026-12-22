@@ -1,0 +1,44 @@
+{
+ "id": "medusa",
+ "domain": "medusajs.com",
+ "sources": [
+  {
+   "url": "https://medusajs.com/",
+   "read": "2026-12-21",
+   "sha256": "1b438f1da2edea6444498b817d3e753a04310109cdd58997351ff6e728253398",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The most flexible commerce platform for agents and developers.",
+  "quote": "The most flexible commerce platform for agents and developers.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://medusajs.com/",
+   "https://medusajs.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://medusajs.com/",
+   "https://medusajs.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://medusajs.com/",
+   "https://medusajs.com/llms.txt",
+   "https://trust.medusajs.com/",
+   "https://medusajs.com/sitemap.xml",
+   "https://medusajs.com/guided-integrations-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.medusajs.com/"
+ }
+}

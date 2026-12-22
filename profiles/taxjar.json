@@ -1,0 +1,103 @@
+{
+ "id": "taxjar",
+ "domain": "taxjar.com",
+ "sources": [
+  {
+   "url": "https://www.taxjar.com/",
+   "read": "2026-12-21",
+   "sha256": "ffa9252761eb3d5449bfd619509d7ffecb001a8fddf61901275576cfd23aa7ee",
+   "how": "home"
+  },
+  {
+   "url": "https://www.taxjar.com/privacy/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "004f87e545067345b8eba2e7596c69c85c0bde1ba761d3176f424edbaea790d1",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "TaxJar is a modern cloud platform that automates sales tax compliance for more than 20,000 businesses.",
+  "quote": "TaxJar is a modern cloud platform that automates sales tax compliance for more than 20,000 businesses.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://taxjar.com/",
+   "https://www.taxjar.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://taxjar.com/",
+   "https://www.taxjar.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Business user data Cloud service provider United States",
+   "source": 1
+  },
+  {
+   "name": "Help Scout PBC",
+   "catalog": "helpscout",
+   "purpose": "Customer service platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Help Scout PBC Business user data Customer service platform United States",
+   "source": 1
+  },
+  {
+   "name": "Appcues, Inc.",
+   "catalog": "appcues",
+   "purpose": "User onboarding tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Appcues, Inc. Business user data User onboarding tool United States",
+   "source": 1
+  },
+  {
+   "name": "TDCX (MY) SDN. BHD.",
+   "purpose": "User support",
+   "location": "Malaysia",
+   "from": "list",
+   "quote": "TDCX (MY) SDN. BHD. Business user data User support Malaysia",
+   "source": 1
+  },
+  {
+   "name": "Stripe, LLC and Affiliates",
+   "catalog": "stripe",
+   "purpose": "User billing",
+   "location": "United States and other places where Stripe has Affiliates, see here",
+   "from": "list",
+   "quote": "Stripe, LLC and Affiliates Business user data User billing United States and other places where Stripe has Affiliates, see here",
+   "source": 1
+  },
+  {
+   "name": "Sprout Social, Inc.",
+   "catalog": "sproutsocial",
+   "purpose": "User support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sprout Social, Inc. Business data User support United States",
+   "source": 1
+  },
+  {
+   "name": "Sprinklr, Inc.",
+   "purpose": "User support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sprinklr, Inc. Business data User support United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.taxjar.com/privacy/subprocessors"
+ }
+}

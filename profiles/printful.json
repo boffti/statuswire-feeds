@@ -1,0 +1,53 @@
+{
+ "id": "printful",
+ "domain": "printful.com",
+ "sources": [
+  {
+   "url": "https://www.printful.com/",
+   "read": "2026-12-21",
+   "sha256": "0d43455820a29646973381f1d78084b3bb782c3f904b7bbab76eb76f796d0284",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Design and sell custom products online with print-on-demand dropshipping. Sign up for free and start an online store without inventory.",
+  "quote": "Design and sell custom products online with print-on-demand dropshipping. Sign up for free and start an online store without inventory.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://printful.com/",
+   "https://www.printful.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://printful.com/",
+   "https://www.printful.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://printful.com/",
+   "https://www.printful.com/llms.txt",
+   "https://www.printful.com/policies/privacy",
+   "https://www.printful.com/about",
+   "https://www.printful.com/sitemap.xml",
+   "https://www.printful.com/blog.xml",
+   "https://www.printful.com/product-catalog.xml",
+   "https://www.printful.com/landing-page-generator.xml",
+   "https://www.printful.com/hardcoded.xml",
+   "https://www.printful.com/ca/sitemap.xml",
+   "https://www.printful.com/uk/sitemap.xml",
+   "https://www.printful.com/de/sitemap.xml",
+   "https://www.printful.com/es/sitemap.xml",
+   "https://www.printful.com/fr/sitemap.xml",
+   "https://www.printful.com/it/sitemap.xml",
+   "https://www.printful.com/jp/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

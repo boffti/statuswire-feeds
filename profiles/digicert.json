@@ -1,0 +1,61 @@
+{
+ "id": "digicert",
+ "domain": "digicert.com",
+ "sources": [
+  {
+   "url": "https://www.digicert.com/",
+   "read": "2026-12-22",
+   "sha256": "7b21130690b82d2563b0d3fcec40ba1133cad1420dd3f032fa80d6249b370042",
+   "how": "home"
+  },
+  {
+   "url": "https://www.digicert.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "fc8d6ad7bb4ccf16fa31e8d685440c02b413f57e0f00cd2cce30ee53ed97bf24",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "DigiCert is a global leader in digital trust, securing identities, data, and systems at enterprise scale—powered by Intelligent Trust and built for a quantum-safe future.",
+  "quote": "DigiCert is a global leader in digital trust, securing identities, data, and systems at enterprise scale—powered by Intelligent Trust and built for a quantum-safe future.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://digicert.com/",
+   "https://www.digicert.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://digicert.com/",
+   "https://www.digicert.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "General services: 6Sense Insights, Inc",
+   "from": "list",
+   "quote": "General services: 6Sense Insights, Inc.; Anthropic, PBC; Clozd, Inc.; Gong.io Inc.; OpenAI OpCo, LLC; and PostHog, Inc.",
+   "source": 1
+  },
+  {
+   "name": "Vercara and DNS Made Easy services: Zendesk, Inc",
+   "from": "list",
+   "quote": "Vercara and DNS Made Easy services: Zendesk, Inc.; SupportLogic, Inc.; Zoho Corporation Pvt. Ltd.; RingCentral, Inc.; and Ping Identity Corporation.",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "from": "list",
+   "quote": "Valimail services: Computer Generated Solutions Romania S.R.L.; Datadog, Inc.; Fivetran Inc.; FullStory, Inc.; Google LLC (Google Workspace); Intercom, Inc.; LogsHero Ltd. (Logz.io); Planhat AB; SafeBase, LLC; Scratchpad, Inc.; Functional Software, Inc. (Sentry); Sigma Computing Inc.; Snowflake Inc.; Stripe, LLC; and Twilio Inc.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.digicert.com/subprocessors"
+ }
+}

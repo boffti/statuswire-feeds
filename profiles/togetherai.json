@@ -1,0 +1,47 @@
+{
+ "id": "togetherai",
+ "domain": "together.ai",
+ "sources": [
+  {
+   "url": "https://www.together.ai/",
+   "read": "2026-12-21",
+   "sha256": "5103144c205b9818a6a694d219e2162b105933139ae8f92d4308c5b2aeafecc4",
+   "how": "home"
+  },
+  {
+   "url": "https://www.together.ai/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "663ce0b6fd4a73b816705d04748930e0abc67c8d128341a6c1be96e70f2578ce",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Build what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters — powered by cutting-edge research.",
+  "quote": "Build what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters — powered by cutting-edge research.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Together AI is the AI Native Cloud: a full-stack platform for running, fine-tuning, and training open-source and frontier AI models in production, used by developers and AI-native companies for serverless and dedicated inference, model shaping, code sandboxes, and NVIDIA GPU clusters via an OpenAI-compatible API.",
+  "quote": "Together AI is the AI Native Cloud: a full-stack platform for running, fine-tuning, and training open-source and frontier AI models in production, used by developers and AI-native companies for serverless and dedicated inference, model shaping, code sandboxes, and NVIDIA GPU clusters via an OpenAI-compatible API.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://together.ai/",
+   "https://www.together.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://together.ai/",
+   "https://www.together.ai/llms.txt",
+   "https://www.together.ai/privacy",
+   "https://www.together.ai/about-us",
+   "https://docs.together.ai/sitemap.xml",
+   "https://www.together.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

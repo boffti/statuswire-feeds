@@ -1,0 +1,54 @@
+{
+ "id": "mailgun",
+ "domain": "mailgun.com",
+ "sources": [
+  {
+   "url": "https://www.mailgun.com/",
+   "read": "2026-12-21",
+   "sha256": "a5f412a9a65ccc498dd81ebf72ba006ae00b9f2a530d33bd8045231082359967",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mailgun.com/legal/privacy-policy/",
+   "read": "2026-12-21",
+   "sha256": "c8190f336f347ee1b90afc4bd43ab44906be57792cbe9afe23951b3612931d99",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Powerful Transactional Email APIs that enable you to send, receive, and track emails, built with developers in mind. Learn more today!",
+  "quote": "Powerful Transactional Email APIs that enable you to send, receive, and track emails, built with developers in mind. Learn more today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mailgun.com/",
+   "https://www.mailgun.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mailgun.com/",
+   "https://www.mailgun.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "prose",
+   "quote": "Hosting Services We host the website and operate the platform using third parties, including Google Cloud Platform, AWS®, MacStadium and Rackspace®.",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Hosting Services We host the website and operate the platform using third parties, including Google Cloud Platform, AWS®, MacStadium and Rackspace®.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

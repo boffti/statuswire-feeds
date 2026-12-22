@@ -1,0 +1,53 @@
+{
+ "id": "gandi",
+ "domain": "gandi.net",
+ "sources": [
+  {
+   "url": "https://www.gandi.net/en",
+   "read": "2026-12-21",
+   "sha256": "6ec33714cf8a7d7abb7a76e3d4535b4aa1916adba9f41e4adadcdd6168744ccb",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "➤ Manage your websites, your emails, your SSL certificates, and VPS servers. ✅ Included with a domain name: 1 SSL certificate, Unlimited aliases & forwarding, and our LiveDNS.",
+  "quote": "➤ Manage your websites, your emails, your SSL certificates, and VPS servers. ✅ Included with a domain name: 1 SSL certificate, Unlimited aliases & forwarding, and our LiveDNS.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gandi.net/",
+   "https://www.gandi.net/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gandi.net/",
+   "https://www.gandi.net/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gandi.net/",
+   "https://www.gandi.net/llms.txt",
+   "https://www.gandi.net/en/contracts/privacy-policy",
+   "https://www.gandi.net/en/trust-center",
+   "https://www.gandi.net/en/security",
+   "https://www.gandi.net/en/about-us",
+   "https://www.gandi.net/sitemap.xml",
+   "https://news.gandi.net/sitemaps.xml",
+   "https://www.gandi.net/sitemap_en-US.xml",
+   "https://www.gandi.net/sitemap_es.xml",
+   "https://www.gandi.net/sitemap_fr.xml",
+   "https://www.gandi.net/sitemap_ja.xml",
+   "https://www.gandi.net/sitemap_zh-Hans.xml",
+   "https://www.gandi.net/sitemap_zh-Hant.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.gandi.net/en/trust-center"
+ }
+}

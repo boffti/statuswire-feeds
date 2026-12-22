@@ -1,0 +1,48 @@
+{
+ "id": "flagsmith",
+ "domain": "flagsmith.com",
+ "sources": [
+  {
+   "url": "https://www.flagsmith.com/",
+   "read": "2026-12-21",
+   "sha256": "29bb297c3c4c0a5f57d12a8379189072b44b34eb9624571623d0c0c856340bd2",
+   "how": "home"
+  },
+  {
+   "url": "https://www.flagsmith.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "b32e4ab9f912bb91977b6b0aff7623d750af3de04bbf21a4a44874303c185720",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Flagsmith makes it easy to create and manage feature flags. Roll out, segment, and optimise. Stay secure with on-premise and private cloud hosting.",
+  "quote": "Flagsmith makes it easy to create and manage feature flags. Roll out, segment, and optimise. Stay secure with on-premise and private cloud hosting.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Flagsmith is a feature flag and remote configuration platform built for teams of any size, from startups to large enterprises.",
+  "quote": "Flagsmith is a feature flag and remote configuration platform built for teams of any size, from startups to large enterprises.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://flagsmith.com/",
+   "https://www.flagsmith.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://flagsmith.com/",
+   "https://www.flagsmith.com/llms.txt",
+   "https://trust.flagsmith.com/subprocessors",
+   "https://www.flagsmith.com/self-hosted",
+   "https://www.flagsmith.com/about-us"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.flagsmith.com/subprocessors"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "mastodon",
+ "domain": "mastodon.social",
+ "sources": [
+  {
+   "url": "https://mastodon.social/",
+   "read": "2026-12-21",
+   "sha256": "acf43d4a3bff148d0b312f3bfde3cbb6a447d3858e394dea2d5077796273d5b0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The original server of Mastodon, operated by Mastodon GmbH for the common good.",
+  "quote": "The original server of Mastodon, operated by Mastodon GmbH for the common good.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mastodon.social/",
+   "https://mastodon.social/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mastodon.social/",
+   "https://mastodon.social/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mastodon.social/",
+   "https://mastodon.social/llms.txt",
+   "https://mastodon.social/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

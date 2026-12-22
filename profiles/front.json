@@ -1,0 +1,160 @@
+{
+ "id": "front",
+ "domain": "front.com",
+ "sources": [
+  {
+   "url": "https://front.com/",
+   "read": "2026-12-21",
+   "sha256": "48c143b3bec8c421a199da2503289c8acc93a71ea64fac8b557758c104549e6d",
+   "how": "home"
+  },
+  {
+   "url": "https://front.com/legal/list-of-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "8a4a980e6b63c4c116242f55216fded81b0659767e83cd308cde5d3e2a57ef30",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Deliver exceptional service with Front, the platform where support, sales, operations, and AI agents come together to resolve complex customer work.",
+  "quote": "Deliver exceptional service with Front, the platform where support, sales, operations, and AI agents come together to resolve complex customer work.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://front.com/",
+   "https://front.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://front.com/",
+   "https://front.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Ably",
+   "catalog": "ably",
+   "from": "list",
+   "quote": "Ably Realtime Ltd. 9th Floor 107 Cheapside, London, United Kingdom, EC2V 6DN ably.com",
+   "source": 1
+  },
+  {
+   "name": "Algolia, Inc.",
+   "from": "list",
+   "quote": "Algolia, Inc. 3790 El Camino Real, Unit #518, Palo Alto, CA 94306 algolia.com",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. 410 Terry Avenue North Seattle, WA 98109 aws.amazon.com",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic PBC 548 Market St, PMB 90375, San Francisco, CA 94104 https://www.anthropic.com/",
+   "source": 1
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Azure by Microsoft Corporation, Inc. One Microsoft Way. Redmond, Washington 98052-6399 microsoft.com",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "ClickHouse, Inc. 601 Marshall St. Redwood City, CA 94063 clickhouse.com",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog, Inc. 620 8th Avenue, 45th Floor, New York, New York 10018 datadog.com",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "from": "list",
+   "quote": "Fastly, Inc. 475 Brannan St. #300. San Francisco, CA 94107 fastly.com",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "from": "list",
+   "quote": "Google, LLC 1600 Amphitheatre Parkway Mountain View, CA 94043, USA google.com",
+   "source": 1
+  },
+  {
+   "name": "Omni Analytics Inc.",
+   "from": "list",
+   "quote": "Omni Analytics Inc. 3130 20th St, Ste 308, San Francisco, CA 94110 omni.co",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, Inc. 3180 18th St. San Francisco, California 94110 openai.com",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid by Twilio, Inc.",
+   "from": "list",
+   "quote": "Sendgrid by Twilio, Inc. 101 Spear Street, First Floor, San Francisco, CA 94105 twilio.com",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake, Inc. 106 East Babcock Street, Suite 3A, Bozeman, Montana 59715 snowflake.com",
+   "source": 1
+  },
+  {
+   "name": "TypeSafe AI, Inc.",
+   "from": "list",
+   "quote": "TypeSafe AI, Inc. 255 California Street, #1300, San Francisco, CA 94117 https://typesafe.ai/",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "from": "list",
+   "quote": "Zapier 548 Market Street, #62411San Francisco, CA 94104-5401 https://zapier.com/",
+   "source": 1
+  },
+  {
+   "name": "The following entities control, are controlled by, or are under common control with FrontApp, Inc.",
+   "from": "list",
+   "quote": "The following entities control, are controlled by, or are under common control with FrontApp, Inc. Entity Name",
+   "source": 1
+  },
+  {
+   "name": "FrontApp, Inc.",
+   "from": "list",
+   "quote": "FrontApp, Inc. Technical and Operational Support for all Front Services.",
+   "source": 1
+  },
+  {
+   "name": "FrontApp Ireland Limited",
+   "from": "list",
+   "quote": "FrontApp Ireland Limited Customer Support Operations",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://front.com/legal/list-of-subprocessors"
+ }
+}

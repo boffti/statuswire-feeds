@@ -1,0 +1,46 @@
+{
+ "id": "saucelabs",
+ "domain": "saucelabs.com",
+ "sources": [
+  {
+   "url": "https://saucelabs.com/",
+   "read": "2026-12-21",
+   "sha256": "df0fd6b4847ee8c9d9ae65b797b0030a94f3b280b1140ce92f4d7b5a27154756",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Test web and mobile apps on 100,000+ real and virtual devices, on the most widely adopted browsers and operating systems. Now with AURA, agentic AI that writes, runs, and heals your tests.",
+  "quote": "Test web and mobile apps on 100,000+ real and virtual devices, on the most widely adopted browsers and operating systems. Now with AURA, agentic AI that writes, runs, and heals your tests.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://saucelabs.com/",
+   "https://saucelabs.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://saucelabs.com/",
+   "https://saucelabs.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://saucelabs.com/",
+   "https://saucelabs.com/llms.txt",
+   "https://saucelabs.com/doc/privacy-policy",
+   "https://trust.saucelabs.com/",
+   "https://saucelabs.com/about-us",
+   "https://saucelabs.com/sitemap.xml",
+   "https://saucelabs.com/doc/sub-processor-updates"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.saucelabs.com/"
+ }
+}

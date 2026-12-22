@@ -1,0 +1,51 @@
+{
+ "id": "savvycal",
+ "domain": "savvycal.com",
+ "sources": [
+  {
+   "url": "https://savvycal.com/",
+   "read": "2026-12-21",
+   "sha256": "3f508f04e0d73aa8df5e46be105d74bd1bddb0b265d263fed47b343644eef20c",
+   "how": "home"
+  },
+  {
+   "url": "https://savvycal.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "c666d3c60a247b50c5fcef22aea246669c5b1ff5546f59a3b3536d5d1f603303",
+   "how": "llms"
+  },
+  {
+   "url": "https://savvycal.com/security",
+   "read": "2026-12-21",
+   "sha256": "cd8fe776854cef89e1ce43a213bb9457df610ebc58ef8e04da1cb8bb0b0ac53d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "SavvyCal is a scheduling tool for sharing booking links. Invitees can overlay their own calendar on your link to find a time, and you control buffers, limits, and preferred times.",
+  "quote": "SavvyCal is a scheduling tool for sharing booking links. Invitees can overlay their own calendar on your link to find a time, and you control buffers, limits, and preferred times.",
+  "source": 0
+ },
+ "audience": {
+  "value": "SavvyCal is a scheduling link tool for individuals and small teams who meet with clients, customers, and prospects.",
+  "quote": "SavvyCal is a scheduling link tool for individuals and small teams who meet with clients, customers, and prospects.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://savvycal.com/",
+   "https://savvycal.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Hosted in the US Hosted on AWS in Virginia, with our database on Crunchy Bridge in AWS us-east.",
+   "source": 2
+  }
+ ],
+ "lists": {}
+}

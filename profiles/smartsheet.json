@@ -1,0 +1,538 @@
+{
+ "id": "smartsheet",
+ "domain": "smartsheet.com",
+ "sources": [
+  {
+   "url": "https://www.smartsheet.com/",
+   "read": "2026-12-21",
+   "sha256": "39ae0e9c77a2e597277b824fe1982a8729f98914bb5a25f3b9184593dacfe924",
+   "how": "home"
+  },
+  {
+   "url": "https://www.smartsheet.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "b64c060f905946b30f0b28c258a4482e04507350a32e8a25cd96b0d03ba9e760",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.smartsheet.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "e1dcd9ee4ef8766e8b2072a783e4ff4cd1c8ed6eefed2de7e580af46c10fabc9",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Smartsheet is the Execution Hub where people and AI get work done together, with the governance and visibility enterprises need.",
+  "quote": "Smartsheet is the Execution Hub where people and AI get work done together, with the governance and visibility enterprises need.",
+  "source": 0
+ },
+ "audience": {
+  "value": "It combines familiar spreadsheet-style grids with AI-powered automation, Gantt views, real-time dashboards, and intelligent insights — trusted by 85% of Fortune 500 companies and recognized as a Gartner Magic Quadrant leader.\"",
+  "quote": "It combines familiar spreadsheet-style grids with AI-powered automation, Gantt views, real-time dashboards, and intelligent insights — trusted by 85% of Fortune 500 companies and recognized as a Gartner Magic Quadrant leader.\"",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://smartsheet.com/",
+   "https://www.smartsheet.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting provider of internal tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting provider of internal tools United States",
+   "source": 2
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Internal generative AI provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC Internal generative AI provider United States",
+   "source": 2
+  },
+  {
+   "name": "Atlassian Pty Ltd.",
+   "catalog": "atlassian",
+   "purpose": "Internal team documentation repository",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd. Internal team documentation repository United States",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Staff communication and workplace tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Staff communication and workplace tools United States",
+   "source": 2
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support tools and team communication services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer support tools and team communication services United States",
+   "source": 2
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data analysis and warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Inc. Data analysis and warehouse United States",
+   "source": 2
+  },
+  {
+   "name": "TaskUs, Inc.",
+   "purpose": "Customer support services provider",
+   "location": "Philippines",
+   "from": "list",
+   "quote": "TaskUs, Inc. Customer support services provider Philippines",
+   "source": 2
+  },
+  {
+   "name": "UiPath, Inc.",
+   "purpose": "Robotic processing automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "UiPath, Inc. Robotic processing automation United States",
+   "source": 2
+  },
+  {
+   "name": "Ujwal Inc.",
+   "purpose": "Customer support services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ujwal Inc. Customer support services provider United States",
+   "source": 2
+  },
+  {
+   "name": "Unbabel Inc.",
+   "purpose": "Customer support translation services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Unbabel Inc. Customer support translation services United States",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting services provider United States",
+   "source": 2
+  },
+  {
+   "name": "Amplitude Inc.",
+   "purpose": "Customer support and application onboarding services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude Inc. Customer support and application onboarding services United States",
+   "source": 2
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Data analysis and warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Databricks, Inc. Data analysis and warehouse United States",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Hosting services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Hosting services provider United States",
+   "source": 2
+  },
+  {
+   "name": "MessageBird B.V.",
+   "catalog": "messagebird",
+   "purpose": "Processes and delivers email",
+   "location": "United States",
+   "from": "list",
+   "quote": "MessageBird B.V. Processes and delivers email United States",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Generative AI services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Generative AI services provider United States",
+   "source": 2
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer support services provider United States",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Automated image tagging services Customer Choice - Asset hosting provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Automated image tagging services Customer Choice - Asset hosting provider United States",
+   "source": 2
+  },
+  {
+   "name": "Blitline LLC",
+   "purpose": "File conversion functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Blitline LLC File conversion functionality United States",
+   "source": 2
+  },
+  {
+   "name": "Castle Global",
+   "purpose": "Logo recognition services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Castle Global Logo recognition services United States",
+   "source": 2
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "purpose": "Content delivery network",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fastly, Inc. Content delivery network United States",
+   "source": 2
+  },
+  {
+   "name": "Idera, Inc.",
+   "purpose": "Insights functionality and file uploading services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Idera, Inc. Insights functionality and file uploading services United States",
+   "source": 2
+  },
+  {
+   "name": "Monotype Imaging Holdings Inc.",
+   "purpose": "Font rendering",
+   "location": "United States",
+   "from": "list",
+   "quote": "Monotype Imaging Holdings Inc. Font rendering United States",
+   "source": 2
+  },
+  {
+   "name": "Mux, Inc.",
+   "catalog": "mux",
+   "purpose": "Video transcoding",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mux, Inc. Video transcoding United States",
+   "source": 2
+  },
+  {
+   "name": "One More Cloud, Inc.",
+   "purpose": "Search functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "One More Cloud, Inc. Search functionality United States",
+   "source": 2
+  },
+  {
+   "name": "Transloadit Limited",
+   "purpose": "Upload service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Transloadit Limited Upload service United States",
+   "source": 2
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Processes and delivers emails",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. Processes and delivers emails United States",
+   "source": 2
+  },
+  {
+   "name": "Zencoder, Inc.",
+   "purpose": "Video conversions",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zencoder, Inc. Video conversions United States",
+   "source": 2
+  },
+  {
+   "name": "CI Hub GmbH",
+   "purpose": "Customer Choice - Integrations tool",
+   "location": "Germany",
+   "from": "list",
+   "quote": "CI Hub GmbH Customer Choice - Integrations tool Germany",
+   "source": 2
+  },
+  {
+   "name": "Design Huddle LLC",
+   "purpose": "Customer Choice - Design tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Design Huddle LLC Customer Choice - Design tool United States",
+   "source": 2
+  },
+  {
+   "name": "PrintUI, Inc.",
+   "purpose": "Customer Choice - InDesign server",
+   "location": "United States",
+   "from": "list",
+   "quote": "PrintUI, Inc. Customer Choice - InDesign server United States",
+   "source": 2
+  },
+  {
+   "name": "Storyteq B.V.",
+   "purpose": "Customer Choice - Template tool",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Storyteq B.V. Customer Choice - Template tool Netherlands",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting services provider",
+   "location": "United States & Australia",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting services provider United States & Australia",
+   "source": 2
+  },
+  {
+   "name": "Catamorphic, Co.",
+   "purpose": "Feature flags management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Catamorphic, Co. Feature flags management United States",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting services provider",
+   "location": "Germany & Ireland",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting services provider Germany & Ireland",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting services provider",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting services provider Australia",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Hosting services provider",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Google LLC Hosting services provider Australia",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Generative AI services provider",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Microsoft Corporation Generative AI services provider Australia",
+   "source": 2
+  },
+  {
+   "name": "MessageBird B.V.",
+   "catalog": "messagebird",
+   "purpose": "Processes and delivers emails",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "MessageBird B.V. Processes and delivers emails Ireland",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Generative AI services provider",
+   "location": "France, Sweden, & Switzerland",
+   "from": "list",
+   "quote": "Microsoft Corporation Generative AI services provider France, Sweden, & Switzerland",
+   "source": 2
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data analysis and warehouse",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Snowflake Inc. Data analysis and warehouse Germany",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "AWS Bedrock provides hosting services for machine learning and AI services that process Beta Content in connection with Smartsheet’s Beta and Early Adopter Program Features. These AI features may ingest, analyze, visualize data, and create formulas from natural language inputs, or assist users with Smartsheet functionality.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. AWS Bedrock provides hosting services for machine learning and AI services that process Beta Content in connection with Smartsheet’s Beta and Early Adopter Program Features. These AI features may ingest, analyze, visualize data, and create formulas from natural language inputs, or assist users with Smartsheet functionality. United States",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google Vertex AI provides hosting services for machine learning and AI services that process Beta Content in connection with Smartsheet’s Beta and Early Adopter Program Features.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Google Vertex AI provides hosting services for machine learning and AI services that process Beta Content in connection with Smartsheet’s Beta and Early Adopter Program Features. United States",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Azure OpenAI processes Beta Content in connection with Smartsheet’s Beta and Early Adopter Program Features. These AI features may ingest, analyze, visualize data, and create formulas from natural language inputs, or assist users with Smartsheet functionality.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Azure OpenAI processes Beta Content in connection with Smartsheet’s Beta and Early Adopter Program Features. These AI features may ingest, analyze, visualize data, and create formulas from natural language inputs, or assist users with Smartsheet functionality. United States",
+   "source": 2
+  },
+  {
+   "name": "Agile Management Experts",
+   "purpose": "Agile Management Experts",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Agile Management Experts Optional - Professional services provider. Germany",
+   "source": 2
+  },
+  {
+   "name": "CloudWave Inc.",
+   "purpose": "CloudWave Inc.",
+   "location": "United States & India",
+   "from": "list",
+   "quote": "CloudWave Inc. Optional - Professional services provider. United States & India",
+   "source": 2
+  },
+  {
+   "name": "Comture Corporation",
+   "purpose": "Comture Corporation",
+   "location": "Japan",
+   "from": "list",
+   "quote": "Comture Corporation Optional - Professional services provider. Japan",
+   "source": 2
+  },
+  {
+   "name": "Concentrix Catalyst Pty. Ltd.",
+   "purpose": "Concentrix Catalyst Pty. Ltd.",
+   "location": "Australia & Mexico",
+   "from": "list",
+   "quote": "Concentrix Catalyst Pty. Ltd. Optional - Professional services provider. Australia & Mexico",
+   "source": 2
+  },
+  {
+   "name": "Concentrix CVG Customer Management Group Inc.",
+   "purpose": "Concentrix CVG Customer Management Group Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Concentrix CVG Customer Management Group Inc. Optional - Professional services provider United States",
+   "source": 2
+  },
+  {
+   "name": "DigitalRadius LLC",
+   "purpose": "DigitalRadius LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "DigitalRadius LLC Optional - Professional services provider. United States",
+   "source": 2
+  },
+  {
+   "name": "Invoka Consulting Limited",
+   "purpose": "Invoka Consulting Limited",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Invoka Consulting Limited Optional - Professional services provider. United Kingdom",
+   "source": 2
+  },
+  {
+   "name": "Optimum Consultancy Services, LLC",
+   "purpose": "Optimum Consultancy Services, LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "Optimum Consultancy Services, LLC Optional - Professional services provider. United States",
+   "source": 2
+  },
+  {
+   "name": "Prime Consulting Group Solutions",
+   "purpose": "Prime Consulting Group Solutions",
+   "location": "United States",
+   "from": "list",
+   "quote": "Prime Consulting Group Solutions Optional - Professional services provider. United States",
+   "source": 2
+  },
+  {
+   "name": "Project Plan Services",
+   "purpose": "Project Plan Services",
+   "location": "United States & United Kingdom",
+   "from": "list",
+   "quote": "Project Plan Services Optional - Professional services provider. United States & United Kingdom",
+   "source": 2
+  },
+  {
+   "name": "Protiviti Inc.",
+   "purpose": "Protiviti Inc.",
+   "location": "United States & Bulgaria",
+   "from": "list",
+   "quote": "Protiviti Inc. Optional - Professional services provider. United States & Bulgaria",
+   "source": 2
+  },
+  {
+   "name": "Servicios y Sistemas Tecnologicos para la Construccion SA de CV",
+   "purpose": "Servicios y Sistemas Tecnologicos para la Construccion SA de CV",
+   "location": "Mexico",
+   "from": "list",
+   "quote": "Servicios y Sistemas Tecnologicos para la Construccion SA de CV Optional - Professional services provider. Mexico",
+   "source": 2
+  },
+  {
+   "name": "Sevan Multi-Site Solutions, Inc.",
+   "purpose": "Sevan Multi-Site Solutions, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sevan Multi-Site Solutions, Inc. Optional - Professional services provider. United States",
+   "source": 2
+  },
+  {
+   "name": "SoftwareX",
+   "purpose": "SoftwareX",
+   "location": "United States",
+   "from": "list",
+   "quote": "SoftwareX Optional - Professional services provider. United States",
+   "source": 2
+  },
+  {
+   "name": "Xpanxion, LLC",
+   "purpose": "Xpanxion, LLC",
+   "location": "United States, United Kingdom, & Philippines",
+   "from": "list",
+   "quote": "Xpanxion, LLC Optional - Professional services provider. United States, United Kingdom, & Philippines",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://www.smartsheet.com/trust/security",
+  "subprocessors": "https://www.smartsheet.com/legal/subprocessors"
+ }
+}

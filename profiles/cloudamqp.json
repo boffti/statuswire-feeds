@@ -1,0 +1,41 @@
+{
+ "id": "cloudamqp",
+ "domain": "cloudamqp.com",
+ "sources": [
+  {
+   "url": "https://www.cloudamqp.com/",
+   "read": "2026-12-21",
+   "sha256": "ef06f9a049df2dd6cc01d8eb9e79c5248ef3639648dfc545903c5488f86dea72",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Managed RabbitMQ servers hosted in the cloud. Decouple your applications with the speed of CloudAMQP, a highly available message queuing service.",
+  "quote": "Managed RabbitMQ servers hosted in the cloud. Decouple your applications with the speed of CloudAMQP, a highly available message queuing service.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudamqp.com/",
+   "https://www.cloudamqp.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudamqp.com/",
+   "https://www.cloudamqp.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudamqp.com/",
+   "https://www.cloudamqp.com/llms.txt",
+   "https://www.cloudamqp.com/about/",
+   "https://www.cloudamqp.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

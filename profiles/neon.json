@@ -1,0 +1,50 @@
+{
+ "id": "neon",
+ "domain": "neon.tech",
+ "moved": "neon.com",
+ "sources": [
+  {
+   "url": "https://neon.com/",
+   "read": "2026-12-21",
+   "sha256": "46b7858ce28de48da4889206cf8ae28d5871ca09292a0f41c2176a2f0fab50dc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The backend for apps and agents. Build with Lakebase Postgres, Auth, Functions, Storage, and an AI Gateway: instant, branchable, serverless.",
+  "quote": "The backend for apps and agents. Build with Lakebase Postgres, Auth, Functions, Storage, and an AI Gateway: instant, branchable, serverless.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://neon.tech/",
+   "https://neon.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://neon.tech/",
+   "https://neon.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://neon.tech/",
+   "https://neon.com/llms.txt",
+   "https://neon.com/security",
+   "https://trust.neon.com/?itemUid=4064ac33-7b48-407b-aed7-ce02971d1ec1",
+   "https://neon.com/about-us",
+   "https://neon.com/sitemap.xml",
+   "https://neon.com/blog-sitemap.xml",
+   "https://neon.com/sitemap-postgres.xml",
+   "https://neon.com/sitemap-0.xml",
+   "https://neon.com/subscribe-to-subprocessors"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.neon.com/?itemUid=4064ac33-7b48-407b-aed7-ce02971d1ec1"
+ }
+}

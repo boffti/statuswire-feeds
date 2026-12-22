@@ -1,0 +1,117 @@
+{
+ "id": "mural",
+ "domain": "mural.co",
+ "sources": [
+  {
+   "url": "https://www.mural.co/",
+   "read": "2026-12-21",
+   "sha256": "487a320f511a3c9825a48b911446623aa15bd6eb34d1a09a0013bf256912cb0e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mural.co/terms/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "dba75a7a47ba3e3bb653841495381285a000702828e74054d6afb137827d8829",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Boost team collaboration and innovation with Mural, the AI-powered visual workspace. Plan, strategize, and execute projects seamlessly on one intuitive tool.",
+  "quote": "Boost team collaboration and innovation with Mural, the AI-powered visual workspace. Plan, strategize, and execute projects seamlessly on one intuitive tool.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mural.co/",
+   "https://www.mural.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mural.co/",
+   "https://www.mural.co/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud Service Provider",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "from": "list",
+   "quote": "Databricks Inc. Data Intelligence platform for in-app and service reports.",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran Cloud Based Connector and Data Centralization Services",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud Service Provider",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "from": "list",
+   "quote": "MongoDB, Inc Cloud database Service Production Database",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce Cloud Cloud-based Customer Support Services",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio Inc, dba “Segment”",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "from": "list",
+   "quote": "Pendo Product Experience and Product Analytics",
+   "source": 1
+  },
+  {
+   "name": "Teamwork",
+   "catalog": "teamwork",
+   "from": "list",
+   "quote": "Teamwork Assessment Resources",
+   "source": 1
+  },
+  {
+   "name": "LUMA Institute, LLC",
+   "from": "list",
+   "quote": "LUMA Institute, LLC is a wholly-owned subsidiary of Tactivos, Inc. d/b/a Mural.",
+   "source": 1
+  },
+  {
+   "name": "The Mural name and logo are trademarks of Tactivos, Inc.",
+   "from": "list",
+   "quote": "The Mural name and logo are trademarks of Tactivos, Inc. dba Mural. © 2025 Mural. All rights reserved.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.mural.co/terms/subprocessors"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "pagarme",
+ "domain": "pagar.me",
+ "sources": [
+  {
+   "url": "https://www.pagar.me/",
+   "read": "2026-12-21",
+   "sha256": "40ad06070e033d27b7007c2959061e5d87979afa8d361aab6e900f53375e96e2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "No Pagar.me, conectamos milhares de sites e aplicativos a toda a cadeia de pagamentos e tiramos a complexidade de vender online.",
+  "quote": "No Pagar.me, conectamos milhares de sites e aplicativos a toda a cadeia de pagamentos e tiramos a complexidade de vender online.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pagar.me/",
+   "https://www.pagar.me/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pagar.me/",
+   "https://www.pagar.me/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pagar.me/",
+   "https://www.pagar.me/llms.txt",
+   "https://www.pagar.me/sitemap.xml",
+   "https://www.pagar.me/sitemap-pages.xml",
+   "https://www.pagar.me/sitemap-ofertas.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,55 @@
+{
+ "id": "signnow",
+ "domain": "signnow.com",
+ "sources": [
+  {
+   "url": "https://www.signnow.com/",
+   "read": "2026-12-21",
+   "sha256": "2078157c3e903973af5259994d1b315cc61b3fd18872a5518babc22364718fb1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Sign documents with airSlate SignNow’s legally-binding eSignature trusted by millions. Enjoy a seamless online signature experience anytime, anywhere, on any device.",
+  "quote": "Sign documents with airSlate SignNow’s legally-binding eSignature trusted by millions. Enjoy a seamless online signature experience anytime, anywhere, on any device.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Sign documents with airSlate SignNow’s legally-binding eSignature trusted by millions.",
+  "quote": "Sign documents with airSlate SignNow’s legally-binding eSignature trusted by millions.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://signnow.com/",
+   "https://www.signnow.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://signnow.com/",
+   "https://www.signnow.com/llms.txt",
+   "https://www.signnow.com/privacy_notice",
+   "https://www.signnow.com/trust",
+   "https://www.signnow.com/integrations/category/security",
+   "https://www.signnow.com/about",
+   "https://www.signnow.com/sitemap.xml",
+   "https://www.signnow.com/me/me_signnow_sitemap.xml",
+   "https://www.signnow.com/sitemap_alternative_page.xml",
+   "https://www.signnow.com/sitemap_feature_page.xml",
+   "https://www.signnow.com/sitemap_landing_page.xml",
+   "https://www.signnow.com/sitemap_single_page_register.xml",
+   "https://www.signnow.com/sitemap_api_alternative_page.xml",
+   "https://www.signnow.com/sitemap_solutions_hippa_pages.xml",
+   "https://www.signnow.com/sitemap_api_isv_pages.xml",
+   "https://www.signnow.com/sitemap_integration_page.xml",
+   "https://www.signnow.com/sitemap_api_developers_page.xml",
+   "https://www.signnow.com/sitemap_trust_pages.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.signnow.com/trust"
+ }
+}

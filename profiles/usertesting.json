@@ -1,0 +1,93 @@
+{
+ "id": "usertesting",
+ "domain": "usertesting.com",
+ "sources": [
+  {
+   "url": "https://www.usertesting.com/",
+   "read": "2026-12-21",
+   "sha256": "16068561e10311c9566cb29b5a84b6c873e784fd1d98d0f7c6bd9042839fadf5",
+   "how": "home"
+  },
+  {
+   "url": "https://www.usertesting.com/testapic-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "8eb24ca1d0d1e8b753570383491425ac35df72b9a169492dd82048aac24b891e",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Improve digital, product, and customer experience decisions with real human insights from UserTesting’s platform.",
+  "quote": "Improve digital, product, and customer experience decisions with real human insights from UserTesting’s platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://usertesting.com/",
+   "https://www.usertesting.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://usertesting.com/",
+   "https://www.usertesting.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Data Center and Computing Service Provider",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Google Cloud Platform Data Center and Computing Service Provider Europe",
+   "source": 1
+  },
+  {
+   "name": "OVH",
+   "purpose": "DNS Management",
+   "location": "Europe",
+   "from": "list",
+   "quote": "OVH DNS Management Europe",
+   "source": 1
+  },
+  {
+   "name": "Google Analytics",
+   "purpose": "Tracking technology to improve user experience",
+   "location": "North America/Europe",
+   "from": "list",
+   "quote": "Google Analytics Tracking technology to improve user experience North America/Europe",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Video meeting tool, used in moderated tests",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Zoom Video meeting tool, used in moderated tests Europe",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Ticketing tool used for support",
+   "location": "North America/Europe",
+   "from": "list",
+   "quote": "Zendesk Ticketing tool used for support North America/Europe",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management (CRM) platform",
+   "location": "North America",
+   "from": "list",
+   "quote": "Salesforce Customer relationship management (CRM) platform North America",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.usertesting.com/testapic-subprocessors"
+ }
+}

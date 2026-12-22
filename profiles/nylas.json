@@ -1,0 +1,448 @@
+{
+ "id": "nylas",
+ "domain": "nylas.com",
+ "sources": [
+  {
+   "url": "https://www.nylas.com/",
+   "read": "2026-12-21",
+   "sha256": "0e5afbe2f8fb2520d206fc2a1793ba5488eb51b1e869e38d18a249b42f4db8bf",
+   "how": "home"
+  },
+  {
+   "url": "https://www.nylas.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "764412cacfd7672987fa5a1ae466894b40e8d1e1b0af85b37bc79f0c26cbe34e",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.nylas.com/security/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "3d55c0bfbd2576a69c6a734fcaf7d5036523fd3da62e292c198473a77d5a640d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Nylas API lets you integrate with 250+ email, calendar and meeting providers (including Gmail, Microsoft, IMAP, Zoom and others) in 5 minutes. We also provide agent accounts for giving unique identities to your AI Agents under the same API platform.",
+  "quote": "Nylas API lets you integrate with 250+ email, calendar and meeting providers (including Gmail, Microsoft, IMAP, Zoom and others) in 5 minutes. We also provide agent accounts for giving unique identities to your AI Agents under the same API platform.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Nylas is a communications API platform for developers.",
+  "quote": "Nylas is a communications API platform for developers.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nylas.com/",
+   "https://www.nylas.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud Infrastructure",
+   "location": "United States, Ireland",
+   "from": "list",
+   "quote": "Amazon Web Services Name, email, IP address Cloud Infrastructure United States, Ireland",
+   "source": 2
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Cloud Infrastructure",
+   "location": "United States, United Kingdom",
+   "from": "list",
+   "quote": "Google Cloud Platform Name, email, IP address Cloud Infrastructure United States, United Kingdom",
+   "source": 2
+  },
+  {
+   "name": "Anecdotes",
+   "purpose": "Vendor Management & Trust Center",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anecdotes Name, email Vendor Management & Trust Center NA* United States Customers, Prospects, Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI model for Nylas MCP server",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Name, email+ AI model for Nylas MCP server Nylas Dashboard United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Apollo",
+   "catalog": "apollo",
+   "purpose": "Lead Generation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Apollo Name, email Lead Generation Nylas Website Dashboard United States Prospects",
+   "source": 2
+  },
+  {
+   "name": "AssemblyAI",
+   "catalog": "assemblyai",
+   "purpose": "Speech to Text Transcription",
+   "location": "United States, European Union (EU)",
+   "from": "list",
+   "quote": "AssemblyAI Name, Meeting Transcripts Speech to Text Transcription Notetaker United States, European Union (EU) Customers",
+   "source": 2
+  },
+  {
+   "name": "Atlassian Pty Ltd",
+   "catalog": "atlassian",
+   "purpose": "Project Management / Ticket Desk",
+   "location": "United States, Germany, Ireland, Singapore, and Australia",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd Name, email Project Management / Ticket Desk NA* United States, Germany, Ireland, Singapore, and Australia Customers",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "CDN, Hosting Provider and Web Application Firewall",
+   "location": "United States, Luxembourg",
+   "from": "list",
+   "quote": "Cloudflare IP address, email, name+ CDN, Hosting Provider and Web Application Firewall All Nylas Products** United States, Luxembourg Customers",
+   "source": 2
+  },
+  {
+   "name": "Coralogix",
+   "purpose": "Log Management",
+   "location": "United States, Ireland",
+   "from": "list",
+   "quote": "Coralogix IP address, email Log Management All Nylas Products** United States, Ireland Customers",
+   "source": 2
+  },
+  {
+   "name": "Cyberhaven",
+   "purpose": "Security Monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cyberhaven Name, email, IP address Security Monitoring NA* United States Customers, Prospects, Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Discourse",
+   "purpose": "Forum Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Discourse Name, email Forum Hosting NA* United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "CDN, Web Application Firewall / DDoS Protection",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Fastly IP address CDN, Web Application Firewall / DDoS Protection All Nylas Products** United States, EU Customers",
+   "source": 2
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data Management",
+   "location": "United States (US), Canada, European Union (EU), United Kingdom (UK), and Asia-Pacific (APAC) regions",
+   "from": "list",
+   "quote": "Fivetran Name, email Data Management All Nylas Products** United States (US), Canada, European Union (EU), United Kingdom (UK), and Asia-Pacific (APAC) regions Customers",
+   "source": 2
+  },
+  {
+   "name": "Glean",
+   "purpose": "Enterprise AI for internal productivity",
+   "location": "United States",
+   "from": "list",
+   "quote": "Glean Name, email Enterprise AI for internal productivity NA* United States Customers, Prospects",
+   "source": 2
+  },
+  {
+   "name": "Gong.io",
+   "catalog": "gong",
+   "purpose": "Communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gong.io Name, email, video Communications NA* United States Customers, Prospects",
+   "source": 2
+  },
+  {
+   "name": "Google",
+   "purpose": "API",
+   "location": "United States, United Kingdom",
+   "from": "list",
+   "quote": "Google Name, email, IP address API All Nylas products** United States, United Kingdom Customers",
+   "source": 2
+  },
+  {
+   "name": "Google",
+   "purpose": "Communications and Documentation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Name, email Communications and Documentation NA* United States Customers, Prospects, Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Google Gemini",
+   "purpose": "Product Enhancement & Productivity",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Gemini Name, email Product Enhancement & Productivity Nylas Notetaker and Internal Use United States Customers, Prospects, Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Google SecOps",
+   "purpose": "Security Monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google SecOps Email, IP address Security Monitoring NA* United States Customers, Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Gravitational (Teleport)",
+   "catalog": "teleport",
+   "purpose": "Access Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gravitational (Teleport) Name, email, IP address Access Management All Nylas products** United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Inkeep",
+   "purpose": "Chatbot Assistant",
+   "location": "United States",
+   "from": "list",
+   "quote": "Inkeep Name, email, phone number, address, IP address Chatbot Assistant All Nylas Products** United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Communications",
+   "location": "United States, Germany",
+   "from": "list",
+   "quote": "Hubspot Name, email Communications NA* United States, Germany Customers, Prospects",
+   "source": 2
+  },
+  {
+   "name": "Ketch",
+   "catalog": "ketch",
+   "purpose": "Cookie Consent Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ketch Cookies, consent Cookie Consent Management Nylas Website, Dashboard United States Customers, Prospects, Website Visitors",
+   "source": 2
+  },
+  {
+   "name": "Kickbox",
+   "purpose": "Email Verification",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kickbox Email Email Verification Nylas Website United States Customers, Prospects",
+   "source": 2
+  },
+  {
+   "name": "Looker",
+   "purpose": "Business Intelligence",
+   "location": "United States",
+   "from": "list",
+   "quote": "Looker IP address Business Intelligence All Nylas Products** United States Customers",
+   "source": 2
+  },
+  {
+   "name": "MadKudu",
+   "purpose": "Sales Enablement",
+   "location": "United States",
+   "from": "list",
+   "quote": "MadKudu Name, Email Sales Enablement Nylas Website, Dashboard United States Prospects, Customers, Website Visitors",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Email Communications Scheduler United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "API",
+   "location": "United States, Ireland",
+   "from": "list",
+   "quote": "Microsoft Name, email, IP address API All Nylas Products** United States, Ireland Customers",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Productivity",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Name, email, IP Productivity Internal Use United States Customers, Prospects, Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Orca Security",
+   "purpose": "Security Monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Orca Security Email address, IP address Security Monitoring All Nylas Products** United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Ordway",
+   "purpose": "Billing & Subscription Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ordway Name, email, billing address, IP address Billing & Subscription Management Nylas Dashboard (paid customers) United States Customers",
+   "source": 2
+  },
+  {
+   "name": "PandaDoc",
+   "catalog": "pandadoc",
+   "purpose": "Electronic Document Signing",
+   "location": "United States",
+   "from": "list",
+   "quote": "PandaDoc Name, email Electronic Document Signing NA* United States Customers",
+   "source": 2
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog Name, email, IP address Analytics Nylas Website, Dashboard United States Customers, Prospects",
+   "source": 2
+  },
+  {
+   "name": "Recurly Inc.",
+   "catalog": "recurly",
+   "purpose": "Billing",
+   "location": "United States, Belgium, Germany",
+   "from": "list",
+   "quote": "Recurly Inc. Name, email, Billing Address, IP address Billing Nylas Dashboard (paid customers) United States, Belgium, Germany Customers",
+   "source": 2
+  },
+  {
+   "name": "Rootly, Inc.",
+   "catalog": "rootly",
+   "purpose": "Incident Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rootly, Inc. Name, email, IP address Incident Management All Nylas Products** United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Communication & Collaboration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Name, email Communication & Collaboration NA* United States Customers, Prospects, Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Spekit",
+   "purpose": "Sales Enablement",
+   "location": "United States",
+   "from": "list",
+   "quote": "Spekit Name, email Sales Enablement NA* United States Customers, Prospects",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Name, email, Billing Address, IP address Payment Processor Dashboard United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Temporal",
+   "catalog": "temporal",
+   "purpose": "Workflow Orchestration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Temporal Email Workflow Orchestration NA* United States Customers",
+   "source": 2
+  },
+  {
+   "name": "Tropic",
+   "purpose": "Procurement",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tropic Name, email Procurement NA* United States Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Twilio Segment",
+   "catalog": "twilio",
+   "purpose": "Customer Data Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Segment Name, email Customer Data Platform Nylas Website, Dashboard United States Customers, Prospects",
+   "source": 2
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Hosting Provider",
+   "location": "Global",
+   "from": "list",
+   "quote": "Vercel Name, email, Organization Name, Billing Address, IP address Hosting Provider Nylas Dashboard Global Customers",
+   "source": 2
+  },
+  {
+   "name": "Vitally",
+   "purpose": "Customer Data Platform",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Vitally Name, email Customer Data Platform NA* United States, EU Customers",
+   "source": 2
+  },
+  {
+   "name": "Whistic",
+   "purpose": "Vendor Management & Trust Center",
+   "location": "United States",
+   "from": "list",
+   "quote": "Whistic Name, email Vendor Management & Trust Center NA* United States Customers, Prospects, Suppliers",
+   "source": 2
+  },
+  {
+   "name": "Woopra",
+   "catalog": "woopra",
+   "purpose": "Analytics",
+   "location": "France, Germany",
+   "from": "list",
+   "quote": "Woopra Name, email, IP address Analytics Dashboard France, Germany Customers",
+   "source": 2
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Support",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Zendesk Name, email, IP address Customer Support NA* United States, EU Customers",
+   "source": 2
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Webinars",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Zoom Name, email Webinars NA* United States, EU Customer, Prospects, Webinar Attendees",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.nylas.com/security/subprocessors/"
+ }
+}

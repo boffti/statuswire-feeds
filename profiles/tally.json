@@ -1,0 +1,44 @@
+{
+ "id": "tally",
+ "domain": "tally.so",
+ "sources": [
+  {
+   "url": "https://tally.so/",
+   "read": "2026-12-21",
+   "sha256": "eabc4d7666508b9650236c16ae80aea9353b75a785fbb4c1f9235bd7d5b65447",
+   "how": "home"
+  },
+  {
+   "url": "https://tally.so/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "d9c2921edd28f9c4ca069b3ee24c63820d536fce5e51bdf698bf075b61bf7ac2",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed.",
+  "quote": "The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed.",
+  "source": 0
+ },
+ "audience": {
+  "value": "It’s powerful, flexible, and loved by creators, startups, and modern teams.",
+  "quote": "It’s powerful, flexible, and loved by creators, startups, and modern teams.",
+  "source": 1
+ },
+ "kind": {
+  "value": "ProductivityApplication",
+  "quote": "ProductivityApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tally.so/",
+   "https://tally.so/llms.txt",
+   "https://tally.so/help/terms-and-privacy",
+   "https://tally.so/about",
+   "https://tally.so/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,49 @@
+{
+ "id": "chainguard",
+ "domain": "chainguard.dev",
+ "sources": [
+  {
+   "url": "https://www.chainguard.dev/",
+   "read": "2026-12-21",
+   "sha256": "4393f0d169cd9175223599f913b49f6925db14c0691fc315acb76d0e7ef77f83",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Chainguard provides trusted open source that eliminates malware and vulnerability risk across your containers, dependencies, CI/CD actions, and AI agent skills.",
+  "quote": "Chainguard provides trusted open source that eliminates malware and vulnerability risk across your containers, dependencies, CI/CD actions, and AI agent skills.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://chainguard.dev/",
+   "https://www.chainguard.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://chainguard.dev/",
+   "https://www.chainguard.dev/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://chainguard.dev/",
+   "https://www.chainguard.dev/llms.txt",
+   "https://www.chainguard.dev/legal/privacy-notice",
+   "https://security.chainguard.dev/",
+   "https://www.chainguard.dev/about-us",
+   "https://www.chainguard.dev/sitemap.xml",
+   "https://www.chainguard.dev/md/sitemaps/sitemap-unchained-agent",
+   "https://www.chainguard.dev/md/sitemaps/sitemap-compare-agent",
+   "https://www.chainguard.dev/md/sitemaps/sitemap-supply-chain-security-101-agent",
+   "https://www.chainguard.dev/docs/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://security.chainguard.dev/"
+ }
+}

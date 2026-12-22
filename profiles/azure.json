@@ -1,0 +1,51 @@
+{
+ "id": "azure",
+ "domain": "azure.microsoft.com",
+ "sources": [
+  {
+   "url": "https://azure.microsoft.com/en-us",
+   "read": "2026-12-21",
+   "sha256": "5637ce479df8c35243282622681803437948b515dc3542e61a7d0e3fbaad7ad9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Invent with purpose, realize cost savings, and make your organization more efficient with Microsoft Azure’s open and flexible cloud computing platform.",
+  "quote": "Invent with purpose, realize cost savings, and make your organization more efficient with Microsoft Azure’s open and flexible cloud computing platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://azure.microsoft.com/",
+   "https://azure.microsoft.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://azure.microsoft.com/",
+   "https://azure.microsoft.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://azure.microsoft.com/",
+   "https://azure.microsoft.com/llms.txt",
+   "https://azure.microsoft.com/sitemap/sitemap_index.xml",
+   "https://azure.microsoft.com/en-us/blog/sitemap_index.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_en-au.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_en-ca.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_en-gb.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_en-in.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_en-us.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_cs-cz.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_da-dk.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_de-de.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_es-es.xml",
+   "https://azure.microsoft.com/sitemap/sitemap_es-mx.xml"
+  ]
+ },
+ "lists": {}
+}

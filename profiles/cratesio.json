@@ -1,0 +1,34 @@
+{
+ "id": "cratesio",
+ "domain": "crates.io",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://crates.io/",
+   "https://www.crates.io/"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://crates.io/",
+   "https://www.crates.io/"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://crates.io/",
+   "https://www.crates.io/"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://crates.io/",
+   "https://www.crates.io/"
+  ]
+ },
+ "lists": {}
+}

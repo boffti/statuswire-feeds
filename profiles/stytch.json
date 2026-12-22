@@ -1,0 +1,42 @@
+{
+ "id": "stytch",
+ "domain": "stytch.com",
+ "sources": [
+  {
+   "url": "https://stytch.com/",
+   "read": "2026-12-21",
+   "sha256": "c7e3b6a610be3a18709f1280d25fdafbb1a3a40e3211e8dade451e6456122765",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "APIs and SDKs to integrate authentication and security into your app.",
+  "quote": "APIs and SDKs to integrate authentication and security into your app.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stytch.com/",
+   "https://stytch.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stytch.com/",
+   "https://stytch.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stytch.com/",
+   "https://stytch.com/llms.txt",
+   "https://stytch.com/sitemap_index.xml",
+   "https://www.stytch.com/sitemap.xml",
+   "https://www.stytch.com/docs/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

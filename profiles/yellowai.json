@@ -1,0 +1,53 @@
+{
+ "id": "yellowai",
+ "domain": "yellow.ai",
+ "sources": [
+  {
+   "url": "https://yellow.ai/",
+   "read": "2026-12-21",
+   "sha256": "c110c0bae6d35947ac6e0f1e457d1c258f0e8d1d67f0c7e81bfad476be349357",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Enterprise AI agents powered by 15+ LLMs. Eliminates the trade-off between quality, cost and scale. Experience now.",
+  "quote": "Enterprise AI agents powered by 15+ LLMs. Eliminates the trade-off between quality, cost and scale. Experience now.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://yellow.ai/",
+   "https://yellow.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://yellow.ai/",
+   "https://yellow.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://yellow.ai/",
+   "https://yellow.ai/llms.txt",
+   "https://yellow.ai/privacy-policy/",
+   "https://yellow.ai/about-us/",
+   "https://yellow.ai/sitemap.xml",
+   "https://yellow.ai/page-sitemap.xml",
+   "https://yellow.ai/post-sitemap.xml",
+   "https://yellow.ai/webinar-sitemap.xml",
+   "https://yellow.ai/whitepapers-sitemap.xml",
+   "https://yellow.ai/case-study-sitemap.xml",
+   "https://yellow.ai/podcast-sitemap.xml",
+   "https://yellow.ai/blog-sitemap.xml",
+   "https://yellow.ai/interactive-demo-sitemap.xml",
+   "https://yellow.ai/customer-interviews-sitemap.xml",
+   "https://yellow.ai/research-sitemap.xml",
+   "https://yellow.ai/interviews-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

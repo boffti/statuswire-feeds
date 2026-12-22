@@ -1,0 +1,53 @@
+{
+ "id": "mailjet",
+ "domain": "mailjet.com",
+ "sources": [
+  {
+   "url": "https://www.mailjet.com/",
+   "read": "2026-12-21",
+   "sha256": "4763e617015d21a5b296ef2a6cf540b19002eaa4f0ee4bd26af06f1de6e88600",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Design, deliver, and automate marketing & transactional emails together with built-in deliverability, GDPR compliance, and developer-ready email APIs",
+  "quote": "Design, deliver, and automate marketing & transactional emails together with built-in deliverability, GDPR compliance, and developer-ready email APIs",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mailjet.com/",
+   "https://www.mailjet.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mailjet.com/",
+   "https://www.mailjet.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mailjet.com/",
+   "https://www.mailjet.com/llms.txt",
+   "https://www.mailjet.com/products/data-security-and-privacy/",
+   "https://www.mailjet.com/about/company/",
+   "https://www.mailjet.com/sitemap_index.xml",
+   "https://www.mailjet.com/page-sitemap.xml",
+   "https://www.mailjet.com/legal-sitemap.xml",
+   "https://www.mailjet.com/about-sitemap.xml",
+   "https://www.mailjet.com/roi-chapter-sitemap.xml",
+   "https://www.mailjet.com/road-to-inbox-sitemap.xml",
+   "https://www.mailjet.com/solutions-sitemap.xml",
+   "https://www.mailjet.com/products-sitemap.xml",
+   "https://www.mailjet.com/compare-sitemap.xml",
+   "https://www.mailjet.com/research-sitemap.xml",
+   "https://www.mailjet.com/guides-ebooks-sitemap.xml",
+   "https://www.mailjet.com/videos-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

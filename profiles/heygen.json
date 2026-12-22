@@ -1,0 +1,58 @@
+{
+ "id": "heygen",
+ "domain": "heygen.com",
+ "sources": [
+  {
+   "url": "https://www.heygen.com/",
+   "read": "2026-12-21",
+   "sha256": "b0268deb3dd7fb0de56d2054f9d920d24c3ce14283b3ea66f46bb0403391395f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.heygen.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "c8c223ee5a3eea9ffa1d7342b15ccd02f3755896e6b62498723e2ca2b781e2f9",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Be your best self, every time. Create clear, confident AI videos with your Personal Avatar—your face and voice, without filming every video. Try it free.",
+  "quote": "Be your best self, every time. Create clear, confident AI videos with your Personal Avatar—your face and voice, without filming every video. Try it free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Used by 85,000+ companies across marketing, L&D, sales, and global communications.",
+  "quote": "Used by 85,000+ companies across marketing, L&D, sales, and global communications.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://heygen.com/",
+   "https://www.heygen.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://heygen.com/",
+   "https://www.heygen.com/llms.txt",
+   "https://www.heygen.com/privacy",
+   "https://www.heygen.com/security",
+   "https://www.heygen.com/about",
+   "https://www.heygen.com/sitemap.xml",
+   "https://www.heygen.com/sitemap-blogs.xml",
+   "https://www.heygen.com/sitemap-pt-br.xml",
+   "https://www.heygen.com/sitemap-es-es.xml",
+   "https://www.heygen.com/sitemap-id-id.xml",
+   "https://www.heygen.com/sitemap-fr-fr.xml",
+   "https://www.heygen.com/sitemap-de-de.xml",
+   "https://www.heygen.com/sitemap-ko-kr.xml",
+   "https://www.heygen.com/sitemap-it-it.xml",
+   "https://www.heygen.com/sitemap-vi-vn.xml",
+   "https://www.heygen.com/sitemap-nl-nl.xml",
+   "https://www.heygen.com/sitemap-ja-jp.xml"
+  ]
+ },
+ "lists": {}
+}

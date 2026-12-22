@@ -1,0 +1,143 @@
+{
+ "id": "cloudflare",
+ "domain": "cloudflare.com",
+ "sources": [
+  {
+   "url": "https://www.cloudflare.com/",
+   "read": "2026-12-21",
+   "sha256": "4e36a6866e1770f96e758a5526e16707af9d5b4422e1040af46705a695e49fb6",
+   "how": "home"
+  },
+  {
+   "url": "https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/",
+   "read": "2026-12-21",
+   "sha256": "f9057bad8d7fbcefa5e24a008e41ec07e79b7b711056545ebd43dde1474b64d9",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "Welcome to Cloudflare - Powering the next generation of applications",
+  "quote": "Welcome to Cloudflare - Powering the next generation of applications",
+  "source": 0
+ },
+ "audience": {
+  "value": "Welcome to Cloudflare - Powering the next generation of applications",
+  "quote": "Welcome to Cloudflare - Powering the next generation of applications",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudflare.com/",
+   "https://www.cloudflare.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Customer support communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Customer support communications United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Customer support and account management",
+   "location": "Zendesk operates servers globally using Amazon Web Services (AWS) as described here . Current hosting locations are the United States, the European Economic Area, Japan, and Australia",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer support and account management Zendesk operates servers globally using Amazon Web Services (AWS) as described here . Current hosting locations are the United States, the European Economic Area, Japan, and Australia",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support and account management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer support and account management United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloudflare Developer Platform, Cloudflare Zero Trust and AI Gateway",
+   "location": "European Economic Area, United States, Australia, India",
+   "from": "list",
+   "quote": "Google LLC Cloudflare Developer Platform, Cloudflare Zero Trust and AI Gateway European Economic Area, United States, Australia, India",
+   "source": 1
+  },
+  {
+   "name": "Oracle America, Inc.",
+   "purpose": "Cloudflare Developer Platform and Cache Reserve",
+   "location": "United States, European Economic Area, UK, Japan, Australia, Canada, Singapore",
+   "from": "list",
+   "quote": "Oracle America, Inc. Cloudflare Developer Platform and Cache Reserve United States, European Economic Area, UK, Japan, Australia, Canada, Singapore",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloudflare Email Security (formerly Area 1)",
+   "location": "United States, European Economic Area",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloudflare Email Security (formerly Area 1) United States, European Economic Area",
+   "source": 1
+  },
+  {
+   "name": "CoreWeave, Inc.",
+   "catalog": "coreweave",
+   "purpose": "Workers AI",
+   "location": "United States",
+   "from": "list",
+   "quote": "CoreWeave, Inc. Workers AI United States",
+   "source": 1
+  },
+  {
+   "name": "Nebius BV",
+   "purpose": "Workers AI",
+   "location": "England",
+   "from": "list",
+   "quote": "Nebius BV Workers AI England",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Gateway",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic PBC AI Gateway United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, Inc.",
+   "catalog": "openai",
+   "purpose": "AI Gateway",
+   "location": "OpenAI operates servers globally using the cloud infrastructure providers as described here .",
+   "from": "list",
+   "quote": "OpenAI, Inc. AI Gateway OpenAI operates servers globally using the cloud infrastructure providers as described here .",
+   "source": 1
+  },
+  {
+   "name": "X.AI Corp.",
+   "purpose": "AI Gateway",
+   "location": "United States",
+   "from": "list",
+   "quote": "X.AI Corp. AI Gateway United States",
+   "source": 1
+  },
+  {
+   "name": "Groq, Inc.",
+   "catalog": "groq",
+   "purpose": "AI Gateway",
+   "location": "United States",
+   "from": "list",
+   "quote": "Groq, Inc. AI Gateway United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/"
+ }
+}

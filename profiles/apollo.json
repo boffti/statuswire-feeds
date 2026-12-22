@@ -1,0 +1,44 @@
+{
+ "id": "apollo",
+ "domain": "apollo.io",
+ "sources": [
+  {
+   "url": "https://www.apollo.io/",
+   "read": "2026-12-21",
+   "sha256": "e231a25548967f6c9ad0eb73db98a22236adc2b433d2acc6e14a02f5d2da665f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Apollo is the AI sales platform rebuilt as one connected AI GTM system: data, intelligence, and execution for the entire go-to-market motion.",
+  "quote": "Apollo is the AI sales platform rebuilt as one connected AI GTM system: data, intelligence, and execution for the entire go-to-market motion.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apollo.io/",
+   "https://www.apollo.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apollo.io/",
+   "https://www.apollo.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://apollo.io/",
+   "https://www.apollo.io/llms.txt",
+   "https://www.apollo.io/privacy-policy",
+   "https://trust.apollo.io/",
+   "https://trust.apollo.io/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.apollo.io/"
+ }
+}

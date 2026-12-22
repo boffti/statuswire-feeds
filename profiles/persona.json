@@ -1,0 +1,34 @@
+{
+ "id": "persona",
+ "domain": "withpersona.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://withpersona.com/",
+   "https://www.withpersona.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://withpersona.com/",
+   "https://www.withpersona.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://withpersona.com/",
+   "https://www.withpersona.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://withpersona.com/",
+   "https://www.withpersona.com/"
+  ]
+ },
+ "lists": {}
+}

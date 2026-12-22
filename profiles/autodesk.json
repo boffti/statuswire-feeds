@@ -1,0 +1,51 @@
+{
+ "id": "autodesk",
+ "domain": "autodesk.com",
+ "sources": [
+  {
+   "url": "https://www.autodesk.com/",
+   "read": "2026-12-21",
+   "sha256": "02e5a67d088562280844235036d18d05c400018f14a1bc705aacea0ab3f07d9e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Autodesk is a leader in 3D design, engineering and entertainment software. We help people imagine, design, and create a better world.",
+  "quote": "Autodesk is a leader in 3D design, engineering and entertainment software. We help people imagine, design, and create a better world.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://autodesk.com/",
+   "https://www.autodesk.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://autodesk.com/",
+   "https://www.autodesk.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://autodesk.com/",
+   "https://www.autodesk.com/llms.txt",
+   "https://www.autodesk.com/technical/sitemaps/guidedtroubleshooting1sitemap.xml.gz",
+   "https://www.autodesk.com/blogs/autocad/sitemap_index.xml",
+   "https://www.autodesk.com/sitemap-index.xml",
+   "https://www.autodesk.com/content/autodesk/global/en.sitemap.campaigns-sitemap.xml",
+   "https://www.autodesk.com/href-sitemap-fusion-en-us.xml",
+   "https://www.autodesk.com/href-sitemap-emea-phone.xml",
+   "https://www.autodesk.com/content/autodesk/global/en.sitemap.xml",
+   "https://www.autodesk.com/content/autodesk/global/en.sitemap.products-sitemap.xml",
+   "https://www.autodesk.com/ca-en/sitemap-index.xml",
+   "https://www.autodesk.com/content/autodesk/north-america/en_CA.sitemap.campaigns-sitemap.xml",
+   "https://www.autodesk.com/content/autodesk/north-america/en_CA.sitemap.solutions-sitemap.xml",
+   "https://www.autodesk.com/content/autodesk/north-america/en_CA.sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,51 @@
+{
+ "id": "dropbox",
+ "domain": "dropbox.com",
+ "sources": [
+  {
+   "url": "https://www.dropbox.com/",
+   "read": "2026-12-21",
+   "sha256": "1cb2315f2e5c902274651fe4c21c95867f2be20c2878ced59e897efe68808149",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Easily store, sync, sign, and share your files from any device. Join over 700 million users who trust Dropbox and start a free trial today.",
+  "quote": "Easily store, sync, sign, and share your files from any device. Join over 700 million users who trust Dropbox and start a free trial today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dropbox.com/",
+   "https://www.dropbox.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "Productivity",
+  "quote": "Productivity",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dropbox.com/",
+   "https://www.dropbox.com/llms.txt",
+   "https://www.dropbox.com/terms",
+   "https://www.dropbox.com/features/security",
+   "https://www.dropbox.com/about",
+   "https://www.dropbox.com/sitemapindex.xml",
+   "https://www.dropbox.com/ms-sitemap-business.xml",
+   "https://www.dropbox.com/ms-sitemap-com.xml",
+   "https://www.dropbox.com/business/sitemap.xml",
+   "https://www.dropbox.com/education/sitemap.xml",
+   "https://www.dropbox.com/enterprise/sitemap.xml",
+   "https://www.dropbox.com/help/sitemap.xml",
+   "https://www.dropbox.com/news/sitemap.xml",
+   "https://www.dropbox.com/security/sitemap.xml",
+   "https://www.dropbox.com/features/sitemap.xml",
+   "https://www.dropbox.com/sitemap-warp.xml"
+  ]
+ },
+ "lists": {}
+}

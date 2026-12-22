@@ -1,0 +1,34 @@
+{
+ "id": "gamma",
+ "domain": "gamma.app",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://gamma.app/",
+   "https://www.gamma.app/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://gamma.app/",
+   "https://www.gamma.app/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://gamma.app/",
+   "https://www.gamma.app/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://gamma.app/",
+   "https://www.gamma.app/"
+  ]
+ },
+ "lists": {}
+}

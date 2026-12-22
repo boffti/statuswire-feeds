@@ -1,0 +1,47 @@
+{
+ "id": "kayako",
+ "domain": "kayako.com",
+ "sources": [
+  {
+   "url": "https://kayako.com/",
+   "read": "2026-12-21",
+   "sha256": "797e1e39cab93da43af85b5e69d1fc9a5390c685dab4a6ea8bf22a7782cb42cb",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Automate 60% of support tickets with Kayako's AI-first customer support platform. Discover how companies save $500K yearly. Get your personalized demo today.",
+  "quote": "Automate 60% of support tickets with Kayako's AI-first customer support platform. Discover how companies save $500K yearly. Get your personalized demo today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kayako.com/",
+   "https://kayako.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kayako.com/",
+   "https://kayako.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kayako.com/",
+   "https://kayako.com/llms.txt",
+   "https://kayako.com/legal/",
+   "https://kayako.com/about/privacy/",
+   "https://kayako.com/security/",
+   "https://kayako.com/about/",
+   "https://kayako.com/page-sitemap.xml",
+   "https://kayako.com/post-sitemap.xml",
+   "https://kayako.com/glossary_term-sitemap.xml",
+   "https://kayako.com/resource-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

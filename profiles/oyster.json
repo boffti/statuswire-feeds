@@ -1,0 +1,314 @@
+{
+ "id": "oyster",
+ "domain": "oysterhr.com",
+ "sources": [
+  {
+   "url": "https://www.oysterhr.com/",
+   "read": "2026-12-21",
+   "sha256": "5c3aae3a3c5d16f864acecc93a0e87c9f2421fc8b0954c5c53a3592ba1f0bc02",
+   "how": "home"
+  },
+  {
+   "url": "https://legal.oysterhr.com/privacy/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "e8763dd1fa39f149e894f912dda7feb7635818f32c2b083b65abb33d149bd6bb",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Hire, pay, and manage teams globally with Oyster. Streamline payroll, ensure compliance, and simplify HR in +180 countries—all on one platform.",
+  "quote": "Hire, pay, and manage teams globally with Oyster. Streamline payroll, ensure compliance, and simplify HR in +180 countries—all on one platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://oysterhr.com/",
+   "https://www.oysterhr.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://oysterhr.com/",
+   "https://www.oysterhr.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Accountor Denmark A/S",
+   "purpose": "Payroll Processing for Denmark Payroll Team Members",
+   "from": "list",
+   "quote": "Accountor Denmark A/S Payroll Processing for Denmark Payroll Team Members https://www.accountor.com/da/privacy-statement",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Virtual Data Center Services",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Virtual Data Center Services https://aws.amazon.com/privacy/ *Oyster’s data is stored in Ireland",
+   "source": 1
+  },
+  {
+   "name": "Baker Tilly Kirk",
+   "purpose": "Payroll Processing for Ireland Payroll Team Members",
+   "from": "list",
+   "quote": "Baker Tilly Kirk Payroll Processing for Ireland Payroll Team Members https://www.bakertillykirk.ie/privacy-statement/",
+   "source": 1
+  },
+  {
+   "name": "Baker Tilly SAS",
+   "purpose": "Payroll Processing for France Payroll Team Members",
+   "from": "list",
+   "quote": "Baker Tilly SAS Payroll Processing for France Payroll Team Members https://www.bakertilly.fr/politique-de-protection-des-donnees/",
+   "source": 1
+  },
+  {
+   "name": "BELL Consulting S.R.O",
+   "purpose": "Payroll Processing for Czech Republic Payroll Team Members",
+   "from": "list",
+   "quote": "BELL Consulting S.R.O Payroll Processing for Czech Republic Payroll Team Members https://www.bellcons.cz/underwood/download/files/souhlas-zou_v1-1_bellcons-cz.pdf",
+   "source": 1
+  },
+  {
+   "name": "BillyPay BV",
+   "purpose": "Payroll Processing for Belgium Payroll Team Members",
+   "from": "list",
+   "quote": "BillyPay BV Payroll Processing for Belgium Payroll Team Members https://www.bakertilly.be/en/privacy-statement",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Bulk Uploading of Payroll Team Member Data for Onboarding",
+   "from": "list",
+   "quote": "Box, Inc. Bulk Uploading of Payroll Team Member Data for Onboarding https://www.box.com/legal/privacypolicy",
+   "source": 1
+  },
+  {
+   "name": "Brain Payroll UK Ltd",
+   "purpose": "Payroll Processing for UK Payroll Team Members",
+   "from": "list",
+   "quote": "Brain Payroll UK Ltd Payroll Processing for UK Payroll Team Members https://www.brainpayroll.co.uk/privacypolicy.html",
+   "source": 1
+  },
+  {
+   "name": "Conceito-Consultoria de Gestao, S.A.",
+   "purpose": "Payroll Processing for Portugal Payroll Team Members",
+   "from": "list",
+   "quote": "Conceito-Consultoria de Gestao, S.A. Payroll Processing for Portugal Payroll Team Members https://www.conceito.pt/politicadeprivacidade",
+   "source": 1
+  },
+  {
+   "name": "Crystal Clear Pte Ltd",
+   "purpose": "Payroll Processing for Singapore Payroll Team Members",
+   "from": "list",
+   "quote": "Crystal Clear Pte Ltd Payroll Processing for Singapore Payroll Team Members https://www.histellar.com/sg/legal/privacy-policy",
+   "source": 1
+  },
+  {
+   "name": "De Hooge Waerder Beverwijk B.V.",
+   "purpose": "Payroll Processing for Netherlands Payroll Team Members",
+   "from": "list",
+   "quote": "De Hooge Waerder Beverwijk B.V. Payroll Processing for Netherlands Payroll Team Members https://dehoogewaerder.nl/over-ons/privacy-verklaring",
+   "source": 1
+  },
+  {
+   "name": "ECOVIS Hellas LTD",
+   "purpose": "Payroll Processing for Greece Payroll Team Members",
+   "from": "list",
+   "quote": "ECOVIS Hellas LTD Payroll Processing for Greece Payroll Team Members https://www.ecovis.com/global/privacy-notice/",
+   "source": 1
+  },
+  {
+   "name": "Employee Managed Services Pty Ltd",
+   "purpose": "Payroll Processing for Australia Payroll Team Members",
+   "from": "list",
+   "quote": "Employee Managed Services Pty Ltd Payroll Processing for Australia Payroll Team Members https://www.ems-pay.com/privacy-policy",
+   "source": 1
+  },
+  {
+   "name": "Europartner Brasil Sao Paulo A. E C. EMP. SOC. UNIP. LTDA",
+   "purpose": "Payroll Processing for Brazil Payroll Team Members",
+   "from": "list",
+   "quote": "Europartner Brasil Sao Paulo A. E C. EMP. SOC. UNIP. LTDA Payroll Processing for Brazil Payroll Team Members https://www.europartner.com.br/privacy-policies/",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC (G-Suite)",
+   "purpose": "Data Collection, File Storage, and Communication",
+   "from": "list",
+   "quote": "Google, LLC (G-Suite) Data Collection, File Storage, and Communication https://policies.google.com/privacy",
+   "source": 1
+  },
+  {
+   "name": "Grupo IPS Especialistas de RH",
+   "purpose": "Payroll Processing for Mexican Payroll Team Members",
+   "from": "list",
+   "quote": "Grupo IPS Especialistas de RH Payroll Processing for Mexican Payroll Team Members https://www.ips.com.mx/aviso-de-privacidad",
+   "source": 1
+  },
+  {
+   "name": "HLB M2 Advisory & Business Services sp. Z o.o.",
+   "purpose": "Payroll Processing for Poland Payroll Team Members",
+   "from": "list",
+   "quote": "HLB M2 Advisory & Business Services sp. Z o.o. Payroll Processing for Poland Payroll Team Members https://hlb-poland.global/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Jet HR, Ltd.",
+   "purpose": "Payroll Processing for Italy Payroll Team Members",
+   "from": "list",
+   "quote": "Jet HR, Ltd. Payroll Processing for Italy Payroll Team Members https://www.jethr.com/privacy-policy",
+   "source": 1
+  },
+  {
+   "name": "Leinonen Bulgaria EOOD",
+   "purpose": "Payroll Processing for Bulgaria Payroll Team Members",
+   "from": "list",
+   "quote": "Leinonen Bulgaria EOOD Payroll Processing for Bulgaria Payroll Team Members https://leinonen.eu/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Leinonen Hungary KFT",
+   "purpose": "Payroll Processing for Hungary Payroll Team Members",
+   "from": "list",
+   "quote": "Leinonen Hungary KFT Payroll Processing for Hungary Payroll Team Members https://leinonen.eu/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Leinonen Suomi Oy",
+   "purpose": "Payroll Processing for Finland Payroll Team Members",
+   "from": "list",
+   "quote": "Leinonen Suomi Oy Payroll Processing for Finland Payroll Team Members https://leinonen.eu/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Leinonen Sweden AB",
+   "purpose": "Payroll Processing for Sweden Payroll Team Members",
+   "from": "list",
+   "quote": "Leinonen Sweden AB Payroll Processing for Sweden Payroll Team Members https://leinonen.eu/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Merge API, Inc.",
+   "purpose": "Facilitation of API-based data transfers between the Oyster Platform and Customer HRIS and Payroll Systems",
+   "from": "list",
+   "quote": "Merge API, Inc. Facilitation of API-based data transfers between the Oyster Platform and Customer HRIS and Payroll Systems https://www.merge.dev/legal/privacy-policy",
+   "source": 1
+  },
+  {
+   "name": "Mochizuki Accounting Office",
+   "purpose": "Payroll Processing for Japan Payroll Team Members",
+   "from": "list",
+   "quote": "Mochizuki Accounting Office Payroll Processing for Japan Payroll Team Members https://www.mochizuki-associates.com/",
+   "source": 1
+  },
+  {
+   "name": "Nexdigm Private Limited",
+   "purpose": "Payroll Processing for India Payroll Team Members",
+   "from": "list",
+   "quote": "Nexdigm Private Limited Payroll Processing for India Payroll Team Members https://www.nexdigm.com/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Nexia ABS Financial Services S.R.L.",
+   "purpose": "Payroll Processing for Romania Team Members",
+   "from": "list",
+   "quote": "Nexia ABS Financial Services S.R.L. Payroll Processing for Romania Team Members https://nexia.com/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Nexia SAB&T",
+   "purpose": "Payroll Processing for South Africa Payroll Team Members",
+   "from": "list",
+   "quote": "Nexia SAB&T Payroll Processing for South Africa Payroll Team Members https://www.nexia-sabt.co.za/wp-content/uploads/2020/10/Nexia-SABT-Privacy-Notice.pdf",
+   "source": 1
+  },
+  {
+   "name": "Payworks, Inc.",
+   "purpose": "Payroll Processing for Canada Payroll Team Members",
+   "from": "list",
+   "quote": "Payworks, Inc. Payroll Processing for Canada Payroll Team Members https://www.payworks.ca/legal/privacy-policy",
+   "source": 1
+  },
+  {
+   "name": "Platin Personel Hizmetleri A.S.",
+   "purpose": "Payroll Processing for Turkey Payroll Team Members",
+   "from": "list",
+   "quote": "Platin Personel Hizmetleri A.S. Payroll Processing for Turkey Payroll Team Members https://www.platinoutsourcing.com/tr/blog/detay/69/ozluk-dosyalarinda-gizlilik-ve-kisisel-verilerin-korunmasi",
+   "source": 1
+  },
+  {
+   "name": "Rosendahl Treuhand + Steuerberatung",
+   "purpose": "Payroll Processing for Switzerland Payroll Team Members",
+   "from": "list",
+   "quote": "Rosendahl Treuhand + Steuerberatung Payroll Processing for Switzerland Payroll Team Members https://swissgerman.tax/datenschutz/",
+   "source": 1
+  },
+  {
+   "name": "RPI Roehm Internatioan GmbH",
+   "purpose": "Payroll Processing for Germany Payroll Team Members",
+   "from": "list",
+   "quote": "RPI Roehm Internatioan GmbH Payroll Processing for Germany Payroll Team Members https://www.rpi-roehm.com/datenschutz/",
+   "source": 1
+  },
+  {
+   "name": "Sage Spain S.L.",
+   "catalog": "sage",
+   "purpose": "Payroll Processing for Spanish Payroll Team Members",
+   "from": "list",
+   "quote": "Sage Spain S.L. Payroll Processing for Spanish Payroll Team Members https://www.sage.com/en-us/legal/privacy-and-cookies/",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Internal Communications",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Internal Communications https://slack.com/trust/privacy/privacy-policy",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data Analysis, including analyzing Messaging Data using Snowflake Cortex AI.",
+   "from": "list",
+   "quote": "Snowflake, Inc. Data Analysis, including analyzing Messaging Data using Snowflake Cortex AI. https://snowflake.com/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "trycourier.com, Inc.",
+   "purpose": "Communications Platform for system and service messaging",
+   "from": "list",
+   "quote": "trycourier.com, Inc. Communications Platform for system and service messaging https://www.courier.com/privacy-policy",
+   "source": 1
+  },
+  {
+   "name": "Unija Smart Accounting d.o.o. Sarajevo",
+   "purpose": "Payroll Processing for Bosnia and Herzegovina Payroll Team Members",
+   "from": "list",
+   "quote": "Unija Smart Accounting d.o.o. Sarajevo Payroll Processing for Bosnia and Herzegovina Payroll Team Members https://unija.com/sr/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Unija Smart Accounting d.o.o. Beograd",
+   "purpose": "Payroll Processing for Serbia Payroll Team Members",
+   "from": "list",
+   "quote": "Unija Smart Accounting d.o.o. Beograd Payroll Processing for Serbia Payroll Team Members https://unija.com/sr/privacy-policy/",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Helpdesk Ticketing and People Partner Services Communications",
+   "from": "list",
+   "quote": "Zendesk, Inc. Helpdesk Ticketing and People Partner Services Communications https://www.zendesk.com/company/customers-partners/privacy-policy/",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.oysterhr.com/",
+  "subprocessors": "https://legal.oysterhr.com/privacy/subprocessors"
+ }
+}

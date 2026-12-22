@@ -1,0 +1,40 @@
+{
+ "id": "mem",
+ "domain": "mem.ai",
+ "sources": [
+  {
+   "url": "https://mem.ai/",
+   "read": "2026-12-21",
+   "sha256": "1bdc6f4ed4d849a1f06f58f4cf38749117d0765a5e7f9352310abb9c8014c808",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Let AI organize your team's work—from meeting notes, projects, to knowledge bases. All instantly searchable and readily discoverable.",
+  "quote": "Let AI organize your team's work—from meeting notes, projects, to knowledge bases. All instantly searchable and readily discoverable.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mem.ai/",
+   "https://mem.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mem.ai/",
+   "https://mem.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mem.ai/",
+   "https://mem.ai/llms.txt",
+   "https://mem.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

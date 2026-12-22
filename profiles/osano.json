@@ -1,0 +1,49 @@
+{
+ "id": "osano",
+ "domain": "osano.com",
+ "sources": [
+  {
+   "url": "https://www.osano.com/",
+   "read": "2026-12-21",
+   "sha256": "e5acab1440561e3e4b9e4430e807c211b2d073cd5ba14246628b001cea3ae257",
+   "how": "home"
+  },
+  {
+   "url": "https://www.osano.com/hubfs/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "e103cad48338052b5dd3943e2bd7f902350a558f5b7b7c877eb2cdf3be5f595f",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Osano simplifies global privacy compliance (GDPR, CPRA, and more) by helping organizations build, manage, and scale their privacy program.",
+  "quote": "Osano simplifies global privacy compliance (GDPR, CPRA, and more) by helping organizations build, manage, and scale their privacy program.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Osano is the simple, all-in-one data privacy platform that helps organizations build, manage, and scale their privacy programs.",
+  "quote": "Osano is the simple, all-in-one data privacy platform that helps organizations build, manage, and scale their privacy programs.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://osano.com/",
+   "https://www.osano.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://osano.com/",
+   "https://www.osano.com/llms.txt",
+   "https://www.osano.com/tools/privacy-audit",
+   "https://trust.osano.com/",
+   "https://www.osano.com/company/about",
+   "https://www.osano.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.osano.com/"
+ }
+}

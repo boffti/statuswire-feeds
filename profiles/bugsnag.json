@@ -1,0 +1,40 @@
+{
+ "id": "bugsnag",
+ "domain": "bugsnag.com",
+ "sources": [
+  {
+   "url": "https://www.bugsnag.com/",
+   "read": "2026-12-21",
+   "sha256": "10eb755cfdf1646520a64bafb6edcd9d45b495227d13a573e4b7fbc737c41396",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Unlock performance & error monitoring for your application with BugSnag. Monitor, analyze, and optimize in real time to ensure a seamless user experience.",
+  "quote": "Unlock performance & error monitoring for your application with BugSnag. Monitor, analyze, and optimize in real time to ensure a seamless user experience.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bugsnag.com/",
+   "https://www.bugsnag.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bugsnag.com/",
+   "https://www.bugsnag.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bugsnag.com/",
+   "https://www.bugsnag.com/llms.txt",
+   "https://www.bugsnag.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -20,9 +20,12 @@ const stmt = (db: DatabaseSync, query: string, values: unknown[] = []): Stmt & {
     assert.ok(!v.includes(undefined), "D1 refuses undefined; bind null");
     return stmt(db, query, v);
   },
-  all: async <T,>() => ({ results: db.prepare(query).all(...(values as never[])) as T[] }),
-  run: () => void db.prepare(query).run(...(values as never[])),
+  all: async <T,>() => ({ results: db.prepare(numbered(query)).all(...(args(query, values) as never[])) as T[] }),
+  run: () => void db.prepare(numbered(query)).run(...(args(query, values) as never[])),
 });
+// D1 binds ?1, ?2 by position; node:sqlite (Node 22) cannot, so each ?N becomes a plain ? with its value repeated.
+const numbered = (q: string) => q.replace(/\?\d+/g, "?");
+const args = (q: string, v: unknown[]) => (/\?\d/.test(q) ? [...q.matchAll(/\?(\d+)/g)].map((m) => v[Number(m[1]) - 1]) : v);
 const over = (db: DatabaseSync): Sql => ({
   prepare: (q) => stmt(db, q),
   batch: async (list) => {

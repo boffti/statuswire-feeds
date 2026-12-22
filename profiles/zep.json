@@ -1,0 +1,232 @@
+{
+ "id": "zep",
+ "domain": "getzep.com",
+ "sources": [
+  {
+   "url": "https://www.getzep.com/",
+   "read": "2026-12-21",
+   "sha256": "e190cec3c401580099a1ae4c8df68a731ce40a5cd166f286caf31a34f07d5322",
+   "how": "home"
+  },
+  {
+   "url": "https://www.getzep.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "a31c0ee437c934e2ce00eee33ab3e692e53eeada5a7a3e1b25ac330f946db407",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Zep is the enterprise context layer for reliable agents, providing governed access to company knowledge and skills built from agent tasks.",
+  "quote": "Zep is the enterprise context layer for reliable agents, providing governed access to company knowledge and skills built from agent tasks.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getzep.com/",
+   "https://www.getzep.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getzep.com/",
+   "https://www.getzep.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure services used to host and operate Zep's platform, including storage of customer data and execution of application workloads.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. United States Cloud infrastructure services used to host and operate Zep's platform, including storage of customer data and execution of application workloads.",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure)",
+   "catalog": "azure",
+   "purpose": "Cloud compute and storage services supporting model inference, data processing, and operation of Zep-managed workloads.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure) United States Cloud compute and storage services supporting model inference, data processing, and operation of Zep-managed workloads.",
+   "source": 1
+  },
+  {
+   "name": "Ubicloud, Inc.",
+   "purpose": "Cloud hosting and GPU compute services used to host and operate Zep's platform, including model inference.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ubicloud, Inc. United States Cloud hosting and GPU compute services used to host and operate Zep's platform, including model inference.",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "Large-language-model processing used to transform customer-submitted data, including extraction, summarization, and generation tasks.",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. United States Large-language-model processing used to transform customer-submitted data, including extraction, summarization, and generation tasks.",
+   "source": 1
+  },
+  {
+   "name": "Hatchet Technologies, Inc.",
+   "purpose": "Managed job-orchestration services used for scheduling and executing background processing tasks.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hatchet Technologies, Inc. United States Managed job-orchestration services used for scheduling and executing background processing tasks.",
+   "source": 1
+  },
+  {
+   "name": "Kapa.ai Inc.",
+   "purpose": "AI-powered documentation and support services used to provide customer assistance and knowledge-base interactions.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kapa.ai Inc. United States AI-powered documentation and support services used to provide customer assistance and knowledge-base interactions.",
+   "source": 1
+  },
+  {
+   "name": "Kinde Australia Pty Ltd",
+   "catalog": "kinde",
+   "purpose": "Authentication and user-identity management services for Zep's customer-facing applications.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kinde Australia Pty Ltd United States Authentication and user-identity management services for Zep's customer-facing applications.",
+   "source": 1
+  },
+  {
+   "name": "PostHog Inc.",
+   "catalog": "posthog",
+   "purpose": "Product analytics services used to measure feature usage and application performance.",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog Inc. United States Product analytics services used to measure feature usage and application performance.",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Gemini)",
+   "catalog": "gemini",
+   "purpose": "Large-language-model processing used for summarization, extraction, and related AI transformations of customer-submitted data.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC (Gemini) United States Large-language-model processing used for summarization, extraction, and related AI transformations of customer-submitted data.",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Observability services used for infrastructure monitoring, log processing, metric collection, and application-level diagnostics.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc. United States Observability services used for infrastructure monitoring, log processing, metric collection, and application-level diagnostics.",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment processing and billing services used to collect and manage customer subscription payments.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. United States Payment processing and billing services used to collect and manage customer subscription payments.",
+   "source": 1
+  },
+  {
+   "name": "Schematic, Inc.",
+   "purpose": "Plan, entitlement, and usage-metering services used to manage customer subscriptions and feature access.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Schematic, Inc. United States Plan, entitlement, and usage-metering services used to manage customer subscriptions and feature access.",
+   "source": 1
+  },
+  {
+   "name": "Svix, Inc.",
+   "catalog": "svix",
+   "purpose": "Webhook delivery infrastructure used to send event notifications to customer endpoints.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Svix, Inc. United States Webhook delivery infrastructure used to send event notifications to customer endpoints.",
+   "source": 1
+  },
+  {
+   "name": "Astrodon Corporation d/b/a Loops",
+   "purpose": "Lifecycle and marketing email services used for customer onboarding and product communications.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Astrodon Corporation d/b/a Loops United States Lifecycle and marketing email services used for customer onboarding and product communications.",
+   "source": 1
+  },
+  {
+   "name": "Resend, Inc.",
+   "catalog": "resend",
+   "purpose": "Transactional email services used for feedback collection and operational notifications.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Resend, Inc. United States Transactional email services used for feedback collection and operational notifications.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery, web application firewall, and edge services used to protect and accelerate Zep's platform.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. United States Content delivery, web application firewall, and edge services used to protect and accelerate Zep's platform.",
+   "source": 1
+  },
+  {
+   "name": "Reo.dev",
+   "purpose": "Product and go-to-market analytics services used to measure website and product engagement.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Reo.dev United States Product and go-to-market analytics services used to measure website and product engagement.",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Clarity)",
+   "purpose": "Session analytics services used to understand website visitor behavior and improve user experience.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation (Clarity) United States Session analytics services used to understand website visitor behavior and improve user experience.",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn Corporation",
+   "catalog": "linkedin",
+   "purpose": "Advertising and conversion-tracking services used to measure marketing campaign performance.",
+   "location": "United States",
+   "from": "list",
+   "quote": "LinkedIn Corporation United States Advertising and conversion-tracking services used to measure marketing campaign performance.",
+   "source": 1
+  },
+  {
+   "name": "Thinking Machines Lab Inc.",
+   "purpose": "Large-language-model processing used for extraction, summarization, and related AI transformations of customer-submitted data.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Thinking Machines Lab Inc. United States Large-language-model processing used for extraction, summarization, and related AI transformations of customer-submitted data.",
+   "source": 1
+  },
+  {
+   "name": "Cognition AI, Inc. (Devin)",
+   "purpose": "AI software-engineering agent services used to support development and maintenance of Zep's platform.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cognition AI, Inc. (Devin) United States AI software-engineering agent services used to support development and maintenance of Zep's platform.",
+   "source": 1
+  },
+  {
+   "name": "Modal Labs, Inc.",
+   "catalog": "modal",
+   "purpose": "Serverless cloud compute services used to run model inference and data-processing workloads on customer-submitted data.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Modal Labs, Inc. United States Serverless cloud compute services used to run model inference and data-processing workloads on customer-submitted data.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.getzep.com/",
+  "subprocessors": "https://www.getzep.com/legal/subprocessors/"
+ }
+}

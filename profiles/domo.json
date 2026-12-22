@@ -1,0 +1,34 @@
+{
+ "id": "domo",
+ "domain": "domo.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://domo.com/",
+   "https://www.domo.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://domo.com/",
+   "https://www.domo.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://domo.com/",
+   "https://www.domo.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://domo.com/",
+   "https://www.domo.com/"
+  ]
+ },
+ "lists": {}
+}

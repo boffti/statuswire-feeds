@@ -1,0 +1,41 @@
+{
+ "id": "jinaai",
+ "domain": "jina.ai",
+ "sources": [
+  {
+   "url": "https://jina.ai/",
+   "read": "2026-12-21",
+   "sha256": "807f8597a92f009bd0a2a40ef9fb00c237f0de134d397f1fb12db4f99a78772a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Embeddings, rerankers, web reader, deepsearch, small language models. Search AI for multilingual and multimodal data.",
+  "quote": "Embeddings, rerankers, web reader, deepsearch, small language models. Search AI for multilingual and multimodal data.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jina.ai/",
+   "https://jina.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jina.ai/",
+   "https://jina.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jina.ai/",
+   "https://jina.ai/llms.txt",
+   "https://jina.ai/legal/#privacy-policy",
+   "https://jina.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

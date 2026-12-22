@@ -1,0 +1,39 @@
+{
+ "id": "plaid",
+ "domain": "plaid.com",
+ "sources": [
+  {
+   "url": "https://plaid.com/",
+   "read": "2026-12-21",
+   "sha256": "9501eb6c2c30f2c0c779ee3ec8b2559001f5c72c4d0610c66664b745b61cf5dc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Plaid helps all companies build fintech solutions by making it easy, safe and reliable for people to connect their financial data to apps and services.",
+  "quote": "Plaid helps all companies build fintech solutions by making it easy, safe and reliable for people to connect their financial data to apps and services.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Plaid helps all companies build fintech solutions by making it easy, safe and reliable for people to connect their financial data to apps and services.",
+  "quote": "Plaid helps all companies build fintech solutions by making it easy, safe and reliable for people to connect their financial data to apps and services.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://plaid.com/",
+   "https://plaid.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://plaid.com/",
+   "https://plaid.com/llms.txt",
+   "https://plaid.com/legal/#privacy-statement",
+   "https://plaid.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

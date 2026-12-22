@@ -1,0 +1,53 @@
+{
+ "id": "anaplan",
+ "domain": "anaplan.com",
+ "sources": [
+  {
+   "url": "https://www.anaplan.com/",
+   "read": "2026-12-21",
+   "sha256": "89b2f7be6deaff5813e22f7fd7567cc6b893a34726753f7ff64ee14832512dfd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The scenario planning and analysis platform where AI, data, and planning converge to make the right decisions, right now.",
+  "quote": "The scenario planning and analysis platform where AI, data, and planning converge to make the right decisions, right now.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anaplan.com/",
+   "https://www.anaplan.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anaplan.com/",
+   "https://www.anaplan.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anaplan.com/",
+   "https://www.anaplan.com/llms.txt",
+   "https://www.anaplan.com/Privacy-Statement/",
+   "https://trust.anaplan.com/",
+   "https://www.anaplan.com/about/",
+   "https://www.anaplan.com/sitemap.xml",
+   "https://www.anaplan.com/sitemap-anaplan-en.xml",
+   "https://www.anaplan.com/company.xml",
+   "https://www.anaplan.com/blog.xml",
+   "https://www.anaplan.com/news.xml",
+   "https://www.anaplan.com/solutions.xml",
+   "https://www.anaplan.com/resources.xml",
+   "https://www.anaplan.com/platform.xml",
+   "https://www.anaplan.com/customers.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.anaplan.com/"
+ }
+}

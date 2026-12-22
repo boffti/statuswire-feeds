@@ -1,0 +1,45 @@
+{
+ "id": "element",
+ "domain": "element.io",
+ "sources": [
+  {
+   "url": "https://element.io/",
+   "read": "2026-12-21",
+   "sha256": "00857f5f852a134a63834f0a94f1da14795a2c6f283b7687afbc53c49efe3a86",
+   "how": "home"
+  },
+  {
+   "url": "https://element.io/legal/privacy",
+   "read": "2026-12-21",
+   "sha256": "3f02a91f7dc71a48b64f79f2541bb3b3f18ee7d4b9c56fac0330f6b7d471b25c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Element is a Matrix-based, end-to-end encrypted messenger and collaboration app, self-hosted for digital sovereignty and interoperable over the Matrix network.",
+  "quote": "Element is a Matrix-based, end-to-end encrypted messenger and collaboration app, self-hosted for digital sovereignty and interoperable over the Matrix network.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://element.io/",
+   "https://element.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "CommunicationApplication",
+  "quote": "CommunicationApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Error and crash reporting When errors or crashes occur we may collect diagnostic information to help us find a solution, using the application-monitoring platform Sentry, which we run ourselves on AWS servers in Frankfurt, Germany.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

@@ -1,0 +1,53 @@
+{
+ "id": "planetscale",
+ "domain": "planetscale.com",
+ "sources": [
+  {
+   "url": "https://planetscale.com/",
+   "read": "2026-12-21",
+   "sha256": "07f37fcd149bfd0ef7e89d749b9035a23e47cbfbcc7c81fd22b10e8ed040aaac",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
+  "quote": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://planetscale.com/",
+   "https://planetscale.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://planetscale.com/",
+   "https://planetscale.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://planetscale.com/",
+   "https://planetscale.com/llms.txt",
+   "https://planetscale.com/legal/privacy",
+   "https://trust.planetscale.com/",
+   "https://planetscale.com/docs/security",
+   "https://planetscale.com/about",
+   "https://planetscale.com/sitemap.xml",
+   "https://planetscale.com/static/sitemap.xml",
+   "https://planetscale.com/blog/sitemap.xml",
+   "https://planetscale.com/changelog/sitemap.xml",
+   "https://planetscale.com/case-studies/sitemap.xml",
+   "https://planetscale.com/docs/sitemap.xml",
+   "https://planetscale.com/learn/courses/sitemap.xml",
+   "https://planetscale.com/ref/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.planetscale.com/"
+ }
+}

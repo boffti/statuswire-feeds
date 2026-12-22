@@ -1,0 +1,55 @@
+{
+ "id": "couchbase",
+ "domain": "couchbase.com",
+ "sources": [
+  {
+   "url": "https://www.couchbase.com/",
+   "read": "2026-12-21",
+   "sha256": "62082ecce033cae60c2399e5e2e62ac51108db19342785e3b75df2b7464a5bef",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Couchbase is the Operational Data Platform for AI®. Sub-millisecond performance, cloud-to-edge sync, and production AI agents. Trusted by FICO, United, Viber, and more.",
+  "quote": "Couchbase is the Operational Data Platform for AI®. Sub-millisecond performance, cloud-to-edge sync, and production AI agents. Trusted by FICO, United, Viber, and more.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by FICO, United, Viber, and more.",
+  "quote": "Trusted by FICO, United, Viber, and more.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://couchbase.com/",
+   "https://www.couchbase.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://couchbase.com/",
+   "https://www.couchbase.com/llms.txt",
+   "https://www.couchbase.com/legal/",
+   "https://www.couchbase.com/privacy-policy/",
+   "https://www.couchbase.com/products/capella/trust/",
+   "https://www.couchbase.com/about/",
+   "https://www.couchbase.com/sitemap_index.xml",
+   "https://www.couchbase.com/page-sitemap.xml",
+   "https://www.couchbase.com/post-sitemap.xml",
+   "https://www.couchbase.com/concepts-sitemap.xml",
+   "https://www.couchbase.com/customers-sitemap.xml",
+   "https://www.couchbase.com/documents-sitemap.xml",
+   "https://www.couchbase.com/press-releases-sitemap.xml",
+   "https://www.couchbase.com/tutorials-sitemap.xml",
+   "https://www.couchbase.com/category-sitemap.xml",
+   "https://www.couchbase.com/post_tag-sitemap.xml",
+   "https://www.couchbase.com/couchbase_category-sitemap.xml",
+   "https://www.couchbase.com/integration-categories-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.couchbase.com/products/capella/trust/"
+ }
+}

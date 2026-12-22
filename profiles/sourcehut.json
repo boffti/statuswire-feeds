@@ -1,0 +1,35 @@
+{
+ "id": "sourcehut",
+ "domain": "sr.ht",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sr.ht/",
+   "https://sr.ht/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sr.ht/",
+   "https://sr.ht/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sr.ht/",
+   "https://sr.ht/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sr.ht/",
+   "https://sr.ht/llms.txt",
+   "https://sr.ht/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

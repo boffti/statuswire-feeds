@@ -1,0 +1,34 @@
+{
+ "id": "unrealengine",
+ "domain": "epicgames.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://epicgames.com/",
+   "https://www.epicgames.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://epicgames.com/",
+   "https://www.epicgames.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://epicgames.com/",
+   "https://www.epicgames.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://epicgames.com/",
+   "https://www.epicgames.com/"
+  ]
+ },
+ "lists": {}
+}

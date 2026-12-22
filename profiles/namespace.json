@@ -1,0 +1,44 @@
+{
+ "id": "namespace",
+ "domain": "namespace.so",
+ "sources": [
+  {
+   "url": "https://namespace.so/",
+   "read": "2026-12-21",
+   "sha256": "4fab1f65709bf5d54d5a5c256cc25dbfb8ac858b5721429389b95a8269966873",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cloud agents on Devboxes, fast GitHub Actions runners, and remote execution for Bazel on Linux, macOS, and Windows. The developer platform for agent scale.",
+  "quote": "Cloud agents on Devboxes, fast GitHub Actions runners, and remote execution for Bazel on Linux, macOS, and Windows. The developer platform for agent scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://namespace.so/",
+   "https://namespace.so/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://namespace.so/",
+   "https://namespace.so/llms.txt",
+   "https://namespace.so/privacy",
+   "https://trust.namespace.so/",
+   "https://namespace.so/sitemap.xml",
+   "https://namespace.so/docs/sitemap.xml",
+   "https://namespace.so/sitemap-0.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.namespace.so/"
+ }
+}

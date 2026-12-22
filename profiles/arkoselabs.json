@@ -1,0 +1,169 @@
+{
+ "id": "arkoselabs",
+ "domain": "arkoselabs.com",
+ "sources": [
+  {
+   "url": "https://www.arkoselabs.com/",
+   "read": "2026-12-21",
+   "sha256": "3a6bb3e2670b4ea156b234ce4e76197f6c8e41da1f3400450b8bef340862ed37",
+   "how": "home"
+  },
+  {
+   "url": "https://www.arkoselabs.com/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "a4aaf7145601193135ad7df3a37fb9dd7452ffaaafc2679ee08e98c94ce7a89c",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Personal AI agents like Muse never stop changing. Arkose Titan changes with them and lets you decide what each one can do.",
+  "quote": "Personal AI agents like Muse never stop changing. Arkose Titan changes with them and lets you decide what each one can do.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://arkoselabs.com/",
+   "https://www.arkoselabs.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://arkoselabs.com/",
+   "https://www.arkoselabs.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud Platform, Infrastructure, Data, Security and Management Tools",
+   "location": "Australia, Ireland, Singapore, USA",
+   "from": "list",
+   "quote": "Amazon Web Services Australia, Ireland, Singapore, USA Cloud Platform, Infrastructure, Data, Security and Management Tools",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic USA Analytics",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Ticketing & Technical Documentation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Atlassian USA Ticketing & Technical Documentation",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Cloud Storage, Productivity and Analytics Tool",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google USA Cloud Storage, Productivity and Analytics Tool",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Productivity, Cloud platform, Security and Management Tools",
+   "location": "Australia, Netherlands, Singapore, USA",
+   "from": "list",
+   "quote": "Microsoft Corporation Australia, Netherlands, Singapore, USA Productivity, Cloud platform, Security and Management Tools",
+   "source": 1
+  },
+  {
+   "name": "Netskope",
+   "purpose": "Cloud Security Tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Netskope USA Cloud Security Tools",
+   "source": 1
+  },
+  {
+   "name": "Okta",
+   "purpose": "Authentication and Authorization Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Okta USA Authentication and Authorization Services",
+   "source": 1
+  },
+  {
+   "name": "OneTrust",
+   "purpose": "Data Subject Request Management Software",
+   "location": "USA",
+   "from": "list",
+   "quote": "OneTrust USA Data Subject Request Management Software",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Customer Support, Management and Analytics Tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pylon USA Customer Support, Management and Analytics Tools",
+   "source": 1
+  },
+  {
+   "name": "ScyllaDB",
+   "purpose": "Data Storage, Infrastructure and Management Tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "ScyllaDB USA Data Storage, Infrastructure and Management Tools",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Communications and Collaboration Platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack USA Communications and Collaboration Platform",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Storage/Warehouse/Lake and Management Tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake USA Data Storage/Warehouse/Lake and Management Tools",
+   "source": 1
+  },
+  {
+   "name": "Splunk",
+   "purpose": "Cloud Platform Analytics and Log Management Tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Splunk USA Cloud Platform Analytics and Log Management Tools",
+   "source": 1
+  },
+  {
+   "name": "Wiz",
+   "catalog": "wiz",
+   "purpose": "Cloud Platform, Security and Management Tools",
+   "location": "USA",
+   "from": "list",
+   "quote": "Wiz USA Cloud Platform, Security and Management Tools",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Support Ticketing Software",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk USA Customer Support Ticketing Software",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.arkoselabs.com/sub-processors"
+ }
+}

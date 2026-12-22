@@ -1,0 +1,346 @@
+{
+ "id": "zapier",
+ "domain": "zapier.com",
+ "sources": [
+  {
+   "url": "https://zapier.com/",
+   "read": "2026-12-21",
+   "sha256": "0319d1c81670f187d2f83396261d492ff83983739069a35b5356153db4edeef5",
+   "how": "home"
+  },
+  {
+   "url": "https://zapier.com/legal/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "c7a9fc7ab9820c7052fd11dbea1099ce04b31a974104da4913c528b411fa69d6",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Build and scale AI workflows and agents across 10,000+ apps with Zapier—the most connected AI orchestration platform. Trusted by 3 million+ businesses.",
+  "quote": "Build and scale AI workflows and agents across 10,000+ apps with Zapier—the most connected AI orchestration platform. Trusted by 3 million+ businesses.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 3 million+ businesses.",
+  "quote": "Trusted by 3 million+ businesses.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Algolia",
+   "purpose": "Search functionality for Zapier content, including templates, blog posts, and apps",
+   "location": "USA",
+   "from": "list",
+   "quote": "Algolia Search functionality for Zapier content, including templates, blog posts, and apps USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud service and artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud service and artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Baseten Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "purpose": "Data intelligence",
+   "location": "USA",
+   "from": "list",
+   "quote": "Databricks Data intelligence USA",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Application performance monitoring, infrastructure and network monitoring, and error capturing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog Application performance monitoring, infrastructure and network monitoring, and error capturing USA",
+   "source": 1
+  },
+  {
+   "name": "Firecrawl",
+   "catalog": "firecrawl",
+   "purpose": "Knowledge source gathering capabilities",
+   "location": "USA",
+   "from": "list",
+   "quote": "Firecrawl Knowledge source gathering capabilities USA",
+   "source": 1
+  },
+  {
+   "name": "Fireworks AI",
+   "catalog": "fireworksai",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fireworks AI Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Fullstory",
+   "catalog": "fullstory",
+   "purpose": "Analytics to improve Zapier services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fullstory Analytics to improve Zapier services USA",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Cloud service and artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Cloud service and artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Grafana Labs (Raintank, Inc.)",
+   "purpose": "Observability, monitoring, and application reliability",
+   "location": "USA",
+   "from": "list",
+   "quote": "Grafana Labs (Raintank, Inc.) Observability, monitoring, and application reliability USA",
+   "source": 1
+  },
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "purpose": "Deployment and management of Zapier services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Heroku Deployment and management of Zapier services USA",
+   "source": 1
+  },
+  {
+   "name": "Knock",
+   "catalog": "knock",
+   "purpose": "Customer and end-user communications",
+   "location": "USA",
+   "from": "list",
+   "quote": "Knock Customer and end-user communications USA",
+   "source": 1
+  },
+  {
+   "name": "Liveblocks",
+   "catalog": "liveblocks",
+   "purpose": "Collaboration capabilities",
+   "location": "USA",
+   "from": "list",
+   "quote": "Liveblocks Collaboration capabilities USA",
+   "source": 1
+  },
+  {
+   "name": "Looker",
+   "purpose": "Analysis of Zapier services usage",
+   "location": "USA",
+   "from": "list",
+   "quote": "Looker Analysis of Zapier services usage USA",
+   "source": 1
+  },
+  {
+   "name": "Meta",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA, Australia, Denmark, Finland, Indonesia, Ireland, Malaysia, Sweden",
+   "from": "list",
+   "quote": "Meta Artificial intelligence provider USA, Australia, Denmark, Finland, Indonesia, Ireland, Malaysia, Sweden",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Ndea",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Ndea Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Redis",
+   "purpose": "Data storage and caching",
+   "location": "USA",
+   "from": "list",
+   "quote": "Redis Data storage and caching USA",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Debugging and support for error reporting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sentry Debugging and support for error reporting USA",
+   "source": 1
+  },
+  {
+   "name": "Stytch",
+   "catalog": "stytch",
+   "purpose": "End-user authentication capabilities",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stytch End-user authentication capabilities USA",
+   "source": 1
+  },
+  {
+   "name": "TypeSafe AI",
+   "purpose": "Artificial intelligence provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "TypeSafe AI Artificial intelligence provider USA",
+   "source": 1
+  },
+  {
+   "name": "Uploadcare",
+   "catalog": "uploadcare",
+   "purpose": "File uploading capabilities",
+   "location": "USA",
+   "from": "list",
+   "quote": "Uploadcare File uploading capabilities USA",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Cloud service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Vercel Cloud service provider USA",
+   "source": 1
+  },
+  {
+   "name": "Ada",
+   "purpose": "Technical support chat management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Ada Technical support chat management USA",
+   "source": 1
+  },
+  {
+   "name": "Gong",
+   "catalog": "gong",
+   "purpose": "Call recording and transcribing for services and technical support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Gong Call recording and transcribing for services and technical support USA",
+   "source": 1
+  },
+  {
+   "name": "Screendesk",
+   "purpose": "Screen sharing, session recording, and transcribing for technical support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Screendesk Screen sharing, session recording, and transcribing for technical support USA",
+   "source": 1
+  },
+  {
+   "name": "Vitally",
+   "purpose": "Customer success health scoring, and user engagement/usage",
+   "location": "USA",
+   "from": "list",
+   "quote": "Vitally Customer success health scoring, and user engagement/usage USA",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Technical support ticket management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk Technical support ticket management USA",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Video conferencing and communications for services and technical support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zoom Video conferencing and communications for services and technical support USA",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Translate by Zapier",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Translate by Zapier Language translations of customer queries USA",
+   "source": 1
+  },
+  {
+   "name": "MadKudu",
+   "purpose": "Lead Score by Zapier",
+   "location": "USA",
+   "from": "list",
+   "quote": "MadKudu Lead Score by Zapier Information gathering capabilities about leads submitted by customer queries USA",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Email by Zapier",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailgun Email by Zapier Email sending capabilities per customer queries USA",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "SMS by Zapier",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio SMS by Zapier SMS sending capabilities per customer queries USA",
+   "source": 1
+  },
+  {
+   "name": "WhatsApp",
+   "purpose": "WhatsApp Notifications",
+   "location": "USA",
+   "from": "list",
+   "quote": "WhatsApp WhatsApp Notifications WhatsApp chat sending capabilities per customer queries USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://zapier.com/legal/subprocessors"
+ }
+}

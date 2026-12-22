@@ -1,0 +1,48 @@
+{
+ "id": "namely",
+ "domain": "namely.com",
+ "sources": [
+  {
+   "url": "https://namely.com/",
+   "read": "2026-12-21",
+   "sha256": "f9a12f6bcc323b135f3b2a60f9030787415a89aea80a8b15a6a92c3894f1b5e0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Manage your people more efficiently and accurately with Namely’s Human Capital Management (HCM) platform and managed services. Power-up payroll, compliance, benefits, and analytics with an all-in-one HCM solution.",
+  "quote": "Manage your people more efficiently and accurately with Namely’s Human Capital Management (HCM) platform and managed services. Power-up payroll, compliance, benefits, and analytics with an all-in-one HCM solution.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://namely.com/",
+   "https://namely.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://namely.com/",
+   "https://namely.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://namely.com/",
+   "https://namely.com/llms.txt",
+   "https://namely.com/legal/",
+   "https://namely.com/privacy/",
+   "https://namely.com/sitemap.xml",
+   "https://namely.com/page-sitemap.xml",
+   "https://namely.com/post-sitemap1.xml",
+   "https://namely.com/post-sitemap2.xml",
+   "https://namely.com/post-sitemap3.xml",
+   "https://namely.com/category-sitemap.xml",
+   "https://namely.com/local-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

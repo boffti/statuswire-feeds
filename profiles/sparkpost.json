@@ -1,0 +1,325 @@
+{
+ "id": "sparkpost",
+ "domain": "sparkpost.com",
+ "moved": "bird.com",
+ "sources": [
+  {
+   "url": "https://bird.com/email-api?sp=true",
+   "read": "2026-12-21",
+   "sha256": "9cbdc88d86a9b7a101ad9ee86c93f1f9802516b92976308f8981c4f52ac85744",
+   "how": "home"
+  },
+  {
+   "url": "https://bird.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "d3f34f9f5fac37106ec26ce4aff56df4eeb6a450b3b339c751aa4cbdc6ef73f0",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Send transactional emails, run marketing campaigns, and handle replies in one place. Reach the inbox reliably and build with the Bird API, SDKs, or MCP.",
+  "quote": "Send transactional emails, run marketing campaigns, and handle replies in one place. Reach the inbox reliably and build with the Bird API, SDKs, or MCP.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sparkpost.com/",
+   "https://bird.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Bird Affiliates",
+   "purpose": "All services",
+   "location": "The Netherlands, UK, USA",
+   "from": "list",
+   "quote": "All platforms All services Bird Affiliates Performance of the Agreement, support services The Netherlands, UK, USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic Ireland Ltd. (end-user data optional)",
+   "catalog": "anthropic",
+   "purpose": "All services",
+   "location": "USA",
+   "from": "list",
+   "quote": "All platforms All services Anthropic Ireland Ltd. (end-user data optional) Customer Support AI LLM Service Provider USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "All services",
+   "location": "As determined by customer",
+   "from": "list",
+   "quote": "All services Amazon Web Services EMEA SARL Cloud Hosting Service Provider As determined by customer",
+   "source": 1
+  },
+  {
+   "name": "Not Just Tickets Ltd (Plain) (optional Subprocessor)",
+   "catalog": "plain",
+   "purpose": "All services",
+   "location": "UK",
+   "from": "list",
+   "quote": "All services Not Just Tickets Ltd (Plain) (optional Subprocessor) Internal Customer Support Ticketing System UK",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Email",
+   "location": "USA, Ireland (optional, as selected by customer)",
+   "from": "list",
+   "quote": "Email Amazon Web Services EMEA SARL Cloud Hosting Service Provider USA, Ireland (optional, as selected by customer)",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "SMS",
+   "location": "The Netherlands, Belgium",
+   "from": "list",
+   "quote": "SMS Google Cloud EMEA Limited Cloud Hosting Service Provider The Netherlands, Belgium",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse Inc.",
+   "catalog": "clickhouse",
+   "purpose": "SMS",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "SMS ClickHouse Inc. Analytics Database Service Provider Ireland",
+   "source": 1
+  },
+  {
+   "name": "Svix Inc.",
+   "catalog": "svix",
+   "purpose": "SMS",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "SMS Svix Inc. Webhook Delivery Infrastructure Provider Ireland",
+   "source": 1
+  },
+  {
+   "name": "WhatsApp Ireland Limited",
+   "purpose": "WhatsApp for Business",
+   "location": "USA",
+   "from": "list",
+   "quote": "WhatsApp for Business WhatsApp Ireland Limited WhatsApp for Business Service Provider USA",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Apple Messages for Business",
+   "location": "Global",
+   "from": "list",
+   "quote": "Apple Messages for Business Google Cloud EMEA Limited Submission Review AI LLM Service Provider Global",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland Limited",
+   "purpose": "RCS",
+   "location": "EU",
+   "from": "list",
+   "quote": "RCS Google Ireland Limited Provision of Google RCS Business Messaging (RBM) services EU",
+   "source": 1
+  },
+  {
+   "name": "Vibes Media, LLC",
+   "purpose": "RCS",
+   "location": "USA",
+   "from": "list",
+   "quote": "RCS Vibes Media, LLC Provision of Rich Communication Services (RCS) - US & CAN only USA",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Numbers",
+   "location": "The Netherlands, Hong Kong, USA",
+   "from": "list",
+   "quote": "Numbers Microsoft Azure Cloud Hosting Service Provider The Netherlands, Hong Kong, USA",
+   "source": 1
+  },
+  {
+   "name": "LiveKit Inc. (optional)",
+   "catalog": "livekit",
+   "purpose": "Video",
+   "location": "Global (close-to-customer, carrier peering and geo-spreading)",
+   "from": "list",
+   "quote": "Video LiveKit Inc. (optional) Conduit processing of video and audio streams Global (close-to-customer, carrier peering and geo-spreading)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Cloud Email Sending",
+   "location": "Ireland (optional), USA",
+   "from": "list",
+   "quote": "Cloud Email Sending Amazon Web Services EMEA SARL Cloud Hosting Service Provider Ireland (optional), USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Recipient Validation",
+   "location": "Ireland (optional), USA",
+   "from": "list",
+   "quote": "Recipient Validation Amazon Web Services EMEA SARL Cloud Hosting Service Provider Ireland (optional), USA",
+   "source": 1
+  },
+  {
+   "name": "These Email Services do not require processing of personal data by Bird",
+   "purpose": "Inbox Tracker",
+   "location": "These Email Services do not require processing of personal data by Bird",
+   "from": "list",
+   "quote": "Inbox Tracker These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird",
+   "source": 1
+  },
+  {
+   "name": "These Email Services do not require processing of personal data by Bird",
+   "purpose": "Competitive Tracker",
+   "location": "These Email Services do not require processing of personal data by Bird",
+   "from": "list",
+   "quote": "Competitive Tracker These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird",
+   "source": 1
+  },
+  {
+   "name": "These Email Services do not require processing of personal data by Bird",
+   "purpose": "PowerMTA",
+   "location": "These Email Services do not require processing of personal data by Bird",
+   "from": "list",
+   "quote": "PowerMTA These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird",
+   "source": 1
+  },
+  {
+   "name": "These Email Services do not require processing of personal data by Bird",
+   "purpose": "Momentum",
+   "location": "These Email Services do not require processing of personal data by Bird",
+   "from": "list",
+   "quote": "Momentum These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird",
+   "source": 1
+  },
+  {
+   "name": "These Email Services do not require processing of personal data by Bird",
+   "purpose": "Taxi",
+   "location": "These Email Services do not require processing of personal data by Bird",
+   "from": "list",
+   "quote": "Taxi These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird These Email Services do not require processing of personal data by Bird",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Push Channels & Beams (Pusher)",
+   "location": "Ireland, Australia, Brazil, Japan, Singapore, South Korea, India, UK, USA",
+   "from": "list",
+   "quote": "Push Channels & Beams (Pusher) Amazon Web Services EMEA SARL Cloud Hosting Service Provider Ireland, Australia, Brazil, Japan, Singapore, South Korea, India, UK, USA",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Push Channels & Beams (Pusher)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Push Channels & Beams (Pusher) Sentry Error monitoring USA",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Push Channels & Beams (Pusher)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Push Channels & Beams (Pusher) Postmark Dashboard - Log management and Analysis software USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Video (24sessions)",
+   "location": "Ireland, Germany",
+   "from": "list",
+   "quote": "Video (24sessions) Amazon Web Services EMEA SARL Cloud Hosting Service Provider Ireland, Germany",
+   "source": 1
+  },
+  {
+   "name": "Digital Ocean",
+   "purpose": "Video (24sessions)",
+   "location": "The Netherlands",
+   "from": "list",
+   "quote": "Video (24sessions) Digital Ocean Turn Server provider The Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Flowmailer",
+   "purpose": "Video (24sessions)",
+   "location": "The Netherlands",
+   "from": "list",
+   "quote": "Video (24sessions) Flowmailer Email Service Provider The Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Luzmo",
+   "purpose": "Video (24sessions)",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Video (24sessions) Luzmo In-app dashboard provider Ireland",
+   "source": 1
+  },
+  {
+   "name": "Hubper (optional)",
+   "purpose": "Video (24sessions)",
+   "location": "The Netherlands",
+   "from": "list",
+   "quote": "Video (24sessions) Hubper (optional) Online Learning Academy The Netherlands",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited (optional)",
+   "catalog": "gcp",
+   "purpose": "Video (24sessions)",
+   "location": "Global",
+   "from": "list",
+   "quote": "Video (24sessions) Google Cloud EMEA Limited (optional) Speech to text conversion Global",
+   "source": 1
+  },
+  {
+   "name": "Twilio (optional)",
+   "catalog": "twilio",
+   "purpose": "Video (24sessions)",
+   "location": "Global",
+   "from": "list",
+   "quote": "Video (24sessions) Twilio (optional) Recorded dial-in, SMS, Phone number verification Global",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Numbers (Telserv)",
+   "location": "The Netherlands, Belgium",
+   "from": "list",
+   "quote": "Numbers (Telserv) Google Cloud EMEA Limited Cloud Hosting Service Provider The Netherlands, Belgium",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Numbers (Telserv)",
+   "location": "The Netherlands, Hong Kong, USA",
+   "from": "list",
+   "quote": "Numbers (Telserv) Microsoft Azure Cloud Hosting Service Provider The Netherlands, Hong Kong, USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.bird.com/",
+  "subprocessors": "https://bird.com/legal/subprocessors"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "heap",
+ "domain": "heap.io",
+ "sources": [
+  {
+   "url": "https://www.heap.io/",
+   "read": "2026-12-21",
+   "sha256": "9a4572e2dfa19616ce261efbfb17cef6ea6f221b59114175c55ddbe432faeb26",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Heap by Contentsquare is the only digital insights platform that shows everything users do on your site, revealing the \"unknown unknowns\" that stay invisible with other tools.",
+  "quote": "Heap by Contentsquare is the only digital insights platform that shows everything users do on your site, revealing the \"unknown unknowns\" that stay invisible with other tools.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://heap.io/",
+   "https://www.heap.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://heap.io/",
+   "https://www.heap.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://heap.io/",
+   "https://www.heap.io/llms.txt",
+   "https://www.heap.io/legal",
+   "https://www.heap.io/platform/security",
+   "https://www.heap.io/trust-center",
+   "https://www.heap.io/about",
+   "https://www.heap.io/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.heap.io/trust-center"
+ }
+}

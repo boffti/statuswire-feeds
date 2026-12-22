@@ -1,0 +1,51 @@
+{
+ "id": "instaclustr",
+ "domain": "instaclustr.com",
+ "sources": [
+  {
+   "url": "https://www.instaclustr.com/",
+   "read": "2026-12-21",
+   "sha256": "f208a368aeb63b5afe39f9abae101caa57001d3998a623ff9a21e472fd779661",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "NetApp® Instaclustr Managed Platform and support for open source technologies. Apache Kafka®, Apache Cassandra®, OpenSearch®, PostgreSQL®, Cadence, Apache Spark™, and Valkey™.",
+  "quote": "NetApp® Instaclustr Managed Platform and support for open source technologies. Apache Kafka®, Apache Cassandra®, OpenSearch®, PostgreSQL®, Cadence, Apache Spark™, and Valkey™.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instaclustr.com/",
+   "https://www.instaclustr.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instaclustr.com/",
+   "https://www.instaclustr.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instaclustr.com/",
+   "https://www.instaclustr.com/llms.txt",
+   "https://www.instaclustr.com/policies/",
+   "https://www.instaclustr.com/about-us/",
+   "https://www.instaclustr.com/sitemap_index.xml",
+   "https://www.instaclustr.com/page-sitemap.xml",
+   "https://www.instaclustr.com/post-sitemap.xml",
+   "https://www.instaclustr.com/mto-course-sitemap.xml",
+   "https://www.instaclustr.com/resource-sitemap.xml",
+   "https://www.instaclustr.com/education-sitemap.xml",
+   "https://www.instaclustr.com/event-sitemap.xml",
+   "https://www.instaclustr.com/documentation-sitemap.xml",
+   "https://www.instaclustr.com/category-sitemap.xml",
+   "https://www.instaclustr.com/author-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

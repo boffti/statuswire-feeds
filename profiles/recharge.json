@@ -1,0 +1,276 @@
+{
+ "id": "recharge",
+ "domain": "rechargepayments.com",
+ "moved": "getrecharge.com",
+ "sources": [
+  {
+   "url": "https://getrecharge.com/",
+   "read": "2026-12-21",
+   "sha256": "4b9759ab3a50b91b7d1274caca110153f5ee809ec59052a8886dd0d4c50a6070",
+   "how": "home"
+  },
+  {
+   "url": "https://getrecharge.com/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "6f5dec2362b62fce166006d6d311e18b03307a376118ca1553cbf0006d88ca7f",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "The world’s leading subscription platform, powering 71% of subscriptions sold on Shopify stores and helping brands grow recurring revenue.",
+  "quote": "The world’s leading subscription platform, powering 71% of subscriptions sold on Shopify stores and helping brands grow recurring revenue.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The world’s leading subscription platform, powering 71% of subscriptions sold on Shopify stores and helping brands grow recurring revenue.",
+  "quote": "The world’s leading subscription platform, powering 71% of subscriptions sold on Shopify stores and helping brands grow recurring revenue.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Google, LLC",
+   "purpose": "Cloud hosting, AI software (Gemini), and infrastructure provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, LLC Cloud hosting, AI software (Gemini), and infrastructure provider United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "External communications, including SendGrid services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. External communications, including SendGrid services United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Cloud hosting and infrastructure provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake, Inc. Cloud hosting and infrastructure provider United States",
+   "source": 1
+  },
+  {
+   "name": "Looker Data Sciences, Inc.",
+   "purpose": "Reporting and analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Looker Data Sciences, Inc. Reporting and analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Matia, Inc.",
+   "purpose": "Reporting and analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Matia, Inc. Reporting and analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Support ticket management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk, Inc. Support ticket management United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer management and analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce Inc. Customer management and analytics United States",
+   "source": 1
+  },
+  {
+   "name": "NewRelic, Inc.",
+   "purpose": "Full-stack monitoring and metrics reporting",
+   "location": "United States",
+   "from": "list",
+   "quote": "NewRelic, Inc. Full-stack monitoring and metrics reporting United States",
+   "source": 1
+  },
+  {
+   "name": "Authorize.Net",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Authorize.Net Payment Processing United States",
+   "source": 1
+  },
+  {
+   "name": "PayPal Braintree",
+   "catalog": "paypal",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "PayPal Braintree Payment Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon AWS",
+   "purpose": "Cloud hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon AWS Cloud hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Load balancing and DDoS protection",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Load balancing and DDoS protection United States",
+   "source": 1
+  },
+  {
+   "name": "Assembled Inc.",
+   "purpose": "Customer support services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Assembled Inc. Customer support services United States",
+   "source": 1
+  },
+  {
+   "name": "Ada Support, Inc.",
+   "purpose": "Customer support services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ada Support, Inc. Customer support services United States",
+   "source": 1
+  },
+  {
+   "name": "Select Labs Inc.",
+   "purpose": "Cloud hosting and infrastructure optimization",
+   "location": "United States",
+   "from": "list",
+   "quote": "Select Labs Inc. Cloud hosting and infrastructure optimization United States",
+   "source": 1
+  },
+  {
+   "name": "Fullstory, Inc.",
+   "catalog": "fullstory",
+   "purpose": "Digital experiences analytics platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fullstory, Inc. Digital experiences analytics platform United States",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Application error tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) Application error tracking United States",
+   "source": 1
+  },
+  {
+   "name": "Chili Piper, Inc.",
+   "purpose": "Sales process improvement and automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Chili Piper, Inc. Sales process improvement and automation United States",
+   "source": 1
+  },
+  {
+   "name": "Spreedly, Inc.",
+   "purpose": "Payment processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Spreedly, Inc. Payment processing United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, Inc.",
+   "catalog": "openai",
+   "purpose": "Artificial intelligence software services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, Inc. Artificial intelligence software services United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "Artificial intelligence software services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic PBC Artificial intelligence software services United States",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Team messaging and collaboration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Team messaging and collaboration United States",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Corp. (Confluence + Jira)",
+   "catalog": "atlassian",
+   "purpose": "Project and task tracking, wiki documentation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian Corp. (Confluence + Jira) Project and task tracking, wiki documentation United States",
+   "source": 1
+  },
+  {
+   "name": "Ask-AI, Inc.",
+   "purpose": "AI-powered support ticket analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ask-AI, Inc. AI-powered support ticket analysis United States",
+   "source": 1
+  },
+  {
+   "name": "Klaus (Zendesk QA)",
+   "purpose": "Support quality assurance",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Klaus (Zendesk QA) Support quality assurance Germany",
+   "source": 1
+  },
+  {
+   "name": "Elasticsearch B.V.",
+   "purpose": "Application and log monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Elasticsearch B.V. Application and log monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Coefficient Technologies, Inc.",
+   "purpose": "Reporting and analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Coefficient Technologies, Inc. Reporting and analytics United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://getrecharge.com/trust-center/",
+  "subprocessors": "https://getrecharge.com/subprocessors/"
+ }
+}

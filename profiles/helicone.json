@@ -1,0 +1,47 @@
+{
+ "id": "helicone",
+ "domain": "helicone.ai",
+ "sources": [
+  {
+   "url": "https://www.helicone.ai/",
+   "read": "2026-12-21",
+   "sha256": "735ebc5664f0d0ef85c035bed275027cdb8f65d61ef299aff04732820a33a220",
+   "how": "home"
+  },
+  {
+   "url": "https://www.helicone.ai/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "d3e155e1e41300e5667f0343255d81b19e25741c369880e096088bac7caab8a2",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Routing and monitoring for reliable AI apps - the LLMOps platform behind the fastest-growing AI companies.",
+  "quote": "Routing and monitoring for reliable AI apps - the LLMOps platform behind the fastest-growing AI companies.",
+  "source": 0
+ },
+ "audience": {
+  "value": "It helps companies monitor usage, latency, and costs for AI models like GPT-3, enabling optimization of AI applications and reduction of OpenAI bills.",
+  "quote": "It helps companies monitor usage, latency, and costs for AI models like GPT-3, enabling optimization of AI applications and reduction of OpenAI bills.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://helicone.ai/",
+   "https://www.helicone.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://helicone.ai/",
+   "https://www.helicone.ai/llms.txt",
+   "https://www.helicone.ai/privacy",
+   "https://www.helicone.ai/sitemap.xml",
+   "https://docs.helicone.ai/sitemap.xml",
+   "https://www.helicone.ai/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

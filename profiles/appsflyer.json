@@ -1,0 +1,96 @@
+{
+ "id": "appsflyer",
+ "domain": "appsflyer.com",
+ "sources": [
+  {
+   "url": "https://www.appsflyer.com/",
+   "read": "2026-12-21",
+   "sha256": "5519742dff563ffce3ba7d3a8a53e06636ffc47502e69a9df3d7fcd756a1f3c3",
+   "how": "home"
+  },
+  {
+   "url": "https://www.appsflyer.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "07beff05e9b89df20ed388248ed19ccaa1c442608629a40b6b7ecb0c93f4e844",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Unify measurement, deep linking, data collaboration, and AI across mobile, web, CTV, console and beyond. Make smarter decisions, optimize every channel, and prove impact with the platform built for modern marketing.",
+  "quote": "Unify measurement, deep linking, data collaboration, and AI across mobile, web, CTV, console and beyond. Make smarter decisions, optimize every channel, and prove impact with the platform built for modern marketing.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appsflyer.com/",
+   "https://www.appsflyer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appsflyer.com/",
+   "https://www.appsflyer.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc. and its subprocessors listed at https://aws.amazon.com/compliance/third-party-access/",
+   "catalog": "aws",
+   "location": "EU/USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. and its subprocessors listed at https://aws.amazon.com/compliance/third-party-access/ Data Hosting Provider EU/USA",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Services and its subprocessors as listed here: https://cloud.google.com/terms/subprocessors",
+   "catalog": "gcp",
+   "location": "EU/USA",
+   "from": "list",
+   "quote": "Google Cloud Services and its subprocessors as listed here: https://cloud.google.com/terms/subprocessors Data Hosting Provider EU/USA",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "location": "EU/USA",
+   "from": "list",
+   "quote": "Databricks, Inc. Product data analytics and hosting data processing services EU/USA",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "location": "EU/USA",
+   "from": "list",
+   "quote": "Zendesk Support service (ticketing system) EU/USA",
+   "source": 1
+  },
+  {
+   "name": "Open AI, LLC.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Open AI, LLC. Generative AI services (elective, opt in service) USA",
+   "source": 1
+  },
+  {
+   "name": "Gemini (Google)",
+   "catalog": "gemini",
+   "location": "EU/USA",
+   "from": "list",
+   "quote": "Gemini (Google) Generative AI services (elective, opt in service) EU/USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic AI PBC (Claude)",
+   "catalog": "anthropic",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic AI PBC (Claude) Generative AI services (elective, opt in service) USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.appsflyer.com/legal/subprocessors/"
+ }
+}

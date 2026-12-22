@@ -1,0 +1,49 @@
+{
+ "id": "labelbox",
+ "domain": "labelbox.com",
+ "sources": [
+  {
+   "url": "https://labelbox.com/",
+   "read": "2026-12-21",
+   "sha256": "e5dc5db0ec1d761880d5d24e3dad811c9ca741370c86b4700c224ba7b7acbdc1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Frontier AI labs train on Labelbox environments and expert data. Engineering and research teams hand their recurring work to agents on Recursion.",
+  "quote": "Frontier AI labs train on Labelbox environments and expert data. Engineering and research teams hand their recurring work to agents on Recursion.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://labelbox.com/",
+   "https://labelbox.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://labelbox.com/",
+   "https://labelbox.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://labelbox.com/",
+   "https://labelbox.com/llms.txt",
+   "https://docs.labelbox.com/page/privacy-notice",
+   "https://labelbox.com/company/security",
+   "https://www.labelbox.com/sitemap.xml",
+   "https://www.labelbox.com/aiglossary_sitemap.xml",
+   "https://www.labelbox.com/blog_sitemap.xml",
+   "https://www.labelbox.com/customers_sitemap.xml",
+   "https://www.labelbox.com/datasets_sitemap.xml",
+   "https://www.labelbox.com/guides_sitemap.xml",
+   "https://www.labelbox.com/learn_sitemap.xml",
+   "https://www.labelbox.com/research_sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,43 @@
+{
+ "id": "sage",
+ "domain": "sage.com",
+ "sources": [
+  {
+   "url": "https://www.sage.com/en-us/",
+   "read": "2026-12-21",
+   "sha256": "a8f3a84156e5c906ac1ba9390116d130fc0159191f59c726786e722b32dabfe0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "From startup to enterprise solutions, Sage has innovative software powered by the latest AI and machine learning to manage your accounting, people, payroll, and payments.",
+  "quote": "From startup to enterprise solutions, Sage has innovative software powered by the latest AI and machine learning to manage your accounting, people, payroll, and payments.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sage.com/",
+   "https://www.sage.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sage.com/",
+   "https://www.sage.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sage.com/",
+   "https://www.sage.com/llms.txt",
+   "https://www.sage.com/en-us/legal/",
+   "https://www.sage.com/en-us/legal/privacy/",
+   "https://www.sage.com/en-us/company/",
+   "https://www.sage.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,42 @@
+{
+ "id": "woopra",
+ "domain": "woopra.com",
+ "sources": [
+  {
+   "url": "https://www.woopra.com/",
+   "read": "2026-12-21",
+   "sha256": "90d64224467fc2cb701f096227e363d047e94820c236ecb0298094dd02fd3346",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Analyze and visualize the entire customer journey from first marketing touch to product usage. Sign up for our free plan today.",
+  "quote": "Analyze and visualize the entire customer journey from first marketing touch to product usage. Sign up for our free plan today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://woopra.com/",
+   "https://www.woopra.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://woopra.com/",
+   "https://www.woopra.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://woopra.com/",
+   "https://www.woopra.com/llms.txt",
+   "https://www.woopra.com/privacy",
+   "https://www.woopra.com/company/about",
+   "https://www.woopra.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

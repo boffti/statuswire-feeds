@@ -1,0 +1,250 @@
+{
+ "id": "cypress",
+ "domain": "cypress.io",
+ "sources": [
+  {
+   "url": "https://www.cypress.io/",
+   "read": "2026-12-21",
+   "sha256": "51ee4b4f19ca37a3a68b6c392c33e78a4c7074cb31b0be9136ef9f513d47724c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.cypress.io/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "bd839212185f93d54bcf4d5fae3dcb2404928eef71b1168fe85d105e77477fa7",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.cypress.io/subprocessors?utm_medium=website&utm_source=cypress.io&utm_content=footer",
+   "read": "2026-12-21",
+   "sha256": "2419890c1b2c0d7c0f866c19fec845ce12175bed6da93c6470acefb6116a05cc",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Your AI writes the code. Cypress proves it works: end-to-end tests in a real browser, failures you can rewind, and coverage and accessibility on every run.",
+  "quote": "Your AI writes the code. Cypress proves it works: end-to-end tests in a real browser, failures you can rewind, and coverage and accessibility on every run.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Cypress helps teams ship web applications with confidence.",
+  "quote": "Cypress helps teams ship web applications with confidence.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cypress.io/",
+   "https://www.cypress.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Altinity",
+   "purpose": "Altinity",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Altinity U.S.",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Amazon Web Services U.S.",
+   "source": 2
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "Auth0",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Auth0 U.S.",
+   "source": 2
+  },
+  {
+   "name": "Browserstack",
+   "catalog": "browserstack",
+   "purpose": "Browserstack",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Browserstack U.S.",
+   "source": 2
+  },
+  {
+   "name": "Clickhouse Cloud",
+   "catalog": "clickhouse",
+   "purpose": "Clickhouse Cloud",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Clickhouse Cloud U.S.",
+   "source": 2
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Google Cloud",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Google Cloud U.S.",
+   "source": 2
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "purpose": "Metabase",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Metabase U.S.",
+   "source": 2
+  },
+  {
+   "name": "Redis",
+   "purpose": "Redis",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Redis U.S.",
+   "source": 2
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Atlassian U.S.",
+   "source": 2
+  },
+  {
+   "name": "Chili Piper",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Chili Piper U.S.",
+   "source": 2
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "GitHub U.S.",
+   "source": 2
+  },
+  {
+   "name": "Goldcast",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Goldcast U.S.",
+   "source": 2
+  },
+  {
+   "name": "HockeyStack",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "HockeyStack U.S.",
+   "source": 2
+  },
+  {
+   "name": "Outreach",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Outreach U.S.",
+   "source": 2
+  },
+  {
+   "name": "Salesforce cloud services",
+   "catalog": "salesforce",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Salesforce cloud services U.S.",
+   "source": 2
+  },
+  {
+   "name": "SendGrid",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "SendGrid U.S.",
+   "source": 2
+  },
+  {
+   "name": "Zendesk",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Zendesk U.S.",
+   "source": 2
+  },
+  {
+   "name": "Castor",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Castor U.S.",
+   "source": 2
+  },
+  {
+   "name": "Clearbit",
+   "catalog": "clearbit",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Clearbit U.S.",
+   "source": 2
+  },
+  {
+   "name": "dbt",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "dbt U.S.",
+   "source": 2
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "FullStory U.S.",
+   "source": 2
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Hex U.S.",
+   "source": 2
+  },
+  {
+   "name": "Hightouch",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Hightouch U.S.",
+   "source": 2
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Hubspot U.S.",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Snowflake U.S.",
+   "source": 2
+  },
+  {
+   "name": "StitchData",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "StitchData U.S.",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.cypress.io/subprocessors?utm_medium=website&utm_source=cypress.io&utm_content=footer"
+ }
+}

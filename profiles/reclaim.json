@@ -1,0 +1,139 @@
+{
+ "id": "reclaim",
+ "domain": "reclaim.ai",
+ "sources": [
+  {
+   "url": "https://reclaim.ai/",
+   "read": "2026-12-21",
+   "sha256": "43ca1070a3d8c5b8871048f63aeb923087771f5452f3e3a182c29307356d5bcc",
+   "how": "home"
+  },
+  {
+   "url": "https://reclaim.ai/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "f104ba367fdd32347a8d1ad2f738232878926746077d1b95a2b0ef842b81a329",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Reclaim is an AI-powered app that creates 40% more time for teams — auto-schedule tasks, habits, meeting & breaks – free on Google Calendar & Outlook Calendar.",
+  "quote": "Reclaim is an AI-powered app that creates 40% more time for teams — auto-schedule tasks, habits, meeting & breaks – free on Google Calendar & Outlook Calendar.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Reclaim is an AI-powered app that creates 40% more time for teams — auto-schedule tasks, habits, meeting & breaks – free on Google Calendar & Outlook Calendar.",
+  "quote": "Reclaim is an AI-powered app that creates 40% more time for teams — auto-schedule tasks, habits, meeting & breaks – free on Google Calendar & Outlook Calendar.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://reclaim.ai/",
+   "https://reclaim.ai/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud Hosting",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel Web development",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare CDN & cloud security",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "GitHub Source Code Version Control",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry Error tracking and logging",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "from": "list",
+   "quote": "Retool Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom Customer support/engagement",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Internal messaging / customer support",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Billing / Payment Processing",
+   "source": 1
+  },
+  {
+   "name": "Osano",
+   "catalog": "osano",
+   "from": "list",
+   "quote": "Osano Privacy compliance & Cookie consent",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "HubSpot CRM",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "ClickHouse / HyperDX Performance monitoring and logging",
+   "source": 1
+  },
+  {
+   "name": "DataDog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "DataDog Performance monitoring and logging",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI Service provider for AI-enabled features, large language models and embeddings; by opt-in only",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.reclaim.ai/",
+  "subprocessors": "https://reclaim.ai/subprocessors"
+ }
+}

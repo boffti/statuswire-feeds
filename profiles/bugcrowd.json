@@ -1,0 +1,53 @@
+{
+ "id": "bugcrowd",
+ "domain": "bugcrowd.com",
+ "sources": [
+  {
+   "url": "https://www.bugcrowd.com/",
+   "read": "2026-12-21",
+   "sha256": "03c78fdb249f49412b7c3660876ad7a276fdc38ef7bc34aec7ce344d4e1ed543",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Bugcrowd teams with elite security researchers to reduce risk & improve security ROI through our bug bounty, pen testing, & vulnerability disclosure programs.",
+  "quote": "Bugcrowd teams with elite security researchers to reduce risk & improve security ROI through our bug bounty, pen testing, & vulnerability disclosure programs.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bugcrowd.com/",
+   "https://www.bugcrowd.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bugcrowd.com/",
+   "https://www.bugcrowd.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bugcrowd.com/",
+   "https://www.bugcrowd.com/llms.txt",
+   "https://www.bugcrowd.com/privacy/",
+   "https://www.bugcrowd.com/about/",
+   "https://www.bugcrowd.com/sitemap_index.xml",
+   "https://bugcrowd.com/sitemap.xml",
+   "https://www.bugcrowd.com/page-sitemap.xml",
+   "https://www.bugcrowd.com/post-sitemap.xml",
+   "https://www.bugcrowd.com/post-sitemap2.xml",
+   "https://www.bugcrowd.com/resources-sitemap.xml",
+   "https://www.bugcrowd.com/press_release-sitemap.xml",
+   "https://www.bugcrowd.com/news-sitemap.xml",
+   "https://www.bugcrowd.com/glossary-sitemap.xml",
+   "https://www.bugcrowd.com/customers-sitemap.xml",
+   "https://www.bugcrowd.com/products-sitemap.xml",
+   "https://www.bugcrowd.com/solutions-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

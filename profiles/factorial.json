@@ -1,0 +1,53 @@
+{
+ "id": "factorial",
+ "domain": "factorialhr.com",
+ "moved": "factorial.com",
+ "sources": [
+  {
+   "url": "https://factorial.com/",
+   "read": "2026-12-21",
+   "sha256": "a9a98c825be5cf565e71d7efd579a113ac34dfe9977d3c37fab6b3cdb4dbdd89",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Factorial is the AI for business, connecting your HR, finance, and IT into one system that understands your company's context.",
+  "quote": "Factorial is the AI for business, connecting your HR, finance, and IT into one system that understands your company's context.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://factorialhr.com/",
+   "https://factorial.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://factorialhr.com/",
+   "https://factorial.com/llms.txt",
+   "https://factorial.com/legal",
+   "https://factorial.com/privacy",
+   "https://factorial.com/security",
+   "https://factorial.com/sitemap.xml",
+   "https://factorial.com/blog/sitemap_index.xml",
+   "https://factorial.com/free_resources_sitemap.xml",
+   "https://factorial.com/ar/sitemap.xml",
+   "https://factorial.com/ar/blog/sitemap_index.xml",
+   "https://factorial.com/uk/sitemap.xml",
+   "https://factorial.com/uk/blog/sitemap_index.xml",
+   "https://factorial.com/za/sitemap.xml",
+   "https://factorial.com/za/blog/sitemap_index.xml",
+   "https://factorial.com/co/sitemap.xml",
+   "https://factorial.com/co/blog/sitemap_index.xml",
+   "https://factorial.com/cl/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

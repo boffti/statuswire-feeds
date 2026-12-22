@@ -1,0 +1,42 @@
+{
+ "id": "pinecone",
+ "domain": "pinecone.io",
+ "sources": [
+  {
+   "url": "https://www.pinecone.io/",
+   "read": "2026-12-21",
+   "sha256": "2d9e8e077d828fd45abc425e75bc320604f83705df552614eadc1c56eda66355",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Pinecone is the trusted AI knowledge company. Its AI knowledge platform—Database, Nexus, and Marketplace—powers accurate, fast, cost-effective AI for 10,000+ customers and 1M developers worldwide.",
+  "quote": "Pinecone is the trusted AI knowledge company. Its AI knowledge platform—Database, Nexus, and Marketplace—powers accurate, fast, cost-effective AI for 10,000+ customers and 1M developers worldwide.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pinecone.io/",
+   "https://www.pinecone.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://pinecone.io/",
+   "https://www.pinecone.io/llms.txt",
+   "https://www.pinecone.io/legal/",
+   "https://www.pinecone.io/legal/subprocessors/",
+   "https://www.pinecone.io/privacy/",
+   "https://www.pinecone.io/security/",
+   "https://www.pinecone.io/company/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,110 @@
+{
+ "id": "restream",
+ "domain": "restream.io",
+ "sources": [
+  {
+   "url": "https://restream.io/",
+   "read": "2026-12-21",
+   "sha256": "4978a039ca976682b4c10a7de9aa867fe022c12ee14533894a1ae48d75d43d88",
+   "how": "home"
+  },
+  {
+   "url": "https://restream.io/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "3ef0ec906b24db7b2d0f5f78ebe8114789494e6f4621735d0c3696785ec5e28a",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Restream is live streaming software for creators and businesses. Produce streams in your browser, multistream to 30+ platforms and turn live video into clips.",
+  "quote": "Restream is live streaming software for creators and businesses. Produce streams in your browser, multistream to 30+ platforms and turn live video into clips.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Restream is live streaming software for creators and businesses.",
+  "quote": "Restream is live streaming software for creators and businesses.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://restream.io/",
+   "https://restream.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Hosting & Infrastructure",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Amazon Web Services Hosting & Infrastructure United States, Europe",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Infrastructure provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Platform Infrastructure provider United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network & WAF",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Content delivery network & WAF United States",
+   "source": 1
+  },
+  {
+   "name": "DataDog",
+   "catalog": "datadog",
+   "purpose": "Logs observability solution",
+   "location": "United States",
+   "from": "list",
+   "quote": "DataDog Logs observability solution United States",
+   "source": 1
+  },
+  {
+   "name": "ZIGG SAS",
+   "purpose": "AI clips generation",
+   "location": "United States",
+   "from": "list",
+   "quote": "ZIGG SAS AI clips generation United States",
+   "source": 1
+  },
+  {
+   "name": "Iterable",
+   "catalog": "iterable",
+   "purpose": "Cloud-based Email Delivery Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Iterable Cloud-based Email Delivery Services United States",
+   "source": 1
+  },
+  {
+   "name": "Amplitude",
+   "purpose": "Product Analytics",
+   "location": "United States, Germany",
+   "from": "list",
+   "quote": "Amplitude Product Analytics United States, Germany",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Cloud-based Customer Support Services",
+   "location": "USA (us-east-1), Dublin, Ireland (eu-west-1), and Sydney, Australia",
+   "from": "list",
+   "quote": "Intercom Cloud-based Customer Support Services USA (us-east-1), Dublin, Ireland (eu-west-1), and Sydney, Australia",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://restream.io/sub-processors"
+ }
+}

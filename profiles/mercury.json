@@ -1,0 +1,45 @@
+{
+ "id": "mercury",
+ "domain": "mercury.com",
+ "sources": [
+  {
+   "url": "https://mercury.com/",
+   "read": "2026-12-21",
+   "sha256": "c604b8434ec1cc048f2ad66bdbad59f9d62330671befe55910b83a1c33c25109",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Everything you do with money. All in one place. Apply in 10 minutes for business banking that transforms how you operate.",
+  "quote": "Everything you do with money. All in one place. Apply in 10 minutes for business banking that transforms how you operate.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mercury.com/",
+   "https://mercury.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "FinanceApplication",
+  "quote": "FinanceApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mercury.com/",
+   "https://mercury.com/llms.txt",
+   "https://mercury.com/legal",
+   "https://mercury.com/legal/privacy",
+   "https://mercury.com/security",
+   "https://mercury.com/about",
+   "https://mercury.com/sitemap.xml",
+   "https://mercury.com/blog/sitemap.xml",
+   "https://mercury.com/perks/sitemap.xml",
+   "https://mercury.com/investor-database/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

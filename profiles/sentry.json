@@ -1,0 +1,113 @@
+{
+ "id": "sentry",
+ "domain": "sentry.io",
+ "sources": [
+  {
+   "url": "https://sentry.io/welcome/",
+   "read": "2026-12-21",
+   "sha256": "f63c841b048b8744a2af029c6cb338b64347117f3806774146ca1650505a7a36",
+   "how": "home"
+  },
+  {
+   "url": "https://sentry.io/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "aac05e5e39065c8a378d02e24dc235367ee7208bae315e06ed4743a4342e20df",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "Sentry is application monitoring for developers and their agents. Errors, traces, logs, session replays, profiles, and metrics share one trace ID, and Seer, Sentry's AI debugger, uses that context to find root causes and fix them.",
+  "quote": "Sentry is application monitoring for developers and their agents. Errors, traces, logs, session replays, profiles, and metrics share one trace ID, and Seer, Sentry's AI debugger, uses that context to find root causes and fix them.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Sentry is application monitoring for developers and their agents.",
+  "quote": "Sentry is application monitoring for developers and their agents.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sentry.io/",
+   "https://sentry.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc. 410 Terry Avenue North Seattle, WA 98109 United States",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure services",
+   "location": "European Union United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. 410 Terry Avenue North Seattle, WA 98109 United States European Union United States Cloud infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC 548 Market St San Francisco, CA 94104 United States",
+   "catalog": "anthropic",
+   "purpose": "AI/ML services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC 548 Market St San Francisco, CA 94104 United States United States AI/ML services",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc. 101 Townsend St San Francisco, CA 94107 United States",
+   "catalog": "cloudflare",
+   "purpose": "Cloud infrastructure services",
+   "location": "European Union United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. 101 Townsend St San Francisco, CA 94107 United States European Union United States Cloud infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Google Cloud Platform) 1600 Amphitheatre Parkway Mountain View, CA 94043 United States",
+   "catalog": "gcp",
+   "purpose": "Cloud infrastructure services",
+   "location": "European Union United States",
+   "from": "list",
+   "quote": "Google LLC (Google Cloud Platform) 1600 Amphitheatre Parkway Mountain View, CA 94043 United States European Union United States Cloud infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc. 55 2nd St, 4th Fl San Francisco, CA 94105 United States",
+   "catalog": "intercom",
+   "purpose": "Customer support and messaging services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom, Inc. 55 2nd St, 4th Fl San Francisco, CA 94105 United States United States Customer support and messaging services",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C. 3180 18th St. San Francisco, CA 94110 United States",
+   "catalog": "openai",
+   "purpose": "AI/ML services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. 3180 18th St. San Francisco, CA 94110 United States United States AI/ML services",
+   "source": 1
+  },
+  {
+   "name": "Sinch Email (Mailgun) 112 E Pecan St, #1135 San Antonio, TX 78205 United States",
+   "catalog": "sinch",
+   "purpose": "Email delivery services",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Sinch Email (Mailgun) 112 E Pecan St, #1135 San Antonio, TX 78205 United States European Union Email delivery services",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc. (SendGrid) 101 Spear Street, First Floor San Francisco, CA 94105 United States",
+   "catalog": "twilio",
+   "purpose": "Email delivery services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. (SendGrid) 101 Spear Street, First Floor San Francisco, CA 94105 United States United States Email delivery services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://sentry.io/trust/",
+  "subprocessors": "https://sentry.io/legal/subprocessors/"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "linode",
+ "domain": "linode.com",
+ "sources": [
+  {
+   "url": "https://www.linode.com/",
+   "read": "2026-12-21",
+   "sha256": "6bc98d392e0b2a5851d957d8134488524a039006b6faa78cdc5c33736769d04d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build and deliver low-latency, edge native applications on Akamai Connected Cloud.",
+  "quote": "Build and deliver low-latency, edge native applications on Akamai Connected Cloud.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://linode.com/",
+   "https://www.linode.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://linode.com/",
+   "https://www.linode.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://linode.com/",
+   "https://www.linode.com/llms.txt",
+   "https://www.linode.com/legal",
+   "https://www.linode.com/company/about/",
+   "https://www.linode.com/sitemap-index.xml",
+   "https://www.linode.com/sitemap.xml",
+   "https://www.linode.com/de/sitemap.xml",
+   "https://www.linode.com/es/sitemap.xml",
+   "https://www.linode.com/fr/sitemap.xml",
+   "https://www.linode.com/it/sitemap.xml",
+   "https://www.linode.com/ja/sitemap.xml",
+   "https://www.linode.com/ko/sitemap.xml",
+   "https://www.linode.com/pt/sitemap.xml",
+   "https://www.linode.com/zh/sitemap.xml",
+   "https://www.linode.com/docs/sitemap.xml",
+   "https://www.linode.com/linode/pdf-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

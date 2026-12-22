@@ -1,0 +1,56 @@
+{
+ "id": "ravelin",
+ "domain": "ravelin.com",
+ "sources": [
+  {
+   "url": "https://www.ravelin.com/",
+   "read": "2026-12-21",
+   "sha256": "a2f1e50a02b3e16da8d0bc04cd9026f9fd9903a134a06bdf2a2035ba232906ea",
+   "how": "home"
+  },
+  {
+   "url": "https://www.ravelin.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "83600ad24976bd029bec77cc8d0736f4c6e3552cb80af7c7b4f03930581f336b",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Fraud prevention and payment solutions that adapt to your challenges, risk appetite & goals so you can combat the fraud of today and be ready for tomorrow",
+  "quote": "Fraud prevention and payment solutions that adapt to your challenges, risk appetite & goals so you can combat the fraud of today and be ready for tomorrow",
+  "source": 0
+ },
+ "audience": {
+  "value": "AI-native fraud prevention company Ravelin provides technology and support that helps 340+ ecommerce merchants prevent evolving fraud threats and consumer misuse, and accept payments with confidence.",
+  "quote": "AI-native fraud prevention company Ravelin provides technology and support that helps 340+ ecommerce merchants prevent evolving fraud threats and consumer misuse, and accept payments with confidence.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ravelin.com/",
+   "https://www.ravelin.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ravelin.com/",
+   "https://www.ravelin.com/llms.txt",
+   "https://www.ravelin.com/privacy-notice",
+   "https://www.ravelin.com/sitemap.xml",
+   "https://www.ravelin.com/sitemap_sections_3_0.xml",
+   "https://www.ravelin.com/sitemap_sections_26_0.xml",
+   "https://www.ravelin.com/sitemap_sections_38_0.xml",
+   "https://www.ravelin.com/sitemap_sections_5_0.xml",
+   "https://www.ravelin.com/sitemap_sections_41_0.xml",
+   "https://www.ravelin.com/sitemap_sections_21_0.xml",
+   "https://www.ravelin.com/sitemap_sections_37_0.xml",
+   "https://www.ravelin.com/sitemap_sections_39_0.xml",
+   "https://www.ravelin.com/sitemap_sections_40_0.xml",
+   "https://www.ravelin.com/sitemap_sections_15_0.xml",
+   "https://www.ravelin.com/sitemap_sections_27_0.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,236 @@
+{
+ "id": "instatus",
+ "domain": "instatus.com",
+ "sources": [
+  {
+   "url": "https://instatus.com/",
+   "read": "2026-12-22",
+   "sha256": "292f8a6ff469ec209d8ad23e9e6a8a02e85544fb85898317820778e286a84028",
+   "how": "home"
+  },
+  {
+   "url": "https://instatus.com/policies/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "cadd6d5aa69bb7c78a3467056acfabbb06590354463b3d00d9b9e266e24711ae",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Catch bad deploys and outages in seconds, page who’s on call and update your status page automatically. Replace four tools, starting free.",
+  "quote": "Catch bad deploys and outages in seconds, page who’s on call and update your status page automatically. Replace four tools, starting free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instatus.com/",
+   "https://instatus.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instatus.com/",
+   "https://instatus.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Primary hosting: application servers, primary database, queues, file storage, backups and email sending (Amazon SES)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Primary hosting: application servers, primary database, queues, file storage, backups and email sending (Amazon SES) United States",
+   "source": 1
+  },
+  {
+   "name": "Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "Hosting and edge delivery for status pages, the dashboard and our websites, including custom domains",
+   "location": "United States, with a global edge network",
+   "from": "list",
+   "quote": "Vercel Inc. Hosting and edge delivery for status pages, the dashboard and our websites, including custom domains United States, with a global edge network",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Network security, DDoS protection and delivery for our API",
+   "location": "United States, with a global edge network",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Network security, DDoS protection and delivery for our API United States, with a global edge network",
+   "source": 1
+  },
+  {
+   "name": "Hetzner Online GmbH",
+   "catalog": "hetzner",
+   "purpose": "Servers that run monitoring checks and background workers",
+   "location": "European Union, United States, Asia",
+   "from": "list",
+   "quote": "Hetzner Online GmbH Servers that run monitoring checks and background workers European Union, United States, Asia",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Database for monitoring results and team activity logs",
+   "location": "United States",
+   "from": "list",
+   "quote": "ClickHouse, Inc. Database for monitoring results and team activity logs United States",
+   "source": 1
+  },
+  {
+   "name": "Redis Ltd.",
+   "purpose": "Caching and job queues",
+   "location": "United States",
+   "from": "list",
+   "quote": "Redis Ltd. Caching and job queues United States",
+   "source": 1
+  },
+  {
+   "name": "Temporal Technologies, Inc.",
+   "catalog": "temporal",
+   "purpose": "Workflow scheduling for on-call escalations and incident automations",
+   "location": "United States",
+   "from": "list",
+   "quote": "Temporal Technologies, Inc. Workflow scheduling for on-call escalations and incident automations United States",
+   "source": 1
+  },
+  {
+   "name": "Backblaze, Inc.",
+   "purpose": "Storage of monitor response bodies, app feedback attachments and the source maps you upload for browser errors",
+   "location": "United States",
+   "from": "list",
+   "quote": "Backblaze, Inc. Storage of monitor response bodies, app feedback attachments and the source maps you upload for browser errors United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudinary Ltd.",
+   "catalog": "cloudinary",
+   "purpose": "Storage and delivery of uploaded images and incident attachments",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudinary Ltd. Storage and delivery of uploaded images and incident attachments United States",
+   "source": 1
+  },
+  {
+   "name": "SimpleBackups",
+   "purpose": "Running scheduled database backups, which are stored in our own AWS account",
+   "location": "United States",
+   "from": "list",
+   "quote": "SimpleBackups Running scheduled database backups, which are stored in our own AWS account United States",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Sign-in emails, backup email delivery, and receiving alert emails from monitoring tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. Sign-in emails, backup email delivery, and receiving alert emails from monitoring tools United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Phone call alerts to on-call team members",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. Phone call alerts to on-call team members United States",
+   "source": 1
+  },
+  {
+   "name": "650 Industries, Inc. (Expo)",
+   "catalog": "expo",
+   "purpose": "Push notifications to the Instatus mobile apps, delivered through Apple Push Notification service and Firebase Cloud Messaging",
+   "location": "United States",
+   "from": "list",
+   "quote": "650 Industries, Inc. (Expo) Push notifications to the Instatus mobile apps, delivered through Apple Push Notification service and Firebase Cloud Messaging United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Translation, the dashboard assistant, AI status page designs and Match my website",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC Translation, the dashboard assistant, AI status page designs and Match my website United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Gemini API)",
+   "catalog": "gemini",
+   "purpose": "Incident summaries, chat replies in Slack and Teams, and checks that protect subscriber imports from abuse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC (Gemini API) Incident summaries, chat replies in Slack and Teams, and checks that protect subscriber imports from abuse United States",
+   "source": 1
+  },
+  {
+   "name": "WorkOS, Inc.",
+   "catalog": "workos",
+   "purpose": "Multi-factor authentication, Google sign-in and earlier SSO connections",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS, Inc. Multi-factor authentication, Google sign-in and earlier SSO connections United States",
+   "source": 1
+  },
+  {
+   "name": "Paddle.com Market Limited",
+   "catalog": "paddle",
+   "purpose": "Reseller and Merchant of Record: payments, tax and invoices",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Paddle.com Market Limited Reseller and Merchant of Record: payments, tax and invoices United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Urlbox Ltd.",
+   "purpose": "Creating PDF copies of invoices, and screenshots of your public website when you use Match my website or the status page coding agent",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Urlbox Ltd. Creating PDF copies of invoices, and screenshots of your public website when you use Match my website or the status page coding agent United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Help Scout PBC",
+   "catalog": "helpscout",
+   "purpose": "Customer support conversations",
+   "location": "United States",
+   "from": "list",
+   "quote": "Help Scout PBC Customer support conversations United States",
+   "source": 1
+  },
+  {
+   "name": "Intuition Machines, Inc. (hCaptcha)",
+   "catalog": "hcaptcha",
+   "purpose": "Bot protection on sign-up, sign-in and status page subscribe forms",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intuition Machines, Inc. (hCaptcha) Bot protection on sign-up, sign-in and status page subscribe forms United States",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc.",
+   "catalog": "posthog",
+   "purpose": "Feature flags, A/B tests, and sign-up and billing events (pseudonymous visitor and account IDs, plan and price)",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog, Inc. Feature flags, A/B tests, and sign-up and billing events (pseudonymous visitor and account IDs, plan and price) United States",
+   "source": 1
+  },
+  {
+   "name": "SmartBear Software, Inc. (Bugsnag)",
+   "catalog": "bugsnag",
+   "purpose": "Error monitoring for our web apps",
+   "location": "United States",
+   "from": "list",
+   "quote": "SmartBear Software, Inc. (Bugsnag) Error monitoring for our web apps United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://instatus.com/policies/subprocessors"
+ }
+}

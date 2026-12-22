@@ -1,0 +1,41 @@
+{
+ "id": "bolt",
+ "domain": "bolt.new",
+ "sources": [
+  {
+   "url": "https://bolt.new/",
+   "read": "2026-12-21",
+   "sha256": "96dfedd969f98f63c62d8e938886a0fa74b9f96e989d1882817bf6925fe96e50",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build and scale high-performing websites & apps using your words. Join millions and start building today.",
+  "quote": "Build and scale high-performing websites & apps using your words. Join millions and start building today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bolt.new/",
+   "https://bolt.new/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bolt.new/",
+   "https://bolt.new/llms.txt",
+   "https://bolt.new/platform/security",
+   "https://bolt.new/sitemap.xml",
+   "https://bolt.new/cms/sitemap.xml",
+   "https://support.bolt.new/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

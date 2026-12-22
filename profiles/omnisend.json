@@ -1,0 +1,54 @@
+{
+ "id": "omnisend",
+ "domain": "omnisend.com",
+ "sources": [
+  {
+   "url": "https://www.omnisend.com/",
+   "read": "2026-12-21",
+   "sha256": "d4f496a81bdb839a59ac5c81defe88a85c3024c6be785218e4d15c3c25859eb9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Grow your store with Omnisend, the email marketing platform built for ecommerce. Campaigns, automations, and SMS in one place. Start free.",
+  "quote": "Grow your store with Omnisend, the email marketing platform built for ecommerce. Campaigns, automations, and SMS in one place. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://omnisend.com/",
+   "https://www.omnisend.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://omnisend.com/",
+   "https://www.omnisend.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://omnisend.com/",
+   "https://www.omnisend.com/llms.txt",
+   "https://www.omnisend.com/data-processing-agreement/",
+   "https://www.omnisend.com/privacy/",
+   "https://www.omnisend.com/about-us/",
+   "https://www.omnisend.com/sitemap_index.xml",
+   "https://www.omnisend.com/blog/sitemap_index.xml",
+   "https://www.omnisend.com/page-sitemap1.xml",
+   "https://www.omnisend.com/page-sitemap2.xml",
+   "https://www.omnisend.com/post-sitemap.xml",
+   "https://www.omnisend.com/newsletter-templates-sitemap.xml",
+   "https://www.omnisend.com/templates-sitemap.xml",
+   "https://www.omnisend.com/academy-sitemap.xml",
+   "https://www.omnisend.com/glossary-sitemap.xml",
+   "https://www.omnisend.com/events-sitemap.xml",
+   "https://www.omnisend.com/categories_academy-sitemap.xml",
+   "https://www.omnisend.com/categories_templates-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

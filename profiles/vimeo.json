@@ -1,0 +1,215 @@
+{
+ "id": "vimeo",
+ "domain": "vimeo.com",
+ "sources": [
+  {
+   "url": "https://vimeo.com/legal/enterprise-terms/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "01dfd0e67c860425666d910979609695138e787572c30f530d0c670404e2d65c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vimeo.com/",
+   "https://vimeo.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vimeo.com/",
+   "https://vimeo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vimeo.com/",
+   "https://vimeo.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Akamai",
+   "catalog": "akamai",
+   "from": "list",
+   "quote": "Akamai Technologies, Inc.",
+   "source": 0
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud infrastructure hosting",
+   "source": 0
+  },
+  {
+   "name": "Atlan",
+   "catalog": "atlan",
+   "from": "list",
+   "quote": "Atlan Inc. Data catalog",
+   "source": 0
+  },
+  {
+   "name": "Carry Technologies, Inc.",
+   "from": "list",
+   "quote": "Carry Technologies, Inc. (Hightouch)",
+   "source": 0
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Web application firewall",
+   "source": 0
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog, Inc. Performance monitor",
+   "source": 0
+  },
+  {
+   "name": "Eleven Labs Inc.",
+   "from": "list",
+   "quote": "Eleven Labs Inc. Transcript generation",
+   "source": 0
+  },
+  {
+   "name": "Airtable",
+   "catalog": "airtable",
+   "from": "list",
+   "quote": "Formagrid Inc. (Airtable)",
+   "source": 0
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC Data warehouse and cloud hosting; bot detection; video transcript generation; customer service support",
+   "source": 0
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc.",
+   "source": 0
+  },
+  {
+   "name": "Monte Carlo Data, Inc.",
+   "from": "list",
+   "quote": "Monte Carlo Data, Inc. Data reliability monitoring",
+   "source": 0
+  },
+  {
+   "name": "Mux",
+   "catalog": "mux",
+   "from": "list",
+   "quote": "Mux Inc. Quality of experience",
+   "source": 0
+  },
+  {
+   "name": "OwnBackup Inc.",
+   "from": "list",
+   "quote": "OwnBackup Inc. Customer relationship management data backup",
+   "source": 0
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "from": "list",
+   "quote": "Pendo.io, Inc. In-product messaging",
+   "source": 0
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer relationship management",
+   "source": 0
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Inc. Data warehouse",
+   "source": 0
+  },
+  {
+   "name": "Tableau Software, L.L.C.",
+   "from": "list",
+   "quote": "Tableau Software, L.L.C. Data visualization",
+   "source": 0
+  },
+  {
+   "name": "Stitch",
+   "catalog": "stitch",
+   "from": "list",
+   "quote": "Talend, Inc. (Stitch)",
+   "source": 0
+  },
+  {
+   "name": "Transcend",
+   "catalog": "transcend",
+   "from": "list",
+   "quote": "Transcend, Inc. Consent management",
+   "source": 0
+  },
+  {
+   "name": "Arcaris, Inc.",
+   "from": "list",
+   "quote": "Arcaris, Inc. (Playvox) Customer Support",
+   "source": 0
+  },
+  {
+   "name": "Intertrust Cloud Services Corporation",
+   "from": "list",
+   "quote": "Intertrust Cloud Services Corporation Digital Rights Management",
+   "source": 0
+  },
+  {
+   "name": "Language I/O, Inc.",
+   "from": "list",
+   "quote": "Language I/O, Inc. Customer Support",
+   "source": 0
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure OpenAI Service)",
+   "source": 0
+  },
+  {
+   "name": "Okta, Inc.",
+   "from": "list",
+   "quote": "Okta, Inc. SSO",
+   "source": 0
+  },
+  {
+   "name": "Stream",
+   "catalog": "stream",
+   "from": "list",
+   "quote": "Stream preview generator",
+   "source": 0
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer Support",
+   "source": 0
+  },
+  {
+   "name": "Zhenchuang Co.",
+   "from": "list",
+   "quote": "Zhenchuang Co., Ltd. (AppInChina)",
+   "source": 0
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://vimeo.com/legal/enterprise-terms/subprocessors"
+ }
+}

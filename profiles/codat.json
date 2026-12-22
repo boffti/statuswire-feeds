@@ -1,0 +1,53 @@
+{
+ "id": "codat",
+ "domain": "codat.io",
+ "sources": [
+  {
+   "url": "https://codat.io/",
+   "read": "2026-12-21",
+   "sha256": "55c08706444cce4df93ebf8669ebf5f42751f66f33fc031bcddaa3a640273aff",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Codat turns on-demand client data into personalized insights that help commercial banking teams deepen relationships and grow revenue.",
+  "quote": "Codat turns on-demand client data into personalized insights that help commercial banking teams deepen relationships and grow revenue.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codat.io/",
+   "https://codat.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codat.io/",
+   "https://codat.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codat.io/",
+   "https://codat.io/llms.txt",
+   "https://codat.io/privacy-policy/",
+   "https://trust.codat.io/",
+   "https://codat.io/sitemaps.xml",
+   "https://codat.io/page-sitemap1.xml",
+   "https://codat.io/post-sitemap1.xml",
+   "https://codat.io/resource-sitemap1.xml",
+   "https://codat.io/case_study-sitemap1.xml",
+   "https://codat.io/category-sitemap1.xml",
+   "https://codat.io/resource_industry-sitemap1.xml",
+   "https://codat.io/resource_topic-sitemap1.xml",
+   "https://codat.io/resource_type-sitemap1.xml",
+   "https://codat.io/case_study_category-sitemap1.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.codat.io/"
+ }
+}

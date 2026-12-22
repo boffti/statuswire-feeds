@@ -1,0 +1,45 @@
+{
+ "id": "redpanda",
+ "domain": "redpanda.com",
+ "sources": [
+  {
+   "url": "https://www.redpanda.com/",
+   "read": "2026-12-21",
+   "sha256": "9cbcdaf099388503779b459b35cc588fe1b32b9f324ee17f9d730ab2dd4f3a07",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Redpanda powers an Agentic Data Plane and Data Streaming platform for real-time performance, AI innovation, and simplified operations.",
+  "quote": "Redpanda powers an Agentic Data Plane and Data Streaming platform for real-time performance, AI innovation, and simplified operations.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redpanda.com/",
+   "https://www.redpanda.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redpanda.com/",
+   "https://www.redpanda.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://redpanda.com/",
+   "https://www.redpanda.com/llms.txt",
+   "https://www.redpanda.com/legal/privacy-policy",
+   "https://trust.redpanda.com/",
+   "https://trust.redpanda.com/?__hsfp=1288459853&__hssc=21653796.1.1763052648502&__hstc=21653796.ad2282f96d1d8be1daf798b89c8ef8c3.1763052648502.1763052648502.1763052648502.1&itemName=legal&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://www.redpanda.com/about-us"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.redpanda.com/"
+ }
+}

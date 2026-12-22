@@ -1,0 +1,182 @@
+{
+ "id": "scaleai",
+ "domain": "scale.com",
+ "sources": [
+  {
+   "url": "https://scale.com/",
+   "read": "2026-12-21",
+   "sha256": "b2e0e5ee13290f22d3a72794b9f6489631b4ee697e436bdee9aa38051642dc45",
+   "how": "home"
+  },
+  {
+   "url": "https://scale.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "bd187bc3f1c40d2c17440b141a4d681a0b6917ae65993b244137416ae9497721",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Scale delivers proven data, evaluations, and outcomes to AI labs, governments, and the Fortune 500.",
+  "quote": "Scale delivers proven data, evaluations, and outcomes to AI labs, governments, and the Fortune 500.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scale.com/",
+   "https://scale.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scale.com/",
+   "https://scale.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. - Infrastructure Provider",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd. (Jira) - Project Management",
+   "source": 1
+  },
+  {
+   "name": "CloudFlare, Inc.",
+   "from": "list",
+   "quote": "CloudFlare, Inc. - Caching 101 Townsend Street, San Francisco, CA 94107, USA",
+   "source": 1
+  },
+  {
+   "name": "Civilized Discourse Construction Kit Inc.",
+   "from": "list",
+   "quote": "Civilized Discourse Construction Kit Inc. (“Discourse”) - Messaging and Support 8 The Green, Suite #8383, Dover, DE 19901-3618, USA",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog, Inc. - Monitoring and Alerts",
+   "source": 1
+  },
+  {
+   "name": "Elasticsearch, Inc.",
+   "from": "list",
+   "quote": "Elasticsearch, Inc. - Search 800 W. El Camino Real, Suite 350, Mountain View, CA 94040, USA",
+   "source": 1
+  },
+  {
+   "name": "Figma",
+   "catalog": "figma",
+   "from": "list",
+   "quote": "Figma, Inc. - Custom Labeling Workflow Design",
+   "source": 1
+  },
+  {
+   "name": "FiveTran, Inc.",
+   "from": "list",
+   "quote": "FiveTran, Inc. - Analytics",
+   "source": 1
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "from": "list",
+   "quote": "Fullstory, Inc. - Application Monitoring",
+   "source": 1
+  },
+  {
+   "name": "Functional Software",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Functional Software, Inc. (dba Sentry.io) - Monitoring and Alerts",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google LLC (Google Cloud Platform) - Infrastructure Provider",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC (Workspace) - Productivity",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "from": "list",
+   "quote": "Linear Orbit, Inc. - Project Management",
+   "source": 1
+  },
+  {
+   "name": "Microsoft 365",
+   "catalog": "m365",
+   "from": "list",
+   "quote": "Microsoft Corporation (Microsoft 365) - Productivity",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "from": "list",
+   "quote": "MongoDB, Inc. (Atlas) - Database",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "from": "list",
+   "quote": "Segment.io, Inc. - Analytics",
+   "source": 1
+  },
+  {
+   "name": "Shortcut",
+   "catalog": "shortcut",
+   "from": "list",
+   "quote": "Shortcut Software Company (f/k/a Clubhouse Software, Inc.) - Project Management",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. - Messaging and Support",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Inc. - Analytics",
+   "source": 1
+  },
+  {
+   "name": "Tableau Software, LLC",
+   "from": "list",
+   "quote": "Tableau Software, LLC (a Salesforce Company) - Analytics",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "from": "list",
+   "quote": "Zendesk, Inc. - Customer Success Tools",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://scale.com/legal/subprocessors"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "ashby",
+ "domain": "ashbyhq.com",
+ "sources": [
+  {
+   "url": "https://www.ashbyhq.com/",
+   "read": "2026-12-21",
+   "sha256": "63667fddcd7d4ab488512d71db47f570e213600519b29ba9b97bb48c2feb7043",
+   "how": "home"
+  },
+  {
+   "url": "https://www.ashbyhq.com/resources/security",
+   "read": "2026-12-21",
+   "sha256": "440f92fe5a716dc6b229f567c79846e8bf7636d79d488b7b0860626cdd51b82d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Ashby’s all-in-one recruiting software consolidates your ATS, Analytics, Scheduling, and CRM",
+  "quote": "Ashby’s all-in-one recruiting software consolidates your ATS, Analytics, Scheduling, and CRM",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ashbyhq.com/",
+   "https://www.ashbyhq.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ashbyhq.com/",
+   "https://www.ashbyhq.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "We host Ashby using comprehensively hardened infrastructure-as-a-service (IaaS) platforms from Amazon Web Services .",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

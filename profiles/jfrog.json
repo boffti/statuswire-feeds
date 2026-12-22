@@ -1,0 +1,112 @@
+{
+ "id": "jfrog",
+ "domain": "jfrog.com",
+ "sources": [
+  {
+   "url": "https://jfrog.com/",
+   "read": "2026-12-21",
+   "sha256": "1a33f26aa32afacf4d72b20f2c44d22db3c16f3de1a94bd01051452a627a6bcc",
+   "how": "home"
+  },
+  {
+   "url": "https://jfrog.com/trust/privacy/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "de2f284d5f6cc67ca5f1a5f92505c5b78f8f205fa6c843225835e495ca37c6a0",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "JFrog software supply chain solutions provide an end-to-end pipeline to control your binaries from build to production. Power your software updates to the edge.",
+  "quote": "JFrog software supply chain solutions provide an end-to-end pipeline to control your binaries from build to production. Power your software updates to the edge.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jfrog.com/",
+   "https://jfrog.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jfrog.com/",
+   "https://jfrog.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc. (AWS)",
+   "catalog": "aws",
+   "location": "Cloud Computing Services. Controllers can choose the location and region in accordance with the list available here .",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS) Cloud Computing Services. Controllers can choose the location and region in accordance with the list available here . Contact AWS AWS Compliance",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform, LLC (GCP)",
+   "catalog": "gcp",
+   "location": "Contact GCP",
+   "from": "list",
+   "quote": "Google Cloud Platform, LLC (GCP) Contact GCP GCP Compliance",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure, Corp. (Azure)",
+   "catalog": "azure",
+   "location": "Contact Azure",
+   "from": "list",
+   "quote": "Microsoft Azure, Corp. (Azure) Contact Azure Azure Compliance",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. (AWS)",
+   "catalog": "aws",
+   "location": "Logs cloud hosting services. United States.",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS) Logs cloud hosting services. United States. Contact AWS AWS Compliance",
+   "source": 1
+  },
+  {
+   "name": "Coralogix, Inc.",
+   "location": "Log aggregation and correlation services. United States.",
+   "from": "list",
+   "quote": "Coralogix, Inc. Log aggregation and correlation services. United States. Contact Coralogix Coralogix Security",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "location": "Email notification services. United States.",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. Email notification services. United States. Contact Mailgun Mailgun Security",
+   "source": 1
+  },
+  {
+   "name": "SendGrid (Twilio, Inc.)",
+   "catalog": "twilio",
+   "location": "Email notification services. United States.",
+   "from": "list",
+   "quote": "SendGrid (Twilio, Inc.) Email notification services. United States. Contact SendGrid SendGrid Security",
+   "source": 1
+  },
+  {
+   "name": "Amazon",
+   "location": "Application AI Functionality. United States.",
+   "from": "list",
+   "quote": "Amazon Application AI Functionality. United States. Contact Amazon AWS Amazon AWS AI Trust",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "location": "Contact Anthropic",
+   "from": "list",
+   "quote": "Anthropic Contact Anthropic Anthropic Trust Center",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://jfrog.com/trust/privacy/sub-processors/"
+ }
+}

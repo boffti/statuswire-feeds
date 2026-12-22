@@ -1,0 +1,39 @@
+{
+ "id": "vapi",
+ "domain": "vapi.ai",
+ "sources": [
+  {
+   "url": "https://vapi.ai/",
+   "read": "2026-12-21",
+   "sha256": "0b68245f5bc3897ec29842d35a6a223fe756af813f1734c9724ea2810952b07c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI.",
+  "quote": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The platform for developers creating conversational voice AI.",
+  "quote": "The platform for developers creating conversational voice AI.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vapi.ai/",
+   "https://vapi.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vapi.ai/",
+   "https://vapi.ai/llms.txt",
+   "https://vapi.ai/privacy",
+   "https://vapi.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

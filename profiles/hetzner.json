@@ -1,0 +1,52 @@
+{
+ "id": "hetzner",
+ "domain": "hetzner.com",
+ "sources": [
+  {
+   "url": "https://www.hetzner.com/",
+   "read": "2026-12-21",
+   "sha256": "d6f694897a10cc30eec7b58f5fa2587ae1a3e55a1f556d4a9da8987487c9b3f4",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Dedicated servers, cloud servers, web hosting and storage at fair prices, run in our own data centers in Germany and Finland. Find the right product.",
+  "quote": "Dedicated servers, cloud servers, web hosting and storage at fair prices, run in our own data centers in Germany and Finland. Find the right product.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hetzner.com/",
+   "https://www.hetzner.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hetzner.com/",
+   "https://www.hetzner.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hetzner.com/",
+   "https://www.hetzner.com/llms.txt",
+   "https://www.hetzner.com/legal/privacy-policy",
+   "https://www.hetzner.com/sitemap.xml",
+   "https://www.hetzner.com/sitemap-pages-de.xml",
+   "https://www.hetzner.com/sitemap-pages-en.xml",
+   "https://www.hetzner.com/sitemap-news-en.xml",
+   "https://www.hetzner.com/sitemap-pressroom-en.xml",
+   "https://www.hetzner.com/sitemap-videos-en.xml",
+   "https://www.hetzner.com/sitemap-pages-fr.xml",
+   "https://www.hetzner.com/sitemap-pages-es.xml",
+   "https://www.hetzner.com/sitemap-news-de.xml",
+   "https://www.hetzner.com/sitemap-pressroom-de.xml",
+   "https://www.hetzner.com/sitemap-videos-de.xml",
+   "https://www.hetzner.com/sitemap-news-fr.xml"
+  ]
+ },
+ "lists": {}
+}

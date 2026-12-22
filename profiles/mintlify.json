@@ -1,0 +1,37 @@
+{
+ "id": "mintlify",
+ "domain": "mintlify.com",
+ "sources": [
+  {
+   "url": "https://www.mintlify.com/",
+   "read": "2026-12-21",
+   "sha256": "47495faa48c6a31a58e6c09c74cb838cecb76d42dfa2696312a8ec019d41938e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Self-updating documentation for startups, enterprises, and agents.",
+  "quote": "Self-updating documentation for startups, enterprises, and agents.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Self-updating documentation for startups, enterprises, and agents.",
+  "quote": "Self-updating documentation for startups, enterprises, and agents.",
+  "source": 0
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mintlify.com/",
+   "https://www.mintlify.com/llms.txt",
+   "https://www.mintlify.com/legal/privacy",
+   "https://www.mintlify.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

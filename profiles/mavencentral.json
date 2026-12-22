@@ -1,0 +1,49 @@
+{
+ "id": "mavencentral",
+ "domain": "sonatype.com",
+ "sources": [
+  {
+   "url": "https://www.sonatype.com/",
+   "read": "2026-12-21",
+   "sha256": "85fd684ec47d3471b883aaf52ae609b88b7144e2fe2b4ca26f25fc706090cdc7",
+   "how": "home"
+  },
+  {
+   "url": "https://www.sonatype.com/hubfs/1-2025_Website-Assets/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "da3edcaed3b416c6770a9de19ddecd827df5eed5a31ad424f1398607659c6554",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Sonatype provides intelligence & automated governance to help you build faster & safer with open source and AI. From the creators of Nexus Repository.",
+  "quote": "Sonatype provides intelligence & automated governance to help you build faster & safer with open source and AI. From the creators of Nexus Repository.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source, AI-generated and third-party components that power modern software.",
+  "quote": "Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source, AI-generated and third-party components that power modern software.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sonatype.com/",
+   "https://www.sonatype.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sonatype.com/",
+   "https://www.sonatype.com/llms.txt",
+   "https://www.sonatype.com/privacy-policy",
+   "https://trust.sonatype.com/",
+   "https://www.sonatype.com/company",
+   "https://www.sonatype.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.sonatype.com/"
+ }
+}

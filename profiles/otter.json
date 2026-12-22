@@ -1,0 +1,189 @@
+{
+ "id": "otter",
+ "domain": "otter.ai",
+ "sources": [
+  {
+   "url": "https://otter.ai/",
+   "read": "2026-12-21",
+   "sha256": "5fce4f9a77fe7e78d791b3c56a5203044b8757d289f9a7de393cd9957ae8336c",
+   "how": "home"
+  },
+  {
+   "url": "https://otter.ai/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "fe52512e5651a60b38c6fee5d02cb4f6d54666eab773618fdb2c2766a98f2451",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Otter AI Meeting Agent supports real-time transcription, live chat, automated summaries, insights, and action items.",
+  "quote": "Otter AI Meeting Agent supports real-time transcription, live chat, automated summaries, insights, and action items.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://otter.ai/",
+   "https://otter.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://otter.ai/",
+   "https://otter.ai/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider and customer data storage platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud service provider and customer data storage platform United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Cloud-based customer support services. Personal data may be contained in the customer support tickets.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Cloud-based customer support services. Personal data may be contained in the customer support tickets. United States",
+   "source": 1
+  },
+  {
+   "name": "OneSignal",
+   "catalog": "onesignal",
+   "purpose": "Customer engagement and push notifications.",
+   "location": "United States",
+   "from": "list",
+   "quote": "OneSignal Customer engagement and push notifications. United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Cloud-based Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Cloud-based Payment Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Zuora",
+   "catalog": "zuora",
+   "purpose": "Subscription Management & Billing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zuora Subscription Management & Billing United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Internal messaging platform for communications.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Internal messaging platform for communications. United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Provider for backend support of AI-enabled functionality. No Customer Data will be used to train or improve Anthropic’s artificial intelligence models. Anthropic does not store Customer Data sent through the API on their platform.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Provider for backend support of AI-enabled functionality. No Customer Data will be used to train or improve Anthropic’s artificial intelligence models. Anthropic does not store Customer Data sent through the API on their platform. United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Provider for evaluating the effectiveness of our Large Language Models (LLM). The provider is used to provide input on whether product feature(s) may contain harmful information. No Customer Data will be used to train or improve OpenAI’s artificial intelligence models. OpenAI does not store Customer Data sent through the API on their platform.",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Provider for evaluating the effectiveness of our Large Language Models (LLM). The provider is used to provide input on whether product feature(s) may contain harmful information. No Customer Data will be used to train or improve OpenAI’s artificial intelligence models. OpenAI does not store Customer Data sent through the API on their platform. United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Support services. Intercom will only process customer data if it is shared between Customer and Otter.ai in the support tool.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom Support services. Intercom will only process customer data if it is shared between Customer and Otter.ai in the support tool. United States",
+   "source": 1
+  },
+  {
+   "name": "Research Transcriptions",
+   "purpose": "Provider for annotating training and evaluation data for our product features.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Research Transcriptions Provider for annotating training and evaluation data for our product features. United States",
+   "source": 1
+  },
+  {
+   "name": "Workato",
+   "catalog": "workato",
+   "purpose": "Provider for building automations and integrations.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Workato Provider for building automations and integrations. United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Platform Cloud service provider United States",
+   "source": 1
+  },
+  {
+   "name": "Crusoe",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Crusoe Cloud service provider United States",
+   "source": 1
+  },
+  {
+   "name": "Crescendo (formerly PartnerHero)",
+   "purpose": "The subprocessor only has access to Customer Data in the course of customer-initiated support cases.",
+   "location": "United States / Philippines / Honduras",
+   "from": "list",
+   "quote": "Crescendo (formerly PartnerHero) The subprocessor only has access to Customer Data in the course of customer-initiated support cases. United States / Philippines / Honduras",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "Directory sync for enterprise login workflow.",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS Directory sync for enterprise login workflow. United States",
+   "source": 1
+  },
+  {
+   "name": "PlanHat",
+   "purpose": "Customer Success platform for post-sales lifecycle.",
+   "location": "United States",
+   "from": "list",
+   "quote": "PlanHat Customer Success platform for post-sales lifecycle. United States",
+   "source": 1
+  },
+  {
+   "name": "On24",
+   "purpose": "Webinar and virtual event hosting platform.",
+   "location": "United States",
+   "from": "list",
+   "quote": "On24 Webinar and virtual event hosting platform. United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://otter.ai/subprocessors"
+ }
+}

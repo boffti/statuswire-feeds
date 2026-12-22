@@ -1,0 +1,169 @@
+{
+ "id": "clever",
+ "domain": "clever.com",
+ "sources": [
+  {
+   "url": "https://www.clever.com/trust/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "6959d5739019cc54cd0a08164ddc34931ce9acea0cb0780f479164c5b32f0132",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clever.com/",
+   "https://www.clever.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clever.com/",
+   "https://www.clever.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clever.com/",
+   "https://www.clever.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and server management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services United States Cloud hosting and server management All",
+   "source": 0
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Internal AI-assisted tooling for responding to and resolving district and school inquiries",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic United States Internal AI-assisted tooling for responding to and resolving district and school inquiries All",
+   "source": 0
+  },
+  {
+   "name": "Apple",
+   "purpose": "Notification service, native platform for mobile apps",
+   "location": "United States",
+   "from": "list",
+   "quote": "Apple United States Notification service, native platform for mobile apps Portal, SSO",
+   "source": 0
+  },
+  {
+   "name": "Clickhouse",
+   "catalog": "clickhouse",
+   "purpose": "Log processing and Cloud hosted database",
+   "location": "United States",
+   "from": "list",
+   "quote": "Clickhouse United States Log processing and Cloud hosted database All",
+   "source": 0
+  },
+  {
+   "name": "DataDog",
+   "catalog": "datadog",
+   "purpose": "Log processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "DataDog United States Log processing All",
+   "source": 0
+  },
+  {
+   "name": "Google",
+   "purpose": "Email software, business workspace management. Internal AI-assisted tooling for responding to and resolving district and school inquiries",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google United States Email software, business workspace management. Internal AI-assisted tooling for responding to and resolving district and school inquiries All",
+   "source": 0
+  },
+  {
+   "name": "MaestroQA",
+   "purpose": "Quality assurance of customer support calls",
+   "location": "United States",
+   "from": "list",
+   "quote": "MaestroQA United States Quality assurance of customer support calls All",
+   "source": 0
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Cloud hosted database",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB United States Cloud hosted database All",
+   "source": 0
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management, management of customer service tickets",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce United States Customer relationship management, management of customer service tickets All",
+   "source": 0
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Internal communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack United States Internal communications All",
+   "source": 0
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data storage, warehousing, and compute (querying, transformation and enrichment)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake United States Data storage, warehousing, and compute (querying, transformation and enrichment) Advanced Analytics, Edtech Analytics, Participation Reporting",
+   "source": 0
+  },
+  {
+   "name": "Stitch",
+   "catalog": "stitch",
+   "purpose": "Data extract transform load (ETL) service to move data from cloud data stores to analytics database",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stitch United States Data extract transform load (ETL) service to move data from cloud data stores to analytics database All",
+   "source": 0
+  },
+  {
+   "name": "TalkDesk",
+   "purpose": "Telephony Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "TalkDesk United States Telephony Provider All",
+   "source": 0
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "MFA service via SMS and voice calls",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio United States MFA service via SMS and voice calls MFA for Clever Authentication",
+   "source": 0
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Internal and external video conferencing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom United States Internal and external video conferencing All",
+   "source": 0
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.clever.com/trust/subprocessors"
+ }
+}

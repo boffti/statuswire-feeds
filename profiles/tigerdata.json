@@ -1,0 +1,155 @@
+{
+ "id": "tigerdata",
+ "domain": "tigerdata.com",
+ "sources": [
+  {
+   "url": "https://www.tigerdata.com/",
+   "read": "2026-12-21",
+   "sha256": "872934b9a9673e4dfbe271b5c0c5b45f0e4624f8a8b71f2f602c26017b76424c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.tigerdata.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "6a2a6ae224a511915eebf97f3947506b09d66feb6c610f925eab658bd83ef688",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "From the creators of TimescaleDB — the PostgreSQL platform trusted by enterprises processing trillions of metrics daily. Start a free trial or get a demo.",
+  "quote": "From the creators of TimescaleDB — the PostgreSQL platform trusted by enterprises processing trillions of metrics daily. Start a free trial or get a demo.",
+  "source": 0
+ },
+ "audience": {
+  "value": "From the creators of TimescaleDB — the PostgreSQL platform trusted by enterprises processing trillions of metrics daily.",
+  "quote": "From the creators of TimescaleDB — the PostgreSQL platform trusted by enterprises processing trillions of metrics daily.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tigerdata.com/",
+   "https://www.tigerdata.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Infrastructure Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Infrastructure Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Platform Infrastructure Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Infrastructure Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Azure Infrastructure Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Content delivery United States",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Support communications, file storage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Support communications, file storage United States",
+   "source": 1
+  },
+  {
+   "name": "OpsGenie",
+   "purpose": "Alert monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpsGenie Alert monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer support portal",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce Customer support portal United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Alert monitoring, support communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Alert monitoring, support communications United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error Tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Error Tracking United States",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Video conferencing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom Video conferencing United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Optional query assistance, when Customer enables SQL Assistant",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Optional query assistance, when Customer enables SQL Assistant United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Optional query assistance, when Customer enables SQL Assistant",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Optional query assistance, when Customer enables SQL Assistant United States",
+   "source": 1
+  },
+  {
+   "name": "Gemini",
+   "catalog": "gemini",
+   "purpose": "Optional query assistance, when Customer enables SQL Assistant",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gemini Optional query assistance, when Customer enables SQL Assistant United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.tigerdata.com/legal/subprocessors"
+ }
+}

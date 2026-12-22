@@ -1,0 +1,57 @@
+{
+ "id": "genesyscloud",
+ "domain": "genesys.com",
+ "sources": [
+  {
+   "url": "https://www.genesys.com/",
+   "read": "2026-12-21",
+   "sha256": "5bb185be5c49eaff2d9b8b836ca2b82d466cefddd3dea82277facbc9f24060a8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Genesys Cloud CX is the agentic AI CX platform for the enterprise. Orchestrate customer and employee experiences in real time with AI built to scale.",
+  "quote": "Genesys Cloud CX is the agentic AI CX platform for the enterprise. Orchestrate customer and employee experiences in real time with AI built to scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://genesys.com/",
+   "https://www.genesys.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://genesys.com/",
+   "https://www.genesys.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://genesys.com/",
+   "https://www.genesys.com/llms.txt",
+   "https://www.genesys.com/company/legal",
+   "https://www.genesys.com/company/legal/privacy-policy",
+   "https://www.genesys.com/trust-center",
+   "https://www.genesys.com/company",
+   "https://www.genesys.com/sitemap.xml",
+   "https://www.genesys.com/sitemap-pt-legal.xml",
+   "https://www.genesys.com/sitemap-pt-page.xml",
+   "https://www.genesys.com/sitemap-misc.xml",
+   "https://www.genesys.com/sitemap-pt-reports.xml",
+   "https://www.genesys.com/sitemap-pt-capabilities.xml",
+   "https://www.genesys.com/sitemap-pt-definitions.xml",
+   "https://www.genesys.com/sitemap-pt-article.xml",
+   "https://www.genesys.com/sitemap-pt-webinars.xml",
+   "https://www.genesys.com/sitemap-pt-resources.xml",
+   "https://www.genesys.com/sitemap-pt-collateral.xml",
+   "https://www.genesys.com/sitemap-pt-events.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.genesys.com/trust-center"
+ }
+}

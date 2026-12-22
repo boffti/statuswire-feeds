@@ -1,0 +1,45 @@
+{
+ "id": "veriff",
+ "domain": "veriff.com",
+ "sources": [
+  {
+   "url": "https://www.veriff.com/",
+   "read": "2026-12-21",
+   "sha256": "90da0f5ff217b9a0d7c39ea55d6dc4291e6db7fced2a40f249b7f7581501e3b8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Veriff's identity verification software verifies documents and biometrics, and screens databases, across 230+ countries. Stops fraud and bots.",
+  "quote": "Veriff's identity verification software verifies documents and biometrics, and screens databases, across 230+ countries. Stops fraud and bots.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://veriff.com/",
+   "https://www.veriff.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://veriff.com/",
+   "https://www.veriff.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://veriff.com/",
+   "https://www.veriff.com/llms.txt",
+   "https://www.veriff.com/privacy-notice",
+   "https://help.veriff.com/s/article/Sub-processors-used-by-Veriff",
+   "https://www.veriff.com/trust-center",
+   "https://www.veriff.com/company"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.veriff.com/trust-center"
+ }
+}

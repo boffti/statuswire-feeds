@@ -1,0 +1,164 @@
+{
+ "id": "fathom",
+ "domain": "usefathom.com",
+ "sources": [
+  {
+   "url": "https://usefathom.com/",
+   "read": "2026-12-21",
+   "sha256": "eba3faf1378b0350e6bc37bd278abe6eed19374ee36c1b05fd21177bfb9a71c5",
+   "how": "home"
+  },
+  {
+   "url": "https://usefathom.com/legal/terms/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "73ddd8cc41acdd7ec5e3cfe52edd4d833a348f761987b8795e5c04e4aaccb9c2",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Simple, cookieless website analytics. See your top pages, referrers, AI traffic and conversions on one dashboard. A privacy-first Google Analytics alternative.",
+  "quote": "Simple, cookieless website analytics. See your top pages, referrers, AI traffic and conversions on one dashboard. A privacy-first Google Analytics alternative.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://usefathom.com/",
+   "https://usefathom.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://usefathom.com/",
+   "https://usefathom.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI for support replies and in-app help",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC AI for support replies and in-app help United States",
+   "source": 1
+  },
+  {
+   "name": "BunnyWay d.o.o.",
+   "purpose": "Content Delivery Network",
+   "location": "Slovenia",
+   "from": "list",
+   "quote": "BunnyWay d.o.o. Content Delivery Network Slovenia",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Analytics database hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "ClickHouse, Inc. Analytics database hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Fastmail",
+   "catalog": "fastmail",
+   "purpose": "Email",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Fastmail Email Australia",
+   "source": 1
+  },
+  {
+   "name": "Helpscout",
+   "purpose": "Support requests",
+   "location": "United States",
+   "from": "list",
+   "quote": "Helpscout Support requests United States",
+   "source": 1
+  },
+  {
+   "name": "Laravel Vapor",
+   "purpose": "Application deployment",
+   "location": "United States",
+   "from": "list",
+   "quote": "Laravel Vapor Application deployment United States",
+   "source": 1
+  },
+  {
+   "name": "PlanetScale, Inc.",
+   "catalog": "planetscale",
+   "purpose": "Application database hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "PlanetScale, Inc. Application database hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Transactional email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Postmark Transactional email United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Error monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment processing United States",
+   "source": 1
+  },
+  {
+   "name": "Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "Website hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vercel Inc. Website hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Wise",
+   "catalog": "wise",
+   "purpose": "Affiliate payouts",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Wise Affiliate payouts United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Xero",
+   "catalog": "xero",
+   "purpose": "Accounting/compliance",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Xero Accounting/compliance Australia",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://usefathom.com/legal/terms/subprocessors"
+ }
+}

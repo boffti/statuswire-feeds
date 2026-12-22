@@ -1,0 +1,44 @@
+{
+ "id": "100ms",
+ "domain": "100ms.live",
+ "sources": [
+  {
+   "url": "https://www.100ms.live/",
+   "read": "2026-12-21",
+   "sha256": "9f9d08ae01d497a5747a56f146e0b11f31138354714a46292dd57b29db1c3623",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Add real-time video calls and livestreaming to your app with fully customizable UI, APIs to manage rooms, interactivity APIs to add chat, whiteboard, polls and more.",
+  "quote": "Add real-time video calls and livestreaming to your app with fully customizable UI, APIs to manage rooms, interactivity APIs to add chat, whiteboard, polls and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://100ms.live/",
+   "https://www.100ms.live/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://100ms.live/",
+   "https://www.100ms.live/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://100ms.live/",
+   "https://www.100ms.live/llms.txt",
+   "https://www.100ms.live/privacy-policy",
+   "https://www.100ms.live/security",
+   "https://www.100ms.live/about",
+   "https://www.100ms.live/sitemap.xml",
+   "https://www.100ms.live/docs/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

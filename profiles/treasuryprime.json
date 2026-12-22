@@ -1,0 +1,45 @@
+{
+ "id": "treasuryprime",
+ "domain": "treasuryprime.com",
+ "sources": [
+  {
+   "url": "https://www.treasuryprime.com/",
+   "read": "2026-12-21",
+   "sha256": "1253f80857661ba11b31e4bda3ddabbd9f9275fbbfebc39629be47bb252cc8a4",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Treasury Prime is the operating platform for banks in the fintech era. A multi-bank network: 20+ banks, $1.1T in combined assets, 4 million active accounts.",
+  "quote": "Treasury Prime is the operating platform for banks in the fintech era. A multi-bank network: 20+ banks, $1.1T in combined assets, 4 million active accounts.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://treasuryprime.com/",
+   "https://www.treasuryprime.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://treasuryprime.com/",
+   "https://www.treasuryprime.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://treasuryprime.com/",
+   "https://www.treasuryprime.com/llms.txt",
+   "https://www.treasuryprime.com/privacy",
+   "https://trustcenter.treasuryprime.com/",
+   "https://www.treasuryprime.com/company",
+   "https://www.treasuryprime.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trustcenter.treasuryprime.com/"
+ }
+}

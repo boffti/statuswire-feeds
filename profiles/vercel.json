@@ -1,0 +1,49 @@
+{
+ "id": "vercel",
+ "domain": "vercel.com",
+ "sources": [
+  {
+   "url": "https://vercel.com/",
+   "read": "2026-12-21",
+   "sha256": "f776a4dfd99aa36f24717d86d3d5d33bb2fa30a7c78666f9dc8c9d1f467b72ff",
+   "how": "home"
+  },
+  {
+   "url": "https://vercel.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "4231b36c8fc5a39fa4ef7b3cac6229f34cca0e36bb687e76723efb524a023d15",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "The autonomous stack for every app and agent.",
+  "quote": "The autonomous stack for every app and agent.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Vercel is trusted by Meta, OpenAI, Ramp, and millions of developers worldwide to ship what’s next.",
+  "quote": "Vercel is trusted by Meta, OpenAI, Ramp, and millions of developers worldwide to ship what’s next.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://vercel.com/",
+   "https://vercel.com/llms.txt",
+   "https://vercel.com/legal/dpa",
+   "https://vercel.com/legal/privacy-notice",
+   "https://security.vercel.com/",
+   "https://security.vercel.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://vercel.com/security",
+   "https://vercel.com/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://security.vercel.com/"
+ }
+}

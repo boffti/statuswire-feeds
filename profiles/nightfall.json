@@ -1,0 +1,76 @@
+{
+ "id": "nightfall",
+ "domain": "nightfall.ai",
+ "sources": [
+  {
+   "url": "https://www.nightfall.ai/",
+   "read": "2026-12-21",
+   "sha256": "b7776906f6d74290f56e5138a70fe1e32b65350451adaae8bb019a714c15adfd",
+   "how": "home"
+  },
+  {
+   "url": "https://www.nightfall.ai/blog/the-rise-of-the-ai-sub-processor",
+   "read": "2026-12-21",
+   "sha256": "04bb83d92aa218aa56e11f362b5c9b9b1064e209edf230039c12d92b2fc257c8",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Secure AI agents, MCP servers and data movement across endpoints and SaaS — in real time. Legacy tools can’t see this activity, let alone stop it.",
+  "quote": "Secure AI agents, MCP servers and data movement across endpoints and SaaS — in real time. Legacy tools can’t see this activity, let alone stop it.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nightfall.ai/",
+   "https://www.nightfall.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "SecurityApplication",
+  "quote": "SecurityApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "from": "list",
+   "quote": "Notion - OpenAI and Anthropic",
+   "source": 1
+  },
+  {
+   "name": "GitLab",
+   "catalog": "gitlab",
+   "from": "list",
+   "quote": "GitLab - OpenAI (SaaS testing feature)",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom - OpenAI (Fin, AI-Assisted Inbox)",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe - InscribeAI (fraud prevention)",
+   "source": 1
+  },
+  {
+   "name": "Navan",
+   "catalog": "navan",
+   "from": "list",
+   "quote": "Navan (TripActions)",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.nightfall.ai/",
+  "subprocessors": "https://www.nightfall.ai/blog/the-rise-of-the-ai-sub-processor"
+ }
+}

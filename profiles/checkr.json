@@ -1,0 +1,367 @@
+{
+ "id": "checkr",
+ "domain": "checkr.com",
+ "sources": [
+  {
+   "url": "https://checkr.com/",
+   "read": "2026-12-21",
+   "sha256": "d757268118590a1130aed09d78cfcb5e3617a46ae31b38d5e5057485c8716c2d",
+   "how": "home"
+  },
+  {
+   "url": "https://checkr.com/legal/sub-processor-list",
+   "read": "2026-12-21",
+   "sha256": "d1f558c1719b0620ad543be34fbd055ed92f36e17d19c9b5bbfc2b1ad1c6c6d0",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "The AI-powered verification platform for high-stakes decisions. Fast, accurate background checks at scale.",
+  "quote": "The AI-powered verification platform for high-stakes decisions. Fast, accurate background checks at scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://checkr.com/",
+   "https://checkr.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://checkr.com/",
+   "https://checkr.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Ada",
+   "purpose": "Candidate and Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ada Candidate and Customer Support United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud Hosting, Analytics",
+   "location": "United States, Ireland, Canada",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud Hosting, Analytics United States, Ireland, Canada",
+   "source": 1
+  },
+  {
+   "name": "Amplitude",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Productivity Tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian Productivity Tools United States",
+   "source": 1
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "Authentication and Authorization Tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Auth0 Authentication and Authorization Tools United States",
+   "source": 1
+  },
+  {
+   "name": "CloudKarafka",
+   "purpose": "Real-time Message Streaming as a Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "CloudKarafka Real-time Message Streaming as a Service United States",
+   "source": 1
+  },
+  {
+   "name": "Confluent",
+   "catalog": "confluent",
+   "purpose": "Cloud Hosting, Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Confluent Cloud Hosting, Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Data vendors such as Tessera Data and Checkr Canada",
+   "purpose": "Data Provider",
+   "location": "United States, Canada, EU",
+   "from": "list",
+   "quote": "Data vendors such as Tessera Data and Checkr Canada Data Provider United States, Canada, EU",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Cloud Monitoring, Business Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog Cloud Monitoring, Business Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Dovetail",
+   "catalog": "dovetail",
+   "purpose": "Business Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Dovetail Business Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Expand",
+   "purpose": "Optical Character Recognition",
+   "location": "United States",
+   "from": "list",
+   "quote": "Expand Optical Character Recognition United States",
+   "source": 1
+  },
+  {
+   "name": "Filestack",
+   "catalog": "filestack",
+   "purpose": "Secure File Transfer",
+   "location": "United States",
+   "from": "list",
+   "quote": "Filestack Secure File Transfer United States",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Business Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran Business Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "purpose": "Issue Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "GitHub Issue Management United States",
+   "source": 1
+  },
+  {
+   "name": "Gitlab",
+   "catalog": "gitlab",
+   "purpose": "Issue Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gitlab Issue Management United States",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Productivity Tools and Email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Productivity Tools and Email United States",
+   "source": 1
+  },
+  {
+   "name": "Looker",
+   "purpose": "Business Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Looker Business Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Customer Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Customer Communication United States",
+   "source": 1
+  },
+  {
+   "name": "Middesk",
+   "purpose": "Compliance",
+   "location": "United States",
+   "from": "list",
+   "quote": "Middesk Compliance United States",
+   "source": 1
+  },
+  {
+   "name": "MongoDB Atlas",
+   "catalog": "mongodb",
+   "purpose": "Database as a Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB Atlas Database as a Service United States",
+   "source": 1
+  },
+  {
+   "name": "Mulesoft",
+   "purpose": "Integration Software / Partner Integration Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mulesoft Integration Software / Partner Integration Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "In-app Communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo In-app Communications United States",
+   "source": 1
+  },
+  {
+   "name": "Proofpoint",
+   "purpose": "Email Security",
+   "location": "United States",
+   "from": "list",
+   "quote": "Proofpoint Email Security United States",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Customer Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid Customer Communication United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error Tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Error Tracking United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Internal Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Internal Communication United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Data Warehouse United States",
+   "source": 1
+  },
+  {
+   "name": "Socure",
+   "purpose": "Identity Checks",
+   "location": "United States",
+   "from": "list",
+   "quote": "Socure Identity Checks United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Third-Party Payment Processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Third-Party Payment Processor United States",
+   "source": 1
+  },
+  {
+   "name": "SupportNinja",
+   "purpose": "Customer Support",
+   "location": "Romania, Philippines",
+   "from": "list",
+   "quote": "SupportNinja Customer Support Romania, Philippines",
+   "source": 1
+  },
+  {
+   "name": "Talkdesk",
+   "catalog": "talkdesk",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Talkdesk Customer Support United States",
+   "source": 1
+  },
+  {
+   "name": "TokenX",
+   "purpose": "Data Security",
+   "location": "United States",
+   "from": "list",
+   "quote": "TokenX Data Security United States",
+   "source": 1
+  },
+  {
+   "name": "TransUnion Canada",
+   "purpose": "Identity Checks",
+   "location": "Canada",
+   "from": "list",
+   "quote": "TransUnion Canada Identity Checks Canada",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Customer Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Customer Communication United States",
+   "source": 1
+  },
+  {
+   "name": "User Testing",
+   "purpose": "Research",
+   "location": "United States",
+   "from": "list",
+   "quote": "User Testing Research United States",
+   "source": 1
+  },
+  {
+   "name": "Workato",
+   "catalog": "workato",
+   "purpose": "Integration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Workato Integration United States",
+   "source": 1
+  },
+  {
+   "name": "Yoti",
+   "purpose": "Identity Checks",
+   "location": "United States, Canada, UK",
+   "from": "list",
+   "quote": "Yoti Identity Checks United States, Canada, UK",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Customer Support United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.checkr.com/",
+  "subprocessors": "https://checkr.com/legal/sub-processor-list"
+ }
+}

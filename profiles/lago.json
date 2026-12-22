@@ -1,0 +1,46 @@
+{
+ "id": "lago",
+ "domain": "getlago.com",
+ "sources": [
+  {
+   "url": "https://getlago.com/",
+   "read": "2026-12-21",
+   "sha256": "078d49cf0275d1e0cef87392732dc385912ab444132b0abf151a8b386c8f01c5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Meter usage, combine pricing models and automate invoicing with Lago. Lago customers include CoreWeave, Mistral AI and PayPal.",
+  "quote": "Meter usage, combine pricing models and automate invoicing with Lago. Lago customers include CoreWeave, Mistral AI and PayPal.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getlago.com/",
+   "https://getlago.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getlago.com/",
+   "https://getlago.com/llms.txt",
+   "https://getlago.com/legal",
+   "https://getlago.com/legal/privacy-policy",
+   "https://security.getlago.com/",
+   "https://getlago.com/security",
+   "https://getlago.com/about-us",
+   "https://getlago.com/sitemap.xml",
+   "https://getlago.com/docs/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://security.getlago.com/"
+ }
+}

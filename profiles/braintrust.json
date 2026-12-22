@@ -1,0 +1,42 @@
+{
+ "id": "braintrust",
+ "domain": "braintrust.dev",
+ "sources": [
+  {
+   "url": "https://www.braintrust.dev/",
+   "read": "2026-12-21",
+   "sha256": "4a390c3a3a54f7011f8fa5f5cae199c304389461155321e95e8a3aa3802beed8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Braintrust is the observability agent that finds issues and opportunities in traces and logs and turns them into evals.",
+  "quote": "Braintrust is the observability agent that finds issues and opportunities in traces and logs and turns them into evals.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://braintrust.dev/",
+   "https://www.braintrust.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://braintrust.dev/",
+   "https://www.braintrust.dev/llms.txt",
+   "https://www.braintrust.dev/legal/privacy-policy",
+   "https://trust.braintrust.dev/",
+   "https://www.braintrust.dev/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.braintrust.dev/"
+ }
+}

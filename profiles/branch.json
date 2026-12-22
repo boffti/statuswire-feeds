@@ -1,0 +1,119 @@
+{
+ "id": "branch",
+ "domain": "branch.io",
+ "sources": [
+  {
+   "url": "https://www.branch.io/",
+   "read": "2026-12-21",
+   "sha256": "fce4126540247c4093dc6bf3bb3f9715208b910d969f7c9a8cbe025c3acac2d1",
+   "how": "home"
+  },
+  {
+   "url": "https://legal.branch.io/saas/subprocessor-list/",
+   "read": "2026-12-22",
+   "sha256": "fd682a4f4ca31de07a7015fcff1c143c22964c8e79fc858c4b92b8e3e098d9c2",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Drive mobile growth with the industry-leading MMP and deep linking platform. Branch provides the privacy-safe attribution and linking infrastructure for 100,000 apps.",
+  "quote": "Drive mobile growth with the industry-leading MMP and deep linking platform. Branch provides the privacy-safe attribution and linking infrastructure for 100,000 apps.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://branch.io/",
+   "https://www.branch.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://branch.io/",
+   "https://www.branch.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting & cloud infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting & cloud infrastructure USA",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support ticketing platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk Customer support ticketing platform USA",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Internal ticketing platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Atlassian Internal ticketing platform USA",
+   "source": 1
+  },
+  {
+   "name": "Software Minds, Inc.",
+   "purpose": "Engineering support services",
+   "location": "No data centers; Software Minds may access data center(s) Branch utilizes while providing support. Support team is located in Poland.",
+   "from": "list",
+   "quote": "Software Minds, Inc. Engineering support services No data centers; Software Minds may access data center(s) Branch utilizes while providing support. Support team is located in Poland.",
+   "source": 1
+  },
+  {
+   "name": "DataGrail, Inc.",
+   "purpose": "Data subject request portal",
+   "location": "USA",
+   "from": "list",
+   "quote": "DataGrail, Inc. Data subject request portal USA",
+   "source": 1
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "SAML Single Sign On",
+   "location": "USA",
+   "from": "list",
+   "quote": "Auth0 SAML Single Sign On USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Non-training generative artificial intelligence services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic Non-training generative artificial intelligence services USA",
+   "source": 1
+  },
+  {
+   "name": "Thoughtspot, LLC",
+   "purpose": "Non-training generative artificial intelligence services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Thoughtspot, LLC Non-training generative artificial intelligence services USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Non-training generative artificial intelligence services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services Non-training generative artificial intelligence services USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://legal.branch.io/saas/subprocessor-list/"
+ }
+}

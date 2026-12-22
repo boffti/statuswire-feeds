@@ -1,0 +1,246 @@
+{
+ "id": "greenhouse",
+ "domain": "greenhouse.io",
+ "moved": "greenhouse.com",
+ "sources": [
+  {
+   "url": "https://www.greenhouse.com/",
+   "read": "2026-12-21",
+   "sha256": "0dd336d282a5aba3ec500ae6fa97857c886644c2a175e6a33d59890b208128d2",
+   "how": "home"
+  },
+  {
+   "url": "https://www.greenhouse.com/subprocessors-in-use",
+   "read": "2026-12-21",
+   "sha256": "944e611e1c446817a5bc0fde715fe12570ae8bd56a2f2ae329340965a9e58eb3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Greenhouse is more than a hiring platform or ATS. We’re a complete hiring ecosystem that brings employers and job seekers together in one place.",
+  "quote": "Greenhouse is more than a hiring platform or ATS. We’re a complete hiring ecosystem that brings employers and job seekers together in one place.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://greenhouse.io/",
+   "https://www.greenhouse.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://greenhouse.io/",
+   "https://www.greenhouse.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Adobe Inc.",
+   "from": "list",
+   "quote": "Adobe Inc. E-signature service (Acrobat Sign) for Greenhouse Recruiting - upon enablement by customer",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS)",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc.",
+   "from": "list",
+   "quote": "Amplitude, Inc. Product analytics for UX/UI analysis and in-app experiences",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic PBC Service provider for hosting large language models. Uses include AI product features and internal operational support purposes",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Email tracking and firewall services for Greenhouse Sourcing Automation",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog, Inc. Application and server monitoring",
+   "source": 1
+  },
+  {
+   "name": "Dropbox",
+   "catalog": "dropbox",
+   "from": "list",
+   "quote": "Dropbox, Inc. (formerly JN Projects, Inc. d/b/a HelloSign)",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "from": "list",
+   "quote": "Fastly, Inc. Delivering assets (images, documents, client-side source code) and firewall services",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran, Inc. Delivery of data to data warehouse",
+   "source": 1
+  },
+  {
+   "name": "Forethought",
+   "catalog": "forethought",
+   "from": "list",
+   "quote": "Forethought Technologies, Inc.",
+   "source": 1
+  },
+  {
+   "name": "Gainsight",
+   "catalog": "gainsight",
+   "from": "list",
+   "quote": "Gainsight, Inc. Customer success platform",
+   "source": 1
+  },
+  {
+   "name": "Glean Technologies, Inc.",
+   "from": "list",
+   "quote": "Glean Technologies, Inc. Internal AI platform for enterprise search and knowledge discovery",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud Platform, Google, LLC",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "from": "list",
+   "quote": "(Google Workspace) Google, LLC",
+   "source": 1
+  },
+  {
+   "name": "(Google Analytics) Google, LLC",
+   "from": "list",
+   "quote": "(Google Analytics) Google, LLC Website Analytics",
+   "source": 1
+  },
+  {
+   "name": "Grayscale Labs, Inc.",
+   "from": "list",
+   "quote": "Grayscale Labs, Inc. Texting automation platform for Greenhouse Recruiting - upon enablement by customer",
+   "source": 1
+  },
+  {
+   "name": "IPQualityScore LLC",
+   "from": "list",
+   "quote": "IPQualityScore LLC Provides signals and enrichment for fraud detection as part of the Real Talent fraud prevention feature for Greenhouse Recruiting",
+   "source": 1
+  },
+  {
+   "name": "Kombo Technologies LLC",
+   "from": "list",
+   "quote": "Kombo Technologies LLC HRIS integrations services - upon enablement by customer",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "from": "list",
+   "quote": "MongoDB, Inc. Datastore for Greenhouse Sourcing Automation",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC Service provider for hosting large language models. Uses include AI product features and internal operational support purposes",
+   "source": 1
+  },
+  {
+   "name": "Partner Fleet, Inc.",
+   "from": "list",
+   "quote": "Partner Fleet, Inc. In-app integrations page for Greenhouse Recruiting - utilized when a Greenhouse user submits an integration partner demo request via the in-app integrations page",
+   "source": 1
+  },
+  {
+   "name": "(Recall.ai) Hyperdoc Inc.",
+   "from": "list",
+   "quote": "(Recall.ai) Hyperdoc Inc. Meeting recording and speech to text transcription services for Greenhouse Recruiting",
+   "source": 1
+  },
+  {
+   "name": "Rollbar",
+   "catalog": "rollbar",
+   "from": "list",
+   "quote": "Rollbar, Inc. Error reporting and tracking",
+   "source": 1
+  },
+  {
+   "name": "SendSafely Inc.",
+   "from": "list",
+   "quote": "SendSafely Inc. Encrypted file transfers",
+   "source": 1
+  },
+  {
+   "name": "Skilljar, Inc.",
+   "from": "list",
+   "quote": "Skilljar, Inc. Customer training platform for Greenhouse Recruiting - upon enablement by customer",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Inc. Data warehouse for product analytics",
+   "source": 1
+  },
+  {
+   "name": "Sublime Security, Inc",
+   "from": "list",
+   "quote": "Sublime Security, Inc Email security and threat detection",
+   "source": 1
+  },
+  {
+   "name": "(Sendgrid) Twilio Inc.",
+   "from": "list",
+   "quote": "(Sendgrid) Twilio Inc. Two-factor authentication and email delivery system",
+   "source": 1
+  },
+  {
+   "name": "Workato",
+   "catalog": "workato",
+   "from": "list",
+   "quote": "Workato, Inc. Enables faster integration development for general and custom Greenhouse integrations - upon enablement by customer",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer support ticketing system",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.greenhouse.com/subprocessors-in-use"
+ }
+}

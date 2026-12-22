@@ -1,0 +1,54 @@
+{
+ "id": "ansible",
+ "domain": "redhat.com",
+ "sources": [
+  {
+   "url": "https://www.redhat.com/en",
+   "read": "2026-12-21",
+   "sha256": "c9cd18d04946b3d2c1efff84a31662ac4c54665fae8169f97bac876c61c6613a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Red Hat is the world’s leading provider of enterprise open source solutions, including high-performing Linux, cloud, container, and Kubernetes technologies.",
+  "quote": "Red Hat is the world’s leading provider of enterprise open source solutions, including high-performing Linux, cloud, container, and Kubernetes technologies.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redhat.com/",
+   "https://www.redhat.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redhat.com/",
+   "https://www.redhat.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redhat.com/",
+   "https://www.redhat.com/llms.txt",
+   "https://www.redhat.com/en/about/privacy-policy",
+   "https://www.redhat.com/en/topics/security",
+   "https://www.redhat.com/en/about",
+   "https://www.redhat.com/sitemap.xml",
+   "https://www.redhat.com/markdown-sitemap.xml",
+   "https://www.redhat.com/sitemap-news.xml",
+   "https://www.redhat.com/en/sitemap.xml",
+   "https://www.redhat.com/de/sitemap.xml",
+   "https://www.redhat.com/es/sitemap.xml",
+   "https://www.redhat.com/fr/sitemap.xml",
+   "https://www.redhat.com/it/sitemap.xml",
+   "https://www.redhat.com/pt-br/sitemap.xml",
+   "https://www.redhat.com/ja/sitemap.xml",
+   "https://www.redhat.com/ko/sitemap.xml",
+   "https://www.redhat.com/zh-cn/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

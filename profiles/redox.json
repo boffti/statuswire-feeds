@@ -1,0 +1,51 @@
+{
+ "id": "redox",
+ "domain": "redoxengine.com",
+ "sources": [
+  {
+   "url": "https://redoxengine.com/",
+   "read": "2026-12-21",
+   "sha256": "535995bf4c6e030ddd5ee8efd89b765f18a08aa66ec1df1f3f49bdb2f97da334",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Healthcare organizations use Redox to connect once and exchange data anywhere.",
+  "quote": "Healthcare organizations use Redox to connect once and exchange data anywhere.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redoxengine.com/",
+   "https://redoxengine.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redoxengine.com/",
+   "https://redoxengine.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redoxengine.com/",
+   "https://redoxengine.com/llms.txt",
+   "https://redoxengine.com/legal/privacy-policy/",
+   "https://redoxengine.com/company/",
+   "https://redoxengine.com/sitemap_index.xml",
+   "https://redoxengine.com/page-sitemap.xml",
+   "https://redoxengine.com/post-sitemap.xml",
+   "https://redoxengine.com/use-cases-sitemap.xml",
+   "https://redoxengine.com/case_study-sitemap.xml",
+   "https://redoxengine.com/partner-sitemap.xml",
+   "https://redoxengine.com/category-sitemap.xml",
+   "https://redoxengine.com/post_tag-sitemap.xml",
+   "https://redoxengine.com/topic-sitemap.xml",
+   "https://redoxengine.com/author-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

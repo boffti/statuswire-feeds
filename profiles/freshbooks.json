@@ -1,0 +1,34 @@
+{
+ "id": "freshbooks",
+ "domain": "freshbooks.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshbooks.com/",
+   "https://www.freshbooks.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshbooks.com/",
+   "https://www.freshbooks.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshbooks.com/",
+   "https://www.freshbooks.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://freshbooks.com/",
+   "https://www.freshbooks.com/"
+  ]
+ },
+ "lists": {}
+}

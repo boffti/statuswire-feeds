@@ -1,0 +1,45 @@
+{
+ "id": "dialpad",
+ "domain": "dialpad.com",
+ "sources": [
+  {
+   "url": "https://www.dialpad.com/",
+   "read": "2026-12-21",
+   "sha256": "0e9b107064bac860ac8d2dca95ae2dd308e68499773de6a69576bf99cd4eef8b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Dialpad brings AI agents, contact center, sales, and business communications together, turning customer conversations into intelligence that drives resolution.",
+  "quote": "Dialpad brings AI agents, contact center, sales, and business communications together, turning customer conversations into intelligence that drives resolution.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dialpad.com/",
+   "https://www.dialpad.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dialpad.com/",
+   "https://www.dialpad.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://dialpad.com/",
+   "https://www.dialpad.com/llms.txt",
+   "https://www.dialpad.com/legal/",
+   "https://www.dialpad.com/subprocessors/",
+   "https://www.dialpad.com/trust/",
+   "https://www.dialpad.com/about-us/"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.dialpad.com/trust-center/"
+ }
+}

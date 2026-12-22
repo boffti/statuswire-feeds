@@ -1,0 +1,47 @@
+{
+ "id": "xata",
+ "domain": "xata.io",
+ "sources": [
+  {
+   "url": "https://xata.io/",
+   "read": "2026-12-21",
+   "sha256": "09a13a6d120a308df5b2f27cb69d455e3df759bafd25de6ecdd2e119bbbe1d6c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Start fresh or branch an existing Postgres in seconds. Scale to zero when idle.",
+  "quote": "Start fresh or branch an existing Postgres in seconds. Scale to zero when idle.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xata.io/",
+   "https://xata.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xata.io/",
+   "https://xata.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xata.io/",
+   "https://xata.io/llms.txt",
+   "https://xata.io/privacy",
+   "https://xata.io/security",
+   "https://xata.io/about",
+   "https://xata.io/sitemap.xml",
+   "https://xata.io/sitemap/0.xml",
+   "https://xata.io/blog/sitemap.xml",
+   "https://xata.io/docs/sitemap.xml",
+   "https://xata.io/glossary/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

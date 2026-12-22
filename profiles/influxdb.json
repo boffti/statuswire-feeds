@@ -1,0 +1,134 @@
+{
+ "id": "influxdb",
+ "domain": "influxdata.com",
+ "sources": [
+  {
+   "url": "https://www.influxdata.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "6f61aabebeb2a732c70afdbf632e59eb64de328a92e34e11c14dd4f7ed0749e2",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.influxdata.com/legal/influxdata-subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "e1bfc000a46aec439ce1a9dc44ac3ce61e77df9ff40494568ab117c1a1f74da5",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "InfluxData helps teams manage all types of time series data in a single, purpose-built database, optimized for speed in the cloud, on-premises, and at the edge.",
+  "quote": "InfluxData helps teams manage all types of time series data in a single, purpose-built database, optimized for speed in the cloud, on-premises, and at the edge.",
+  "source": 0
+ },
+ "audience": {
+  "value": "InfluxData helps teams manage all types of time series data in a single, purpose-built database, optimized for speed in the cloud, on-premises, and at the edge.",
+  "quote": "InfluxData helps teams manage all types of time series data in a single, purpose-built database, optimized for speed in the cloud, on-premises, and at the edge.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://influxdata.com/",
+   "https://www.influxdata.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon.com - Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud services hosting provider (Amazon EC2, Amazon EBS, Amazon S3)",
+   "location": "United States, Canada, Europe (Netherlands, UK, Germany), and Asia (India, Singapore)",
+   "from": "list",
+   "quote": "Amazon.com - Amazon Web Services (AWS) Cloud services hosting provider (Amazon EC2, Amazon EBS, Amazon S3) United States, Canada, Europe (Netherlands, UK, Germany), and Asia (India, Singapore)",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud services hosting provider",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud services hosting provider",
+   "source": 1
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "Service authentication platform",
+   "location": "US",
+   "from": "list",
+   "quote": "Auth0 Service authentication platform US",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network",
+   "location": "US",
+   "from": "list",
+   "quote": "Cloudflare Content delivery network US",
+   "source": 1
+  },
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "purpose": "Web-portal front-end services",
+   "location": "US",
+   "from": "list",
+   "quote": "Heroku Web-portal front-end services US",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Service notifications",
+   "location": "US",
+   "from": "list",
+   "quote": "Mailgun Service notifications US",
+   "source": 1
+  },
+  {
+   "name": "Marketo",
+   "purpose": "Customer notifications",
+   "location": "US",
+   "from": "list",
+   "quote": "Marketo Customer notifications US",
+   "source": 1
+  },
+  {
+   "name": "Papertrail",
+   "purpose": "Service log management",
+   "location": "US",
+   "from": "list",
+   "quote": "Papertrail Service log management US",
+   "source": 1
+  },
+  {
+   "name": "Salesforce/Service Cloud",
+   "catalog": "salesforce",
+   "purpose": "Customer Support Platform",
+   "location": "US",
+   "from": "list",
+   "quote": "Salesforce/Service Cloud Customer Support Platform US",
+   "source": 1
+  },
+  {
+   "name": "InfluxData Operations UK LT",
+   "purpose": "InfluxData affiliate",
+   "location": "UK, Germany",
+   "from": "list",
+   "quote": "InfluxData Operations UK LT InfluxData affiliate UK, Germany",
+   "source": 1
+  },
+  {
+   "name": "InfluxData Operations Canada Limited",
+   "purpose": "InfluxData affiliate",
+   "location": "Canada",
+   "from": "list",
+   "quote": "InfluxData Operations Canada Limited InfluxData affiliate Canada",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.influxdata.com/legal/influxdata-subprocessors/"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "datocms",
+ "domain": "datocms.com",
+ "sources": [
+  {
+   "url": "https://www.datocms.com/",
+   "read": "2026-12-21",
+   "sha256": "7ff042879fc110cc24c40d30ea15e4a40504e5daee269de9bf69d2c3f8e70cf1",
+   "how": "home"
+  },
+  {
+   "url": "https://www.datocms.com/security",
+   "read": "2026-12-21",
+   "sha256": "5a1a5c6d33a736b9c907c27d4c8509cb8d720e02e72033db2e04eb657f34e454",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The headless CMS for projects of any size: AI-agnostic, with human support and transparent pricing.",
+  "quote": "The headless CMS for projects of any size: AI-agnostic, with human support and transparent pricing.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datocms.com/",
+   "https://www.datocms.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "prose",
+   "quote": "More details Read more about the security policies of the infrastructure providers that we use: AWS Cloudflare Application Our web servers are running in a dedicated Kubernetes cluster in AWS hosted on EKS managed service.",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "More details Read more about the security policies of the infrastructure providers that we use: AWS Cloudflare Application Our web servers are running in a dedicated Kubernetes cluster in AWS hosted on EKS managed service.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

@@ -1,0 +1,142 @@
+{
+ "id": "buttondown",
+ "domain": "buttondown.com",
+ "sources": [
+  {
+   "url": "https://buttondown.com/",
+   "read": "2026-12-21",
+   "sha256": "390ad3b996be57778ebb374d3500aa40f4fa609f0cbb91dcb428a26ecf0d70b5",
+   "how": "home"
+  },
+  {
+   "url": "https://buttondown.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "16316d5f006f4691552074a406bc3bebc72de628316db3b7f6de4c21914b152f",
+   "how": "llms"
+  },
+  {
+   "url": "https://buttondown.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "6bb5c06c239946709e90e7dec5399ed4451082f2270ae6594a684d6e02fc0599",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Buttondown is the last email platform you'll migrate to. We're focused on your success, not on bleeding you dry.",
+  "quote": "Buttondown is the last email platform you'll migrate to. We're focused on your success, not on bleeding you dry.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Buttondown is a simple, powerful newsletter platform for people who want to own their audience.",
+  "quote": "Buttondown is a simple, powerful newsletter platform for people who want to own their audience.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Application hosting and cloud infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Application hosting and cloud infrastructure United States",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network and security services",
+   "location": "Global (edge network)",
+   "from": "list",
+   "quote": "Cloudflare Content delivery network and security services Global (edge network)",
+   "source": 2
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Business productivity and collaboration tools",
+   "location": "Global",
+   "from": "list",
+   "quote": "Google Workspace Business productivity and collaboration tools Global",
+   "source": 2
+  },
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "purpose": "Legacy domain ingress and TLS termination",
+   "location": "United States",
+   "from": "list",
+   "quote": "Heroku Legacy domain ingress and TLS termination United States",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Email delivery and transactional email services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Email delivery and transactional email services United States",
+   "source": 2
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "purpose": "Customer support and help desk software",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Plain Customer support and help desk software United Kingdom",
+   "source": 2
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Email delivery and transactional email services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Postmark Email delivery and transactional email services United States",
+   "source": 2
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error monitoring and performance tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Error monitoring and performance tracking United States",
+   "source": 2
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Internal communication and support tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Internal communication and support tools United States",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing and billing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment processing and billing United States",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Communication APIs and messaging services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Communication APIs and messaging services United States",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://buttondown.com/legal/subprocessors"
+ }
+}

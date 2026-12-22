@@ -1,0 +1,442 @@
+{
+ "id": "stripe",
+ "domain": "stripe.com",
+ "sources": [
+  {
+   "url": "https://stripe.com/",
+   "read": "2026-12-21",
+   "sha256": "d3ffedd9d950feb57c8220aff3be020c1de9aab23f16843479b960028b9ca7fe",
+   "how": "home"
+  },
+  {
+   "url": "https://stripe.com/legal/service-providers",
+   "read": "2026-12-22",
+   "sha256": "ed00988e05e363d30e1d9e2667ab96ca6ab871bb7f3ea0776b2ef694ccc888aa",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+  "quote": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+  "quote": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stripe.com/",
+   "https://stripe.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Business User and Representative data and End Customer data Cloud service provider United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Internet Services Private Limited",
+   "purpose": "Cloud service provider",
+   "location": "India",
+   "from": "list",
+   "quote": "Amazon Internet Services Private Limited Business User data and Representative Data. Furthermore, in order to meet regulatory data localization requirements for Indian payment transactions, Stripe India Private Limited stores certain data on servers located in India Cloud service provider India",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Microsoft Azure)",
+   "catalog": "azure",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation (Microsoft Azure) Business User and Representative data and End Customer data Cloud Service Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake, Inc. Business User data and End Customer data. Cloud Service Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Sprinklr, Inc.",
+   "purpose": "Tool to help manage incoming queries via social media",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sprinklr, Inc. Information included in the query as provided by the requester Tool to help manage incoming queries via social media United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer service platform that supports customer interactions e.g. email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. The information included by the individual reaching out to Stripe, such as name, email address, phone number, and other information that may be included based on the nature of the communication Customer service platform that supports customer interactions e.g. email United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc .",
+   "catalog": "twilio",
+   "purpose": "Cloud communications platform as a service including two factor authentication and user support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc . Business User data & End Customer data Cloud communications platform as a service including two factor authentication and user support United States",
+   "source": 1
+  },
+  {
+   "name": "Intuition Machines, Inc.",
+   "purpose": "Tool that provides hCaptcha for fraud prevention",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intuition Machines, Inc. Business User data & End Customer data Tool that provides hCaptcha for fraud prevention United States",
+   "source": 1
+  },
+  {
+   "name": "Verifi, Inc.",
+   "purpose": "Tool that helps resolve and reduce transaction disputes",
+   "location": "United States",
+   "from": "list",
+   "quote": "Verifi, Inc. Business User data & End Customer data Tool that helps resolve and reduce transaction disputes United States",
+   "source": 1
+  },
+  {
+   "name": "Jack Henry & Associates, Inc.",
+   "purpose": "Paper check scanning and verification for electronic clearance",
+   "location": "United States",
+   "from": "list",
+   "quote": "Jack Henry & Associates, Inc. Business User data & End Customer data Paper check scanning and verification for electronic clearance United States",
+   "source": 1
+  },
+  {
+   "name": "InscribeAI, Inc.",
+   "purpose": "identity verification for End Customers of Business Users",
+   "location": "United States",
+   "from": "list",
+   "quote": "InscribeAI, Inc. End Customer data identity verification for End Customers of Business Users United States",
+   "source": 1
+  },
+  {
+   "name": "TELUS International (Cda)",
+   "purpose": "Provide Business User support in several languages and timezones",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "TELUS International (Cda) Information included in the queries raised by the individuals contacting Stripe support Provide Business User support in several languages and timezones Ireland",
+   "source": 1
+  },
+  {
+   "name": "AML Rightsource",
+   "purpose": "Provide Business User support in several languages and timezones",
+   "location": "United States",
+   "from": "list",
+   "quote": "AML Rightsource Information included in the queries raised by the individuals contacting Stripe support Provide Business User support in several languages and timezones United States",
+   "source": 1
+  },
+  {
+   "name": "Teleperformance Colombia S.A.S.",
+   "purpose": "Provide Business User support in several languages and timezones",
+   "location": "Colombia",
+   "from": "list",
+   "quote": "Teleperformance Colombia S.A.S. Information included in the queries raised by the individuals contacting Stripe support Provide Business User support in several languages and timezones Colombia",
+   "source": 1
+  },
+  {
+   "name": "TDCX (MY) SDN. BHD.",
+   "purpose": "Provide Business User support in several languages and timezones",
+   "location": "Malaysia",
+   "from": "list",
+   "quote": "TDCX (MY) SDN. BHD. Information included in the queries raised by the individuals contacting Stripe support Provide Business User support in several languages and timezones Malaysia",
+   "source": 1
+  },
+  {
+   "name": "Cognizant Worldwide Limited",
+   "purpose": "Provide Business User support in several languages and timezones",
+   "location": "Philippines, India",
+   "from": "list",
+   "quote": "Cognizant Worldwide Limited Information included in the queries raised by the individuals contacting Stripe support Provide Business User support in several languages and timezones Philippines, India",
+   "source": 1
+  },
+  {
+   "name": "WNS Global Services (UK) International Limited",
+   "purpose": "Provide Business User support in several languages and timezones",
+   "location": "United Kingdom, India",
+   "from": "list",
+   "quote": "WNS Global Services (UK) International Limited Information included in the queries raised by the individuals contacting Stripe support Provide Business User support in several languages and timezones United Kingdom, India",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Provide AI technology to improve the quality of user support operations",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Information included in the queries raised by the individuals contacting Stripe support Provide AI technology to improve the quality of user support operations United States",
+   "source": 1
+  },
+  {
+   "name": "FrontApp, Inc.",
+   "purpose": "Customer service tool that supports customer interactions e.g. email",
+   "location": "United States",
+   "from": "list",
+   "quote": "FrontApp, Inc. Information included in the queries raised by the individuals contacting Stripe support Customer service tool that supports customer interactions e.g. email United States",
+   "source": 1
+  },
+  {
+   "name": "Adish Co., Ltd.",
+   "purpose": "Provide Business User support",
+   "location": "Japan",
+   "from": "list",
+   "quote": "Adish Co., Ltd. Information included in the queries raised by the individuals contacting Stripe support Provide Business User support Japan",
+   "source": 1
+  },
+  {
+   "name": "LoanProSoftware, LLC",
+   "purpose": "Loan management services",
+   "location": "United States",
+   "from": "list",
+   "quote": "LoanProSoftware, LLC End Customer data of customers and applicants for a credit card for personal use through a Business User. Loan management services United States",
+   "source": 1
+  },
+  {
+   "name": "January Technologies, Inc.",
+   "purpose": "Manages collections relating to credit cards",
+   "location": "United States",
+   "from": "list",
+   "quote": "January Technologies, Inc. End Customer data of customers and applicants for a credit card for personal use through a Business User. Manages collections relating to credit cards United States",
+   "source": 1
+  },
+  {
+   "name": "Trulioo Information Services, Inc.",
+   "purpose": "Identity verification for End Customers of Business Users",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Trulioo Information Services, Inc. End Customer data Identity verification for End Customers of Business Users Canada",
+   "source": 1
+  },
+  {
+   "name": "London Stock Exchange Group plc",
+   "purpose": "Identity verification for End Customers of Business Users",
+   "location": "United States",
+   "from": "list",
+   "quote": "London Stock Exchange Group plc End Customer data Identity verification for End Customers of Business Users United States",
+   "source": 1
+  },
+  {
+   "name": "Data Zoo Pty Limited",
+   "purpose": "Identity verification for End Customers of Business Users",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Data Zoo Pty Limited End Customer data Identity verification for End Customers of Business Users Australia",
+   "source": 1
+  },
+  {
+   "name": "Shufti Pro Limited",
+   "purpose": "Identity verification for End Customers of Business Users",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Shufti Pro Limited End Customer data Identity verification for End Customers of Business Users United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "LexisNexis Risk Solutions FL, Inc.",
+   "purpose": "Identity verification for End Customers of Business Users",
+   "location": "United States",
+   "from": "list",
+   "quote": "LexisNexis Risk Solutions FL, Inc. End Customer data Identity verification for End Customers of Business Users United States",
+   "source": 1
+  },
+  {
+   "name": "Ekata, Inc.",
+   "purpose": "Identity verification for End Customers of Business Users",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ekata, Inc. End Customer data Identity verification for End Customers of Business Users United States",
+   "source": 1
+  },
+  {
+   "name": "Lob.com, Inc.",
+   "purpose": "Identity verification for End Customers of Business Users",
+   "location": "United States",
+   "from": "list",
+   "quote": "Lob.com, Inc. End Customer data Identity verification for End Customers of Business Users United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider for Stripe Data Pipeline",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Business User data and End Customer data Cloud service provider for Stripe Data Pipeline United States",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "Cloud service provider for Stripe Data Pipeline",
+   "location": "United States",
+   "from": "list",
+   "quote": "Databricks, Inc. Business User data and End Customer data Cloud service provider for Stripe Data Pipeline United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud service provider for Stripe Data Pipeline",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Business User data and End Customer data Cloud service provider for Stripe Data Pipeline United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Cloud service provider for Stripe Data Pipeline",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Business User data and End Customer data Cloud service provider for Stripe Data Pipeline United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Cloud service provider for Stripe Data Pipeline",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Inc. Business User data and End Customer data Cloud service provider for Stripe Data Pipeline United States",
+   "source": 1
+  },
+  {
+   "name": "LegalInc.com, Inc.",
+   "purpose": "File incorporation documents in the State of Delaware",
+   "location": "United States",
+   "from": "list",
+   "quote": "LegalInc.com, Inc. Stripe Atlas Representatives’ personal data as required for incorporation in the State of Delaware File incorporation documents in the State of Delaware United States",
+   "source": 1
+  },
+  {
+   "name": "FreedomPay, Inc.",
+   "purpose": "Payment gateway services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "FreedomPay, Inc. Business User data & End Customer data Payment gateway services provider United States",
+   "source": 1
+  },
+  {
+   "name": "PPRO Payment Services S.A.",
+   "purpose": "Payment method integration service provider",
+   "location": "Luxembourg",
+   "from": "list",
+   "quote": "PPRO Payment Services S.A. End Customer and Business User data Payment method integration service provider Luxembourg",
+   "source": 1
+  },
+  {
+   "name": "Payla Services GmbH",
+   "purpose": "Payment method integration service provider",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Payla Services GmbH End Customer and Business User data Payment method integration service provider Germany",
+   "source": 1
+  },
+  {
+   "name": "NETSTARS Co., Ltd.",
+   "purpose": "Payment method integration service provider",
+   "location": "Japan",
+   "from": "list",
+   "quote": "NETSTARS Co., Ltd. End Customer and Business User data Payment method integration service provider Japan",
+   "source": 1
+  },
+  {
+   "name": "DocuSign, Inc.",
+   "purpose": "eSignatures",
+   "location": "United States",
+   "from": "list",
+   "quote": "DocuSign, Inc. Business User data eSignatures United States",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Email, file storage, collaboration tools, and services to help protect our Sites (e.g. ReCAPTCHA) and to measure interactions on our Sites",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, LLC Business User data, End Customers’ data and Visitors’ data Email, file storage, collaboration tools, and services to help protect our Sites (e.g. ReCAPTCHA) and to measure interactions on our Sites United States",
+   "source": 1
+  },
+  {
+   "name": "Marketo, Inc.",
+   "purpose": "Marketing tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Marketo, Inc. Business User data Marketing tool United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management platform which stores Business User contact information as well as supporting information about the business relationship",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Business User data Customer relationship management platform which stores Business User contact information as well as supporting information about the business relationship United States",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Video conferencing system",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. Business User data, insofar as that is shared in spoken word between the conversing parties Video conferencing system United States",
+   "source": 1
+  },
+  {
+   "name": "Ekata, Inc.",
+   "purpose": "Provide sanctions screening services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ekata, Inc. Business User data Provide sanctions screening services United States",
+   "source": 1
+  },
+  {
+   "name": "LegitScript, LLC",
+   "purpose": "Provide merchant monitoring services",
+   "location": "United States",
+   "from": "list",
+   "quote": "LegitScript, LLC Business User data Provide merchant monitoring services United States",
+   "source": 1
+  },
+  {
+   "name": "User and Sales support service providers",
+   "purpose": "Provide user and sales support in several languages and timezones",
+   "location": "Various",
+   "from": "list",
+   "quote": "User and Sales support service providers Information included in the queries raised by the individuals contacting Stripe support Provide user and sales support in several languages and timezones Various",
+   "source": 1
+  },
+  {
+   "name": "Verification service providers",
+   "purpose": "Help verify the identity of Stripe Business Users and End Customers, and mitigate fraud",
+   "location": "Various",
+   "from": "list",
+   "quote": "Verification service providers Business User data and End Customer data Help verify the identity of Stripe Business Users and End Customers, and mitigate fraud Various",
+   "source": 1
+  },
+  {
+   "name": "Idemia America Corp.",
+   "purpose": "Printing the cards for Stripe Issuing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Idemia America Corp. Cardholder name, PAN, CVV, expiration date, shipping address Printing the cards for Stripe Issuing United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://stripe.com/legal/service-providers"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "planhat",
+ "domain": "planhat.com",
+ "sources": [
+  {
+   "url": "https://www.planhat.com/",
+   "read": "2026-12-21",
+   "sha256": "427f298a4bbd65b1522cddc18051db44626892e9b6ec0bc62b5dc37ea1820d2e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.planhat.com/legal/subprocessor-disclosure",
+   "read": "2026-12-21",
+   "sha256": "763fe7bec015424d535c8743981fc5d39b1e83bdabe6e6de938412f4d17b89e7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Bring your people and agents together to turn shared commercial knowledge into exceptional customer outcomes.",
+  "quote": "Bring your people and agents together to turn shared commercial knowledge into exceptional customer outcomes.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://planhat.com/",
+   "https://www.planhat.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://planhat.com/",
+   "https://www.planhat.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google LLC, Google Ireland Ltd, Google Cloud EMEA Ltd",
+   "purpose": "Cloud hosting services, Analytics",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Google LLC, Google Ireland Ltd, Google Cloud EMEA Ltd Cloud hosting services, Analytics United States, EU Customer data is hosted in the EU or the United States, depending on the Customer’s selected region.",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Database management services",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "MongoDB, Inc. Database management services United States, EU Customer data is hosted in the EU or the United States, depending on the Customer’s selected region.",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Email service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. Email service provider United States Optional functionality. Used for sending transactional emails through Planhat.",
+   "source": 1
+  },
+  {
+   "name": "Google Vertex AI",
+   "purpose": "Generative AI functionality",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Google Vertex AI Generative AI functionality United States, EU Provides AI models, including Google's Gemini models and Anthropic's Claude models hosted by Google, for powering AI features and generating output for Planhat Users including to improve language, summarization, search, Q&A over trusted source documents, and reasoning (e.g. sentiment, classification) over structured and unstructured",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Generative AI functionality",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "OpenAI Generative AI functionality United States, EU Provides AI models for powering AI features and generating output for Planhat Users including to improve language, summarization, search, Q&A over trusted source documents, and reasoning (e.g. sentiment, classification) over structured and unstructured data. Customer Data is not used to train any models.",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Generative AI functionality (web search)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Generative AI functionality (web search) United States Optional functionality. Used only when a Customer admin enables web search in the Planhat settings. Enabling web search constitutes the Customer’s instruction to Planhat to carry out this processing. Claude models are hosted and run on Google Cloud Platform (Vertex AI), and Anthropic does not access Customer Data in Planhat’s Google",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc.",
+   "catalog": "intercom",
+   "purpose": "Customer support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom, Inc. Customer support United States Optional sharing. Intercom will only process Customer Data if it is shared between Customer and Planhat in the support chat.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.planhat.com/legal/subprocessor-disclosure"
+ }
+}

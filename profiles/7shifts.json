@@ -1,0 +1,47 @@
+{
+ "id": "7shifts",
+ "domain": "7shifts.com",
+ "sources": [
+  {
+   "url": "https://www.7shifts.com/",
+   "read": "2026-12-21",
+   "sha256": "afa9caf8ec4e8e012eb5b60d7a69ea8213d7593018ef5f64353f04e7b8e9a69e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.7shifts.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "5347fd9421a9aaef4d679ea3eacb4ee93da7a57c1de5c2eb1dabb3c682f58287",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Restaurant Scheduling, Payroll, and Retention tools in one app. Make team communication, tip management, and labor compliance easy.",
+  "quote": "Restaurant Scheduling, Payroll, and Retention tools in one app. Make team communication, tip management, and labor compliance easy.",
+  "source": 0
+ },
+ "audience": {
+  "value": "7shifts is a Restaurant HR Platform (B2B SaaS) that helps restaurants hire, train, schedule, pay, and retain their team in one place.",
+  "quote": "7shifts is a Restaurant HR Platform (B2B SaaS) that helps restaurants hire, train, schedule, pay, and retain their team in one place.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://7shifts.com/",
+   "https://www.7shifts.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://7shifts.com/",
+   "https://www.7shifts.com/llms.txt",
+   "https://www.7shifts.com/legal/",
+   "https://www.7shifts.com/privacy-policy/",
+   "https://www.7shifts.com/about/",
+   "https://www.7shifts.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

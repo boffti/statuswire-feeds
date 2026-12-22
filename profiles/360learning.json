@@ -1,0 +1,47 @@
+{
+ "id": "360learning",
+ "domain": "360learning.com",
+ "sources": [
+  {
+   "url": "https://360learning.com/",
+   "read": "2026-12-21",
+   "sha256": "caa0b0cb02c548a3e69d113300deff03199bdfeb669268830762ecf51cade0b2",
+   "how": "home"
+  },
+  {
+   "url": "https://360learning.com/privacy-and-security/",
+   "read": "2026-12-21",
+   "sha256": "ae57938f64ae06ea3f1a9869ad981324eae39df80587f37358af15a32cc1a894",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Discover the AI-driven enterprise LMS where collaborative learning meets agentic AI. Transform the expertise that runs your business into measurable skills-based learning.",
+  "quote": "Discover the AI-driven enterprise LMS where collaborative learning meets agentic AI. Transform the expertise that runs your business into measurable skills-based learning.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://360learning.com/",
+   "https://360learning.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://360learning.com/",
+   "https://360learning.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "Azure cloud hosting 360Learning is using Microsoft Azure as our cloud service provider.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

@@ -1,0 +1,193 @@
+{
+ "id": "resend",
+ "domain": "resend.com",
+ "sources": [
+  {
+   "url": "https://resend.com/",
+   "read": "2026-12-21",
+   "sha256": "273217db6298872dbe42581f216602924442b79c0f1f191c28cca0e9892370d9",
+   "how": "home"
+  },
+  {
+   "url": "https://resend.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "71e073e81da39fb74017d3c1bb09305d6f08c84f5858a8a58a12123cfe4e8445",
+   "how": "llms"
+  },
+  {
+   "url": "https://resend.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "7b3b5a30305b101962403dff2b3cadbdee7b791df8e9f54b994c320b3363f9be",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
+  "quote": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Resend is the email API for developers.",
+  "quote": "Resend is the email API for developers.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperTools",
+  "quote": "DeveloperTools",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (USA) : Third party hosting and sending provider",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, PBC (USA) : Artificial Intelligence",
+   "source": 2
+  },
+  {
+   "name": "Attio",
+   "catalog": "attio",
+   "from": "list",
+   "quote": "Attio Limited (USA) : Customer relationship management",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. (USA) : Web application firewall",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog, Inc. (USA) : Infrastructure monitoring",
+   "source": 2
+  },
+  {
+   "name": "Estuary Technologies, Inc.",
+   "from": "list",
+   "quote": "Estuary Technologies, Inc. (USA) : Data pipeline",
+   "source": 2
+  },
+  {
+   "name": "Google, Inc",
+   "from": "list",
+   "quote": "Google, Inc. (USA) : Email communications and analytics",
+   "source": 2
+  },
+  {
+   "name": "Inngest",
+   "catalog": "inngest",
+   "from": "list",
+   "quote": "Inngest Inc (USA) : Background jobs",
+   "source": 2
+  },
+  {
+   "name": "Liveblocks",
+   "catalog": "liveblocks",
+   "from": "list",
+   "quote": "Liveblocks, Inc. (USA) : In-app collaboration",
+   "source": 2
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "from": "list",
+   "quote": "Metabase, Inc. (USA) : Product analytics",
+   "source": 2
+  },
+  {
+   "name": "Not Just Tickets Limited",
+   "from": "list",
+   "quote": "Not Just Tickets Limited (USA) : Support platform (Plain)",
+   "source": 2
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "PlanetScale, Inc. (USA) : Database hosting",
+   "source": 2
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "from": "list",
+   "quote": "Retool, Inc. (USA) : Internal admin tools",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce, Inc. (USA) : Team communication (Slack)",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Inc. (USA) : Data warehouse",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe, Inc. (USA) : Payment processing",
+   "source": 2
+  },
+  {
+   "name": "Supabase",
+   "catalog": "supabase",
+   "from": "list",
+   "quote": "Supabase, Inc (USA) : Database and user authentication",
+   "source": 2
+  },
+  {
+   "name": "Svix",
+   "catalog": "svix",
+   "from": "list",
+   "quote": "Svix Inc. (USA) : Webhook services",
+   "source": 2
+  },
+  {
+   "name": "Tinybird",
+   "catalog": "tinybird",
+   "from": "list",
+   "quote": "Tinybird Inc. (USA) : Data analytics",
+   "source": 2
+  },
+  {
+   "name": "Turbopuffer, Inc.",
+   "from": "list",
+   "quote": "Turbopuffer, Inc. (USA) : In-app search",
+   "source": 2
+  },
+  {
+   "name": "TypeSafe AI, Inc.",
+   "from": "list",
+   "quote": "TypeSafe AI, Inc. (USA) : Artificial Intelligence",
+   "source": 2
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel Inc. (USA) : Server hosting",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://resend.com/legal/subprocessors"
+ }
+}

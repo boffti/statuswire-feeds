@@ -1,0 +1,69 @@
+{
+ "id": "memcachier",
+ "domain": "memcachier.com",
+ "sources": [
+  {
+   "url": "https://www.memcachier.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "0498ca0cc48c1b728b0112ae65b89b2ad3fd0f79cfe5f59261f59b3d17948d54",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://memcachier.com/",
+   "https://www.memcachier.com/",
+   "https://www.memcachier.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://memcachier.com/",
+   "https://www.memcachier.com/",
+   "https://www.memcachier.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://memcachier.com/",
+   "https://www.memcachier.com/",
+   "https://www.memcachier.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "from": "list",
+   "quote": "Heroku We use Heroku for running our website, www.memcachier.com , and for some of our database services.",
+   "source": 0
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "We use Amazon Web Services (AWS) for providing machines to run our core caching service for customers on Heroku, or who signup with MemCachier directly and select AWS as their datacenter for cache hosting.",
+   "source": 0
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Azure We use Microsoft Azure for providing machines to run our core caching service for customers who signup with MemCachier directly and select Azure as their datacenter for cache hosting, or signup with MemCachier through the Azure developer marketplace.",
+   "source": 0
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe We use Stripe for storing and processing credit card payments for customers who signup with MemCachier directly.",
+   "source": 0
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.memcachier.com/legal/subprocessors"
+ }
+}

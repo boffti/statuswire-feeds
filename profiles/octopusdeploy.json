@@ -1,0 +1,49 @@
+{
+ "id": "octopusdeploy",
+ "domain": "octopus.com",
+ "sources": [
+  {
+   "url": "https://octopus.com/",
+   "read": "2026-12-21",
+   "sha256": "b97bded54552e1aff1537b7c7f271fc8ee15a2131a54c0b4337bed2c3a49e320",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Octopus gets every change from merged to working in production. It gives software engineers, their agents, and platform teams progressive rollouts, standardized deployment pipelines, and a system of record for what shipped, who changed what, and when.",
+  "quote": "Octopus gets every change from merged to working in production. It gives software engineers, their agents, and platform teams progressive rollouts, standardized deployment pipelines, and a system of record for what shipped, who changed what, and when.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://octopus.com/",
+   "https://octopus.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://octopus.com/",
+   "https://octopus.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://octopus.com/",
+   "https://octopus.com/llms.txt",
+   "https://octopus.com/legal/privacy",
+   "https://octopus.com/company/trust",
+   "https://octopus.com/company",
+   "https://octopus.com/sitemap.xml",
+   "https://octopus.com/website.xml",
+   "https://octopus.com/devops/sitemap.xml",
+   "https://octopus.com/docs/sitemap.xml",
+   "https://octopus.com/integrations/sitemap.xml",
+   "https://handbook.octopus.com/sitemap.xml",
+   "https://octopus.com/blog/news.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,34 @@
+{
+ "id": "perplexity",
+ "domain": "perplexity.ai",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://perplexity.ai/",
+   "https://www.perplexity.ai/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://perplexity.ai/",
+   "https://www.perplexity.ai/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://perplexity.ai/",
+   "https://www.perplexity.ai/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://perplexity.ai/",
+   "https://www.perplexity.ai/"
+  ]
+ },
+ "lists": {}
+}

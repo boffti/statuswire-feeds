@@ -1,0 +1,49 @@
+{
+ "id": "filestack",
+ "domain": "filestack.com",
+ "sources": [
+  {
+   "url": "https://www.filestack.com/",
+   "read": "2026-12-21",
+   "sha256": "5c817d4a7195bbfaba1438fe912a0445ed3f8b0f548afbff9be8632647f70e7d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.filestack.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "e40405e8bc203837037b7b5926ad111bd8797b8fd4e635e87ad5b4d78cb8674b",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "File uploader for your app in two lines of code: the Filestack File Picker takes files from 17+ sources, including Google Drive and Dropbox.",
+  "quote": "File uploader for your app in two lines of code: the Filestack File Picker takes files from 17+ sources, including Google Drive and Dropbox.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Filestack is a file management API platform for developers: file uploads via a drop-in File Picker with 20+ sources (local device, URL, Google Drive, Dropbox, Instagram, and more), URL-based transformations, CDN delivery, and AI-powered intelligence (OCR, image tagging, virus and phishing detection).",
+  "quote": "Filestack is a file management API platform for developers: file uploads via a drop-in File Picker with 20+ sources (local device, URL, Google Drive, Dropbox, Instagram, and more), URL-based transformations, CDN delivery, and AI-powered intelligence (OCR, image tagging, virus and phishing detection).",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://filestack.com/",
+   "https://www.filestack.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://filestack.com/",
+   "https://www.filestack.com/llms.txt",
+   "https://www.filestack.com/privacy/",
+   "https://www.filestack.com/about/",
+   "https://www.filestack.com/sitemap_index.xml",
+   "https://www.filestack.com/page-sitemap.xml",
+   "https://www.filestack.com/tutorial-sitemap.xml",
+   "https://www.filestack.com/tutorial_tag-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

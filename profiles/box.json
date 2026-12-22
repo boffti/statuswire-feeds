@@ -1,0 +1,46 @@
+{
+ "id": "box",
+ "domain": "box.com",
+ "sources": [
+  {
+   "url": "https://www.box.com/",
+   "read": "2026-12-21",
+   "sha256": "4e423bb819196773638a4f2915dd2e05d716e891177c1e54bd3c0ef6e0aa7de2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Intelligent Content Management makes it easy to automate workflows, collaborate internally and externally, and protect your sensitive data, all on one platform.",
+  "quote": "Intelligent Content Management makes it easy to automate workflows, collaborate internally and externally, and protect your sensitive data, all on one platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://box.com/",
+   "https://www.box.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://box.com/",
+   "https://www.box.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://box.com/",
+   "https://www.box.com/llms.txt",
+   "https://www.box.com/legal",
+   "https://www.box.com/privacyineurope",
+   "https://www.box.com/trust",
+   "https://www.box.com/about-us",
+   "https://www.box.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.box.com/trust"
+ }
+}

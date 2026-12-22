@@ -1,0 +1,51 @@
+{
+ "id": "wiz",
+ "domain": "wiz.io",
+ "sources": [
+  {
+   "url": "https://www.wiz.io/",
+   "read": "2026-12-21",
+   "sha256": "eac5d7f8bc85f34b8438a630aa1597a0511b326c65b579a6318f85b3e99f6776",
+   "how": "home"
+  },
+  {
+   "url": "https://www.wiz.io/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "4b087bb4e011872e548a4a3b7ef7da2b88cd937c0e6d4aae42e7f1d19c9d1c74",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
+  "quote": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Wiz is a cloud and AI security platform that helps organizations protect everything they build and run, from the first line of code through production.",
+  "quote": "Wiz is a cloud and AI security platform that helps organizations protect everything they build and run, from the first line of code through production.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wiz.io/",
+   "https://www.wiz.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wiz.io/",
+   "https://www.wiz.io/llms.txt",
+   "https://www.wiz.io/trust-center",
+   "https://www.wiz.io/about",
+   "https://www.wiz.io/sitemap.xml",
+   "https://www.wiz.io/sitemap-1.xml",
+   "https://www.wiz.io/sitemap-1-extend.xml",
+   "https://www.wiz.io/sitemap-cve-1.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.wiz.io/trust-center"
+ }
+}

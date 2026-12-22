@@ -1,0 +1,51 @@
+{
+ "id": "twitch",
+ "domain": "twitch.tv",
+ "sources": [
+  {
+   "url": "https://www.twitch.tv/",
+   "read": "2026-12-21",
+   "sha256": "53603729bd656a17c653c4978f903422092a2fecad7bf7733ca084e462582bdf",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Twitch is an interactive livestreaming service for content spanning gaming, entertainment, sports, music, and more.",
+  "quote": "Twitch is an interactive livestreaming service for content spanning gaming, entertainment, sports, music, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://twitch.tv/",
+   "https://www.twitch.tv/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://twitch.tv/",
+   "https://www.twitch.tv/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://twitch.tv/",
+   "https://www.twitch.tv/llms.txt",
+   "https://www.twitch.tv/sitemapv2_index.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_static_0.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_referred-f_0.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_referred-p_0.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_referred-v_0.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_vods_0.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_categories_0.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_categories_1.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_clips_0.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_referred-gp_0.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_referred-gp_1.xml.gz",
+   "https://www.twitch.tv/sitemapv2_prod_v10_2026-12-21-18-03-13_737603c7-8793-4da6-9267-2da5a802e543_referred-gp_2.xml.gz"
+  ]
+ },
+ "lists": {}
+}

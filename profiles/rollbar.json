@@ -1,0 +1,163 @@
+{
+ "id": "rollbar",
+ "domain": "rollbar.com",
+ "sources": [
+  {
+   "url": "https://rollbar.com/",
+   "read": "2026-12-21",
+   "sha256": "e314959d2268fbf35a3568ed7e39c224eaca3d1bbe6d951a8f5740073b6ff812",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.rollbar.com/docs/data-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "d1b1ef0f3eb4f9d52ebb3309f787e4e40e37601ad721b8043051dbe29acac30b",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Error monitoring for software teams, Resolve to open a tested fix, and Rollbar Lines to work your whole backlog on your own systems. Free plan available.",
+  "quote": "Error monitoring for software teams, Resolve to open a tested fix, and Rollbar Lines to work your whole backlog on your own systems. Free plan available.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Error monitoring for software teams, Resolve to open a tested fix, and Rollbar Lines to work your whole backlog on your own systems.",
+  "quote": "Error monitoring for software teams, Resolve to open a tested fix, and Rollbar Lines to work your whole backlog on your own systems.",
+  "source": 0
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Cloud Infrastructure USA",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Transactional email",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailgun Transactional email USA",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Email, Calendar, and Office Collaboration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Workspace Email, Calendar, and Office Collaboration USA",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "purpose": "Source Code Repository",
+   "location": "USA",
+   "from": "list",
+   "quote": "GitHub Source Code Repository USA",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Internal and External Collaboration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Internal and External Collaboration USA",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Customer Support and User Communication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hubspot Customer Support and User Communication USA",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "purpose": "Issue and New Feature Management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Linear Issue and New Feature Management USA",
+   "source": 1
+  },
+  {
+   "name": "Headwayapp.co",
+   "purpose": "New Feature Notification",
+   "location": "USA",
+   "from": "list",
+   "quote": "Headwayapp.co New Feature Notification USA",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Website and In-App Activity Tracking",
+   "location": "USA",
+   "from": "list",
+   "quote": "Segment Website and In-App Activity Tracking USA",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "purpose": "Feature Flag Management",
+   "location": "USA",
+   "from": "list",
+   "quote": "LaunchDarkly Feature Flag Management USA",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data Integration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran Data Integration USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Billing Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe Billing Provider USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI driven analysis",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI AI driven analysis USA",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "purpose": "Sandboxed environments for PR creation and testing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Modal Sandboxed environments for PR creation and testing USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://docs.rollbar.com/docs/data-subprocessors"
+ }
+}

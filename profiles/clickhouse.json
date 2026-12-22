@@ -1,0 +1,48 @@
+{
+ "id": "clickhouse",
+ "domain": "clickhouse.com",
+ "sources": [
+  {
+   "url": "https://clickhouse.com/",
+   "read": "2026-12-21",
+   "sha256": "0714c2487d9ef4e8aed3d4ae527caaeb0c968d13d4602b53b99cc87f90f3b1e6",
+   "how": "home"
+  },
+  {
+   "url": "https://clickhouse.com/legal/agreements/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "ec469bf13c41beeb1d8fe1d739d842de48484813a445d473f8d6b45fff5fdad6",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "ClickHouse is the open, composable platform for data-intensive workloads, from real-time analytics and transactions to observability, security, and AI engineering.",
+  "quote": "ClickHouse is the open, composable platform for data-intensive workloads, from real-time analytics and transactions to observability, security, and AI engineering.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clickhouse.com/",
+   "https://clickhouse.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DatabaseApplication",
+  "quote": "DatabaseApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Langfuse",
+   "catalog": "langfuse",
+   "from": "list",
+   "quote": "Langfuse Cloud Subprocessors: clickhouse.com/legal/agreements/langfuse-subprocessors",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.clickhouse.com/",
+  "subprocessors": "https://clickhouse.com/legal/agreements/subprocessors"
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "id": "cloudinary",
+ "domain": "cloudinary.com",
+ "sources": [
+  {
+   "url": "https://cloudinary.com/",
+   "read": "2026-12-21",
+   "sha256": "2091c7cb54431048791bb279c6369c54489bc998bc3bc141414539f6f22d1f81",
+   "how": "home"
+  },
+  {
+   "url": "https://cloudinary.com/trust/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "e865295fbf4d0901dab2557b49d9b237c3dbd7d10b34e05527880ffc9c933ad0",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Streamline media management and improve user experience by automatically delivering images and videos, enhanced and optimized for every user.",
+  "quote": "Streamline media management and improve user experience by automatically delivering images and videos, enhanced and optimized for every user.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudinary.com/",
+   "https://cloudinary.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudinary.com/",
+   "https://cloudinary.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Hosting Services",
+   "location": "US. EU and APAC environments are available for enterprise customers per need",
+   "from": "list",
+   "quote": "AWS Hosting Services United States US. EU and APAC environments are available for enterprise customers per need",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Hosting Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Platform Hosting Services United States United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon CloudFront",
+   "purpose": "CDN",
+   "location": "Global",
+   "from": "list",
+   "quote": "Amazon CloudFront CDN United States Global",
+   "source": 1
+  },
+  {
+   "name": "Akamai",
+   "catalog": "akamai",
+   "purpose": "CDN",
+   "location": "Global",
+   "from": "list",
+   "quote": "Akamai CDN United States Global",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "CDN, WAF",
+   "location": "Global",
+   "from": "list",
+   "quote": "Cloudflare CDN, WAF United States Global",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "CDN",
+   "location": "Global",
+   "from": "list",
+   "quote": "Fastly CDN United States Global",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Data Warehouse United States United States",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "Email Automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid Email Automation United States United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Customer Support United States United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom Customer Support United States United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Infrastructure Monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog Infrastructure Monitoring United States United States",
+   "source": 1
+  },
+  {
+   "name": "OpsGenie",
+   "purpose": "Support & Operations",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpsGenie Support & Operations United States United States",
+   "source": 1
+  },
+  {
+   "name": "Pagerduty",
+   "purpose": "Support & Operations",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pagerduty Support & Operations United States United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Support & Operations",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Support & Operations United States United States",
+   "source": 1
+  },
+  {
+   "name": "Rollbar",
+   "catalog": "rollbar",
+   "purpose": "Error Tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rollbar Error Tracking United States United States",
+   "source": 1
+  },
+  {
+   "name": "Zooz",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zooz Payment Processing Israel United States N/A",
+   "source": 1
+  },
+  {
+   "name": "Recurly",
+   "catalog": "recurly",
+   "purpose": "Subscription and Billing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Recurly Subscription and Billing United States United States",
+   "source": 1
+  },
+  {
+   "name": "Perception Point",
+   "purpose": "Advanced Threat Protection",
+   "location": "United States",
+   "from": "list",
+   "quote": "Perception Point Advanced Threat Protection Israel United States N/A",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "Automation Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zapier Automation Service United States United States",
+   "source": 1
+  },
+  {
+   "name": "Smint.io",
+   "purpose": "Assets – Portals module",
+   "location": "EU",
+   "from": "list",
+   "quote": "Smint.io Assets – Portals module United States EU",
+   "source": 1
+  },
+  {
+   "name": "Ziflow",
+   "purpose": "Assets – Creative Review module",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ziflow Assets – Creative Review module United States United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://cloudinary.com/trust/subprocessors"
+ }
+}

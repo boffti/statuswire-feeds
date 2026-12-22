@@ -1,0 +1,40 @@
+{
+ "id": "dovetail",
+ "domain": "dovetail.com",
+ "sources": [
+  {
+   "url": "https://dovetail.com/",
+   "read": "2026-12-21",
+   "sha256": "4f08f0ad6d8a5b9f0f3ff1ab9f779d45225a49d80b54d0368eabe84751e07fee",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Dovetail One is the customer context layer for every team and AI agent. It ingests, organizes, and analyzes customer feedback, then serves cited context.",
+  "quote": "Dovetail One is the customer context layer for every team and AI agent. It ingests, organizes, and analyzes customer feedback, then serves cited context.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Dovetail One is the customer context layer for every team and AI agent.",
+  "quote": "Dovetail One is the customer context layer for every team and AI agent.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dovetail.com/",
+   "https://dovetail.com/llms.txt",
+   "https://dovetail.com/legal/",
+   "https://trust.dovetail.com/",
+   "https://dovetail.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.dovetail.com/"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "gocardless",
+ "domain": "gocardless.com",
+ "sources": [
+  {
+   "url": "https://gocardless.com/",
+   "read": "2026-12-21",
+   "sha256": "54f1bc6337874db45dcec99549672c7fdc9d0f6784d651f963312ce3a8d63bd3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Collect and send payments, minimise failures, and fight fraud. No more chasing payments and no expensive card fees.",
+  "quote": "Collect and send payments, minimise failures, and fight fraud. No more chasing payments and no expensive card fees.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gocardless.com/",
+   "https://gocardless.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gocardless.com/",
+   "https://gocardless.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gocardless.com/",
+   "https://gocardless.com/llms.txt",
+   "https://gocardless.com/legal",
+   "https://gocardless.com/privacy",
+   "https://gocardless.com/security/",
+   "https://gocardless.com/about",
+   "https://gocardless.com/sitemap-index.xml",
+   "https://gocardless.com/sitemap.xml",
+   "https://gocardless.com/content-platform/sitemap-0.xml",
+   "https://gocardless.com/sitemap_en-GB.xml",
+   "https://gocardless.com/sitemap_en-IE.xml",
+   "https://gocardless.com/sitemap_en-US.xml",
+   "https://gocardless.com/sitemap_en-CA.xml",
+   "https://gocardless.com/sitemap_en-AU.xml",
+   "https://gocardless.com/sitemap_en-NZ.xml",
+   "https://gocardless.com/sitemap_fr-FR.xml",
+   "https://gocardless.com/sitemap_de-DE.xml",
+   "https://gocardless.com/sitemap_es-ES.xml"
+  ]
+ },
+ "lists": {}
+}

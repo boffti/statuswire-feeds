@@ -1,0 +1,43 @@
+{
+ "id": "proposify",
+ "domain": "proposify.com",
+ "sources": [
+  {
+   "url": "https://www.proposify.com/",
+   "read": "2026-12-21",
+   "sha256": "3eed742d52c3d22119f1c3343624b6978fa4d6cc2e3fc369475f4776b56bae63",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Proposify gives sales teams the control and visibility to create, track and sign winning proposals, so you know exactly how buyers engage and close more deals.",
+  "quote": "Proposify gives sales teams the control and visibility to create, track and sign winning proposals, so you know exactly how buyers engage and close more deals.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://proposify.com/",
+   "https://www.proposify.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://proposify.com/",
+   "https://www.proposify.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://proposify.com/",
+   "https://www.proposify.com/llms.txt",
+   "https://www.proposify.com/company/privacy",
+   "https://www.proposify.com/platform/security",
+   "https://www.proposify.com/company/about",
+   "https://www.proposify.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

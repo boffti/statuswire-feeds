@@ -1,0 +1,45 @@
+{
+ "id": "kustomer",
+ "domain": "kustomer.com",
+ "sources": [
+  {
+   "url": "https://www.kustomer.com/",
+   "read": "2026-12-21",
+   "sha256": "45e01c2640a98fe21a7b6f53274d58bd49e422ad0034dfa6ecbdef7f7c414698",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Deliver faster, personalized support with Kustomer's AI customer service CRM. Unify conversations, automate workflows, and power omnichannel CX in one platform.",
+  "quote": "Deliver faster, personalized support with Kustomer's AI customer service CRM. Unify conversations, automate workflows, and power omnichannel CX in one platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kustomer.com/",
+   "https://www.kustomer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://kustomer.com/",
+   "https://www.kustomer.com/llms.txt",
+   "https://www.kustomer.com/legal/",
+   "https://www.kustomer.com/privacy/",
+   "https://trust.kustomer.com/subprocessors",
+   "https://trust.kustomer.com/",
+   "https://www.kustomer.com/security/",
+   "https://www.kustomer.com/about-us/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.kustomer.com/"
+ }
+}

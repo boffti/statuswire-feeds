@@ -1,0 +1,168 @@
+{
+ "id": "databricks",
+ "domain": "databricks.com",
+ "sources": [
+  {
+   "url": "https://www.databricks.com/",
+   "read": "2026-12-21",
+   "sha256": "235cdee8c6b993411e6198467ba4237576e3e1ec41a37fa9487e9454656b7fb9",
+   "how": "home"
+  },
+  {
+   "url": "https://www.databricks.com/legal/databricks-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "bfaa63a8e716cb944b77b067b17559601f43e9d4f8cad2ffac8410f99ea35d75",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Databricks offers a unified platform for data, analytics and AI. Build better AI with a data-centric approach. Simplify ETL, data warehousing, governance and AI on the Data + AI Platform.",
+  "quote": "Databricks offers a unified platform for data, analytics and AI. Build better AI with a data-centric approach. Simplify ETL, data warehousing, governance and AI on the Data + AI Platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://databricks.com/",
+   "https://www.databricks.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://databricks.com/",
+   "https://www.databricks.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider United States Customer Selected AWS Resources",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Cloud Service Provider United States Customer Selected Google Resources",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Cloud Service Provider United States Customer Selected Microsoft resources",
+   "source": 1
+  },
+  {
+   "name": "Oracle Corporation",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Oracle Corporation Cloud Service Provider United States Customer Selected Oracle resources",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI-backed services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC AI-backed services United States Customer Selected Anthropic Resources",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "AI-backed services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. AI-backed services United States Customer Selected OpenAI resources",
+   "source": 1
+  },
+  {
+   "name": "Anysphere, Inc. (SpaceXSI)",
+   "purpose": "AI-backed services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anysphere, Inc. (SpaceXSI) AI-backed services United States Customer Selected Anysphere Resources",
+   "source": 1
+  },
+  {
+   "name": "Nebius Inc.",
+   "purpose": "AI Compute",
+   "location": "United States",
+   "from": "list",
+   "quote": "Nebius Inc. AI Compute United States Customer Selected Nebius Resources",
+   "source": 1
+  },
+  {
+   "name": "Exa Labs Inc.",
+   "purpose": "Web search",
+   "location": "United States",
+   "from": "list",
+   "quote": "Exa Labs Inc. Web search United States Customer Selected Exa Labs Resources",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Provide customer communications, including in-product messaging and email.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. Provide customer communications, including in-product messaging and email. United States See Subprocessor Resources Twilio Resources",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Pty Ltd.",
+   "catalog": "atlassian",
+   "purpose": "Customer support and ticket handling.",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd. Customer support and ticket handling. Australia See Subprocessor Resources Atlassian resources",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Customer support (in Microsoft Teams).",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Customer support (in Microsoft Teams). United States See Subprocessor Resources Microsoft resources",
+   "source": 1
+  },
+  {
+   "name": "salesforce.com, inc.",
+   "purpose": "Customer support ticketing.",
+   "location": "United States",
+   "from": "list",
+   "quote": "salesforce.com, inc. Customer support ticketing. United States See Subprocessor Resources Salesforce Resources",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Customer support.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Customer support. United States See Subprocessor Resources Salesforce Resources",
+   "source": 1
+  },
+  {
+   "name": "SupportLogic, Inc.",
+   "purpose": "Monitor quality of service in responding to support tickets.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SupportLogic, Inc. Monitor quality of service in responding to support tickets. United States See Subprocessor Resources Supportlogic Resources",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.databricks.com/legal/databricks-subprocessors"
+ }
+}

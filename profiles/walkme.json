@@ -1,0 +1,106 @@
+{
+ "id": "walkme",
+ "domain": "walkme.com",
+ "sources": [
+  {
+   "url": "https://www.walkme.com/",
+   "read": "2026-12-21",
+   "sha256": "9dca4dd198c74d1b2f236b99e63ce500ad2debb984b2760fd4a97caba7feef4b",
+   "how": "home"
+  },
+  {
+   "url": "https://www.walkme.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "0f353529af4af0b0c4a08561671fe69ce9e5b4a887cfb56c790566ede8586d21",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.walkme.com/walkme-sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "ed5b07fd1efc92fab827c305a986ba27e43fa1512a0cbde7f5ee61e06d87f06d",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "WalkMe makes enterprise AI work by overlaying every application with real-time context, cross-app workflows, and automation. See software usage, guide your people, and prove AI ROI.",
+  "quote": "WalkMe makes enterprise AI work by overlaying every application with real-time context, cross-app workflows, and automation. See software usage, guide your people, and prove AI ROI.",
+  "source": 0
+ },
+ "audience": {
+  "value": "WalkMe is a Digital Adoption Platform (DAP) that helps organizations maximize the value of their software and AI investments.",
+  "quote": "WalkMe is a Digital Adoption Platform (DAP) that helps organizations maximize the value of their software and AI investments.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://walkme.com/",
+   "https://www.walkme.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting infrastructure services",
+   "location": "US or EU (according to customer‘s hosting location)",
+   "from": "list",
+   "quote": "Amazon Web Services Inc. 410 Terry Avenue North, Seattle, Washington 98109- 5210, U.S.A. US or EU (according to customer‘s hosting location) Hosting infrastructure services",
+   "source": 2
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Hosting infrastructure services AI services (only in use in connection with WalkMe backend or optional Generative AI features)",
+   "location": "US or EU (according to customer‘s hosting location)",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited 70 Sir John Rogerson’s Quay, Dublin, D02 R296 Ireland US or EU (according to customer‘s hosting location) Hosting infrastructure services AI services (only in use in connection with WalkMe backend or optional Generative AI features)",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Ireland Operations Limited",
+   "purpose": "Hosting infrastructure services AI services (only in use in connection with WalkMe backend or optional Genertaive AI features)",
+   "location": "US or EU (according to customer‘s hosting location)",
+   "from": "list",
+   "quote": "Microsoft Ireland Operations Limited One Microsoft Place, South County Business Park, Leopardstown, Dublin, 18 D18/P521 Ireland US or EU (according to customer‘s hosting location) Hosting infrastructure services AI services (only in use in connection with WalkMe backend or optional Genertaive AI features)",
+   "source": 2
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Application logging & monitoring",
+   "location": "US or EU (according to customer‘s hosting location)",
+   "from": "list",
+   "quote": "Datadog, Inc. 286 5th Ave Fl 12 New York, NY 10018- 1741 USA US or EU (according to customer‘s hosting location) Application logging & monitoring",
+   "source": 2
+  },
+  {
+   "name": "Akamai Technologies, Inc.",
+   "catalog": "akamai",
+   "purpose": "Content delivery and web application firewall (WAF) services",
+   "location": "Worldwide (nearest end user location)",
+   "from": "list",
+   "quote": "Akamai Technologies, Inc. 145 Broadway, Cambridge, MA 02142, U.S.A. Worldwide (nearest end user location) Content delivery and web application firewall (WAF) services",
+   "source": 2
+  },
+  {
+   "name": "Okta, Inc.",
+   "purpose": "User authentication to WalkMe Editor",
+   "location": "US or EU (according to customer‘s hosting location)",
+   "from": "list",
+   "quote": "Okta, Inc. 100 First Street, San Francisco, CA 94105, U.S.A. US or EU (according to customer‘s hosting location) User authentication to WalkMe Editor",
+   "source": 2
+  },
+  {
+   "name": "SFDC Ireland Limited,",
+   "purpose": "Support",
+   "location": "UK",
+   "from": "list",
+   "quote": "SFDC Ireland Limited, Salesforce UK Limited, Floor 26, Salesforce Tower, 110, Bishopsgate, London, EC2N 4AY, UK UK Support",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.walkme.com/walkme-sub-processors/"
+ }
+}

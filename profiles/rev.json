@@ -1,0 +1,41 @@
+{
+ "id": "rev",
+ "domain": "rev.com",
+ "sources": [
+  {
+   "url": "https://www.rev.com/",
+   "read": "2026-12-21",
+   "sha256": "a0105d5592553d92cb879037c0b30bbbc42f6b466940dcca02efb62995d26f79",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Built for investigations that hold up under court. Rev’s legal AI platform turns digital evidence into verified, citable findings to help you manage your case.",
+  "quote": "Built for investigations that hold up under court. Rev’s legal AI platform turns digital evidence into verified, citable findings to help you manage your case.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rev.com/",
+   "https://www.rev.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rev.com/",
+   "https://www.rev.com/llms.txt",
+   "https://www.rev.com/legal",
+   "https://www.rev.com/legal/privacy",
+   "https://www.rev.com/security",
+   "https://www.rev.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

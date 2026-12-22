@@ -1,0 +1,294 @@
+{
+ "id": "acquia",
+ "domain": "acquia.com",
+ "sources": [
+  {
+   "url": "https://www.acquia.com/",
+   "read": "2026-12-21",
+   "sha256": "ca5e2bb0629a61a71708a01d8f2f02a266f2d78838f25f7a76fb03d885fb826d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.acquia.com/about-us/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "f6cd332ef9239c97a47806fffbc0a888e44d77e1ffb55480f31893d253f7c7cb",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Acquia provides the leading cloud platform for building, delivering, and optimizing digital experiences.",
+  "quote": "Acquia provides the leading cloud platform for building, delivering, and optimizing digital experiences.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://acquia.com/",
+   "https://www.acquia.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Provides Infrastructure-as-a-Service (IaaS) inclusive of tooling and services to manage cloud resources. Provides a data lake platform for machine learning. AWS Rekognition is an Artificial Intelligence platform that powers metadata auto-tagging and search by similar functionality in Acquia DAM.",
+   "location": "Principal Office: 410 Terry Avenue North Seattle, WA 98109-5210 USA Data Center Region located in the region selected by Customer",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Acquia Cloud Enterprise Acquia Cloud Site Factory Acquia Personalization Acquia Search Acquia Cloud Professional Acquia Cloud Free-Tier Acquia Commerce Manager Acquia Customer Data Platform Acquia DAM Acquia Source Acquia ID Provides Infrastructure-as-a-Service (IaaS) inclusive of tooling and services to manage cloud resources. Provides a data lake platform for machine",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform (Google LLC)",
+   "catalog": "gcp",
+   "purpose": "Provides Infrastructure-as-a-Service (IaaS) inclusive of tooling and services to manage cloud resources.",
+   "location": "Principal Office: 1600 Amphitheatre Pkwy Mountain View, CA 94043 USA Data center region varies by customer.",
+   "from": "list",
+   "quote": "Google Cloud Platform (Google LLC) Acquia Customer Data Platform Acquia Campaign Studio Acquia Campaign Factory Provides Infrastructure-as-a-Service (IaaS) inclusive of tooling and services to manage cloud resources. Principal Office: 1600 Amphitheatre Pkwy Mountain View, CA 94043 USA Data center region varies by customer.",
+   "source": 1
+  },
+  {
+   "name": "Okta Inc.",
+   "purpose": "Provides Software-as-a-Service (SaaS) inclusive of tooling and services to manage and secure user authentication into applications and platforms",
+   "location": "100 1st Street San Francisco, CA 94105, USA",
+   "from": "list",
+   "quote": "Okta Inc. Acquia Cloud Enterprise Acquia Search Acquia Cloud Professional Acquia Code Studio Acquia Cloud Free-Tier Acquia Commerce Manager Acquia Web Governance Provides Software-as-a-Service (SaaS) inclusive of tooling and services to manage and secure user authentication into applications and platforms 100 1st Street San Francisco, CA 94105, USA",
+   "source": 1
+  },
+  {
+   "name": "MessageBird USA, Inc. d/b/a Sparkpost",
+   "catalog": "messagebird",
+   "purpose": "Provides ESP services",
+   "location": "301 Howard St. Suite 1330 San Francisco, CA 94105",
+   "from": "list",
+   "quote": "MessageBird USA, Inc. d/b/a Sparkpost Acquia Campaign Studio Acquia Campaign Factory Provides ESP services 301 Howard St. Suite 1330 San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "Linode, Inc",
+   "catalog": "linode",
+   "purpose": "Provides VM configured as a default ESP for Mautic when SparkPost sender domains have not been configured.",
+   "location": "249 Arch St. Philadelphia, PA 19106",
+   "from": "list",
+   "quote": "Linode, Inc Acquia Campaign Studio Provides VM configured as a default ESP for Mautic when SparkPost sender domains have not been configured. 249 Arch St. Philadelphia, PA 19106",
+   "source": 1
+  },
+  {
+   "name": "CloudFlare Inc.",
+   "purpose": "Provides web application firewall (WAF) and content delivery network (CDN) services.",
+   "location": "665 Third Street San Francisco, CA 94107",
+   "from": "list",
+   "quote": "CloudFlare Inc. Acquia Cloud Edge Provides web application firewall (WAF) and content delivery network (CDN) services. 665 Third Street San Francisco, CA 94107",
+   "source": 1
+  },
+  {
+   "name": "Akamai Technologies, Inc.",
+   "catalog": "akamai",
+   "purpose": "Application security and performance",
+   "location": "145 Broadway, Cambridge, MA 02142",
+   "from": "list",
+   "quote": "Akamai Technologies, Inc. Acquia Cloud Edge Acquia Edge Standard Application security and performance 145 Broadway, Cambridge, MA 02142",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "Content Delivery Network / CDN",
+   "location": "475 Brannan St. #300 San Francisco, CA 94107",
+   "from": "list",
+   "quote": "Fastly Acquia Cloud Platform Content Delivery Network / CDN 475 Brannan St. #300 San Francisco, CA 94107",
+   "source": 1
+  },
+  {
+   "name": "GitLab Inc.",
+   "catalog": "gitlab",
+   "purpose": "Facilitate collaborative code writing including the ability to view, review, and discuss code.",
+   "location": "268 Bush Street, Suite 350, San Francisco, CA 94104",
+   "from": "list",
+   "quote": "GitLab Inc. Acquia Code Studio Facilitate collaborative code writing including the ability to view, review, and discuss code. 268 Bush Street, Suite 350, San Francisco, CA 94104",
+   "source": 1
+  },
+  {
+   "name": "Wingify Software Private Limited (d/b/a VWO)",
+   "purpose": "Provides the underlying Saas",
+   "location": "1104, 11th Floor, KLJ Tower North B-5, Netaji Subhash Place, Pitampura, Delhi, India – 110034.",
+   "from": "list",
+   "quote": "Wingify Software Private Limited (d/b/a VWO) Acquia Conversion Optimization Provides the underlying Saas 1104, 11th Floor, KLJ Tower North B-5, Netaji Subhash Place, Pitampura, Delhi, India – 110034.",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Provides a data platform for data warehousing. Log aggregation tool used for troubleshooting activities as well as security alerting. This tool currently aggregates logs for both Acquia products as well as customer application(s) residing on those products. Also ingests, parses, queries, and performs analytics on application and infrastructure logs. Logs can then be used for debugging, troubleshooting, auditing, reporting, detecting, and alerting about unexpected application behavior. Incidental to the purpose of the log processing, service data and personal data may be processed by Snowflake.",
+   "location": "Principal Office: 450 Concar Dr. San Mateo, CA 94402 USA Data center region varies by customer.",
+   "from": "list",
+   "quote": "Snowflake, Inc. Acquia Cloud Enterprise Acquia Cloud Site Factory Acquia Personalization Acquia Search Acquia Cloud Professional Acquia Cloud Free-Tier Acquia Commerce Manager Acquia Customer Data Platform Acquia DAM Acquia Web Governance Provides a data platform for data warehousing. Log aggregation tool used for troubleshooting activities as well as security alerting. This tool currently",
+   "source": 1
+  },
+  {
+   "name": "Looker Data Sciences, Inc.",
+   "purpose": "Provides a data modeling, analytics, and visualization platform.",
+   "location": "Principal Office: 101 Church Street Santa Cruz, CA 95060 USA Data center region varies by customer.",
+   "from": "list",
+   "quote": "Looker Data Sciences, Inc. Acquia Customer Data Platform Provides a data modeling, analytics, and visualization platform. Principal Office: 101 Church Street Santa Cruz, CA 95060 USA Data center region varies by customer.",
+   "source": 1
+  },
+  {
+   "name": "AccuZIP, Inc.",
+   "purpose": "USPS NCOA service provider.",
+   "location": "3216 El Camino Real Atascadero, CA 93422 USA",
+   "from": "list",
+   "quote": "AccuZIP, Inc. Acquia Customer Data Platform USPS NCOA service provider. 3216 El Camino Real Atascadero, CA 93422 USA",
+   "source": 1
+  },
+  {
+   "name": "Brightcove, Inc. (Zencoder)",
+   "catalog": "brightcove",
+   "purpose": "Zencoder is used to transcode videos between formats for specific types of conversions.",
+   "location": "281 Summer St, Boston, MA 02210",
+   "from": "list",
+   "quote": "Brightcove, Inc. (Zencoder) Acquia DAM Zencoder is used to transcode videos between formats for specific types of conversions. 281 Summer St, Boston, MA 02210",
+   "source": 1
+  },
+  {
+   "name": "Lunaweb GmbH (CloudConvert)",
+   "purpose": "CloudConvert is used to convert files between formats for specific types of conversions.",
+   "location": "Nördliche Münchner Straße 14a DE-82031 Grünwald Germany",
+   "from": "list",
+   "quote": "Lunaweb GmbH (CloudConvert) Acquia DAM CloudConvert is used to convert files between formats for specific types of conversions. Nördliche Münchner Straße 14a DE-82031 Grünwald Germany",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies Inc.",
+   "catalog": "mailgun",
+   "purpose": "Mailgun is an API-based email service that enables the email functionality in Acquia DAM. Mailgun has access to the email addresses of recipients of emails and the content of emails themselves.",
+   "location": "112 Pecan St, #1135 San Antonio, TX, 78205",
+   "from": "list",
+   "quote": "Mailgun Technologies Inc. Acquia DAM Mailgun is an API-based email service that enables the email functionality in Acquia DAM. Mailgun has access to the email addresses of recipients of emails and the content of emails themselves. 112 Pecan St, #1135 San Antonio, TX, 78205",
+   "source": 1
+  },
+  {
+   "name": "Moovly",
+   "purpose": "A cloud-based video creation tool that allows users to create or edit videos online without installing software.",
+   "location": "260 at Nieuwewandeling 62, 9000 Ghent, Belgium",
+   "from": "list",
+   "quote": "Moovly Acquia DAM A cloud-based video creation tool that allows users to create or edit videos online without installing software. 260 at Nieuwewandeling 62, 9000 Ghent, Belgium",
+   "source": 1
+  },
+  {
+   "name": "One More Cloud, Inc. (bonsai)",
+   "purpose": "Bonsai is a fully managed search engine provider that powers full-text search functionality in Acquia DAM.",
+   "location": "600 Congress Fl 14 Austin, TX 78701",
+   "from": "list",
+   "quote": "One More Cloud, Inc. (bonsai) Acquia DAM Bonsai is a fully managed search engine provider that powers full-text search functionality in Acquia DAM. 600 Congress Fl 14 Austin, TX 78701",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Google Analytics is a service that allows DAM customers to track use of their Acquia DAM sites, including visited pages, sources of traffic, visit duration, and other metrics.",
+   "location": "1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "from": "list",
+   "quote": "Google Acquia DAM Google Analytics is a service that allows DAM customers to track use of their Acquia DAM sites, including visited pages, sources of traffic, visit duration, and other metrics. 1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Salesforce provides cloud-based customer relationship management functionality, along with a customer support ticketing system and a customer support community for our DAM customers. It is also DAMs CPQ and billing solution, which includes quoting, invoicing and revenue recognition functionalities.",
+   "location": "Salesforce, Inc. Salesforce Tower 415 Mission Street, 3rd Floor San Francisco, CA 94105",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Acquia DAM Salesforce provides cloud-based customer relationship management functionality, along with a customer support ticketing system and a customer support community for our DAM customers. It is also DAMs CPQ and billing solution, which includes quoting, invoicing and revenue recognition functionalities. Salesforce, Inc. Salesforce Tower 415 Mission Street, 3rd Floor San",
+   "source": 1
+  },
+  {
+   "name": "Santa Cruz Software Company (PrintUI)",
+   "purpose": "PrintUI is a cloud-based service embedded into Acquia DAM that allows users to dynamically create custom collateral from an InDesign template, user-entered text, and user-selected assets.",
+   "location": "877 Cedar St, Suite 150 Santa Cruz, CA 95060",
+   "from": "list",
+   "quote": "Santa Cruz Software Company (PrintUI) Acquia DAM PrintUI is a cloud-based service embedded into Acquia DAM that allows users to dynamically create custom collateral from an InDesign template, user-entered text, and user-selected assets. 877 Cedar St, Suite 150 Santa Cruz, CA 95060",
+   "source": 1
+  },
+  {
+   "name": "Syndic8",
+   "purpose": "Syndic8 is a cloud based service embedded into Acquia DAM that allows users to syndicate product information and assets from Entries to digital marketplaces.",
+   "location": "131 Dartmouth St Floor 3, Boston, MA 02116",
+   "from": "list",
+   "quote": "Syndic8 Acquia DAM Syndic8 is a cloud based service embedded into Acquia DAM that allows users to syndicate product information and assets from Entries to digital marketplaces. 131 Dartmouth St Floor 3, Boston, MA 02116",
+   "source": 1
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "Workato is an Integration Platform as a Service (iPaaS) that integrates Acquia DAM with other cloud-based apps using background API connections. This allows assets and metadata to sync between Acquia DAM and third-party file sharing, project management, CRM, and other tools.",
+   "location": "215 Castro St, Ste. 300 Mountain View CA 94041",
+   "from": "list",
+   "quote": "Workato, Inc. Acquia DAM Workato is an Integration Platform as a Service (iPaaS) that integrates Acquia DAM with other cloud-based apps using background API connections. This allows assets and metadata to sync between Acquia DAM and third-party file sharing, project management, CRM, and other tools. 215 Castro St, Ste. 300 Mountain View CA 94041",
+   "source": 1
+  },
+  {
+   "name": "Ziflow",
+   "purpose": "Ziflow is a cloud-based service embedded into Acquia DAM that allows users to annotate, review, and approve work-in-progress image and video files before releasing them as Acquia DAM assets",
+   "location": "14675 Dallas Parkway, Suite 120 Dallas, TX 75254",
+   "from": "list",
+   "quote": "Ziflow Acquia DAM Ziflow is a cloud-based service embedded into Acquia DAM that allows users to annotate, review, and approve work-in-progress image and video files before releasing them as Acquia DAM assets 14675 Dallas Parkway, Suite 120 Dallas, TX 75254",
+   "source": 1
+  },
+  {
+   "name": "Bynder, Inc. dba Webdam",
+   "catalog": "bynder",
+   "purpose": "Provides digital asset management services.",
+   "location": "1730 S Amphlett Blvd Suite 320 San Mateo, CA 94402",
+   "from": "list",
+   "quote": "Bynder, Inc. dba Webdam Acquia DAM Classic Provides digital asset management services. 1730 S Amphlett Blvd Suite 320 San Mateo, CA 94402",
+   "source": 1
+  },
+  {
+   "name": "SearchStax",
+   "purpose": "Acquia Search powered by SearchStax is a search service delivered as Software as a Service (SaaS) for Cloud Platform and Site Factory. This service empowers Drupal marketers to improve site search experiences with agile tools so that Drupal website visitors can find and discover relevant content faster.",
+   "location": "101 Continental Blvd., Suite 210, El Segundo, CA 90245",
+   "from": "list",
+   "quote": "SearchStax Acquia Search (Powered by SearchStax) Acquia Search powered by SearchStax is a search service delivered as Software as a Service (SaaS) for Cloud Platform and Site Factory. This service empowers Drupal marketers to improve site search experiences with agile tools so that Drupal website visitors can find and discover relevant content faster. 101 Continental Blvd., Suite 210, El Segundo,",
+   "source": 1
+  },
+  {
+   "name": "Conductor, Inc.",
+   "purpose": "Conductor is a cloud-based service that allows users to optimize their website content related to search engine optimization (SEO), performance, and conversion.",
+   "location": "2 Park Avenue, 9. Floor, New York, NY 10016",
+   "from": "list",
+   "quote": "Conductor, Inc. Acquia Content Optimization (Powered by Conductor) Conductor is a cloud-based service that allows users to optimize their website content related to search engine optimization (SEO), performance, and conversion. 2 Park Avenue, 9. Floor, New York, NY 10016",
+   "source": 1
+  },
+  {
+   "name": "Gainsight, Inc.",
+   "catalog": "gainsight",
+   "purpose": "Provides Software-as-a-Service (SaaS) web application usage and behavioral monitoring for continuous product improvements",
+   "location": "350 Bay St Ste 100 San Francisco, CA, 94133-1998 United States",
+   "from": "list",
+   "quote": "Gainsight, Inc. Acquia Source Provides Software-as-a-Service (SaaS) web application usage and behavioral monitoring for continuous product improvements 350 Bay St Ste 100 San Francisco, CA, 94133-1998 United States",
+   "source": 1
+  },
+  {
+   "name": "Google EMEA Ltd. (formerly Google Ireland Limited)",
+   "purpose": "Acquia Web Governance Platform: Customer data processed via Acquia Web Governance Platform is placed on geo-located servers and backup servers: North American customers: us-central1 APAC customers: australia-southeast1 UK/EEA/Swiss customers: europe-west1",
+   "location": "Acquia Web Governance Platform: 70 Sir John Rogerson’s Quay, D02 R296, Dublin 2, Dublin, Ireland",
+   "from": "list",
+   "quote": "Google EMEA Ltd. (formerly Google Ireland Limited) Acquia Web Governance Platform Acquia Web Governance Platform: Customer data processed via Acquia Web Governance Platform is placed on geo-located servers and backup servers: North American customers: us-central1 APAC customers: australia-southeast1 UK/EEA/Swiss customers: europe-west1 Acquia Web Governance Platform: 70 Sir John Rogerson’s Quay,",
+   "source": 1
+  },
+  {
+   "name": "Base Tech Inc. ( EverAfter)",
+   "purpose": "Purpose : Hosting and processing customer and user data to provide a customer management software-as-a-service platform. Activities : Processing data to enable the creation of personalized customer interfaces, automate customer operations, and facilitate communication, project management, and relationship tracking between the Customer and its managed accounts/clients. Data Types Involved : Customer workspace/account registration information, user credentials, and any customer data or interaction records uploaded to the platform by authorized users.",
+   "location": "Base Tech Inc. 228 Hamilton Avenue Palo Alto, CA 94301",
+   "from": "list",
+   "quote": "Base Tech Inc. ( EverAfter) Product placement is pending final determination. This feature may be initially available within Acquia DAM or as a standalone offering, with planned integration into Acquia Source (Command Center) in a future release. Purpose : Hosting and processing customer and user data to provide a customer management software-as-a-service platform. Activities : Processing data to",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.acquia.com/about-us/legal/subprocessors"
+ }
+}

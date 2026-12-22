@@ -1,0 +1,41 @@
+{
+ "id": "groq",
+ "domain": "groq.com",
+ "sources": [
+  {
+   "url": "https://groq.com/",
+   "read": "2026-12-21",
+   "sha256": "288b59c24239aad1097e64bc3178b33663e28cbbb4b49b76b3da34c686acc689",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Groq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on Groq every week.",
+  "quote": "Groq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on Groq every week.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://groq.com/",
+   "https://groq.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://groq.com/",
+   "https://groq.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://groq.com/",
+   "https://groq.com/llms.txt",
+   "https://groq.com/legal",
+   "https://groq.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}
