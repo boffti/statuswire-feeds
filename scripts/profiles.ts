@@ -15,7 +15,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import catalog from "../lib/catalog.json" with { type: "json" };
 import { POPULAR } from "../lib/feeds.ts";
 import {
-  audienceOf, carry, category, hops, onDomain, pdfList, links, listLink, listRows, llmsSummary, meta, names, pageText, type Profile, type Provider, proseProviders,
+  audienceOf, carry, category, mask, hops, onDomain, pdfList, links, listLink, listRows, llmsSummary, meta, names, pageText, type Profile, type Provider, proseProviders,
   sitemapLocs, sitemapPick, type Source, text, trustLink, type Unknown,
 } from "../lib/profile.ts";
 import { get, requests, robotsFor, robotsUnread } from "./polite.ts";
@@ -196,7 +196,7 @@ async function profile(id: string, domain: string | undefined, before?: Profile)
 // Earlier facts whose page failed this run for a reason that may pass are kept (lib/profile.ts carry), and logged.
 function finish(out: Profile, before: Profile | undefined, failed: Map<string, Unknown["unknown"]>, all?: Unknown["unknown"]): Profile {
   const www = (u: string) => u.replace(/^https:\/\/(www\.)?/, (_, w) => (w ? "https://" : "https://www."));
-  const { profile: p, kept } = carry(out, before, (u) => failed.get(u) ?? failed.get(www(u)) ?? all);
+  const { profile: p, kept } = carry(mask(out), before, (u) => failed.get(u) ?? failed.get(www(u)) ?? all);
   for (const k of kept) console.log(`kept ${out.id}: ${k}: the re-read failed`);
   return keepDates(p, before);
 }

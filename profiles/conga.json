@@ -41,7 +41,7 @@
    "purpose": "Hosting Services",
    "location": "USA, Germany, Australia",
    "from": "list",
-   "quote": "All Conga Products (except Conga Contracts) Salesforce, Inc. USA, Germany, Australia privacy@salesforce.com Hosting Services",
+   "quote": "All Conga Products (except Conga Contracts) Salesforce, Inc. USA, Germany, Australia [email] Hosting Services",
    "source": 1
   },
   {
@@ -58,7 +58,7 @@
    "purpose": "Hosting Services",
    "location": "USA, Germany, Ireland, Australia",
    "from": "list",
-   "quote": "Approvals, Billings, CPQ, Conga Quote to Cash for Dynamics, Conga-Dynamics 365 Connector, Conga Contract Intelligence, CLM, Order Management, Partner Commerce, Smart Search, X-Author for Contracts (Salesforce), Conga Intelligent Cloud. Microsoft Corporation USA, Germany, Ireland, Australia legal@microsoft.com Hosting Services",
+   "quote": "Approvals, Billings, CPQ, Conga Quote to Cash for Dynamics, Conga-Dynamics 365 Connector, Conga Contract Intelligence, CLM, Order Management, Partner Commerce, Smart Search, X-Author for Contracts (Salesforce), Conga Intelligent Cloud. Microsoft Corporation USA, Germany, Ireland, Australia [email] Hosting Services",
    "source": 1
   },
   {
@@ -66,7 +66,7 @@
    "purpose": "Hosting Services",
    "location": "USA, Australia, Ireland, Netherlands",
    "from": "list",
-   "quote": "Price Optimization & Management, Contribution Management System (CMS), Rental Optimizer, Smart Configure, Price, Quote, Smart Rebate Management. PROS, Inc USA, Australia, Ireland, Netherlands privacy@pros.com Hosting Services",
+   "quote": "Price Optimization & Management, Contribution Management System (CMS), Rental Optimizer, Smart Configure, Price, Quote, Smart Rebate Management. PROS, Inc USA, Australia, Ireland, Netherlands [email] Hosting Services",
    "source": 1
   },
   {
@@ -75,7 +75,7 @@
    "purpose": "Cloud Services",
    "location": "United States",
    "from": "list",
-   "quote": "Collaborate Box, Inc. United States dpo@box.com Cloud Services",
+   "quote": "Collaborate Box, Inc. United States [email] Cloud Services",
    "source": 1
   },
   {
@@ -83,7 +83,7 @@
    "purpose": "Document Conversion Service",
    "location": "United States",
    "from": "list",
-   "quote": "Collaborate BCL Technologies, Inc. United States privacy@pdftron.com Document Conversion Service",
+   "quote": "Collaborate BCL Technologies, Inc. United States [email] Document Conversion Service",
    "source": 1
   },
   {
@@ -91,7 +91,7 @@
    "purpose": "File Conversion",
    "location": "United States",
    "from": "list",
-   "quote": "Collaborate ConvertAPI, UAB United States support@convertapi.com File Conversion",
+   "quote": "Collaborate ConvertAPI, UAB United States [email] File Conversion",
    "source": 1
   },
   {
@@ -99,7 +99,7 @@
    "purpose": "API Service",
    "location": "United States",
    "from": "list",
-   "quote": "Collaborate Formstack, LLC United States privacy@Formstack.com API Service",
+   "quote": "Collaborate Formstack, LLC United States [email] API Service",
    "source": 1
   },
   {
@@ -108,7 +108,7 @@
    "purpose": "API Service",
    "location": "England",
    "from": "list",
-   "quote": "Collaborate Pusher Limited England support@pusher.com API Service",
+   "quote": "Collaborate Pusher Limited England [email] API Service",
    "source": 1
   },
   {
@@ -117,7 +117,7 @@
    "purpose": "Communication Functions",
    "location": "United States",
    "from": "list",
-   "quote": "Collaborate, Conga Contract Intelligence, X-Author for Contracts (Salesforce) Twilio, Inc. United States privacy@twilio.com Communication Functions",
+   "quote": "Collaborate, Conga Contract Intelligence, X-Author for Contracts (Salesforce) Twilio, Inc. United States [email] Communication Functions",
    "source": 1
   },
   {
@@ -125,7 +125,7 @@
    "purpose": "Embeddable AI",
    "location": "United States Europe",
    "from": "list",
-   "quote": "Conga Contract Intelligence, X-Author for Contracts (Salesforce) Zuva, Inc. United States Europe support@zuva.ai Embeddable AI",
+   "quote": "Conga Contract Intelligence, X-Author for Contracts (Salesforce) Zuva, Inc. United States Europe [email] Embeddable AI",
    "source": 1
   },
   {
@@ -133,7 +133,7 @@
    "purpose": "Text Recognition",
    "location": "United States",
    "from": "list",
-   "quote": "Conga Contract Intelligence, X-Author for Contracts (Salesforce) Google LLC United States data-access-requests@google.com Text Recognition",
+   "quote": "Conga Contract Intelligence, X-Author for Contracts (Salesforce) Google LLC United States [email] Text Recognition",
    "source": 1
   },
   {
@@ -141,7 +141,7 @@
    "purpose": "E-sign Integration",
    "location": "United States",
    "from": "list",
-   "quote": "Sign (for Web) OneSpan United States privacy@onespan.com E-sign Integration",
+   "quote": "Sign (for Web) OneSpan United States [email] E-sign Integration",
    "source": 1
   },
   {
@@ -149,7 +149,7 @@
    "purpose": "Certificate Authority",
    "location": "United States",
    "from": "list",
-   "quote": "Sign GMO GlobalSign, Inc. United States dpo@globalsign.com Certificate Authority",
+   "quote": "Sign GMO GlobalSign, Inc. United States [email] Certificate Authority",
    "source": 1
   },
   {
@@ -157,7 +157,7 @@
    "purpose": "LMS (Learning Management System) Provider",
    "location": "United States",
    "from": "list",
-   "quote": "Customer Learning Pass Docebo NA, Inc. United States privacy@docebo.com LMS (Learning Management System) Provider",
+   "quote": "Customer Learning Pass Docebo NA, Inc. United States [email] LMS (Learning Management System) Provider",
    "source": 1
   },
   {
@@ -165,7 +165,7 @@
    "purpose": "AI Powered Contract Analysis",
    "location": "United States Germany Australia",
    "from": "list",
-   "quote": "Conga Contract Intelligence (RLC Version) Microsoft Corporation United States Germany Australia legal@microsoft.com AI Powered Contract Analysis",
+   "quote": "Conga Contract Intelligence (RLC Version) Microsoft Corporation United States Germany Australia [email] AI Powered Contract Analysis",
    "source": 1
   },
   {
@@ -173,7 +173,7 @@
    "purpose": "AI Powered Contract Analysis",
    "location": "United States Germany Australia",
    "from": "list",
-   "quote": "Contract AI Microsoft Corporation United States Germany Australia legal@microsoft.com AI Powered Contract Analysis",
+   "quote": "Contract AI Microsoft Corporation United States Germany Australia [email] AI Powered Contract Analysis",
    "source": 1
   },
   {
@@ -181,7 +181,7 @@
    "purpose": "Technical support, customer management and operations",
    "location": "United States, Philippines",
    "from": "list",
-   "quote": "Ninja Partners, LLC United States, Philippines bisrat.woldemariam@supportninja.com Technical support, customer management and operations",
+   "quote": "Ninja Partners, LLC United States, Philippines [email] Technical support, customer management and operations",
    "source": 1
   },
   {
@@ -189,7 +189,7 @@
    "purpose": "Collecting and providing data to technicaI support",
    "location": "United States",
    "from": "list",
-   "quote": "Frontline Call Center, LLC United States carmen.amos@frontline.group Collecting and providing data to technicaI support",
+   "quote": "Frontline Call Center, LLC United States [email] Collecting and providing data to technicaI support",
    "source": 1
   }
  ],

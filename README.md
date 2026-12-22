@@ -321,7 +321,7 @@ The badge carries its logo inside the SVG, so it uses small copies kept in `logo
 
 ## Vendor profiles
 
-`profiles/<id>.json` says, for each vendor, what it does and who for, and which providers it names, in its own words. Each fact is a quote cut from one of the vendor's own public pages, with that page's address and the day it was read; anything its pages do not say is marked unknown, with why (`robots`, `js-only`, `pdf`, `not-published` and so on). Nothing is filled in by hand or from memory. Providers come from the vendor's published subprocessor list, each row with its own purpose and location where the list gives them, or from a sentence in which the vendor says where it hosts. They are collected by a maintainer, like logos:
+`profiles/<id>.json` says, for each vendor, what it does and who for, and which providers it names, in its own words. Each fact is a quote cut from one of the vendor's own public pages, with that page's address and the day it was read, and any email address in it replaced by `[email]`; anything its pages do not say is marked unknown, with why (`robots`, `js-only`, `pdf`, `not-published` and so on). Nothing is filled in by hand or from memory. Providers come from the vendor's published subprocessor list, each row with its own purpose and location where the list gives them, or from a sentence in which the vendor says where it hosts. They are collected by a maintainer, like logos:
 
 ```bash
 pnpm profiles                       # reads every vendor

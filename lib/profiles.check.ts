@@ -5,7 +5,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { POPULAR } from "./feeds.ts";
-import { audienceOf, carry, category, listLink, listRows, llmsSummary, meta, nameAt, names, pageText, problems, type Profile, proseProviders, sitemapPick, text } from "./profile.ts";
+import { audienceOf, carry, category, listLink, mask, masked, listRows, llmsSummary, meta, nameAt, names, pageText, problems, type Profile, proseProviders, sitemapPick, text } from "./profile.ts";
 
 // Text, tags and the summary line.
 assert.equal(text("<p>A&amp;B<script>x()</script></p><p>c&#39;d&nbsp; e</p>"), "A&B c'd e");
@@ -103,6 +103,12 @@ const good: Profile = {
   lists: {},
 };
 assert.deepEqual(problems(good, ids, "2026-12-21"), []);
+// An email address in any stored text reads "[email]"; addresses of pages stay as they are, and masking twice changes nothing.
+const mailed = mask({ ...good, does: { value: "Write to jo.smith@acme.co.uk.", quote: "Write to jo.smith@acme.co.uk or privacy@acme.com.", source: 0 }, providers: [{ name: "Acme", from: "list", quote: "Acme dpo@acme.io EU", source: 0 }] });
+assert.equal((mailed.does as { quote: string }).quote, "Write to [email] or [email].");
+assert.equal((mailed.providers as { quote: string }[])[0].quote, "Acme [email] EU");
+assert.deepEqual(mailed.sources, good.sources);
+assert.deepEqual(mask(mailed), mailed);
 assert.ok(problems({ ...good, does: { value: "Payments.", quote: "", source: 0 } }, ids, "2026-12-21").some((p) => /no quote/.test(p)));
 assert.ok(problems({ ...good, does: { value: "Payments.", quote: "Payments.", source: 3 } }, ids, "2026-12-21").some((p) => /no source/.test(p)));
 assert.ok(problems({ ...good, kind: { unknown: "guess" as never, tried: ["x"] } }, ids, "2026-12-21").some((p) => /reason/.test(p)));
@@ -124,7 +130,7 @@ assert.deepEqual(carry(lost, good, () => "robots").profile, lost); // robots.txt
 const DIR = "profiles";
 const today = new Date().toISOString().slice(0, 10);
 const want = new Set(POPULAR.map((v) => v.id));
-const cache = (sha: string, quote: string) => (existsSync(`.profiles-cache/${sha}.txt`) ? readFileSync(`.profiles-cache/${sha}.txt`, "utf8").includes(quote) : undefined);
+const cache = (sha: string, quote: string) => (existsSync(`.profiles-cache/${sha}.txt`) ? masked(readFileSync(`.profiles-cache/${sha}.txt`, "utf8")).includes(quote) : undefined);
 const files = existsSync(DIR) ? readdirSync(DIR).filter((f) => f.endsWith(".json") && f !== "sources.json") : [];
 const bad: string[] = [];
 const have = new Set<string>();
@@ -141,6 +147,8 @@ for (const f of files) {
     if (p.providers.length >= 10 && most > p.providers.length / 2) bad.push(`${p.id}: "${name}" is ${most} of ${p.providers.length} provider rows`);
     for (const r of p.providers) if (/^(?:added|removed|see)\b/i.test(r.name)) bad.push(`${p.id}: provider "${r.name}" is not a provider`);
   }
+  // No email address is stored, a person's or a shared one: each reads "[email]".
+  if (masked(JSON.stringify(p)) !== JSON.stringify(p)) bad.push(`${p.id}: holds an email address; mask it with masked()`);
 }
 for (const id of want) if (!have.has(id)) bad.push(`${id}: has no profile; run pnpm profiles -- --only ${id}`);
 for (const b of bad.slice(0, 50)) console.error(`profiles: ${b}`);

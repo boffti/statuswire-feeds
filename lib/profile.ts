@@ -272,6 +272,19 @@ export function proseProviders(html: string, all: Name[], self: { id?: string; n
  * about the facts it backed last run. Those facts, still unknown now, are carried over with their sources and original
  * read dates. A page that was read and no longer states a fact, or that robots.txt now disallows, carries nothing over. */
 export const PASSING: readonly Unknown["unknown"][] = ["error", "refused", "challenge", "js-only"];
+// An email address in a vendor's page (privacy@, a named person's) is never stored: each one in a stored field reads
+// "[email]". The cached page text keeps it, and a quote is checked against that text masked the same way.
+const EMAIL = /[\p{L}\p{N}._%+-]+@[\p{L}\p{N}-]+(?:\.[\p{L}\p{N}-]+)*\.\p{L}{2,}/gu;
+export const masked = (s: string) => s.replace(EMAIL, "[email]");
+export function mask(p: Profile): Profile {
+  const walk = (x: unknown, key = ""): unknown =>
+    typeof x === "string" ? (["url", "via", "moved", "domain", "sha256", "read", "subprocessors", "trust", "tried"].includes(key) ? x : masked(x))
+    : Array.isArray(x) ? x.map((y) => walk(y, key))
+    : x && typeof x === "object" ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, walk(v, k)]))
+    : x;
+  return walk(p) as Profile;
+}
+
 export function carry(now: Profile, before: Profile | undefined, failed: (url: string) => Unknown["unknown"] | undefined): { profile: Profile; kept: string[] } {
   const kept: string[] = [];
   if (!before) return { profile: now, kept };

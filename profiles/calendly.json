@@ -45,7 +45,7 @@
    "purpose": "Infrastructure",
    "location": "USA",
    "from": "list",
-   "quote": "Aiven Infrastructure privacy@aiven.io USA",
+   "quote": "Aiven Infrastructure [email] USA",
    "source": 2
   },
   {
@@ -54,7 +54,7 @@
    "purpose": "Infrastructure",
    "location": "USA",
    "from": "list",
-   "quote": "Amazon Web Services Infrastructure aws-EU-privacy@amazon.com USA",
+   "quote": "Amazon Web Services Infrastructure [email] USA",
    "source": 2
   },
   {
@@ -62,7 +62,7 @@
    "purpose": "User support management",
    "location": "USA",
    "from": "list",
-   "quote": "Assembled User support management privacy@assembled.com USA",
+   "quote": "Assembled User support management [email] USA",
    "source": 2
   },
   {
@@ -71,7 +71,7 @@
    "purpose": "Content Delivery Network (CDN) and Distributed Denial of Service (DDoS) mitigation",
    "location": "USA",
    "from": "list",
-   "quote": "Cloudflare Content Delivery Network (CDN) and Distributed Denial of Service (DDoS) mitigation legal@cloudflare.com USA",
+   "quote": "Cloudflare Content Delivery Network (CDN) and Distributed Denial of Service (DDoS) mitigation [email] USA",
    "source": 2
   },
   {
@@ -80,7 +80,7 @@
    "purpose": "Infrastructure performance monitoring and business Analytics",
    "location": "USA",
    "from": "list",
-   "quote": "Datadog Infrastructure performance monitoring and business Analytics privacy@datadoghq.com USA",
+   "quote": "Datadog Infrastructure performance monitoring and business Analytics [email] USA",
    "source": 2
   },
   {
@@ -88,7 +88,7 @@
    "purpose": "Malicious actor detection and prevention",
    "location": "USA, Netherlands",
    "from": "list",
-   "quote": "E-HAWK Malicious actor detection and prevention support@ehawk.net USA, Netherlands",
+   "quote": "E-HAWK Malicious actor detection and prevention [email] USA, Netherlands",
    "source": 2
   },
   {
@@ -96,7 +96,7 @@
    "purpose": "In-app search services",
    "location": "USA",
    "from": "list",
-   "quote": "Elasticsearch In-app search services dpo@elastic.co USA",
+   "quote": "Elasticsearch In-app search services [email] USA",
    "source": 2
   },
   {
@@ -113,7 +113,7 @@
    "purpose": "Product related data analysis and visualization",
    "location": "USA",
    "from": "list",
-   "quote": "Hex Product related data analysis and visualization legal@hex.tech USA",
+   "quote": "Hex Product related data analysis and visualization [email] USA",
    "source": 2
   },
   {
@@ -121,7 +121,7 @@
    "purpose": "Processes audio/video recording for Calendly Notetaker",
    "location": "USA",
    "from": "list",
-   "quote": "Hyperdoc (a.k.a. Recall.ai) Processes audio/video recording for Calendly Notetaker hello@recall.ai DPO: david@recall.ai USA",
+   "quote": "Hyperdoc (a.k.a. Recall.ai) Processes audio/video recording for Calendly Notetaker [email] DPO: [email] USA",
    "source": 2
   },
   {
@@ -130,7 +130,7 @@
    "purpose": "Customer support enablement",
    "location": "USA",
    "from": "list",
-   "quote": "Intercom Customer support enablement legal@intercom.io USA",
+   "quote": "Intercom Customer support enablement [email] USA",
    "source": 2
   },
   {
@@ -138,7 +138,7 @@
    "purpose": "Customer support tool",
    "location": "USA",
    "from": "list",
-   "quote": "Loris.ai Customer support tool privacy@loris.ai USA",
+   "quote": "Loris.ai Customer support tool [email] USA",
    "source": 2
   },
   {
@@ -146,7 +146,7 @@
    "purpose": "Data quality observability",
    "location": "USA",
    "from": "list",
-   "quote": "Monte Carlo Data quality observability privacy@montecarlodata.com USA",
+   "quote": "Monte Carlo Data quality observability [email] USA",
    "source": 2
   },
   {
@@ -155,7 +155,7 @@
    "purpose": "AI features, Notetaker meeting summaries, SMS compliance",
    "location": "USA",
    "from": "list",
-   "quote": "OpenAI AI features, Notetaker meeting summaries, SMS compliance privacy@openai.com USA",
+   "quote": "OpenAI AI features, Notetaker meeting summaries, SMS compliance [email] USA",
    "source": 2
   },
   {
@@ -163,7 +163,7 @@
    "purpose": "Manages in-memory data storage and caching services",
    "location": "USA, Israel",
    "from": "list",
-   "quote": "Redis Manages in-memory data storage and caching services privacy@redis.com USA, Israel",
+   "quote": "Redis Manages in-memory data storage and caching services [email] USA, Israel",
    "source": 2
   },
   {
@@ -171,7 +171,7 @@
    "purpose": "Customer feedback tool",
    "location": "USA",
    "from": "list",
-   "quote": "Sprig Customer feedback tool security@sprig.com USA",
+   "quote": "Sprig Customer feedback tool [email] USA",
    "source": 2
   },
   {
@@ -180,7 +180,7 @@
    "purpose": "Supports background workflows to sync Gmail metadata for contact email threads",
    "location": "USA",
    "from": "list",
-   "quote": "Temporal Technologies Supports background workflows to sync Gmail metadata for contact email threads privacy@temporal.io USA",
+   "quote": "Temporal Technologies Supports background workflows to sync Gmail metadata for contact email threads [email] USA",
    "source": 2
   },
   {
@@ -189,7 +189,7 @@
    "purpose": "SMS provider and domain-based message authentication, reporting and conformance",
    "location": "USA",
    "from": "list",
-   "quote": "Twilio SMS provider and domain-based message authentication, reporting and conformance privacy@twilio.com USA",
+   "quote": "Twilio SMS provider and domain-based message authentication, reporting and conformance [email] USA",
    "source": 2
   },
   {
@@ -197,7 +197,7 @@
    "purpose": "Interactive screen sharing for customer support assistance",
    "location": "USA, UK",
    "from": "list",
-   "quote": "Upscope Interactive screen sharing for customer support assistance legal@upscope.com USA, UK",
+   "quote": "Upscope Interactive screen sharing for customer support assistance [email] USA, UK",
    "source": 2
   },
   {
@@ -205,7 +205,7 @@
    "purpose": "Customer service communication tool",
    "location": "USA",
    "from": "list",
-   "quote": "Zendesk Customer service communication tool privacy@zendesk.com USA",
+   "quote": "Zendesk Customer service communication tool [email] USA",
    "source": 2
   }
  ],
