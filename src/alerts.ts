@@ -15,8 +15,8 @@ export type AlertEnv = {
   ALERTS_KEY?: string;
   ALERT_LIMIT?: RateLimit; // writes: 10 a minute per address (wrangler.jsonc)
   LIMIT?: RateLimit; // reads of one subscription share the files' limit
-  ALERTS_APP_URL?: string; // where stop links point: the dashboard
-  ALERTS_LOGO_URL?: string; // the feed service Slack and Discord fetch vendor logos from; "" for no logos
+  ALERTS_APP_URL?: string; // where stop links point: the dashboard. Required with ALERTS_KEY (`unset`)
+  ALERTS_LOGO_URL?: string; // the feed service Slack and Discord fetch vendor logos from; unset or "" for no logos
   ALERTS_MAX?: string; // subscriptions this copy takes, 10,000 when unset
   ALERTS_ALLOW_LOCAL?: string; // "on" only in .dev.vars: plain HTTP to this machine, for local testing
   SLACK_CLIENT_ID?: string;
@@ -60,9 +60,14 @@ function same(a: Uint8Array, b: Uint8Array): boolean {
 }
 // The stop key is never stored: base64url(HMAC-SHA256(ALERTS_KEY, "stop:" + id)), worked out again when needed.
 export const stopKey = async (key: string, id: string) => b64url(await hmac(key, `stop:${id}`));
-const app = (env: AlertEnv) => (env.ALERTS_APP_URL || "https://app.statuswire.foo").replace(/\/+$/, "");
+// Every alert carries a stop link to the dashboard, so alerts need ALERTS_APP_URL as well as ALERTS_KEY. A copy with the
+// key and no dashboard says so (the API answers 503 with this text, and each pass logs it) and records and sends nothing,
+// rather than send links to someone else's dashboard. No address here ever defaults to the hosted service.
+export const unset = (env: AlertEnv) => (env.ALERTS_KEY && !env.ALERTS_APP_URL?.trim() ? "Alerts are not set up on this copy: ALERTS_APP_URL, the dashboard that stop links open, is not set" : undefined);
+const app = (env: AlertEnv) => env.ALERTS_APP_URL!.trim().replace(/\/+$/, "");
 const stopLink = async (env: AlertEnv, id: string) => `${app(env)}/alerts#stop=${id}.${await stopKey(env.ALERTS_KEY!, id)}`;
-const links = async (env: AlertEnv, id: string): Promise<Links> => ({ stop: await stopLink(env, id), wall: `${app(env)}/`, logos: env.ALERTS_LOGO_URL ?? "https://feeds.statuswire.foo" });
+// Unset or "" ALERTS_LOGO_URL: messages carry no logo.
+const links = async (env: AlertEnv, id: string): Promise<Links> => ({ stop: await stopLink(env, id), wall: `${app(env)}/`, logos: env.ALERTS_LOGO_URL || undefined });
 // AES-GCM with a key derived from ALERTS_KEY by HKDF. The row's id is the additional data, so a value copied into
 // another row does not decrypt.
 async function aes(key: string): Promise<CryptoKey> {
@@ -202,6 +207,8 @@ export async function alerts(request: Request, env: AlertEnv, io: Io): Promise<R
   if (request.method === "OPTIONS") return answer(204);
   const key = env.ALERTS_KEY;
   if (!key) return no(404, "Alerts are off on this copy");
+  const missing = unset(env);
+  if (missing) return no(503, missing);
   const m = /^\/v1\/alerts(?:\/([0-9a-f-]{36})(\/test)?)?\/?$/.exec(new URL(request.url).pathname);
   if (!m) return no(404, "Not found. Try /v1/alerts");
   const [, id, test] = m;
