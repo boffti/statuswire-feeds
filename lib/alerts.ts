@@ -2,6 +2,7 @@
 // get one, and what each kind of receiver is sent. src/alerts.ts stores, sends and serves the API.
 // Wording follows HIG-419: say what the vendor reports, never who is at fault. Our own words never say "down",
 // "outage" or "likely"; the vendor's text is passed on as the vendor wrote it, cut to 500 characters.
+import { METADATA } from "./adapters.ts";
 import { type Related, relatedLine } from "./correlate.ts";
 import LOGO_INDEX from "./logos.json" with { type: "json" };
 import type { Item } from "./parse.ts";
@@ -39,7 +40,8 @@ export function changes(open: Open[], items: Item[]): AlertEvent[] {
     } else if (before) out.push(event("resolved"));
   }
   // Open before and gone from the list now: src/d1.ts closes it. The vendor gave no end, so none is claimed.
-  for (const o of open) if (!listed.has(o.id)) out.push({ incident: o.id, kind: "resolved", phase: UNLISTED, title: o.title, link: o.link, text: "", start: o.started_at, end: null });
+  // One an older build stored that was only a page's own data (METADATA) closes without a word: it never was an incident.
+  for (const o of open) if (!listed.has(o.id) && !METADATA.test(o.title)) out.push({ incident: o.id, kind: "resolved", phase: UNLISTED, title: o.title, link: o.link, text: "", start: o.started_at, end: null });
   return out;
 }
 

@@ -27,6 +27,10 @@ const names = <T,>(x: unknown, name: (t: T) => unknown): { parts?: string[] } =>
   Array.isArray(x) ? { parts: (x as T[]).flatMap((t) => { const n = name(t); return typeof n === "string" ? [n] : []; }) } : {};
 const said = (s: unknown): { impact?: string } => (typeof s === "string" && s ? { impact: s } : {});
 
+// NetSuite's page keeps data for its own scripts (uptime, data centre names) in an "incident" it posts anew every hour,
+// titled "_system_metadata:" and base64 JSON; those scripts leave it out of the incidents they show (read 2026-12-22).
+// Only that whole title matches ("eyJ" is `{"` in base64), so a title with any words in it is still an incident.
+export const METADATA = /^_system_metadata:eyJ[A-Za-z0-9+/]*=*$/;
 export function statuspageItems(body: string, page = ""): Item[] {
   const j = JSON.parse(body) as { page?: { url?: string }; incidents?: Entry[]; scheduled_maintenances?: Entry[] };
   if (!j || typeof j !== "object" || !(j.page || Array.isArray(j.incidents))) throw new Error("Not a Statuspage summary");
@@ -56,7 +60,7 @@ export function statuspageItems(body: string, page = ""): Item[] {
     };
   };
   const list = (x: unknown) => (Array.isArray(x) ? (x as Entry[]) : []);
-  return [...list(j.incidents).map(entry("incident")), ...list(j.scheduled_maintenances).map(entry("maintenance"))]
+  return [...list(j.incidents).filter((e) => !METADATA.test(e.name ?? "")).map(entry("incident")), ...list(j.scheduled_maintenances).map(entry("maintenance"))]
     .sort((a, b) => b.date.getTime() - a.date.getTime())
     .slice(0, KEEP);
 }
