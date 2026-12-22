@@ -1,0 +1,117 @@
+{
+ "id": "gong",
+ "domain": "gong.io",
+ "sources": [
+  {
+   "url": "https://www.gong.io/",
+   "read": "2026-12-21",
+   "sha256": "4150b51ac357a902a86b99731f0184bc3980e4ec32d549fda4b723ac90f51bf0",
+   "how": "home"
+  },
+  {
+   "url": "https://www.gong.io/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "78518a15e46e23dcb4bab5c7c2fa8e40f4338a85e39894982317da3eafed2158",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Gong Revenue AI helps your entire GTM organization win. Drive growth with multimodal revenue signal processing, specialized AI agents, and purpose-built applications.",
+  "quote": "Gong Revenue AI helps your entire GTM organization win. Drive growth with multimodal revenue signal processing, specialized AI agents, and purpose-built applications.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Gong Revenue AI helps your entire GTM organization win.",
+  "quote": "Gong Revenue AI helps your entire GTM organization win.",
+  "source": 0
+ },
+ "kind": {
+  "value": "Sales",
+  "quote": "Sales",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud services, language transcription, and application AI functionality",
+   "location": "USA, EU; and USA, EU, and global endpoints for application AI services",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud services, language transcription, and application AI functionality USA, EU; and USA, EU, and global endpoints for application AI services",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Data storage and querying",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "MongoDB, Inc. Data storage and querying USA, EU",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Transactional email",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. Transactional email USA, EU",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "VOIP and text message notifications",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Twilio, Inc. VOIP and text message notifications USA, EU",
+   "source": 1
+  },
+  {
+   "name": "Gongio Ireland Limited",
+   "purpose": "A wholly-owned Gong subsidiary",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Gongio Ireland Limited A wholly-owned Gong subsidiary Ireland",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Cloud services, language transcription, and application AI functionality",
+   "location": "USA, EU; and USA, EU, and global endpoints for application AI services",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited Cloud services, language transcription, and application AI functionality USA, EU; and USA, EU, and global endpoints for application AI services",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data storage and querying",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Snowflake Inc. Data storage and querying USA, EU",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Ireland Operations Limited",
+   "purpose": "Cloud services and application AI functionality",
+   "location": "USA, EU; and USA, EU, and global endpoints for application AI services",
+   "from": "list",
+   "quote": "Microsoft Ireland Operations Limited Cloud services and application AI functionality USA, EU; and USA, EU, and global endpoints for application AI services",
+   "source": 1
+  },
+  {
+   "name": "LiveKit Incorporated",
+   "catalog": "livekit",
+   "purpose": "Real-time communications and infrastructure services",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "LiveKit Incorporated Real-time communications and infrastructure services USA, EU",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.gong.io/legal/sub-processors"
+ }
+}

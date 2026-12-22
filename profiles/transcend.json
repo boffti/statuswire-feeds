@@ -1,0 +1,44 @@
+{
+ "id": "transcend",
+ "domain": "transcend.io",
+ "sources": [
+  {
+   "url": "https://transcend.io/",
+   "read": "2026-12-21",
+   "sha256": "1ad4223652889cf46d8616540691462f9e42cb4bc3a173a9847cf291a2662063",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Transcend is the only real-time data governance and decision layer that answers “Can I use this data?” to unblock AI, agentic, and first-party data initiatives.",
+  "quote": "Transcend is the only real-time data governance and decision layer that answers “Can I use this data?” to unblock AI, agentic, and first-party data initiatives.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://transcend.io/",
+   "https://transcend.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://transcend.io/",
+   "https://transcend.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://transcend.io/",
+   "https://transcend.io/llms.txt",
+   "https://transcend.io/legal",
+   "https://privacy.transcend.io/",
+   "https://transcend.io/security",
+   "https://transcend.io/about",
+   "https://transcend.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

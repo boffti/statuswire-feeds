@@ -1,0 +1,48 @@
+{
+ "id": "lightstep",
+ "domain": "lightstep.com",
+ "moved": "servicenow.com",
+ "sources": [
+  {
+   "url": "https://www.servicenow.com/products/observability.html",
+   "read": "2026-12-21",
+   "sha256": "6d00259676872bf3562a1a8b24f05f771ecde1a4c8d74c0f47500fc133b513f1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Break down silos to resolve issues quickly across teams. Integrate observability capabilities into your existing workflows for alerting and incident management.",
+  "quote": "Break down silos to resolve issues quickly across teams. Integrate observability capabilities into your existing workflows for alerting and incident management.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lightstep.com/",
+   "https://www.servicenow.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lightstep.com/",
+   "https://www.servicenow.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lightstep.com/",
+   "https://www.servicenow.com/llms.txt",
+   "https://www.servicenow.com/products/vault.html",
+   "https://www.servicenow.com/sitemap.xml",
+   "https://www.servicenow.com/blogs/sitemap.xml",
+   "https://www.servicenow.com/docs/sitemap.xml",
+   "https://www.servicenow.com/docs/sitemap/pages.xml",
+   "https://www.servicenow.com/docs/sitemap/home.xml",
+   "https://www.servicenow.com/docs/sitemap/structured/1.xml",
+   "https://www.servicenow.com/docs/sitemap/unstructured/1.xml"
+  ]
+ },
+ "lists": {}
+}

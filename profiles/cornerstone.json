@@ -1,0 +1,48 @@
+{
+ "id": "cornerstone",
+ "domain": "cornerstoneondemand.com",
+ "sources": [
+  {
+   "url": "https://www.cornerstoneondemand.com/",
+   "read": "2026-12-21",
+   "sha256": "8ee4782906143577c21c4867e13ef44dd0bef9f0e4a4f06c618d707c4a3835e4",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cornerstone and our intelligence platform for workforce readiness deliver the insights leaders want, the skills and learning people need, and AI agents that make action easy.",
+  "quote": "Cornerstone and our intelligence platform for workforce readiness deliver the insights leaders want, the skills and learning people need, and AI agents that make action easy.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cornerstoneondemand.com/",
+   "https://www.cornerstoneondemand.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cornerstoneondemand.com/",
+   "https://www.cornerstoneondemand.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://cornerstoneondemand.com/",
+   "https://www.cornerstoneondemand.com/llms.txt",
+   "https://www.cornerstoneondemand.com/legal/",
+   "https://www.cornerstoneondemand.com/solutions/security-and-privacy/",
+   "https://trustcenter.cornerstoneondemand.com/",
+   "https://www.cornerstoneondemand.com/company/",
+   "https://www.cornerstoneondemand.com/sitemap.xml",
+   "https://www.cornerstoneondemand.com/sitemaps/pages/sitemap.xml",
+   "https://www.cornerstoneondemand.com/legal/hosting-and-subprocessors/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trustcenter.cornerstoneondemand.com/"
+ }
+}

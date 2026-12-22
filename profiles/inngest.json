@@ -1,0 +1,41 @@
+{
+ "id": "inngest",
+ "domain": "inngest.com",
+ "sources": [
+  {
+   "url": "https://www.inngest.com/",
+   "read": "2026-12-21",
+   "sha256": "d9de3b47f8421e94def31f05ce252c1ce15cd297f5d8921c7d7c6a848d8caa4e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build reliable background jobs, workflows, and AI agents without extra infrastructure. Automatic retries, flow control, and step-level observability.",
+  "quote": "Build reliable background jobs, workflows, and AI agents without extra infrastructure. Automatic retries, flow control, and step-level observability.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://inngest.com/",
+   "https://www.inngest.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://inngest.com/",
+   "https://www.inngest.com/llms.txt",
+   "https://www.inngest.com/privacy",
+   "https://www.inngest.com/security",
+   "https://trust.inngest.com/subprocessors",
+   "https://www.inngest.com/about"
+  ]
+ },
+ "lists": {}
+}

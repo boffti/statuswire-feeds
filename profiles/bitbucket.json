@@ -1,0 +1,35 @@
+{
+ "id": "bitbucket",
+ "domain": "bitbucket.org",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bitbucket.org/",
+   "https://bitbucket.org/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bitbucket.org/",
+   "https://bitbucket.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bitbucket.org/",
+   "https://bitbucket.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bitbucket.org/",
+   "https://bitbucket.org/llms.txt",
+   "https://bitbucket.org/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

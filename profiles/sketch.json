@@ -1,0 +1,171 @@
+{
+ "id": "sketch",
+ "domain": "sketch.com",
+ "sources": [
+  {
+   "url": "https://www.sketch.com/",
+   "read": "2026-12-21",
+   "sha256": "0a48b6e4de9e4c55a7f4e769ec0d42b98d03577eeab2421088e4e18075533926",
+   "how": "home"
+  },
+  {
+   "url": "https://www.sketch.com/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "8ca75582f3c656a6e671a0c12e0f6c8970e3615cb61760207817891957c319a4",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
+  "quote": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sketch.com/",
+   "https://www.sketch.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sketch.com/",
+   "https://www.sketch.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Algolia SAS",
+   "purpose": "Provides embedded search on Sketch website",
+   "location": "EU",
+   "from": "list",
+   "quote": "Algolia SAS Provides embedded search on Sketch website IP-address EU",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc (AWS)",
+   "catalog": "aws",
+   "purpose": "Provides data hosting services for Sketch platform",
+   "location": "US",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc (AWS) Provides data hosting services for Sketch platform IP-address Contact & communication details (such as name, address, email) Account details (such as email address, password, profile picture/avatar, name alias, username) For Mac-only license: license registration number, billing email address, device information, IP-address US",
+   "source": 1
+  },
+  {
+   "name": "Astrodon, Inc (Loops)",
+   "catalog": "loops",
+   "purpose": "Marketing emails",
+   "location": "US",
+   "from": "list",
+   "quote": "Astrodon, Inc (Loops) Marketing emails Email Name US",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Ltd",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network (CDN). Provides data hosting of static files for Sketch website",
+   "location": "US",
+   "from": "list",
+   "quote": "Cloudflare, Ltd Content delivery network (CDN). Provides data hosting of static files for Sketch website IP-address US",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Provides service to collect and analyze product errors to improve quality of our web app",
+   "location": "US",
+   "from": "list",
+   "quote": "Functional Software, Inc (Sentry) Provides service to collect and analyze product errors to improve quality of our web app UserID IP-address Email (in rare cases where UserID is not available e.g. sign-up errors) Names and descriptions of documents and projects (for related errors) Inputted information (for related errors e.g. comments) US",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Provides email and data hosting services",
+   "location": "US",
+   "from": "list",
+   "quote": "Google LLC Provides email and data hosting services IP-address Name Email US",
+   "source": 1
+  },
+  {
+   "name": "ip-api",
+   "purpose": "Localized pricing",
+   "location": "US",
+   "from": "list",
+   "quote": "ip-api Localized pricing IP-address US",
+   "source": 1
+  },
+  {
+   "name": "Linear Orbit, Inc (Linear)",
+   "catalog": "linear",
+   "purpose": "Customer support escalation and issue tracking",
+   "location": "US",
+   "from": "list",
+   "quote": "Linear Orbit, Inc (Linear) Customer support escalation and issue tracking Name Email Bug report details US",
+   "source": 1
+  },
+  {
+   "name": "Not Just Tickets, Ltd (Plain)",
+   "catalog": "plain",
+   "purpose": "Customer support (ticketing and communication system)",
+   "location": "UK",
+   "from": "list",
+   "quote": "Not Just Tickets, Ltd (Plain) Customer support (ticketing and communication system) Email Name IP-address UK",
+   "source": 1
+  },
+  {
+   "name": "Plus Five Five, Inc (Resend)",
+   "catalog": "resend",
+   "purpose": "Transactional emails (primary)",
+   "location": "US",
+   "from": "list",
+   "quote": "Plus Five Five, Inc (Resend) Transactional emails (primary) Email IP-address US",
+   "source": 1
+  },
+  {
+   "name": "RevenueCat",
+   "catalog": "revenuecat",
+   "purpose": "Processing in-app purchases (IAP) via Apple’s App Store",
+   "location": "US",
+   "from": "list",
+   "quote": "RevenueCat Processing in-app purchases (IAP) via Apple’s App Store UserID Email Purchase history US",
+   "source": 1
+  },
+  {
+   "name": "SendGrid, Inc",
+   "purpose": "Transactional emails (backup)",
+   "location": "US",
+   "from": "list",
+   "quote": "SendGrid, Inc Transactional emails (backup) Email IP-address US",
+   "source": 1
+  },
+  {
+   "name": "SmartBear Software, Inc (BugSnag)",
+   "purpose": "Provides service to collect crash logs from the Mac app to allow us to analyze and improve quality. Not all information is transferred unless there is a crash",
+   "location": "US",
+   "from": "list",
+   "quote": "SmartBear Software, Inc (BugSnag) Provides service to collect crash logs from the Mac app to allow us to analyze and improve quality. Not all information is transferred unless there is a crash UserID Email (if provided, only before v2026.1) Comment (if provided by user) Locale Device identifier Plugins enabled/disabled Anonymized event/actions log and diagnostics/crash data US",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc",
+   "catalog": "stripe",
+   "purpose": "Payment service provider",
+   "location": "US",
+   "from": "list",
+   "quote": "Stripe, Inc Payment service provider IP-address Name Email Payment data US",
+   "source": 1
+  },
+  {
+   "name": "Visor Limited (AccountsIQ)",
+   "purpose": "Accounting system for customer and vendor invoicing and payments",
+   "location": "EU",
+   "from": "list",
+   "quote": "Visor Limited (AccountsIQ) Accounting system for customer and vendor invoicing and payments Email Payment details EU",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.sketch.com/subprocessors/"
+ }
+}

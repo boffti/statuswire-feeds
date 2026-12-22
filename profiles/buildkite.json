@@ -1,0 +1,198 @@
+{
+ "id": "buildkite",
+ "domain": "buildkite.com",
+ "sources": [
+  {
+   "url": "https://buildkite.com/home/",
+   "read": "2026-12-21",
+   "sha256": "a4ed9ba88bae48741751b44501f32a8ecc354001fff2f423e4a87be4d04b9730",
+   "how": "home"
+  },
+  {
+   "url": "https://buildkite.com/about/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "0d1923ae08dcd8906ae74c51eacb8637d74448275b6c7483c34e1dd6e1720477",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The fastest CI for AI workflows at scale nothing else survives. Leading software teams across industries have standardized on Buildkite for CI and orchestration.",
+  "quote": "The fastest CI for AI workflows at scale nothing else survives. Leading software teams across industries have standardized on Buildkite for CI and orchestration.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buildkite.com/",
+   "https://buildkite.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buildkite.com/",
+   "https://buildkite.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud-based web hosting and infrastructure services",
+   "location": "Seattle, United States",
+   "from": "list",
+   "quote": "Amazon Web Services Seattle, United States Cloud-based web hosting and infrastructure services Cloud-based web hosting",
+   "source": 1
+  },
+  {
+   "name": "ATC Analytics",
+   "purpose": "Predictive software intelligence and analytics platform",
+   "location": "Portland, United States",
+   "from": "list",
+   "quote": "ATC Analytics Portland, United States Predictive software intelligence and analytics platform Code analytics and quality metrics for CI/CD pipeline optimization",
+   "source": 1
+  },
+  {
+   "name": "Avoma",
+   "purpose": "AI-powered meeting recording, transcription, and conversation intelligence",
+   "location": "Palo Alto, United States",
+   "from": "list",
+   "quote": "Avoma Palo Alto, United States AI-powered meeting recording, transcription, and conversation intelligence Recording and analysis of customer interactions for sales and customer success",
+   "source": 1
+  },
+  {
+   "name": "Clickhouse",
+   "catalog": "clickhouse",
+   "purpose": "Column-oriented database management system",
+   "location": "San Francisco, United States",
+   "from": "list",
+   "quote": "Clickhouse San Francisco, United States Column-oriented database management system Database management",
+   "source": 1
+  },
+  {
+   "name": "Common Room",
+   "purpose": "Customer intelligence platform with digital signal capture and identity resolution",
+   "location": "Seattle, United States",
+   "from": "list",
+   "quote": "Common Room Seattle, United States Customer intelligence platform with digital signal capture and identity resolution Customer and community signal aggregation for go-to-market teams",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Cloud monitoring and observability platform",
+   "location": "New York, United States",
+   "from": "list",
+   "quote": "Datadog New York, United States Cloud monitoring and observability platform Logging and observability",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Cloud infrastructure, compute, storage, and database services",
+   "location": "Mountain View, United States",
+   "from": "list",
+   "quote": "Google Cloud Platform Mountain View, United States Cloud infrastructure, compute, storage, and database services Infrastructure hosting and compute resources for platform services",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Collaborative productivity suite (email, docs, sheets, calendar)",
+   "location": "Mountain View, United States",
+   "from": "list",
+   "quote": "Google Workspace Mountain View, United States Collaborative productivity suite (email, docs, sheets, calendar) Internal team collaboration, documentation, and communication",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "Customer relationship management and marketing automation platform",
+   "location": "Cambridge, United States",
+   "from": "list",
+   "quote": "HubSpot Cambridge, United States Customer relationship management and marketing automation platform Customer relationship management and marketing communications",
+   "source": 1
+  },
+  {
+   "name": "Mailchimp",
+   "purpose": "Email marketing and audience management platform",
+   "location": "Atlanta, United States",
+   "from": "list",
+   "quote": "Mailchimp Atlanta, United States Email marketing and audience management platform Automated email notifications and marketing communications",
+   "source": 1
+  },
+  {
+   "name": "Namespace Labs",
+   "catalog": "namespace",
+   "purpose": "Cloud-based web hosting - compute",
+   "location": "United States and EU",
+   "from": "list",
+   "quote": "Namespace Labs United States and EU Cloud-based web hosting - compute Cloud-based web hosting - compute",
+   "source": 1
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "purpose": "API-first customer support platform for B2B companies",
+   "location": "London, United Kingdom",
+   "from": "list",
+   "quote": "Plain London, United Kingdom API-first customer support platform for B2B companies Customer support infrastructure for handling inquiries and support tickets",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Open-source product analytics with event tracking, session replay, and feature flags",
+   "location": "San Francisco, United States",
+   "from": "list",
+   "quote": "PostHog San Francisco, United States Open-source product analytics with event tracking, session replay, and feature flags Product usage analytics and feature adoption tracking",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Customer data platform",
+   "location": "San Francisco, United States",
+   "from": "list",
+   "quote": "Segment San Francisco, United States Customer data platform Customer data platform",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Team communication and messaging platform with workflow automation",
+   "location": "San Francisco, United States",
+   "from": "list",
+   "quote": "Slack San Francisco, United States Team communication and messaging platform with workflow automation Internal team communication and real-time build notifications",
+   "source": 1
+  },
+  {
+   "name": "Tackle.io",
+   "purpose": "Cloud marketplace enablement platform for ISVs",
+   "location": "Boise, United States",
+   "from": "list",
+   "quote": "Tackle.io Boise, United States Cloud marketplace enablement platform for ISVs Distribution and sales through AWS, Azure, and GCP cloud marketplaces",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Communications APIs for SMS, voice, video, and messaging",
+   "location": "San Francisco, United States",
+   "from": "list",
+   "quote": "Twilio San Francisco, United States Communications APIs for SMS, voice, video, and messaging Notification and alerting services for critical events",
+   "source": 1
+  },
+  {
+   "name": "Weavy",
+   "purpose": "In-app collaboration SDK for messaging, feeds, and file sharing",
+   "location": "El Segundo, United States",
+   "from": "list",
+   "quote": "Weavy El Segundo, United States In-app collaboration SDK for messaging, feeds, and file sharing In-app collaboration features and team interaction capabilities",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://buildkite.com/about/legal/subprocessors/"
+ }
+}

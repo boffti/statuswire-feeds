@@ -1,0 +1,45 @@
+{
+ "id": "browserbase",
+ "domain": "browserbase.com",
+ "sources": [
+  {
+   "url": "https://www.browserbase.com/",
+   "read": "2026-12-21",
+   "sha256": "6129968eca17a6135e7f3e6b3a277d97a30eb1b0a831f730b465f6da11b63a0b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Give your agents access to the whole web.",
+  "quote": "Give your agents access to the whole web.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://browserbase.com/",
+   "https://www.browserbase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://browserbase.com/",
+   "https://www.browserbase.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://browserbase.com/",
+   "https://www.browserbase.com/llms.txt",
+   "https://www.browserbase.com/industry/legal",
+   "https://www.browserbase.com/privacy-policy",
+   "https://trust.browserbase.com/",
+   "https://www.browserbase.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.browserbase.com/"
+ }
+}

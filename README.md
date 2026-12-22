@@ -339,6 +339,17 @@ The script follows the [good manners](#good-manners) below and the reading rules
 
 The badge carries its logo inside the SVG, so it uses small copies kept in `logos/small/`: each PNG scaled to 48 pixels, and each SVG as it is. An SVG over 6 KB has no copy, and its vendor's badge shows no logo. After `pnpm logos`, run `pnpm logos:small` to make them again; `pnpm check` fails if a copy is missing or out of date.
 
+## Vendor profiles
+
+`profiles/<id>.json` says, for each vendor, what it does and who for, and which providers it names, in its own words. Each fact is a quote cut from one of the vendor's own public pages, with that page's address and the day it was read, and any email address in it replaced by `[email]`; anything its pages do not say is marked unknown, with why (`robots`, `js-only`, `pdf`, `not-published` and so on). Nothing is filled in by hand or from memory. Providers come from the vendor's published subprocessor list, each row with its own purpose and location where the list gives them, or from a sentence in which the vendor says where it hosts. They are collected by a maintainer, like logos:
+
+```bash
+pnpm profiles                       # reads every vendor
+pnpm profiles -- --only stripe,linear
+```
+
+It follows the same [good manners](#good-manners) and obeys `robots.txt` for every page. A page whose text has not changed keeps its old date and facts, so a re-run changes a file only where a vendor's page changed. A page that could not be read this time (an error, a refusal, a bot check, a `robots.txt` that could not be read, or a page that now needs JavaScript) keeps the facts it backed with their old dates, and the run says so; a page that was read and no longer says something, or that `robots.txt` now disallows, loses those facts. When the reader cannot find a vendor's list, a maintainer can add its address to `profiles/sources.json`; it is then read under the same rules. `pnpm check` fails for a vendor with no profile, and for a fact with no quote, no source address or no date.
+
 ## Describe a wall in a file
 
 A firm's whole wall (services, custom feeds, pinned parts, order, alert destinations) can live in one `statuswire.yaml` in its own repository. `pnpm wall:check path/to/statuswire.yaml` checks it against the catalogue, offline, and refuses any secret written into it. See [docs/statuswire-yaml.md](docs/statuswire-yaml.md) and [examples/statuswire.yaml](examples/statuswire.yaml). Agents setting one up for a project: read [AGENTS.md](AGENTS.md).

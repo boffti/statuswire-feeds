@@ -1,0 +1,45 @@
+{
+ "id": "axiom",
+ "domain": "axiom.co",
+ "sources": [
+  {
+   "url": "https://axiom.co/",
+   "read": "2026-12-21",
+   "sha256": "baafcd3c68e3179c8d137284e019316b212157016779c3a62db005f71d39b98b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The modern machine data platform — Petabyte-scale, schema-less ingest on a fully managed event store, so you keep every byte without the operational cost of running it yourself.",
+  "quote": "The modern machine data platform — Petabyte-scale, schema-less ingest on a fully managed event store, so you keep every byte without the operational cost of running it yourself.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://axiom.co/",
+   "https://axiom.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://axiom.co/",
+   "https://axiom.co/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://axiom.co/",
+   "https://axiom.co/llms.txt",
+   "https://trust.axiom.co/",
+   "https://axiom.co/security",
+   "https://trust.axiom.co/subprocessors",
+   "https://axiom.co/company"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.axiom.co/"
+ }
+}

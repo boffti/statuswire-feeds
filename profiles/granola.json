@@ -1,0 +1,42 @@
+{
+ "id": "granola",
+ "domain": "granola.ai",
+ "sources": [
+  {
+   "url": "https://www.granola.ai/",
+   "read": "2026-12-21",
+   "sha256": "04059c7d743dbcebf507e75bd72b5708c0ba1172a204313b69e434662dd6e9bf",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Granola is the AI notepad for work meetings, built for AI note taking that starts with you. Jot rough notes and Granola enhances them. Try Granola for free.",
+  "quote": "Granola is the AI notepad for work meetings, built for AI note taking that starts with you. Jot rough notes and Granola enhances them. Try Granola for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://granola.ai/",
+   "https://www.granola.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://granola.ai/",
+   "https://www.granola.ai/llms.txt",
+   "https://trust.granola.ai/",
+   "https://www.granola.ai/security",
+   "https://www.granola.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.granola.ai/"
+ }
+}

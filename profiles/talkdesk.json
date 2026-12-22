@@ -1,0 +1,54 @@
+{
+ "id": "talkdesk",
+ "domain": "talkdesk.com",
+ "sources": [
+  {
+   "url": "https://www.talkdesk.com/",
+   "read": "2026-12-21",
+   "sha256": "d6dc9cbc60cdb50e28484c326b429fed37bcc588ab138a84285027c90dff6b09",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Talkdesk is the leader in Customer Experience Automation (CXA), using AI and real-time data to automate customer journeys, reduce costs, and improve outcomes.",
+  "quote": "Talkdesk is the leader in Customer Experience Automation (CXA), using AI and real-time data to automate customer journeys, reduce costs, and improve outcomes.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://talkdesk.com/",
+   "https://www.talkdesk.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://talkdesk.com/",
+   "https://www.talkdesk.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://talkdesk.com/",
+   "https://www.talkdesk.com/llms.txt",
+   "https://www.talkdesk.com/legal/",
+   "https://www.talkdesk.com/terms-of-service/privacy-notice/",
+   "https://www.talkdesk.com/about/",
+   "https://www.talkdesk.com/customers-sitemap.xml",
+   "https://www.talkdesk.com/datasheets-sitemap.xml",
+   "https://www.talkdesk.com/ebooks-sitemap.xml",
+   "https://www.talkdesk.com/guides-sitemap.xml",
+   "https://www.talkdesk.com/infographics-sitemap.xml",
+   "https://www.talkdesk.com/page-sitemap.xml",
+   "https://www.talkdesk.com/partners-sitemap.xml",
+   "https://www.talkdesk.com/post-sitemap.xml",
+   "https://www.talkdesk.com/press-releases-sitemap.xml",
+   "https://www.talkdesk.com/reports-sitemap.xml",
+   "https://www.talkdesk.com/request-demo-sitemap.xml",
+   "https://www.talkdesk.com/solutions-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

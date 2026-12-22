@@ -1,0 +1,53 @@
+{
+ "id": "tumblr",
+ "domain": "tumblr.com",
+ "sources": [
+  {
+   "url": "https://www.tumblr.com/",
+   "read": "2026-12-21",
+   "sha256": "9d1136cb3da71c78b9d5e7141ffd8954f4638d4cbee6109f3bf47ac068d59421",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Tumblr is the place you go to be yourself on the internet. No performance, no perfection. Just you, and the people who get it.",
+  "quote": "Tumblr is the place you go to be yourself on the internet. No performance, no perfection. Just you, and the people who get it.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tumblr.com/",
+   "https://www.tumblr.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tumblr.com/",
+   "https://www.tumblr.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tumblr.com/",
+   "https://www.tumblr.com/llms.txt",
+   "https://www.tumblr.com/policy/privacy",
+   "https://www.tumblr.com/about",
+   "https://www.tumblr.com/sitemap.xml",
+   "https://www.tumblr.com/sitemap-static.xml",
+   "https://www.tumblr.com/tagged/sitemap.xml",
+   "https://www.tumblr.com/sitemap-blogs.xml",
+   "https://www.tumblr.com/sitemap-blogs1.xml",
+   "https://www.tumblr.com/sitemap-blogs2.xml",
+   "https://www.tumblr.com/sitemap-blogs3.xml",
+   "https://www.tumblr.com/sitemap-blogs4.xml",
+   "https://www.tumblr.com/sitemap-blogs5.xml",
+   "https://www.tumblr.com/sitemap-blogs6.xml",
+   "https://www.tumblr.com/sitemap-blogs7.xml",
+   "https://www.tumblr.com/sitemap-blogs8.xml"
+  ]
+ },
+ "lists": {}
+}

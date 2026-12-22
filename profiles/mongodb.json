@@ -1,0 +1,540 @@
+{
+ "id": "mongodb",
+ "domain": "mongodb.com",
+ "sources": [
+  {
+   "url": "https://www.mongodb.com/",
+   "read": "2026-12-21",
+   "sha256": "45558fcc82e4ad03cda07ab6fc42df22ed871c1b78b0ce10bd96a82e6547bc43",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mongodb.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "55a61a6ef61f6a2146b05bb46880858477ce513df709b9746ff8228d111e06c6",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.mongodb.com/products/platform/trust/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "8cdd1e073aad68d53c66e0be3a2050d16a23286bbfe61b00da013599cc36ef4d",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "MongoDB is the intelligent data platform for the AI era. Get your ideas to market faster with flexible, real-time data that scales across any cloud.",
+  "quote": "MongoDB is the intelligent data platform for the AI era. Get your ideas to market faster with flexible, real-time data that scales across any cloud.",
+  "source": 0
+ },
+ "audience": {
+  "value": "MongoDB is the intelligent data platform for the AI era, used by more than 70,000 customers worldwide.",
+  "quote": "MongoDB is the intelligent data platform for the AI era, used by more than 70,000 customers worldwide.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mongodb.com/",
+   "https://www.mongodb.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Provider",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Provider MongoDB Atlas runs on top of AWS, GCP, and Microsoft Azure. These cloud providers host the personal data you store in the Cloud Services.",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud Provider",
+   "from": "list",
+   "quote": "Google LLC Cloud Provider \" \"",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corp",
+   "purpose": "Cloud Provider",
+   "from": "list",
+   "quote": "Microsoft Corp Cloud Provider \" \"",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services, Inc.",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Provider",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC Cloud Provider",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corp",
+   "purpose": "Microsoft Corp",
+   "from": "list",
+   "quote": "Microsoft Corp Cloud Provider",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. MongoDB Atlas runs on top of AWS, GCP, and Microsoft Azure. These cloud providers host the personal data you store in the Cloud Services.",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC \" \"",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corp",
+   "from": "list",
+   "quote": "Microsoft Corp \" \"",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corp (Azure OpenAI)",
+   "catalog": "azure",
+   "purpose": "AI models for certain optional generative AI features included in the Cloud Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corp (Azure OpenAI) AI models for certain optional generative AI features included in the Cloud Services United States",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Model hosting services for the optional embedding and reranking model services included in the Cloud Services",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Google LLC Model hosting services for the optional embedding and reranking model services included in the Cloud Services United States, Europe",
+   "source": 2
+  },
+  {
+   "name": "Baseten Labs, Inc.",
+   "catalog": "baseten",
+   "purpose": "Inference services for the optional embedding and reranking model services included in the Cloud Services",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. Inference services for the optional embedding and reranking model services included in the Cloud Services United States, Europe",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Model hosting services for the optional embedding and reranking model services included in the Cloud Services",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Model hosting services for the optional embedding and reranking model services included in the Cloud Services United States, Europe",
+   "source": 2
+  },
+  {
+   "name": "Modal Labs, Inc.",
+   "catalog": "modal",
+   "purpose": "Inference services for the optional embedding and reranking model services included in the Cloud Services",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Modal Labs, Inc. Inference services for the optional embedding and reranking model services included in the Cloud Services United States, Europe",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corp (Azure OpenAI)",
+   "catalog": "azure",
+   "purpose": "Microsoft Corp (Azure OpenAI)",
+   "from": "list",
+   "quote": "Microsoft Corp (Azure OpenAI) AI models for certain optional generative AI features included in the Cloud Services",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC Model hosting services for the optional embedding and reranking model services included in the Cloud Services",
+   "source": 2
+  },
+  {
+   "name": "Baseten Labs, Inc.",
+   "catalog": "baseten",
+   "purpose": "Baseten Labs, Inc.",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. Inference services for the optional embedding and reranking model services included in the Cloud Services",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services, Inc.",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Model hosting services for the optional embedding and reranking model services included in the Cloud Services",
+   "source": 2
+  },
+  {
+   "name": "Modal Labs, Inc.",
+   "catalog": "modal",
+   "purpose": "Modal Labs, Inc.",
+   "from": "list",
+   "quote": "Modal Labs, Inc. Inference services for the optional embedding and reranking model services included in the Cloud Services",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corp (Azure OpenAI)",
+   "catalog": "azure",
+   "location": "Microsoft Corp (Azure OpenAI)",
+   "from": "list",
+   "quote": "Microsoft Corp (Azure OpenAI) United States",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "location": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC United States, Europe",
+   "source": 2
+  },
+  {
+   "name": "Baseten Labs, Inc.",
+   "catalog": "baseten",
+   "location": "Baseten Labs, Inc.",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. United States, Europe",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "location": "Amazon Web Services, Inc.",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. United States, Europe",
+   "source": 2
+  },
+  {
+   "name": "Modal Labs, Inc.",
+   "catalog": "modal",
+   "location": "Modal Labs, Inc.",
+   "from": "list",
+   "quote": "Modal Labs, Inc. United States, Europe",
+   "source": 2
+  },
+  {
+   "name": "Okta, Inc.",
+   "purpose": "Authentication Services",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Okta, Inc. Authentication Services Okta receives and stores basic information in the course of authenticating you into the service via federated single sign in (e.g, first and last name, business contact info, email). San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "2FA and SMS Alerts",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Twilio, Inc. 2FA and SMS Alerts If you turn on two-factor authentication or SMS alerts, Twilio receives basic info to provide you authentication codes and text alerts (e.g., phone number). San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Support Portal",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Support Portal If you engage in support within the Salesforce portal, Salesforce receives basic info related to your case and subscription (e.g., name, email, phone number, company, country, Atlas ID). If you include other personal data in your support tickets (e.g., snippets of database logs, query outputs, etc.), this information would also be processed by Salesforce. San",
+   "source": 2
+  },
+  {
+   "name": "Intercom R&D Unlimited Co.",
+   "catalog": "intercom",
+   "purpose": "Chat Support",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Co. Chat Support If you initiate a chat in the Atlas UI chatbot, Intercom receives basic info related to your case (e.g., name, email, phone number, company, country, Atlas ID). If you include other personal data in your support chats (e.g., snippets of database logs, query outputs, etc.), this information would also be processed by Intercom. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Talkdesk, Inc.",
+   "catalog": "talkdesk",
+   "purpose": "Voice Support",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Talkdesk, Inc. Voice Support If you engage in telephone support, Talkdesk receives basic contact info (e.g., name, phone number). San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Email Support",
+   "location": "Mountain View, CA",
+   "from": "list",
+   "quote": "Google Inc. Email Support If you engage in email support via Gmail, Google receives basic contact info (e.g., name, email address). If you include other personal data in your support emails (e.g., snippets of database logs, query outputs, etc.), this information would also be processed by Google. Mountain View, CA",
+   "source": 2
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "File Sharing for Remote Consulting Services",
+   "location": "Redwood City, CA",
+   "from": "list",
+   "quote": "Box, Inc. File Sharing for Remote Consulting Services If you choose to share files with us during the delivery of remote Consulting Services, Box receives basic contact info as well as any personal data included in those files. Redwood City, CA",
+   "source": 2
+  },
+  {
+   "name": "Coveo Software Corp.",
+   "purpose": "Support Search Functionality",
+   "location": "Quebec City, Canada",
+   "from": "list",
+   "quote": "Coveo Software Corp. Support Search Functionality Coveo is a federated search engine that allows you to search for basic support info as well as your historical and active support tickets. If you engage in support within the Salesforce portal, those support tickets would be integrated into Coveo. If you include other personal data in your support tickets (e.g., snippets of database logs, query",
+   "source": 2
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "purpose": "Content Delivery Network for Support",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Fastly, Inc. Content Delivery Network for Support If you engage in support within the Salesforce portal, information transmitted to and from MongoDB will be transmitted through Fastly’s servers. If you include other personal data in your support tickets (e.g., snippets of database logs, query outputs, etc.), this information would also be processed by Fastly. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Stripe Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment Processor",
+   "location": "San Francisco, CA",
+   "from": "list",
+   "quote": "Stripe Inc. Payment Processor Stripe receives billing information, such as your name, credit card details, and address, if you pay for MongoDB services by credit card. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Okta, Inc.",
+   "purpose": "Okta, Inc.",
+   "from": "list",
+   "quote": "Okta, Inc. Authentication Services",
+   "source": 2
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Twilio, Inc.",
+   "from": "list",
+   "quote": "Twilio, Inc. 2FA and SMS Alerts",
+   "source": 2
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Salesforce.com, Inc.",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Support Portal",
+   "source": 2
+  },
+  {
+   "name": "Intercom R&D Unlimited Co.",
+   "catalog": "intercom",
+   "purpose": "Intercom R&D Unlimited Co.",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Co. Chat Support",
+   "source": 2
+  },
+  {
+   "name": "Talkdesk, Inc.",
+   "catalog": "talkdesk",
+   "purpose": "Talkdesk, Inc.",
+   "from": "list",
+   "quote": "Talkdesk, Inc. Voice Support",
+   "source": 2
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Google Inc.",
+   "from": "list",
+   "quote": "Google Inc. Email Support",
+   "source": 2
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Box, Inc.",
+   "from": "list",
+   "quote": "Box, Inc. File Sharing for Remote Consulting Services",
+   "source": 2
+  },
+  {
+   "name": "Coveo Software Corp.",
+   "purpose": "Coveo Software Corp.",
+   "from": "list",
+   "quote": "Coveo Software Corp. Support Search Functionality",
+   "source": 2
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "purpose": "Fastly, Inc.",
+   "from": "list",
+   "quote": "Fastly, Inc. Content Delivery Network for Support",
+   "source": 2
+  },
+  {
+   "name": "Stripe Inc.",
+   "catalog": "stripe",
+   "purpose": "Stripe Inc.",
+   "from": "list",
+   "quote": "Stripe Inc. Payment Processor",
+   "source": 2
+  },
+  {
+   "name": "Okta, Inc.",
+   "from": "list",
+   "quote": "Okta, Inc. Okta receives and stores basic information in the course of authenticating you into the service via federated single sign in (e.g, first and last name, business contact info, email).",
+   "source": 2
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio, Inc. If you turn on two-factor authentication or SMS alerts, Twilio receives basic info to provide you authentication codes and text alerts (e.g., phone number).",
+   "source": 2
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. If you engage in support within the Salesforce portal, Salesforce receives basic info related to your case and subscription (e.g., name, email, phone number, company, country, Atlas ID). If you include other personal data in your support tickets (e.g., snippets of database logs, query outputs, etc.), this information would also be processed by Salesforce.",
+   "source": 2
+  },
+  {
+   "name": "Intercom R&D Unlimited Co.",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Co. If you initiate a chat in the Atlas UI chatbot, Intercom receives basic info related to your case (e.g., name, email, phone number, company, country, Atlas ID). If you include other personal data in your support chats (e.g., snippets of database logs, query outputs, etc.), this information would also be processed by Intercom.",
+   "source": 2
+  },
+  {
+   "name": "Talkdesk, Inc.",
+   "catalog": "talkdesk",
+   "from": "list",
+   "quote": "Talkdesk, Inc. If you engage in telephone support, Talkdesk receives basic contact info (e.g., name, phone number).",
+   "source": 2
+  },
+  {
+   "name": "Google Inc.",
+   "from": "list",
+   "quote": "Google Inc. If you engage in email support via Gmail, Google receives basic contact info (e.g., name, email address). If you include other personal data in your support emails (e.g., snippets of database logs, query outputs, etc.), this information would also be processed by Google.",
+   "source": 2
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "from": "list",
+   "quote": "Box, Inc. If you choose to share files with us during the delivery of remote Consulting Services, Box receives basic contact info as well as any personal data included in those files.",
+   "source": 2
+  },
+  {
+   "name": "Coveo Software Corp.",
+   "from": "list",
+   "quote": "Coveo Software Corp. Coveo is a federated search engine that allows you to search for basic support info as well as your historical and active support tickets. If you engage in support within the Salesforce portal, those support tickets would be integrated into Coveo. If you include other personal data in your support tickets (e.g., snippets of database logs, query outputs, etc.), this information",
+   "source": 2
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "from": "list",
+   "quote": "Fastly, Inc. If you engage in support within the Salesforce portal, information transmitted to and from MongoDB will be transmitted through Fastly’s servers. If you include other personal data in your support tickets (e.g., snippets of database logs, query outputs, etc.), this information would also be processed by Fastly.",
+   "source": 2
+  },
+  {
+   "name": "Stripe Inc.",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Inc. Stripe receives billing information, such as your name, credit card details, and address, if you pay for MongoDB services by credit card.",
+   "source": 2
+  },
+  {
+   "name": "Okta, Inc.",
+   "location": "Okta, Inc.",
+   "from": "list",
+   "quote": "Okta, Inc. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "location": "Twilio, Inc.",
+   "from": "list",
+   "quote": "Twilio, Inc. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "location": "Salesforce.com, Inc.",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Intercom R&D Unlimited Co.",
+   "catalog": "intercom",
+   "location": "Intercom R&D Unlimited Co.",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Co. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Talkdesk, Inc.",
+   "catalog": "talkdesk",
+   "location": "Talkdesk, Inc.",
+   "from": "list",
+   "quote": "Talkdesk, Inc. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Google Inc.",
+   "location": "Google Inc.",
+   "from": "list",
+   "quote": "Google Inc. Mountain View, CA",
+   "source": 2
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "location": "Box, Inc.",
+   "from": "list",
+   "quote": "Box, Inc. Redwood City, CA",
+   "source": 2
+  },
+  {
+   "name": "Coveo Software Corp.",
+   "location": "Coveo Software Corp.",
+   "from": "list",
+   "quote": "Coveo Software Corp. Quebec City, Canada",
+   "source": 2
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "location": "Fastly, Inc.",
+   "from": "list",
+   "quote": "Fastly, Inc. San Francisco, CA",
+   "source": 2
+  },
+  {
+   "name": "Stripe Inc.",
+   "catalog": "stripe",
+   "location": "Stripe Inc.",
+   "from": "list",
+   "quote": "Stripe Inc. San Francisco, CA",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://www.mongodb.com/products/platform/trust",
+  "subprocessors": "https://www.mongodb.com/products/platform/trust/subprocessors"
+ }
+}

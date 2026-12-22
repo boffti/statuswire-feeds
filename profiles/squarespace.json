@@ -1,0 +1,43 @@
+{
+ "id": "squarespace",
+ "domain": "squarespace.com",
+ "sources": [
+  {
+   "url": "https://www.squarespace.com/",
+   "read": "2026-12-21",
+   "sha256": "01114ffb2f20af781dba0532dfcf2367c5b21813393f4d0a1e50eec7f0cd23e2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Create a website and grow your business with a free Squarespace trial. Start with customizable website templates, AI website builder tools, or a domain name.",
+  "quote": "Create a website and grow your business with a free Squarespace trial. Start with customizable website templates, AI website builder tools, or a domain name.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://squarespace.com/",
+   "https://www.squarespace.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://squarespace.com/",
+   "https://www.squarespace.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://squarespace.com/",
+   "https://www.squarespace.com/llms.txt",
+   "https://domains.squarespace.com/",
+   "https://www.squarespace.com/security",
+   "https://www.squarespace.com/about/company",
+   "https://www.squarespace.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

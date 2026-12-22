@@ -1,0 +1,216 @@
+{
+ "id": "incidentio",
+ "domain": "incident.io",
+ "sources": [
+  {
+   "url": "https://incident.io/",
+   "read": "2026-12-21",
+   "sha256": "1df34d5fe5117d0fc3dfaeaccf43325c5c08ece57162f897ebeefefd5fdf75a6",
+   "how": "home"
+  },
+  {
+   "url": "https://incident.io/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "99faeaaa87fef7ab680f961f4cbe12f3c4b99f69db9f5ba21a37d3bc57de9d1e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "incident.io is a software reliability platform unifying on-call, agentic root cause analysis, incident response, and status pages – helping teams resolve issues faster.",
+  "quote": "incident.io is a software reliability platform unifying on-call, agentic root cause analysis, incident response, and status pages – helping teams resolve issues faster.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://incident.io/",
+   "https://incident.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://incident.io/",
+   "https://incident.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google",
+   "purpose": "Cloud Infrastructure",
+   "location": "European Regions",
+   "from": "list",
+   "quote": "Google European Regions Cloud Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack United States Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Analytics Infrastructure Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran United States Analytics Infrastructure Provider",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Artificial Intelligence Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic United States Artificial Intelligence Provider",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Artificial Intelligence Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI United States Artificial Intelligence Provider",
+   "source": 1
+  },
+  {
+   "name": "Recall",
+   "purpose": "Transcription",
+   "location": "United States",
+   "from": "list",
+   "quote": "Recall United States Transcription",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "purpose": "Data Analytics Tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hex United States Data Analytics Tool",
+   "source": 1
+  },
+  {
+   "name": "Omni",
+   "purpose": "Data Analytics Tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Omni United States Data Analytics Tool",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "SMS, Phone and email notifications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio United States SMS, Phone and email notifications",
+   "source": 1
+  },
+  {
+   "name": "Telnyx",
+   "catalog": "telnyx",
+   "purpose": "SMS, Phone and email notifications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Telnyx United States SMS, Phone and email notifications",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "SCIM/SAML Authentication Flows",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS United States SCIM/SAML Authentication Flows",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Exception Tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry United States Exception Tracking",
+   "source": 1
+  },
+  {
+   "name": "Svix",
+   "catalog": "svix",
+   "purpose": "Send Product Webhooks",
+   "location": "United States",
+   "from": "list",
+   "quote": "Svix United States Send Product Webhooks",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Teams (for clients using Microsoft Teams as their Communications Platform)",
+   "purpose": "Customer Support",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Microsoft Teams (for clients using Microsoft Teams as their Communications Platform) United Kingdom Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon United States Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Planhat",
+   "catalog": "planhat",
+   "purpose": "Account Management Support",
+   "location": "European Regions",
+   "from": "list",
+   "quote": "Planhat European Regions Account Management Support",
+   "source": 1
+  },
+  {
+   "name": "WhatsApp Business Platform (operated by Meta Platforms, Inc.)",
+   "purpose": "To send/receive on-call notifications",
+   "location": "United States",
+   "from": "list",
+   "quote": "WhatsApp Business Platform (operated by Meta Platforms, Inc.) United States To send/receive on-call notifications",
+   "source": 1
+  },
+  {
+   "name": "Merge.dev",
+   "purpose": "To manage employee on-call coverage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Merge.dev United States To manage employee on-call coverage",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs",
+   "catalog": "elevenlabs",
+   "purpose": "Transcription",
+   "location": "United States",
+   "from": "list",
+   "quote": "ElevenLabs United States Transcription",
+   "source": 1
+  },
+  {
+   "name": "Temporal",
+   "catalog": "temporal",
+   "purpose": "Workflow Orchestration",
+   "location": "European Regions",
+   "from": "list",
+   "quote": "Temporal European Regions Workflow Orchestration",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://incident.io/legal/sub-processors"
+ }
+}

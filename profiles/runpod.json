@@ -1,0 +1,42 @@
+{
+ "id": "runpod",
+ "domain": "runpod.io",
+ "sources": [
+  {
+   "url": "https://www.runpod.io/",
+   "read": "2026-12-21",
+   "sha256": "0ee25c013da79d0748ea4c5ad4dd1ea801c5f126df6341f8f55daa0cd64595ba",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AI infrastructure with on-demand GPUs and serverless compute. Run training, inference, and batch workloads on the cloud with Runpod.",
+  "quote": "AI infrastructure with on-demand GPUs and serverless compute. Run training, inference, and batch workloads on the cloud with Runpod.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://runpod.io/",
+   "https://www.runpod.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://runpod.io/",
+   "https://www.runpod.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://runpod.io/",
+   "https://www.runpod.io/llms.txt",
+   "https://www.runpod.io/legal/privacy-policy",
+   "https://www.runpod.io/about",
+   "https://www.runpod.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

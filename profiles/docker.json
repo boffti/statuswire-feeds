@@ -1,0 +1,113 @@
+{
+ "id": "docker",
+ "domain": "docker.com",
+ "sources": [
+  {
+   "url": "https://www.docker.com/",
+   "read": "2026-12-21",
+   "sha256": "b4b14c1a4f8901c7ed743e889677d935a2b1706616f1b484aeb064ac58205624",
+   "how": "home"
+  },
+  {
+   "url": "https://www.docker.com/trust/privacy/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "814d81c1e77849ec88e4b40c4e29c741778af856b69c1c7b21060c54abffd1f0",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Run AI agents and containers safely, anywhere. Docker gives builders trusted sandboxes, governance, and a secure supply chain for modern software.",
+  "quote": "Run AI agents and containers safely, anywhere. Docker gives builders trusted sandboxes, governance, and a secure supply chain for modern software.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://docker.com/",
+   "https://www.docker.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://docker.com/",
+   "https://www.docker.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider",
+   "location": "United States (North Virginia)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud service provider United States (North Virginia) AWS Compliance Programs",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc.",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, Inc. Cloud service provider United States Google Compliance Resource Center",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc",
+   "catalog": "salesforce",
+   "purpose": "Cloud-based Customer support services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc Cloud-based Customer support services United States Salesforce Compliance",
+   "source": 1
+  },
+  {
+   "name": "Auth0, Inc. (by Okta)",
+   "catalog": "auth0",
+   "purpose": "Single Sign-On provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Auth0, Inc. (by Okta) Single Sign-On provider United States Auth0 Security, Privacy & Compliance",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data infrastructure provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Inc. Data infrastructure provider United States Snowflake Security",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Content delivery network provider United States Cloudflare Compliance",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "Generative AI services provider for AI product features",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic PBC Generative AI services provider for AI product features United States Trust Compliance",
+   "source": 1
+  },
+  {
+   "name": "OpenAi, L.L.C.",
+   "catalog": "openai",
+   "purpose": "Generative AI services provider for AI product features",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAi, L.L.C. Generative AI services provider for AI product features United States Security & Trust",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.docker.com/trust/privacy/sub-processors/"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "env0",
+ "domain": "env0.com",
+ "moved": "envzero.com",
+ "sources": [
+  {
+   "url": "https://www.envzero.com/",
+   "read": "2026-12-21",
+   "sha256": "f475e6c7f1639e6d26046af0b085acc1ed6e4ccf507a29906f6c25fa3ccd752a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "env zero delivers the autonomous cloud control plane for the AI era. Powered by CloudQuery, the platform extracts every infrastructure source into one central data store, then a knowledge graph maps the relationships across it, so people and AI can operate the cloud deterministically and at machine speed.",
+  "quote": "env zero delivers the autonomous cloud control plane for the AI era. Powered by CloudQuery, the platform extracts every infrastructure source into one central data store, then a knowledge graph maps the relationships across it, so people and AI can operate the cloud deterministically and at machine speed.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://env0.com/",
+   "https://www.envzero.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://env0.com/",
+   "https://www.envzero.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://env0.com/",
+   "https://www.envzero.com/llms.txt",
+   "https://www.envzero.com/privacy-policy",
+   "https://www.envzero.com/about",
+   "https://www.envzero.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

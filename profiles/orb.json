@@ -1,0 +1,180 @@
+{
+ "id": "orb",
+ "domain": "withorb.com",
+ "sources": [
+  {
+   "url": "https://www.withorb.com/",
+   "read": "2026-12-21",
+   "sha256": "961c60fcd17a8342394cf689c897081c09bdaf35ad66e239eea0f8248cd5a37b",
+   "how": "home"
+  },
+  {
+   "url": "https://www.withorb.com/terms/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "0e0075611ea42190269958854b66f0dfa8c1c36538a0306bf0c378e43d46b987",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Design, execute, and operate revenue with usage-based billing. Orb helps modern software companies adapt pricing as products, usage, and costs evolve.",
+  "quote": "Design, execute, and operate revenue with usage-based billing. Orb helps modern software companies adapt pricing as products, usage, and costs evolve.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Orb helps modern software companies adapt pricing as products, usage, and costs evolve.",
+  "quote": "Orb helps modern software companies adapt pricing as products, usage, and costs evolve.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://withorb.com/",
+   "https://www.withorb.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Log aggregation, analytics, and performance tracing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc. Log aggregation, analytics, and performance tracing United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Functional Software Inc. (d/b/a Sentry)",
+   "catalog": "sentry",
+   "purpose": "Cloud-based error detection and monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software Inc. (d/b/a Sentry) Cloud-based error detection and monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Slack, Inc.",
+   "catalog": "slack",
+   "purpose": "Internal messaging",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack, Inc. Internal messaging United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Hosting and fraud/abuse detection services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Hosting and fraud/abuse detection services United States",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Data warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "ClickHouse, Inc. Data warehouse United States",
+   "source": 1
+  },
+  {
+   "name": "Asana, Inc.",
+   "catalog": "asana",
+   "purpose": "Project management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Asana, Inc. Project management United States",
+   "source": 1
+  },
+  {
+   "name": "GitHub, Inc.",
+   "catalog": "github",
+   "purpose": "Code version control and CI/CD",
+   "location": "United States",
+   "from": "list",
+   "quote": "GitHub, Inc. Code version control and CI/CD United States",
+   "source": 1
+  },
+  {
+   "name": "Heap, Inc.",
+   "catalog": "heap",
+   "purpose": "In-product analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Heap, Inc. In-product analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc.",
+   "purpose": "Website analytics and engagement metrics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, Inc. Website analytics and engagement metrics United States",
+   "source": 1
+  },
+  {
+   "name": "Vigo Engineering Inc dba Prequel (\"Prequel\")",
+   "purpose": "Data export services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vigo Engineering Inc dba Prequel (\"Prequel\") Data export services United States",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc.",
+   "purpose": "Customer analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude, Inc. Customer analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Onset Labs, Inc. dba. Ampersand",
+   "purpose": "Integration PaaS",
+   "location": "United States",
+   "from": "list",
+   "quote": "Onset Labs, Inc. dba. Ampersand Integration PaaS United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Stytch, Inc.",
+   "catalog": "stytch",
+   "purpose": "Identity management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stytch, Inc. Identity management United States",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs Inc.",
+   "catalog": "pylon",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon Labs Inc. Customer Support United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.withorb.com/terms/subprocessors"
+ }
+}

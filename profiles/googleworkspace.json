@@ -1,0 +1,53 @@
+{
+ "id": "googleworkspace",
+ "domain": "workspace.google.com",
+ "sources": [
+  {
+   "url": "https://workspace.google.com/",
+   "read": "2026-12-21",
+   "sha256": "ba78eade1ba4c94baa8137b0348e91cc54184d0fc60247d617d5c263c489c05b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Learn how the suite of secure, online tools from Google Workspace empowers teams of all sizes to do their best work.",
+  "quote": "Learn how the suite of secure, online tools from Google Workspace empowers teams of all sizes to do their best work.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workspace.google.com/",
+   "https://workspace.google.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workspace.google.com/",
+   "https://workspace.google.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workspace.google.com/",
+   "https://workspace.google.com/llms.txt",
+   "https://workspace.google.com/security/ai-privacy/",
+   "https://workspace.google.com/security/",
+   "https://workspace.google.com/sitemap.xml",
+   "https://workspace.google.com/marketplace/sitemap.xml",
+   "https://cloud.google.com/blog/transform/sitemapsummary/workspace",
+   "https://workspace.google.com/sitemap-01.xml",
+   "https://workspace.google.com/sitemap-02.xml",
+   "https://workspace.google.com/sitemap-03.xml",
+   "https://workspace.google.com/sitemap-04.xml",
+   "https://workspace.google.com/sitemap-05.xml",
+   "https://workspace.google.com/sitemap-06.xml",
+   "https://workspace.google.com/sitemap-07.xml",
+   "https://workspace.google.com/sitemap-08.xml",
+   "https://workspace.google.com/sitemap-09.xml"
+  ]
+ },
+ "lists": {}
+}

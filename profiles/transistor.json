@@ -1,0 +1,130 @@
+{
+ "id": "transistor",
+ "domain": "transistor.fm",
+ "sources": [
+  {
+   "url": "https://transistor.fm/",
+   "read": "2026-12-21",
+   "sha256": "06c26c92a40d36e780aea2e78177923b3d2f3c0d94ca0ed04cce3c1e3ef5f80c",
+   "how": "home"
+  },
+  {
+   "url": "https://transistor.fm/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "7ff2a4b641012ef0989ba6f6d92d61581c162834565ddefe82ab1453dd8335e9",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Upload once and distribute your video and audio podcast to Apple Podcasts, Spotify, YouTube, and more. Unlimited shows, detailed analytics, free podcast website, and real human support.",
+  "quote": "Upload once and distribute your video and audio podcast to Apple Podcasts, Spotify, YouTube, and more. Unlimited shows, detailed analytics, free podcast website, and real human support.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://transistor.fm/",
+   "https://transistor.fm/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://transistor.fm/",
+   "https://transistor.fm/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Application hosting; RDS PostgreSQL database storing account and podcast data",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Application hosting; RDS PostgreSQL database storing account and podcast data United States EU-U.S. DPF, UK Extension, and Swiss-U.S. DPF certified; SCCs in vendor DPA",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "CDN, DNS, DDoS protection, and R2 object storage for podcast media",
+   "location": "United States and global edge network",
+   "from": "list",
+   "quote": "Cloudflare, Inc. CDN, DNS, DDoS protection, and R2 object storage for podcast media United States and global edge network EU-U.S. DPF, UK Extension, and Swiss-U.S. DPF certified; SCCs in vendor DPA",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean, LLC",
+   "catalog": "digitalocean",
+   "purpose": "Object storage (Spaces) for static assets and images",
+   "location": "United States",
+   "from": "list",
+   "quote": "DigitalOcean, LLC Object storage (Spaces) for static assets and images United States EU-U.S. DPF, UK Extension, and Swiss-U.S. DPF certified; SCCs in vendor DPA",
+   "source": 1
+  },
+  {
+   "name": "Hetzner Online GmbH",
+   "catalog": "hetzner",
+   "purpose": "Dedicated servers running Transistor's self-hosted AI models for transcription and automated episode details",
+   "location": "Germany (EU)",
+   "from": "list",
+   "quote": "Hetzner Online GmbH Dedicated servers running Transistor's self-hosted AI models for transcription and automated episode details Germany (EU) Within EEA — no transfer",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment processing, subscription billing, and fraud prevention. Card data is handled by Stripe and never stored on Transistor servers.",
+   "location": "United States, Ireland",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment processing, subscription billing, and fraud prevention. Card data is handled by Stripe and never stored on Transistor servers. United States, Ireland EU-U.S. DPF, UK Extension, and Swiss-U.S. DPF certified; SCCs in vendor DPA",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc. (SendGrid)",
+   "catalog": "twilio",
+   "purpose": "Sending transactional and account email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc. (SendGrid) Sending transactional and account email United States EU-U.S. DPF, UK Extension, and Swiss-U.S. DPF certified; SCCs in vendor DPA",
+   "source": 1
+  },
+  {
+   "name": "Userlist, Inc.",
+   "purpose": "Sending onboarding messages",
+   "location": "United States",
+   "from": "list",
+   "quote": "Userlist, Inc. Sending onboarding messages United States SCCs in vendor DPA",
+   "source": 1
+  },
+  {
+   "name": "Crisp IM SAS",
+   "purpose": "Customer support ticketing and conversation history",
+   "location": "France (EU)",
+   "from": "list",
+   "quote": "Crisp IM SAS Customer support ticketing and conversation history France (EU) Within EEA — no transfer",
+   "source": 1
+  },
+  {
+   "name": "Conva Ventures Inc. (Fathom Analytics)",
+   "catalog": "fathom",
+   "purpose": "Product usage analytics",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Conva Ventures Inc. (Fathom Analytics) Product usage analytics Canada Adequacy decision (Canada)",
+   "source": 1
+  },
+  {
+   "name": "Honeybadger Industries LLC",
+   "catalog": "honeybadger",
+   "purpose": "Error and crash monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Honeybadger Industries LLC Error and crash monitoring United States SCCs in vendor DPA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://transistor.fm/subprocessors/"
+ }
+}

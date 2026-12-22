@@ -1,0 +1,47 @@
+{
+ "id": "novitaai",
+ "domain": "novita.ai",
+ "sources": [
+  {
+   "url": "https://novita.ai/",
+   "read": "2026-12-21",
+   "sha256": "1cd5b85cd5e5702f9c4089a64f7a475265e38723f9ff5268065e7c2f2071e202",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Access 200+ AI models through one API at low prices. Launch agent sandboxes in minutes on AI infrastructure for developers.",
+  "quote": "Access 200+ AI models through one API at low prices. Launch agent sandboxes in minutes on AI infrastructure for developers.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Launch agent sandboxes in minutes on AI infrastructure for developers.",
+  "quote": "Launch agent sandboxes in minutes on AI infrastructure for developers.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://novita.ai/",
+   "https://novita.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://novita.ai/",
+   "https://novita.ai/llms.txt",
+   "https://novita.ai/legal/privacy-policy",
+   "https://trust.novita.ai/",
+   "https://novita.ai/sitemap.xml",
+   "https://novita.ai/sitemap-page.xml",
+   "https://novita.ai/sitemap-llm-model.xml",
+   "https://novita.ai/sitemap-multimodal-model.xml",
+   "https://novita.ai/blog/sitemap.xml",
+   "https://docs.novita.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.novita.ai/"
+ }
+}

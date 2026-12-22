@@ -1,0 +1,84 @@
+{
+ "id": "unity",
+ "domain": "unity.com",
+ "sources": [
+  {
+   "url": "https://unity.com/",
+   "read": "2026-12-21",
+   "sha256": "b83de8914acf67ba91d678b2a56637a3e748f37d1d44ec76b9ecd10f53932250",
+   "how": "home"
+  },
+  {
+   "url": "https://unity.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "04a62606c0d02c2a6ef898ea4dd2e4302fae863e84ecae05dec32d7bec376eb8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Develop, deploy, and grow with Unity, the world’s leading 3D game engine. Build for all major platforms from mobile, to PC and console as well as XR, acquire players, monetize your game, and power industrial applications.",
+  "quote": "Develop, deploy, and grow with Unity, the world’s leading 3D game engine. Build for all major platforms from mobile, to PC and console as well as XR, acquire players, monetize your game, and power industrial applications.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unity.com/",
+   "https://unity.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unity.com/",
+   "https://unity.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud Platform (including Looker & Google Big Query where applicable)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services 1. Economy",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake 1.1. Player Engagement (Game Overrides, A/B Testing, and Push Notifications)",
+   "source": 1
+  },
+  {
+   "name": "Akamai",
+   "catalog": "akamai",
+   "from": "list",
+   "quote": "Akamai 1. Cloud Content Delivery",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Azure 1. Unity Version Control (formerly known as PlasticSCM)",
+   "source": 1
+  },
+  {
+   "name": "Logz.io",
+   "catalog": "logzio",
+   "from": "list",
+   "quote": "Logz.io 1. Matchmaker (includes Lobby and Relay)",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://unity.com/legal/subprocessors"
+ }
+}

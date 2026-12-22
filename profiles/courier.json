@@ -1,0 +1,141 @@
+{
+ "id": "courier",
+ "domain": "courier.com",
+ "sources": [
+  {
+   "url": "https://www.courier.com/",
+   "read": "2026-12-21",
+   "sha256": "0a9fb68adc6459cbdaf2ea485f5d66658a92c14c7a40f3d4a833f54d97b75452",
+   "how": "home"
+  },
+  {
+   "url": "https://www.courier.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "8c1ddf5d823987f5f6bb56322273335fbd2b55aa31be3f57586edab187cab1eb",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Courier is the customer messaging platform for humans and AI agents: email, SMS, push, in-app, and Slack notifications, with journeys and preferences built in.",
+  "quote": "Courier is the customer messaging platform for humans and AI agents: email, SMS, push, in-app, and Slack notifications, with journeys and preferences built in.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://courier.com/",
+   "https://www.courier.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://courier.com/",
+   "https://www.courier.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic (optional) LLM provider",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "Clickhouse Analytics",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog Application monitoring",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "Hubspot CRM",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI (optional) LLM provider",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry Application monitoring",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Data warehouse",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Payment processing",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio Analytics",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "from": "list",
+   "quote": "WorkOS (optional) SSO",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack & MS Teams Industries",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://security.courier.com/",
+  "subprocessors": "https://www.courier.com/subprocessors"
+ }
+}

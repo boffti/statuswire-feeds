@@ -1,0 +1,245 @@
+{
+ "id": "daily",
+ "domain": "daily.co",
+ "sources": [
+  {
+   "url": "https://www.daily.co/",
+   "read": "2026-12-21",
+   "sha256": "9c6c9be507078c2b714d24b5a34e809afce162a96f4ac5f456067e6801d04f89",
+   "how": "home"
+  },
+  {
+   "url": "https://www.daily.co/legal/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "204a97550ee12a3cfb57f1831c3120faced73a939314a28010c16dc220f1c753",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Daily is the team behind Pipecat. Ultra low latency, open source SDKs, and enterprise reliability since 2016.",
+  "quote": "Daily is the team behind Pipecat. Ultra low latency, open source SDKs, and enterprise reliability since 2016.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://daily.co/",
+   "https://www.daily.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://daily.co/",
+   "https://www.daily.co/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Cloud hosting provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "AWS Cloud hosting provider USA",
+   "source": 1
+  },
+  {
+   "name": "BigQuery",
+   "purpose": "Database for time-series data",
+   "location": "USA",
+   "from": "list",
+   "quote": "BigQuery Database for time-series data USA",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Network traversal",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare Network traversal USA",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "Transcription",
+   "location": "USA",
+   "from": "list",
+   "quote": "Deepgram Transcription USA",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data pipeline",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran Data pipeline USA",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "purpose": "Model inference",
+   "location": "USA",
+   "from": "list",
+   "quote": "Modal Model inference USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "LLM chat completions",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI LLM chat completions USA",
+   "source": 1
+  },
+  {
+   "name": "Oracle",
+   "purpose": "Cloud hosting provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Oracle Cloud hosting provider USA",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Application error monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sentry Application error monitoring USA",
+   "source": 1
+  },
+  {
+   "name": "SignalWire",
+   "purpose": "PSTN calling",
+   "location": "USA",
+   "from": "list",
+   "quote": "SignalWire PSTN calling USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe Payment processing USA",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Network traversal",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Network traversal USA",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "SSO authentication provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "WorkOS SSO authentication provider USA",
+   "source": 1
+  },
+  {
+   "name": "Clerk",
+   "catalog": "clerk",
+   "purpose": "User authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clerk User authentication USA",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "purpose": "Cloud compute provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Modal Cloud compute provider USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Customer support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic Customer support USA",
+   "source": 1
+  },
+  {
+   "name": "Mailchimp",
+   "purpose": "Email",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailchimp Email USA",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel",
+   "catalog": "mixpanel",
+   "purpose": "Website analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mixpanel Website analytics USA",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Voyage AI embeddings for customer support",
+   "location": "USA",
+   "from": "list",
+   "quote": "MongoDB Voyage AI embeddings for customer support USA",
+   "source": 1
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "purpose": "Customer support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Plain Customer support USA",
+   "source": 1
+  },
+  {
+   "name": "Posthog",
+   "catalog": "posthog",
+   "purpose": "Website analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Posthog Website analytics USA",
+   "source": 1
+  },
+  {
+   "name": "Render",
+   "catalog": "render",
+   "purpose": "Hosting and storage for customer support CRM",
+   "location": "USA",
+   "from": "list",
+   "quote": "Render Hosting and storage for customer support CRM USA",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "purpose": "Internal admin and debug tooling",
+   "location": "USA",
+   "from": "list",
+   "quote": "Retool Internal admin and debug tooling USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.daily.co/legal/sub-processors/"
+ }
+}

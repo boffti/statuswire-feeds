@@ -1,0 +1,130 @@
+{
+ "id": "redcanary",
+ "domain": "redcanary.com",
+ "moved": "zscaler.com",
+ "sources": [
+  {
+   "url": "https://www.zscaler.com/products-and-solutions/managed-detection-and-response",
+   "read": "2026-12-21",
+   "sha256": "1d0c49ee178635867fd6043082e75e4e9320fcbbca5732c21c394f0f9eff6ae5",
+   "how": "home"
+  },
+  {
+   "url": "https://www.zscaler.com/privacy-compliance/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "8fc81a6648bf69d3c2e81633a0ef84b5fe5922456f5bcc1cd87c7e972b6ac830",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Stop more threats faster with managed detection and response. Get 24/7 expert-led and AI-powered security operations without adding headcount.",
+  "quote": "Stop more threats faster with managed detection and response. Get 24/7 expert-led and AI-powered security operations without adding headcount.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redcanary.com/",
+   "https://www.zscaler.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://redcanary.com/",
+   "https://www.zscaler.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure)",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud Platform Hosting for certain features of Zscaler Digital Experience (ZDX), cloud infrastructure entitlement management (CIEM), IoT Discovery Report, Zscaler Breach Predictor, Data Security Posture Management (DSPM), Zscaler Network Observability, Zscaler Copilot, ZAgent, Risk360, and Zero Trust Browser",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Hosting for certain features of Zscaler Posture Control (ZPC), Asset Exposure Management,",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "from": "list",
+   "quote": "Databricks Hosting for certain features of Data Security Posture Management (DSPM)",
+   "source": 1
+  },
+  {
+   "name": "Momentum Labs, Inc.",
+   "from": "list",
+   "quote": "Momentum Labs, Inc. Improving customer support services",
+   "source": 1
+  },
+  {
+   "name": "Movate (formerly CSS Corp.",
+   "from": "list",
+   "quote": "Movate (formerly CSS Corp. dba SlashSupport)",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer support platform",
+   "source": 1
+  },
+  {
+   "name": "SendSafely, Inc",
+   "from": "list",
+   "quote": "SendSafely, Inc .",
+   "source": 1
+  },
+  {
+   "name": "theLoopsai, Inc.",
+   "from": "list",
+   "quote": "theLoopsai, Inc. Improving customer support services",
+   "source": 1
+  },
+  {
+   "name": "Have I Been Pwned",
+   "catalog": "haveibeenpwned",
+   "from": "list",
+   "quote": "Have I Been Pwned Email address breach detection and exposure monitoring for Zero Trust Browser",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Sendgrid (Twilio, Inc.)",
+   "source": 1
+  },
+  {
+   "name": "Functional Software",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Functional Software, Inc. d/b/a Sentry",
+   "source": 1
+  },
+  {
+   "name": "Splunk, Inc.",
+   "from": "list",
+   "quote": "Splunk, Inc. Infrastructure logging and metrics for MDR",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.zscaler.com/",
+  "subprocessors": "https://www.zscaler.com/privacy-compliance/subprocessors"
+ }
+}

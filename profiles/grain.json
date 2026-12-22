@@ -1,0 +1,39 @@
+{
+ "id": "grain",
+ "domain": "grain.com",
+ "sources": [
+  {
+   "url": "https://grain.com/",
+   "read": "2026-12-21",
+   "sha256": "d7b10789657c20fdf4d8aba4a436b7e13a13eba70d50331522cf316efac2b7ed",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Grain gives you accurate meeting summaries, account insights, and coaching suggestions in an easy-to-use product built for growing teams.",
+  "quote": "Grain gives you accurate meeting summaries, account insights, and coaching suggestions in an easy-to-use product built for growing teams.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Grain gives you accurate meeting summaries, account insights, and coaching suggestions in an easy-to-use product built for growing teams.",
+  "quote": "Grain gives you accurate meeting summaries, account insights, and coaching suggestions in an easy-to-use product built for growing teams.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://grain.com/",
+   "https://grain.com/llms.txt",
+   "https://grain.com/grain-subprocessors",
+   "https://grain.com/privacy",
+   "https://grain.com/security",
+   "https://grain.com/company"
+  ]
+ },
+ "lists": {}
+}

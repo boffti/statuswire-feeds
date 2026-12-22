@@ -1,0 +1,43 @@
+{
+ "id": "aha",
+ "domain": "aha.io",
+ "sources": [
+  {
+   "url": "https://www.aha.io/",
+   "read": "2026-12-21",
+   "sha256": "cf38c1dc9be56d148dd0918a146dda26260dc10419e9db282299eacfe4b2193b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Aha! is the world's #1 product management software. See why 1,000,000+ product builders trust us to build lovable products and be happy doing it.",
+  "quote": "Aha! is the world's #1 product management software. See why 1,000,000+ product builders trust us to build lovable products and be happy doing it.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://aha.io/",
+   "https://www.aha.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://aha.io/",
+   "https://www.aha.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://aha.io/",
+   "https://www.aha.io/llms.txt",
+   "https://www.aha.io/legal/privacy_policy",
+   "https://www.aha.io/support/roadmaps/account/security-and-system-requirements/sub-processors",
+   "https://www.aha.io/legal/security",
+   "https://www.aha.io/company/about"
+  ]
+ },
+ "lists": {}
+}

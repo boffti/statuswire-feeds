@@ -1,0 +1,47 @@
+{
+ "id": "postman",
+ "domain": "postman.com",
+ "sources": [
+  {
+   "url": "https://www.postman.com/",
+   "read": "2026-12-21",
+   "sha256": "aacf8e7efeab75edd32c449c42baae3e22d5613a9eff27f8b069d8aa16572074",
+   "how": "home"
+  },
+  {
+   "url": "https://www.postman.com/security/",
+   "read": "2026-12-21",
+   "sha256": "f107769a00bce64f2720d3f2e6a71942e86f26739ac4d48b81546a566693c52c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Move from development to production faster, with higher accuracy and fewer tokens. Context, simulation, and verification for every agent.",
+  "quote": "Move from development to production faster, with higher accuracy and fewer tokens. Context, simulation, and verification for every agent.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://postman.com/",
+   "https://www.postman.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://postman.com/",
+   "https://www.postman.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Our company's product data and backups are hosted on AWS servers in the EU and the U.S., which offer strong security and privacy-focused features.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

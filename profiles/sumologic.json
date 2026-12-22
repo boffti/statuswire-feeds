@@ -1,0 +1,74 @@
+{
+ "id": "sumologic",
+ "domain": "sumologic.com",
+ "sources": [
+  {
+   "url": "https://www.sumologic.com/",
+   "read": "2026-12-21",
+   "sha256": "8983be3299bac1e05b3ae2364d7e36ba413fd428b8e159781029a9c42d8cb3b2",
+   "how": "home"
+  },
+  {
+   "url": "https://www.sumologic.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "5beed241b3652561596bffa11f6fd6bcef31caf40ecbb906a99316fd0e25d031",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.sumologic.com/solutions/security/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "e2ab63c4d3e9aa8fe7636b95a90be80580a1b60b888259e3c5a0910a04af5eb9",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Sumo Logic provides best-in-class cloud monitoring, log management, SIEM tools, and real-time insights for web and SaaS based apps.",
+  "quote": "Sumo Logic provides best-in-class cloud monitoring, log management, SIEM tools, and real-time insights for web and SaaS based apps.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by mid-market to enterprise security and engineering teams managing complex, multi-cloud environments.",
+  "quote": "Trusted by mid-market to enterprise security and engineering teams managing complex, multi-cloud environments.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sumologic.com/",
+   "https://www.sumologic.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services, Inc.",
+   "location": "United States, European Union, and other countries or jurisdictions as selected",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Data Hosting Generative AI features and functionalities optional through AWS Bedrock United States, European Union, and other countries or jurisdictions as selected https://aws.amazon.com/",
+   "source": 2
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Salesforce, Inc.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer Support Ticketing System USA https://www.salesforce.com/",
+   "source": 2
+  },
+  {
+   "name": "Gainsight, Inc.",
+   "catalog": "gainsight",
+   "purpose": "Gainsight, Inc.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Gainsight, Inc. Customer Success Platform with genAI for communication utilizing their Staircase feature USA https://www.gainsight.com",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.sumologic.com/",
+  "subprocessors": "https://www.sumologic.com/solutions/security/subprocessors"
+ }
+}

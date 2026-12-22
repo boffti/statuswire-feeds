@@ -1,0 +1,57 @@
+{
+ "id": "grammarly",
+ "domain": "grammarly.com",
+ "sources": [
+  {
+   "url": "https://www.grammarly.com/",
+   "read": "2026-12-21",
+   "sha256": "cbf5efb0de2a7982f4e153fe38c4456cfe99a8e649884f31098c4b0bf53e2602",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Grammarly makes AI writing convenient. Work smarter with personalized AI guidance and text generation on any app or website.",
+  "quote": "Grammarly makes AI writing convenient. Work smarter with personalized AI guidance and text generation on any app or website.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://grammarly.com/",
+   "https://www.grammarly.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://grammarly.com/",
+   "https://www.grammarly.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://grammarly.com/",
+   "https://www.grammarly.com/llms.txt",
+   "https://www.grammarly.com/privacy-policy",
+   "https://www.grammarly.com/trust",
+   "https://www.grammarly.com/security",
+   "https://www.grammarly.com/about",
+   "https://www.grammarly.com/sitemap.xml",
+   "https://www.grammarly.com/blog/sitemap_index.xml",
+   "https://www.grammarly.com/f-pages.xml",
+   "https://www.grammarly.com/sitemap/c-pages.xml",
+   "https://www.grammarly.com/sitemap-es.xml",
+   "https://www.grammarly.com/sitemap-pt.xml",
+   "https://www.grammarly.com/sitemap-it.xml",
+   "https://www.grammarly.com/sitemap-fr.xml",
+   "https://www.grammarly.com/sitemap-de.xml",
+   "https://www.grammarly.com/sitemap-tr.xml",
+   "https://www.grammarly.com/sitemap-sv.xml",
+   "https://www.grammarly.com/sitemap-pl.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.grammarly.com/trust"
+ }
+}

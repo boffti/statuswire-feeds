@@ -1,0 +1,177 @@
+{
+ "id": "datadog",
+ "domain": "datadoghq.com",
+ "sources": [
+  {
+   "url": "https://www.datadoghq.com/",
+   "read": "2026-12-21",
+   "sha256": "2246522267f4479e0f6483c95e314c19acb9faf2f2ee46b7c7cc94b69f1a5c6e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.datadoghq.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "f456c5b976f464c4d325f9aafd89620cc3b3ddeaebc12525385424ebef6bd7b8",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "See metrics from all of your apps, tools & services in one place with Datadog’s cloud monitoring as a service solution. Try it for free.",
+  "quote": "See metrics from all of your apps, tools & services in one place with Datadog’s cloud monitoring as a service solution. Try it for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datadoghq.com/",
+   "https://www.datadoghq.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Infrastructure services",
+   "location": "United States Australia Italy Japan United Kingdom",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. United States Australia Italy Japan United Kingdom Infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC United States AI services",
+   "source": 1
+  },
+  {
+   "name": "Baseten Labs, Inc.",
+   "catalog": "baseten",
+   "purpose": "AI services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. United States AI services",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "purpose": "AI services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Databricks, Inc. United States AI services",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Infrastructure services Email and office applications",
+   "location": "United States Germany",
+   "from": "list",
+   "quote": "Google LLC United States Germany Infrastructure services Email and office applications",
+   "source": 1
+  },
+  {
+   "name": "Hyperdoc Inc.",
+   "purpose": "Meeting transcription and recording services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hyperdoc Inc. United States Meeting transcription and recording services",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Email and office applications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. United States Email and office applications",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure)",
+   "catalog": "azure",
+   "purpose": "Infrastructure services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure) United States Infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "Nebius, Inc.",
+   "purpose": "AI services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Nebius, Inc. United States AI services",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, LLC United States AI services",
+   "source": 1
+  },
+  {
+   "name": "Reversing Labs International GmbH",
+   "purpose": "Threat intelligence services",
+   "location": "Switzerland",
+   "from": "list",
+   "quote": "Reversing Labs International GmbH Switzerland Threat intelligence services",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. United States Customer support platform",
+   "source": 1
+  },
+  {
+   "name": "Together Computer, Inc.",
+   "purpose": "AI services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Together Computer, Inc. United States AI services",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Communication services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. United States Communication services",
+   "source": 1
+  },
+  {
+   "name": "Vonage Business, Inc.",
+   "purpose": "Communication services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vonage Business, Inc. United States Communication services",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Customer support platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk, Inc. United States Customer support platform",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.datadoghq.com/legal/subprocessors/"
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "id": "nextiva",
+ "domain": "nextiva.com",
+ "sources": [
+  {
+   "url": "https://www.nextiva.com/",
+   "read": "2026-12-21",
+   "sha256": "4ff8adcb4f36bdfa7983c98215a10a036d00a12ffb891858b535c3e0a539bee3",
+   "how": "home"
+  },
+  {
+   "url": "https://www.nextiva.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "47f6efee1c184045458edd79a5b0e351e0303938e04dc525200b7efe68acec0d",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.nextiva.com/privacy-policy.html?doc=06",
+   "read": "2026-12-21",
+   "sha256": "3c22a58aa8135424c4f4be4be73749a824c95c1aabedbfcd75b67c66856ebe8f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Nextiva is the best customer experience platform to optimize every customer journey. Business phone, contact center, AI receptionist, and unified CX in one.",
+  "quote": "Nextiva is the best customer experience platform to optimize every customer journey. Business phone, contact center, AI receptionist, and unified CX in one.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Nextiva provides business communication and customer experience software for small businesses and enterprises.",
+  "quote": "Nextiva provides business communication and customer experience software for small businesses and enterprises.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nextiva.com/",
+   "https://www.nextiva.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Adobe",
+   "purpose": "eSignatures",
+   "location": "United States",
+   "from": "list",
+   "quote": "Adobe 345 Park Avenue San Jose, CA 95110-2704 eSignatures United States",
+   "source": 2
+  },
+  {
+   "name": "Akixi",
+   "purpose": "Call center reporting and integration for customers",
+   "location": "United States",
+   "from": "list",
+   "quote": "Akixi Churchill Court 3 Manor Royal Crawley, West Sussex RH10 9LU United Kingdom Call center reporting and integration for customers United States",
+   "source": 2
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Project Management, Content Management, IT Service Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian 350 Bush Street, Floor 13 San Francisco, CA 94104 Project Management, Content Management, IT Service Management United States",
+   "source": 2
+  },
+  {
+   "name": "Automattic",
+   "purpose": "External marketing website which may gather sales leads.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Automattic 60 29th Street #343 San Francisco, CA 94110-4929 External marketing website which may gather sales leads. United States",
+   "source": 2
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Application and Cloud Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "AWS 410 Terry Avenue North Seattle, WA 98109-5210 Application and Cloud Hosting United States",
+   "source": 2
+  },
+  {
+   "name": "Axacore (Scrypt) (CTS)",
+   "purpose": "vFAX Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Axacore (Scrypt) (CTS) 8885 Rio San Diego Dr San Diego, CA 921081 vFAX Services United States",
+   "source": 2
+  },
+  {
+   "name": "Bambora",
+   "purpose": "Payment Gateway",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Bambora #200-1675 Douglas Street Victoria BC, Canada, V8W 2K4 Payment Gateway Canada",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content Delivery Network, Web Application Firewall",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare 101 Townsend St. San Francisco, CA 94107 Content Delivery Network, Web Application Firewall United States",
+   "source": 2
+  },
+  {
+   "name": "Conga (Appextremes LLC dba Conga)",
+   "catalog": "conga",
+   "purpose": "Contract management system",
+   "location": "United States",
+   "from": "list",
+   "quote": "Conga (Appextremes LLC dba Conga) 13699 Via Varra Broomfield, CO 80020 Contract management system United States",
+   "source": 2
+  },
+  {
+   "name": "Customers.ai",
+   "purpose": "Direct email marketing and lead generation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customers.ai 855 Boylston St, Suite 1000 Boston, MA 02116 Direct email marketing and lead generation United States",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Web and Application service and performance monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog 620 8th Ave 45th Floor New York, NY 10018 Web and Application service and performance monitoring United States",
+   "source": 2
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "Transcriptions of call recordings and real-time calls.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Deepgram 548 Market St, Suite 25104 San Francisco, CA 94104 Transcriptions of call recordings and real-time calls. United States",
+   "source": 2
+  },
+  {
+   "name": "Defmacro Software (ClearTax)",
+   "purpose": "E invoice and e-way bills, Tax filings",
+   "location": "India",
+   "from": "list",
+   "quote": "Defmacro Software (ClearTax) 23, 24 AMR Tech Park, Block 1, First Floor, AMR Tech Park Internal Rd Hongasandra, Bengaluru, Karnataka 560068 India E invoice and e-way bills, Tax filings India",
+   "source": 2
+  },
+  {
+   "name": "Dstny",
+   "purpose": "Teams voice integration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Dstny Rue des Colonies 11 1000 Brussels Belgium Teams voice integration United States",
+   "source": 2
+  },
+  {
+   "name": "Five9",
+   "purpose": "Call center software which Nextiva resells",
+   "location": "United States",
+   "from": "list",
+   "quote": "Five9 4000 Executive Pkwy, Suite 400, San Ramon, CA 94583 Call center software which Nextiva resells United States",
+   "source": 2
+  },
+  {
+   "name": "Google",
+   "purpose": "Application and Cloud Hosting; AI API services",
+   "location": "United States, Canada, UK, Spain",
+   "from": "list",
+   "quote": "Google 1600 Amphitheatre Parkway Mountain View, CA 94043 Application and Cloud Hosting; AI API services United States, Canada, UK, Spain",
+   "source": 2
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Lead generation and quote management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hubspot 2 Canal Park Cambridge, MA 0214 Lead generation and quote management United States",
+   "source": 2
+  },
+  {
+   "name": "Impartner",
+   "purpose": "Partner management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Impartner 10619 South Jordan Gateway, Suite 200 South Jordan, UT 84095 Partner management United States",
+   "source": 2
+  },
+  {
+   "name": "Kakapo Systems",
+   "purpose": "Nextiva resells the Unity application for User, Reception, Call Center Agent & Supervisor Dashboards, Call Center Wallboard",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kakapo Systems International House, 36-38 Cornhill London, EC3V 3NG United Kingdom Nextiva resells the Unity application for User, Reception, Call Center Agent & Supervisor Dashboards, Call Center Wallboard United States",
+   "source": 2
+  },
+  {
+   "name": "LinkedIn Corporation",
+   "catalog": "linkedin",
+   "purpose": "Sales lead investigation",
+   "location": "United States",
+   "from": "list",
+   "quote": "LinkedIn Corporation 1000 West Maude Avenue Sunnyvale, CA 94085 Sales lead investigation United States",
+   "source": 2
+  },
+  {
+   "name": "LivePerson (Tenfold)",
+   "purpose": "Call recording and integration with Salesforce for customers",
+   "location": "United States",
+   "from": "list",
+   "quote": "LivePerson (Tenfold) 1204 Nueces St Austin, TX 78701 Call recording and integration with Salesforce for customers United States",
+   "source": 2
+  },
+  {
+   "name": "Lusha",
+   "catalog": "lusha",
+   "purpose": "Sales and Marketing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Lusha 800 Boylston St. Suite 1410 Boston, MA 02199 Sales and Marketing United States",
+   "source": 2
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Email, file storage, collaboration, AI API Services, cloud hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft One Microsoft Redmond, WA 98052 Email, file storage, collaboration, AI API Services, cloud hosting United States",
+   "source": 2
+  },
+  {
+   "name": "Mimecast",
+   "purpose": "Email security services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mimecast 191 Spring Street Lexington, MA 02421 Email security services United States",
+   "source": 2
+  },
+  {
+   "name": "Mondago Ltd.",
+   "purpose": "Nextiva resells the Go Integrator software",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mondago Ltd. 8147 East Evans Road, Suite 6 Scottsdale, AZ 85260 Nextiva resells the Go Integrator software United States",
+   "source": 2
+  },
+  {
+   "name": "Moneris",
+   "purpose": "Payment Gateway",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Moneris 3300 Bloor Street West Toronto, ON, Canada M8X 2X2 Payment Gateway Canada",
+   "source": 2
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Database Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB 1633 Broadway, 38th Floor New York, NY 10019 Database Services United States",
+   "source": 2
+  },
+  {
+   "name": "Mutare",
+   "purpose": "Voicemail to text/email transcription",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mutare 2325 Hicks Road Rolling Meadows, IL 60008 Voicemail to text/email transcription United States",
+   "source": 2
+  },
+  {
+   "name": "Network Merchants",
+   "purpose": "Payment Gateway",
+   "location": "United States",
+   "from": "list",
+   "quote": "Network Merchants 1833 Victory Blvd Glendale, CA, 91201-2557 Payment Gateway United States",
+   "source": 2
+  },
+  {
+   "name": "Newo.ai",
+   "purpose": "AI generated voice services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Newo.ai 2261 Market Street, Suite 5263 San Francisco, CA 94114 AI generated voice services United States",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Analysis of customer interactions",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI 3180 18th Street San Francisco, CA 94110 Analysis of customer interactions United States",
+   "source": 2
+  },
+  {
+   "name": "Oracle",
+   "purpose": "Accounting and Billing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Oracle 500 Oracle Parkway Redwood Shores, CA Accounting and Billing United States",
+   "source": 2
+  },
+  {
+   "name": "Outreach.io",
+   "purpose": "Sales workflow automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Outreach.io 333 Elliott Ave W #500 Seattle, WA 98119 Sales workflow automation United States",
+   "source": 2
+  },
+  {
+   "name": "Paubox",
+   "catalog": "paubox",
+   "purpose": "HIPAA-compliant email gateway",
+   "location": "United States",
+   "from": "list",
+   "quote": "Paubox 5 3rd St San Francisco, CA 94103 HIPAA-compliant email gateway United States",
+   "source": 2
+  },
+  {
+   "name": "Payscout",
+   "purpose": "Payment Gateway",
+   "location": "United States",
+   "from": "list",
+   "quote": "Payscout 5900 Sepulveda Blvd, Ste 360 Sherman Oaks, CA 91411 Payment Gateway United States",
+   "source": 2
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "Application analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo 150 Fayetteville St. Raleigh, NC 27601 Application analytics United States",
+   "source": 2
+  },
+  {
+   "name": "Redsys",
+   "purpose": "Payment Gateway",
+   "location": "Spain",
+   "from": "list",
+   "quote": "Redsys Calle Francisco Sancha, 12 28034 Madrid Spain Payment Gateway Spain",
+   "source": 2
+  },
+  {
+   "name": "Responsive",
+   "purpose": "Customer contact information",
+   "location": "United States",
+   "from": "list",
+   "quote": "Responsive CFive Cowboys Way, Suite 300 Frisco, Texas 75034 Customer contact information United States",
+   "source": 2
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer Relationship Management System, Collaboration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. One Market Street San Francisco, CA 94105 Customer Relationship Management System, Collaboration United States",
+   "source": 2
+  },
+  {
+   "name": "SignalHire",
+   "purpose": "Marketing tool",
+   "location": "Poland",
+   "from": "list",
+   "quote": "SignalHire ZŁOTA Street, No. 75A, Loc. 7 00-819 WARSZAWA POLAND Marketing tool Poland",
+   "source": 2
+  },
+  {
+   "name": "SimpleWAN",
+   "purpose": "On-premises SD-WAN routers for phones",
+   "location": "United States",
+   "from": "list",
+   "quote": "SimpleWAN 1115 W Deer Valley Rd, Suite 4 Phoenix, AZ 85027 On-premises SD-WAN routers for phones United States",
+   "source": 2
+  },
+  {
+   "name": "Sinch",
+   "catalog": "sinch",
+   "purpose": "US SMS messaging and voice services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sinch One Alliance Center 3500 Lenox Road NE, Suite #1875 Atlanta, GA 30320 US SMS messaging and voice services United States",
+   "source": 2
+  },
+  {
+   "name": "SnapEngage",
+   "purpose": "Web site chat functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "SnapEngage 5005 Lyndon B Johnson Freeway, Suite 850 Dallas, TX 75244 Web site chat functionality United States",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe 185 Berry St #550 San Francisco, CA 94107 Payment Processor United States",
+   "source": 2
+  },
+  {
+   "name": "Surface Labs",
+   "purpose": "Sales leads workflow management and web forms on https://www.nextiva.com",
+   "location": "United States",
+   "from": "list",
+   "quote": "Surface Labs 636 20th St San Francisco California 94107 Sales leads workflow management and web forms on https://www.nextiva.com United States",
+   "source": 2
+  },
+  {
+   "name": "Totango",
+   "catalog": "totango",
+   "purpose": "Customer onboarding and sentiment analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "Totango 1 Twin Dolphin Dr Redwood City, CA 94065 Customer onboarding and sentiment analysis United States",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Email Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio 375 Beale Street Suite 300 San Francisco, CA 94105 Email Service Provider United States",
+   "source": 2
+  },
+  {
+   "name": "Worldpay, LLC",
+   "purpose": "Payment Processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Worldpay, LLC 8500 Governors Hill Drive Cincinnati, OH 45249 Payment Processor United States",
+   "source": 2
+  },
+  {
+   "name": "ZeroBounce",
+   "purpose": "Email address verification",
+   "location": "United States",
+   "from": "list",
+   "quote": "ZeroBounce 10 E Yanonali St Santa Barbara, CA 93101 Email address verification United States",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.nextiva.com/",
+  "subprocessors": "https://www.nextiva.com/privacy-policy.html?doc=06"
+ }
+}

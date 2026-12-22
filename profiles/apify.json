@@ -1,0 +1,61 @@
+{
+ "id": "apify",
+ "domain": "apify.com",
+ "sources": [
+  {
+   "url": "https://apify.com/",
+   "read": "2026-12-21",
+   "sha256": "6e909829940149d3401087ad0f4d167533f3d3cd3065e63132126537d2a682c9",
+   "how": "home"
+  },
+  {
+   "url": "https://apify.com/accountable_eel/vendor-policy-and-subprocessor-change-monitor",
+   "read": "2026-12-21",
+   "sha256": "3dcbc8f0c8ada51f45b766f17eeddfa1ac7bc02ac9c7fbe450bdbf90fe051273",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+  "quote": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apify.com/",
+   "https://apify.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Limited",
+   "from": "list",
+   "quote": "Limited permissions",
+   "source": 1
+  },
+  {
+   "name": "Clay",
+   "catalog": "clay",
+   "from": "list",
+   "quote": "Clay. Add an \"HTTP API\" column: Method POST , URL https://api.apify.com/v2/acts/accountable_eel~vendor-policy-and-subprocessor-change-monitor/run-sync-get-dataset-items?token=<YOUR_TOKEN> , Body {\"vendors\":[\"{{policy page}}\"]} , mapping the row's policy page into the vendors array.",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn",
+   "catalog": "linkedin",
+   "from": "list",
+   "quote": "LinkedIn Ads Checker: Is a Company Running LinkedIn Ads?",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.apify.com/",
+  "subprocessors": "https://apify.com/accountable_eel/vendor-policy-and-subprocessor-change-monitor"
+ }
+}

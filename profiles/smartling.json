@@ -1,0 +1,48 @@
+{
+ "id": "smartling",
+ "domain": "smartling.com",
+ "sources": [
+  {
+   "url": "https://www.smartling.com/",
+   "read": "2026-12-21",
+   "sha256": "7bbbf4eb84c65c78c109434fb8e956c0ff579a12daaa5c7fbedd849e864a3535",
+   "how": "home"
+  },
+  {
+   "url": "https://www.smartling.com/hubfs/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "39a50f4eca8170c1c6c7a15bf9aa9de85aeade97941f631fa548c1a597ae37d3",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Smartling connects your brand with customers around the globe. Translate, automate & manage your content across platforms with real-time analytics.",
+  "quote": "Smartling connects your brand with customers around the globe. Translate, automate & manage your content across platforms with real-time analytics.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Smartling is a cloud-based translation management system (TMS) and language services provider that helps enterprises translate and localize websites, software, marketing content, and support content.",
+  "quote": "Smartling is a cloud-based translation management system (TMS) and language services provider that helps enterprises translate and localize websites, software, marketing content, and support content.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://smartling.com/",
+   "https://www.smartling.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://smartling.com/",
+   "https://www.smartling.com/llms.txt",
+   "https://www.smartling.com/legal/",
+   "https://www.smartling.com/privacy/",
+   "https://www.smartling.com/security",
+   "https://www.smartling.com/about-us",
+   "https://www.smartling.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

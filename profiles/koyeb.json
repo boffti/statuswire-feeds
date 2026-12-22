@@ -1,0 +1,44 @@
+{
+ "id": "koyeb",
+ "domain": "koyeb.com",
+ "sources": [
+  {
+   "url": "https://www.koyeb.com/",
+   "read": "2026-12-21",
+   "sha256": "a60d63f9f77970e3ecc63b44d0c72a2247ece00a8b4960ab6780762f2eb69613",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Deploy intensive applications across GPUs, CPUs, and Accelerators in minutes - scale in 50+ locations.",
+  "quote": "Deploy intensive applications across GPUs, CPUs, and Accelerators in minutes - scale in 50+ locations.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://koyeb.com/",
+   "https://www.koyeb.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://koyeb.com/",
+   "https://www.koyeb.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://koyeb.com/",
+   "https://www.koyeb.com/llms.txt",
+   "https://www.koyeb.com/docs/legal/data-processing-agreement",
+   "https://www.koyeb.com/about",
+   "https://www.koyeb.com/sitemap.xml",
+   "https://www.koyeb.com/docs/sitemap.xml",
+   "https://www.koyeb.com/sitemap/www.xml"
+  ]
+ },
+ "lists": {}
+}

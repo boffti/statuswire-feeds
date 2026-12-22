@@ -1,0 +1,294 @@
+{
+ "id": "blacksmith",
+ "domain": "blacksmith.sh",
+ "sources": [
+  {
+   "url": "https://www.blacksmith.sh/",
+   "read": "2026-12-21",
+   "sha256": "2651ae1878e2ade84e26a8b92fdddec66fc11ada737d2e39507d0de2055d9717",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.blacksmith.sh/about/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "23a5399b62f9a3b00cee934338011f1d54bef4f78bda4313288917027fad7daa",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, build Docker images 40x faster, and eliminate queue times. Start free today.",
+  "quote": "Speed up your GitHub actions with Blacksmith. Run CI/CD 2x faster, download caches 4x faster, build Docker images 40x faster, and eliminate queue times. Start free today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://blacksmith.sh/",
+   "https://www.blacksmith.sh/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://blacksmith.sh/",
+   "https://www.blacksmith.sh/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Features",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic PBC AI Features AI model provider United States",
+   "source": 1
+  },
+  {
+   "name": "BaseTen Labs, Inc.",
+   "purpose": "AI Features",
+   "location": "United States",
+   "from": "list",
+   "quote": "BaseTen Labs, Inc. AI Features AI model provider United States",
+   "source": 1
+  },
+  {
+   "name": "Fireworks AI, Inc.",
+   "catalog": "fireworksai",
+   "purpose": "AI Features",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fireworks AI, Inc. AI Features AI model provider United States",
+   "source": 1
+  },
+  {
+   "name": "Grok, Inc. (xAI)",
+   "catalog": "xai",
+   "purpose": "AI Features",
+   "location": "United States",
+   "from": "list",
+   "quote": "Grok, Inc. (xAI) AI Features AI model provider United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI Foundation",
+   "catalog": "openai",
+   "purpose": "AI Features",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Foundation AI Features AI model provider United States",
+   "source": 1
+  },
+  {
+   "name": "Mistral AI SAS",
+   "catalog": "mistral",
+   "purpose": "AI Features",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Mistral AI SAS AI Features AI model provider European Union",
+   "source": 1
+  },
+  {
+   "name": "Daytona Platforms Inc.",
+   "purpose": "AI Features",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Daytona Platforms Inc. AI Features Sandbox environments European Union",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer Inc.",
+   "purpose": "AI Features",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Turbopuffer Inc. AI Features Embedding vector storage European Union",
+   "source": 1
+  },
+  {
+   "name": "Braintrust Data, Inc.",
+   "catalog": "braintrust",
+   "purpose": "AI Features",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Braintrust Data, Inc. AI Features LLM-trace observability European Union",
+   "source": 1
+  },
+  {
+   "name": "Functional Software Inc (Sentry)",
+   "catalog": "sentry",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software Inc (Sentry) All services Error monitoring and crash reporting United States",
+   "source": 1
+  },
+  {
+   "name": "Axiom, Inc.",
+   "catalog": "axiom",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Axiom, Inc. All services Logging and metrics United States",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc.",
+   "catalog": "posthog",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog, Inc. All services Product analytics, feature flags United States",
+   "source": 1
+  },
+  {
+   "name": "Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "All services",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Vercel Inc. All services Frontend hosting and edge delivery European Union",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs, Inc.",
+   "catalog": "pylon",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. All services Customer service and technical support United States",
+   "source": 1
+  },
+  {
+   "name": "Plus Five Five, Inc. (Resend)",
+   "catalog": "resend",
+   "purpose": "All services",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Plus Five Five, Inc. (Resend) All services Outbound email European Union",
+   "source": 1
+  },
+  {
+   "name": "Astrodon Corporation (Loops)",
+   "catalog": "loops",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Astrodon Corporation (Loops) All services Outbound email United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "All services",
+   "location": "United States, European Union",
+   "from": "list",
+   "quote": "Cloudflare, Inc. All services DNS and object storage United States, European Union",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "All services",
+   "location": "United States, European Union",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. All services Cloud hosting United States, European Union",
+   "source": 1
+  },
+  {
+   "name": "PlanetScale, Inc.",
+   "catalog": "planetscale",
+   "purpose": "All services",
+   "location": "United States, European Union, United Kingdom",
+   "from": "list",
+   "quote": "PlanetScale, Inc. All services Application database hosting United States, European Union, United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "All services",
+   "location": "United States, European Union",
+   "from": "list",
+   "quote": "ClickHouse, Inc. All services Observability and analytics database hosting United States, European Union",
+   "source": 1
+  },
+  {
+   "name": "WorkOS, Inc.",
+   "catalog": "workos",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS, Inc. All services User authentication (SSO) United States",
+   "source": 1
+  },
+  {
+   "name": "PhoenixNAP LLC",
+   "purpose": "All services",
+   "location": "United States, European Union",
+   "from": "list",
+   "quote": "PhoenixNAP LLC All services Datacenter provider United States, European Union",
+   "source": 1
+  },
+  {
+   "name": "Hetzner Online GmbH",
+   "catalog": "hetzner",
+   "purpose": "All services",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Hetzner Online GmbH All services Datacenter provider European Union",
+   "source": 1
+  },
+  {
+   "name": "Summit Hosting LLC",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Summit Hosting LLC All services Datacenter provider United States",
+   "source": 1
+  },
+  {
+   "name": "Megaport (Latitude.sh)",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Megaport (Latitude.sh) All services Datacenter provider United States",
+   "source": 1
+  },
+  {
+   "name": "MacWeb",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "MacWeb All services Datacenter provider United States",
+   "source": 1
+  },
+  {
+   "name": "MacStadium",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "MacStadium All services Datacenter provider United States",
+   "source": 1
+  },
+  {
+   "name": "Rackspace Technology, Inc.",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rackspace Technology, Inc. All services Datacenter provider United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce (Slack)",
+   "catalog": "salesforce",
+   "purpose": "All services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce (Slack) All services Collaboration; customer service and technical support United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://docs.blacksmith.sh/about/sub-processors"
+ }
+}

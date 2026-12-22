@@ -1,0 +1,45 @@
+{
+ "id": "dropboxsign",
+ "domain": "hellosign.com",
+ "moved": "sign.dropbox.com",
+ "sources": [
+  {
+   "url": "https://sign.dropbox.com/",
+   "read": "2026-12-21",
+   "sha256": "baeb6fc64a0e7829a1a4efa08b0cbd17109c05e351ceda49820caf0a16a76923",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Dropbox Sign (formerly HelloSign) is the easiest way to send, receive and manage legally binding electronic signatures. Try it free!",
+  "quote": "Dropbox Sign (formerly HelloSign) is the easiest way to send, receive and manage legally binding electronic signatures. Try it free!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hellosign.com/",
+   "https://sign.dropbox.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hellosign.com/",
+   "https://sign.dropbox.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hellosign.com/",
+   "https://sign.dropbox.com/llms.txt",
+   "https://sign.dropbox.com/about/privacy",
+   "https://sign.dropbox.com/trust",
+   "https://sign.dropbox.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://sign.dropbox.com/trust"
+ }
+}

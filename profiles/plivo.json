@@ -1,0 +1,398 @@
+{
+ "id": "plivo",
+ "domain": "plivo.com",
+ "sources": [
+  {
+   "url": "https://www.plivo.com/",
+   "read": "2026-12-21",
+   "sha256": "dd30d690826f051481afd039d5785d923147c30af6f08d1f84e290f0eb7fb8d1",
+   "how": "home"
+  },
+  {
+   "url": "https://www.plivo.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "fd89694f903ba36e18173dce83d7ff4c1e3a781c690d073b946b20593a898883",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Give your AI agents a human voice with Koyal text to speech, hear callers with Mayna speech to text, and put both on a real phone call with Plivo telephony.",
+  "quote": "Give your AI agents a human voice with Koyal text to speech, hear callers with Mayna speech to text, and put both on a real phone call with Plivo telephony.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://plivo.com/",
+   "https://www.plivo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://plivo.com/",
+   "https://www.plivo.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Platform Services Provide our cloud infrastructure environment and storage of our customer data USA Product",
+   "source": 1
+  },
+  {
+   "name": "Stripe Inc",
+   "catalog": "stripe",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe Inc Platform Services Payment partner who enables customers to make payments and us to receive payments USA Product",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk, Inc. Platform Services Customer Support and Troubleshooting USA Product",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com Inc.",
+   "catalog": "salesforce",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce.com Inc. Platform Services Customer Relationship Management USA Product",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailgun Platform Services Email Delivery Service for Businesses USA Product",
+   "source": 1
+  },
+  {
+   "name": "Zapier, Inc.",
+   "catalog": "zapier",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zapier, Inc. Platform Services To automate certain process with our applications USA Product",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Platform Services Workplace communications platform & Customer support USA Product",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "PostHog Platform Services Feature Flags & Product analytics USA Product",
+   "source": 1
+  },
+  {
+   "name": "Open AI",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Open AI Platform Services Application AI functionality USA Product",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Deepgram Platform Services Transcription Services USA Product",
+   "source": 1
+  },
+  {
+   "name": "Cerebras",
+   "catalog": "cerebras",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cerebras Platform Services Application AI functionality USA Product",
+   "source": 1
+  },
+  {
+   "name": "Groq",
+   "catalog": "groq",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Groq Platform Services Application AI functionality USA Product",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Platform Services Google Cloud Messaging (GCM) - Mobile SDK notifications for Android - Send push notifications. USA Product",
+   "source": 1
+  },
+  {
+   "name": "Apple, Inc.",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Apple, Inc. Platform Services Apple Push Notification Service (APNS) - Mobile SDK notifications for iOS - Send push notifications. USA Product",
+   "source": 1
+  },
+  {
+   "name": "Redis Labs",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Redis Labs Platform Services Caching provider USA Product",
+   "source": 1
+  },
+  {
+   "name": "Grok, Perplexity",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Grok, Perplexity Platform Services Messaging Compliance and Classification USA Product",
+   "source": 1
+  },
+  {
+   "name": "Meta",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Meta Platform Services WhatsApp Cloud API provider USA Product",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Platform Services Speech Recognition USA Product",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Platform Services Cloud-based SSO Authentication USA Product",
+   "source": 1
+  },
+  {
+   "name": "PubNub Inc.",
+   "catalog": "pubnub",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "PubNub Inc. Platform Services Real-time notifications USA Product",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sentry Platform Services Crash & Error Monitoring USA Product",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Platform Services Email Management USA Product",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Platform Services Application AI functionality USA Product",
+   "source": 1
+  },
+  {
+   "name": "Altinity Inc.",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Altinity Inc. Platform Services Managed database for analytics service USA Product",
+   "source": 1
+  },
+  {
+   "name": "Altinity Inc.",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Altinity Inc. Platform Services ClickHouse Data Warehouse USA Product",
+   "source": 1
+  },
+  {
+   "name": "Explo",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Explo Platform Services Analytical report generation USA Product",
+   "source": 1
+  },
+  {
+   "name": "Jitsu Inc.",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Jitsu Inc. Platform Services Customer Data Integration USA Product",
+   "source": 1
+  },
+  {
+   "name": "Shopify",
+   "catalog": "shopify",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Shopify Platform Services Marketplace Integration via OAuth Token Authentication. USA Product",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "ClickHouse Platform Services Data Warehouse USA Product",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs, Cartesia, Rime",
+   "catalog": "elevenlabs",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "ElevenLabs, Cartesia, Rime Platform Services AI-enabled audio generation functionality USA Product",
+   "source": 1
+  },
+  {
+   "name": "FireCrawl",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "FireCrawl Platform Services Web crawling and content retrieval to support Retrieval-Augmented Generation (RAG) systems. USA Product",
+   "source": 1
+  },
+  {
+   "name": "PunHub",
+   "purpose": "Platform Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "PunHub Platform Services Application Functionality USA Product",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com Inc.",
+   "catalog": "salesforce",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce.com Inc. Plivo Website(s) Lead Management USA Website",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn Sales Navigator",
+   "catalog": "linkedin",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "LinkedIn Sales Navigator Plivo Website(s) Communication tool for prospects USA Website",
+   "source": 1
+  },
+  {
+   "name": "Clearbit, Inc.",
+   "catalog": "clearbit",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clearbit, Inc. Plivo Website(s) Provides data enrichment on marketing leads USA Website",
+   "source": 1
+  },
+  {
+   "name": "Cookie Bot",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cookie Bot Plivo Website(s) Data collection consent USA Website",
+   "source": 1
+  },
+  {
+   "name": "HubSpot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "HubSpot, Inc. Plivo Website(s) Marketing automation tool USA Website",
+   "source": 1
+  },
+  {
+   "name": "Google, Meta & LinkedIn Ads",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google, Meta & LinkedIn Ads Plivo Website(s) Advertising service USA Website",
+   "source": 1
+  },
+  {
+   "name": "Google Analytics & Hot Jar",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Analytics & Hot Jar Plivo Website(s) Website analytics USA Website",
+   "source": 1
+  },
+  {
+   "name": "IP Info",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "IP Info Plivo Website(s) IP address lookup USA Website",
+   "source": 1
+  },
+  {
+   "name": "RB2B",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "RB2B Plivo Website(s) Sales Enablement Platform USA Website",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Plivo Website(s)",
+   "location": "USA",
+   "from": "list",
+   "quote": "PostHog Plivo Website(s) Web Analytics USA Website",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.plivo.com/legal/subprocessors/"
+ }
+}

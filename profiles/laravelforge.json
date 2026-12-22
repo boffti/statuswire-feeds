@@ -1,0 +1,42 @@
+{
+ "id": "laravelforge",
+ "domain": "laravel.com",
+ "sources": [
+  {
+   "url": "https://laravel.com/",
+   "read": "2026-12-21",
+   "sha256": "02a4fa0362d672bd2d3175a0470472d838b84d166a092d2a45ca722d0269d576",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Laravel operates Laravel Cloud, a fully managed app platform, and builds the open-source Laravel Rust, Laravel Go, Laravel PHP, and Inertia frameworks.",
+  "quote": "Laravel operates Laravel Cloud, a fully managed app platform, and builds the open-source Laravel Rust, Laravel Go, Laravel PHP, and Inertia frameworks.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://laravel.com/",
+   "https://laravel.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://laravel.com/",
+   "https://laravel.com/llms.txt",
+   "https://laravel.com/legal",
+   "https://trust.laravel.com/",
+   "https://trust.laravel.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.laravel.com/"
+ }
+}

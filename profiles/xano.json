@@ -1,0 +1,41 @@
+{
+ "id": "xano",
+ "domain": "xano.com",
+ "sources": [
+  {
+   "url": "https://www.xano.com/",
+   "read": "2026-12-21",
+   "sha256": "807c5465202858f0f5f8575194aeb8a5b900bb8fb02c5e2494e4058bc33c9f70",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Xano is the backend development platform for AI-built software. Build for free, stay in control of your code and data, and deploy on managed infrastructure.",
+  "quote": "Xano is the backend development platform for AI-built software. Build for free, stay in control of your code and data, and deploy on managed infrastructure.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xano.com/",
+   "https://www.xano.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://xano.com/",
+   "https://www.xano.com/llms.txt",
+   "https://docs.xano.com/legal/privacy-notice",
+   "https://docs.xano.com/legal/xano-subprocessors",
+   "https://www.xano.com/security/",
+   "https://www.xano.com/about/"
+  ]
+ },
+ "lists": {}
+}

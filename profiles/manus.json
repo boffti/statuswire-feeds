@@ -1,0 +1,56 @@
+{
+ "id": "manus",
+ "domain": "manus.im",
+ "sources": [
+  {
+   "url": "https://manus.im/",
+   "read": "2026-12-21",
+   "sha256": "43085bcaa509480b6a7426b3c379571fbca73ee21175c68a22cd312767c657da",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Manus is the action engine that goes beyond answers to execute tasks, automate workflows, and extend your human reach.",
+  "quote": "Manus is the action engine that goes beyond answers to execute tasks, automate workflows, and extend your human reach.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://manus.im/",
+   "https://manus.im/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://manus.im/",
+   "https://manus.im/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://manus.im/",
+   "https://manus.im/llms.txt",
+   "https://manus.im/privacy",
+   "https://trust.manus.im/",
+   "https://manus.im/about",
+   "https://events.manus.im/sitemap.xml",
+   "https://manus.im/ar/sitemap.xml",
+   "https://manus.im/id/sitemap.xml",
+   "https://manus.im/cs/sitemap.xml",
+   "https://manus.im/de/sitemap.xml",
+   "https://manus.im/sitemap.xml",
+   "https://manus.im/es/sitemap.xml",
+   "https://manus.im/es-419/sitemap.xml",
+   "https://manus.im/zh-tw/sitemap.xml",
+   "https://manus.im/zh-hk/sitemap.xml",
+   "https://manus.im/fr/sitemap.xml",
+   "https://manus.im/ko/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.manus.im/"
+ }
+}

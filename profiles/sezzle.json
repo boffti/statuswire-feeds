@@ -1,0 +1,42 @@
+{
+ "id": "sezzle",
+ "domain": "sezzle.com",
+ "sources": [
+  {
+   "url": "https://sezzle.com/",
+   "read": "2026-12-21",
+   "sha256": "840c6841c2292bf337801b4df1452e7ee594aeed34e3718d527ff4b06ee05ccf",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Sezzle allows you to buy now and pay later! Shop now, get what you need, and pay later in 4 interest-free installment payments over six weeks. Learn more!",
+  "quote": "Sezzle allows you to buy now and pay later! Shop now, get what you need, and pay later in 4 interest-free installment payments over six weeks. Learn more!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sezzle.com/",
+   "https://sezzle.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sezzle.com/",
+   "https://sezzle.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sezzle.com/",
+   "https://sezzle.com/llms.txt",
+   "https://legal.sezzle.com/privacy",
+   "https://sezzle.com/sitemap-index.xml",
+   "https://sezzle.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

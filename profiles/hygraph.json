@@ -1,0 +1,113 @@
+{
+ "id": "hygraph",
+ "domain": "hygraph.com",
+ "sources": [
+  {
+   "url": "https://hygraph.com/",
+   "read": "2026-12-21",
+   "sha256": "15c04be13df997318e1092d4cf1ba77df73ae6b78cda9eaef13325fc74242f86",
+   "how": "home"
+  },
+  {
+   "url": "https://hygraph.com/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "492c78bf47ae08b7b09228ebe32f17e11573569c48d4dd91593d20418b364c01",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Hygraph is the agentic content platform and headless CMS for multi-brand organizations. Model, govern and deliver structured content to websites, apps and AI agents.",
+  "quote": "Hygraph is the agentic content platform and headless CMS for multi-brand organizations. Model, govern and deliver structured content to websites, apps and AI agents.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hygraph.com/",
+   "https://hygraph.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hygraph.com/",
+   "https://hygraph.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "location": "Any AWS region, as chosen by the customer for the project",
+   "from": "list",
+   "quote": "Amazon Web Services Hosts the Hygraph application and stores customer content and files Any AWS region, as chosen by the customer for the project Always",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare Content delivery network: caches and delivers content to your end users USA Always",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fastly Content delivery network: caches and delivers content to your end users USA Always",
+   "source": 1
+  },
+  {
+   "name": "Auth0 (Okta)",
+   "catalog": "auth0",
+   "location": "EU",
+   "from": "list",
+   "quote": "Auth0 (Okta) Authentication and authorization for users who sign in through this feature EU Only if customer uses the feature",
+   "source": 1
+  },
+  {
+   "name": "Userpilot",
+   "location": "EU",
+   "from": "list",
+   "quote": "Userpilot In-product guidance and usage analytics. Processes email addresses of Hygraph users and anonymized usage behavior EU Always",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs",
+   "catalog": "pylon",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Pylon Labs Customer support ticketing and communication. Processes support requests, conversations and contact details of users who submit tickets USA, EU Only if customer uses the feature",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "location": "EU",
+   "from": "list",
+   "quote": "Sentry Error tracking and performance monitoring of the Hygraph application EU Always",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "location": "EU",
+   "from": "list",
+   "quote": "Anthropic Generates AI output for AI features such as AI Assist from the content a user submits. Processes content only on explicit customer request. Does not train models on customer data EU Only if customer uses the feature",
+   "source": 1
+  },
+  {
+   "name": "Temporal",
+   "catalog": "temporal",
+   "location": "The AWS region of the customer's project, for example Germany (EU)",
+   "from": "list",
+   "quote": "Temporal Coordinates AI feature requests and provides recovery and error handling. Used only for customers who use AI features. Does not train AI models The AWS region of the customer's project, for example Germany (EU) Only if customer uses the feature",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://hygraph.com/sub-processors"
+ }
+}

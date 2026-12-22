@@ -1,0 +1,68 @@
+{
+ "id": "quantummetric",
+ "domain": "quantummetric.com",
+ "sources": [
+  {
+   "url": "https://www.quantummetric.com/",
+   "read": "2026-12-21",
+   "sha256": "091273aad97ce41759e09b89a3cfdcacb891531848ccb9660f61086d1234a0ca",
+   "how": "home"
+  },
+  {
+   "url": "https://www.quantummetric.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "dcc3f012b04121516de87a87b4285782490cb6c961e18009712c603f7adca783",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Give AI the digital experience context it's missing. See what hurts conversion, drives support calls, and matters most, so teams and AI agents can act.",
+  "quote": "Give AI the digital experience context it's missing. See what hurts conversion, drives support calls, and matters most, so teams and AI agents can act.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://quantummetric.com/",
+   "https://www.quantummetric.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://quantummetric.com/",
+   "https://www.quantummetric.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google LLC",
+   "purpose": "Data hosting and processing, provision of in-platform AI features; Customer support, product-development support, and analytical activities",
+   "location": "United States; EU; other locations as agreed by contract",
+   "from": "list",
+   "quote": "Google LLC Data hosting and processing, provision of in-platform AI features; Customer support, product-development support, and analytical activities Customer Data United States; EU; other locations as agreed by contract",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Customer support, product-development support, and analytical activities; may also support future in-platform AI features.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC Customer support, product-development support, and analytical activities; may also support future in-platform AI features. Customer Data United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "Customer support, product-development support, and analytical activities; may also support future in-platform AI features.",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC Customer support, product-development support, and analytical activities; may also support future in-platform AI features. Customer Data United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.quantummetric.com/legal/subprocessors"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "deel",
+ "domain": "deel.com",
+ "sources": [
+  {
+   "url": "https://www.deel.com/",
+   "read": "2026-12-21",
+   "sha256": "371343d9437a5af8e9f289aa3f499eb2fe78d029c9252b85f64359091b674e75",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Hire, pay, and manage teams in 150+ countries with Deel. Run global payroll, ensure compliance, and streamline HR operations—all on one powerful platform.",
+  "quote": "Hire, pay, and manage teams in 150+ countries with Deel. Run global payroll, ensure compliance, and streamline HR operations—all on one powerful platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deel.com/",
+   "https://www.deel.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deel.com/",
+   "https://www.deel.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deel.com/",
+   "https://www.deel.com/llms.txt",
+   "https://www.deel.com/legal/",
+   "https://www.deel.com/privacy/",
+   "https://trust.deel.com/",
+   "https://www.deel.com/solutions/security/",
+   "https://www.deel.com/about/",
+   "https://www.deel.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.deel.com/"
+ }
+}

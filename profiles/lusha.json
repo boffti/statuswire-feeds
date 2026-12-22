@@ -1,0 +1,281 @@
+{
+ "id": "lusha",
+ "domain": "lusha.com",
+ "sources": [
+  {
+   "url": "https://www.lusha.com/",
+   "read": "2026-12-21",
+   "sha256": "bc7df77de11cc3323bb52c5eff504ae5f401ac852ef7912900cc02e52254e08b",
+   "how": "home"
+  },
+  {
+   "url": "https://www.lusha.com/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "44906279931355cdf49a342ba3bb354ae91fc11aaa7963c86d80f2f933e4472a",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Lusha ranks your likeliest buyers, maps who decides and flags the signal to act on, from 515M+ verified contacts. In the Workspace, Claude, ChatGPT and the API.",
+  "quote": "Lusha ranks your likeliest buyers, maps who decides and flags the signal to act on, from 515M+ verified contacts. In the Workspace, Claude, ChatGPT and the API.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lusha.com/",
+   "https://www.lusha.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lusha.com/",
+   "https://www.lusha.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting Ireland N/A",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc.",
+   "purpose": "User Analytics and Session Recording",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Amplitude, Inc. User Analytics and Session Recording Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Columns – filling additional data per customers’ requests on the web Search Filter (input text to search) Audio to test, Text analysis (valid to users of CI only)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC AI Columns – filling additional data per customers’ requests on the web Search Filter (input text to search) Audio to test, Text analysis (valid to users of CI only) United States Standard Contractual Clauses (SCCs)",
+   "source": 1
+  },
+  {
+   "name": "Braze, Inc.",
+   "catalog": "braze",
+   "purpose": "Marketing CRM",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Braze, Inc. Marketing CRM Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Clari, Inc.",
+   "purpose": "Video Recording and Sales Forecast",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Clari, Inc. Video Recording and Sales Forecast Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Coralogix Ltd.",
+   "purpose": "Log Analytics Platform.",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Coralogix Ltd. Log Analytics Platform. Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "DocuSign, Inc.",
+   "purpose": "Electronic Signature",
+   "location": "Germany",
+   "from": "list",
+   "quote": "DocuSign, Inc. Electronic Signature Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (rebranded as Google Workspace)",
+   "purpose": "Cloud Computing Collaboration Tool",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Google LLC (rebranded as Google Workspace) Cloud Computing Collaboration Tool Ireland N/A",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc.",
+   "catalog": "intercom",
+   "purpose": "Communication chat",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Intercom, Inc. Communication chat Ireland N/A",
+   "source": 1
+  },
+  {
+   "name": "IPQualityScore, LLC",
+   "purpose": "Fraud Detection,",
+   "location": "Germany",
+   "from": "list",
+   "quote": "IPQualityScore, LLC Fraud Detection, Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Ironclad, Inc.",
+   "catalog": "ironclad",
+   "purpose": "Contract Management Software",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Ironclad, Inc. Contract Management Software Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Kickbox, Inc.",
+   "purpose": "Customer Email Validation",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Kickbox, Inc. Customer Email Validation Ireland N/A",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Customer Email Validation",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. Customer Email Validation Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Mailjet SAS",
+   "catalog": "mailjet",
+   "purpose": "Email Service",
+   "location": "France",
+   "from": "list",
+   "quote": "Mailjet SAS Email Service France N/A",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Maintaining Billing data",
+   "location": "Germany",
+   "from": "list",
+   "quote": "MongoDB, Inc. Maintaining Billing data Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Optimizely, Inc.",
+   "catalog": "optimizely",
+   "purpose": "A/B Testing Service",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Optimizely, Inc. A/B Testing Service Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Oracle Corporation",
+   "purpose": "Database Management",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Oracle Corporation Database Management Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Oracle NetSuite Global Business Unit",
+   "purpose": "Enterprise Software",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Oracle NetSuite Global Business Unit Enterprise Software Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Outreach Corporation",
+   "purpose": "Sales execution platforms and workflow tools for sales teams",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Outreach Corporation Sales execution platforms and workflow tools for sales teams Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Reblaze Technologies Ltd.",
+   "purpose": "Security",
+   "location": "The Netherlands",
+   "from": "list",
+   "quote": "Reblaze Technologies Ltd. Security The Netherlands N/A",
+   "source": 1
+  },
+  {
+   "name": "Rivery.io Ltd.",
+   "purpose": "Data Integration",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Rivery.io Ltd. Data Integration Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Sales CRM",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Sales CRM Ireland N/A",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Internal Instant messaging",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Internal Instant messaging Ireland N/A",
+   "source": 1
+  },
+  {
+   "name": "Survicate Sp. z o.o.",
+   "purpose": "Customer Feedback",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Survicate Sp. z o.o. Customer Feedback Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Wiz, Inc.",
+   "catalog": "wiz",
+   "purpose": "Cloud Security",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Wiz, Inc. Cloud Security Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "Integration and Workflow Automation",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Workato, Inc. Integration and Workflow Automation Germany N/A",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Video and Scheduling Services",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. Video and Scheduling Services Ireland N/A",
+   "source": 1
+  },
+  {
+   "name": "UserVoice",
+   "purpose": "Customer Feedback Platform",
+   "location": "Belgium",
+   "from": "list",
+   "quote": "UserVoice Customer Feedback Platform Belgium N/A",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.lusha.com/trust-center/",
+  "subprocessors": "https://www.lusha.com/subprocessors/"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "snowflake",
+ "domain": "snowflake.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://snowflake.com/",
+   "https://www.snowflake.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://snowflake.com/",
+   "https://www.snowflake.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://snowflake.com/",
+   "https://www.snowflake.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://snowflake.com/",
+   "https://www.snowflake.com/"
+  ]
+ },
+ "lists": {}
+}

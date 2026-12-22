@@ -1,0 +1,42 @@
+{
+ "id": "clickfunnels",
+ "domain": "clickfunnels.com",
+ "sources": [
+  {
+   "url": "https://www.clickfunnels.com/",
+   "read": "2026-12-21",
+   "sha256": "42e7cb95d4b372a5fee991feaf52fcd1b45afe3b589da9cbe6748e04d295434e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "ClickFunnels gives you everything you need to market, sell, and deliver your products and services online! Without having to hire or rely on a tech team!",
+  "quote": "ClickFunnels gives you everything you need to market, sell, and deliver your products and services online! Without having to hire or rely on a tech team!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clickfunnels.com/",
+   "https://www.clickfunnels.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clickfunnels.com/",
+   "https://www.clickfunnels.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clickfunnels.com/",
+   "https://www.clickfunnels.com/llms.txt",
+   "https://www.clickfunnels.com/legal",
+   "https://www.clickfunnels.com/privacy-policy",
+   "https://www.clickfunnels.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

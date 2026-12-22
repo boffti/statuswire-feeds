@@ -1,0 +1,394 @@
+{
+ "id": "deepgram",
+ "domain": "deepgram.com",
+ "sources": [
+  {
+   "url": "https://deepgram.com/",
+   "read": "2026-12-21",
+   "sha256": "1f9e94c32cbccaed316a256abf859feea94dde5e84e6b387a5799ca92f62e5d3",
+   "how": "home"
+  },
+  {
+   "url": "https://deepgram.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "1d2a583394a6bddc17159b8c444324ffdb4d625ba890f4015f19d36eb98856bb",
+   "how": "llms"
+  },
+  {
+   "url": "https://deepgram.com/privacy/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "87b279423d19ff7e2b5ce7400b141569d880d7cea955e3966500a4c1caebbe86",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Power enterprise voice solutions with Deepgram’s Speech-to-Text, Text-to-Speech, and Voice Agent APIs. Real-time, accurate, and built for scale.",
+  "quote": "Power enterprise voice solutions with Deepgram’s Speech-to-Text, Text-to-Speech, and Voice Agent APIs. Real-time, accurate, and built for scale.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Deepgram is a voice AI platform for developers.",
+  "quote": "Deepgram is a voice AI platform for developers.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepgram.com/",
+   "https://deepgram.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AirOps",
+   "purpose": "AirOps lets you easily build and scale AI workflows to crush your growth targets.",
+   "from": "list",
+   "quote": "AirOps AirOps lets you easily build and scale AI workflows to crush your growth targets. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Amazon (AWS - various services)",
+   "catalog": "aws",
+   "purpose": "A cloud computing platform offering a variety of services such as hosting, storage, computing, and databases, widely used by businesses and individuals for scalable, efficient, and flexible cloud solutions.",
+   "from": "list",
+   "quote": "Amazon (AWS - various services) A cloud computing platform offering a variety of services such as hosting, storage, computing, and databases, widely used by businesses and individuals for scalable, efficient, and flexible cloud solutions. Audio and Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Developer of general AI systems and large language models.",
+   "from": "list",
+   "quote": "Anthropic Developer of general AI systems and large language models. Interactive Text and Audio View Policy",
+   "source": 2
+  },
+  {
+   "name": "Asana",
+   "catalog": "asana",
+   "purpose": "Web and mobile “work management” platform designed to help teams organize, track, and manage their work.",
+   "from": "list",
+   "quote": "Asana Web and mobile “work management” platform designed to help teams organize, track, and manage their work. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "purpose": "AI model deployment and inference platform that hosts and serves machine learning models at scale.",
+   "from": "list",
+   "quote": "Baseten AI model deployment and inference platform that hosts and serves machine learning models at scale. Audio and Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Beehiiv",
+   "catalog": "beehiiv",
+   "purpose": "Newsletter platform responsible for sending our AI Minds newsletter.",
+   "from": "list",
+   "quote": "Beehiiv Newsletter platform responsible for sending our AI Minds newsletter. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Cartesia AI",
+   "catalog": "cartesia",
+   "purpose": "Developers and providers of generative voice AI models.",
+   "from": "list",
+   "quote": "Cartesia AI Developers and providers of generative voice AI models. Interactive Text View Policy",
+   "source": 2
+  },
+  {
+   "name": "Catalyst",
+   "purpose": "Offers a platform for data-driven marketing and growth.",
+   "from": "list",
+   "quote": "Catalyst Offers a platform for data-driven marketing and growth. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Centralize",
+   "purpose": "AI-powered relationship intelligence platform to manage customer engagement and sales operations.",
+   "from": "list",
+   "quote": "Centralize AI-powered relationship intelligence platform to manage customer engagement and sales operations. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "A leading cloud platform that provides security, performance, and reliability services for internet applications. It protects websites and APIs from malicious traffic, speeds up content delivery through a global edge network, and ensures high availability with intelligent traffic routing and DDoS mitigation.",
+   "from": "list",
+   "quote": "Cloudflare A leading cloud platform that provides security, performance, and reliability services for internet applications. It protects websites and APIs from malicious traffic, speeds up content delivery through a global edge network, and ensures high availability with intelligent traffic routing and DDoS mitigation. Audio, signup info, and interactive text View Policy",
+   "source": 2
+  },
+  {
+   "name": "Common Room",
+   "purpose": "Provides a community intelligence platform that helps organizations understand, engage, and grow their online communities through data analytics and insights.",
+   "from": "list",
+   "quote": "Common Room Provides a community intelligence platform that helps organizations understand, engage, and grow their online communities through data analytics and insights. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Confluence",
+   "catalog": "confluence",
+   "purpose": "Collaboration and documentation software by Atlassian.",
+   "from": "list",
+   "quote": "Confluence Collaboration and documentation software by Atlassian. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Coval",
+   "purpose": "Coval is a simulation and evaluation platform for autonomous AI agents, helping engineers launch dependable assistants across chat, voice, and other modalities.",
+   "from": "list",
+   "quote": "Coval Coval is a simulation and evaluation platform for autonomous AI agents, helping engineers launch dependable assistants across chat, voice, and other modalities. Audio and Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "cquence",
+   "purpose": "Connector between meeting recording tools and CRMs",
+   "from": "list",
+   "quote": "cquence Connector between meeting recording tools and CRMs Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "DatologyAI",
+   "purpose": "DatologyAI provides an automated data curation platform that optimizes multi-stage AI model training by cleaning data, removing redundancy, and mixing sources to lower compute costs and improve performance.",
+   "from": "list",
+   "quote": "DatologyAI DatologyAI provides an automated data curation platform that optimizes multi-stage AI model training by cleaning data, removing redundancy, and mixing sources to lower compute costs and improve performance. Audio, signup, and interactive text View Policy",
+   "source": 2
+  },
+  {
+   "name": "DevRev",
+   "purpose": "Provides customer service and engagement platforms that allow businesses to manage customer support tickets and interactions.",
+   "from": "list",
+   "quote": "DevRev Provides customer service and engagement platforms that allow businesses to manage customer support tickets and interactions. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Dockerhub",
+   "purpose": "Provides containerization technology for developing and deploying applications.",
+   "from": "list",
+   "quote": "Dockerhub Provides containerization technology for developing and deploying applications. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Docusign",
+   "purpose": "Offers electronic signature and agreement cloud services.",
+   "from": "list",
+   "quote": "Docusign Offers electronic signature and agreement cloud services. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Fly.io",
+   "catalog": "fly",
+   "purpose": "Cloud hosting and edge compute platform (infrastructure and deployment services)",
+   "from": "list",
+   "quote": "Fly.io Cloud hosting and edge compute platform (infrastructure and deployment services) Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "purpose": "A customer experience analytics platform that helps businesses understand user behavior on their websites and applications.",
+   "from": "list",
+   "quote": "FullStory A customer experience analytics platform that helps businesses understand user behavior on their websites and applications. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "gitbook",
+   "catalog": "gitbook",
+   "purpose": "A a platform for creating and publishing digital books and documentation with built-in support for Git version control",
+   "from": "list",
+   "quote": "gitbook A a platform for creating and publishing digital books and documentation with built-in support for Git version control Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Glean",
+   "purpose": "A centralized platform for quickly and securely deploying AI in the enterprise. Connect, secure, index, and understand enterprise data on one centralized AI platform. Generate highly personalized, permissions-aware answers grounded in a unique enterprise-specific knowledge graph.",
+   "from": "list",
+   "quote": "Glean A centralized platform for quickly and securely deploying AI in the enterprise. Connect, secure, index, and understand enterprise data on one centralized AI platform. Generate highly personalized, permissions-aware answers grounded in a unique enterprise-specific knowledge graph. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Gong",
+   "catalog": "gong",
+   "purpose": "Sales and revenue intelligence platform using AI.",
+   "from": "list",
+   "quote": "Gong Sales and revenue intelligence platform using AI. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "GoodFit",
+   "purpose": "GoodFit helps companies gain a better understanding of companies and employees within their target market.",
+   "from": "list",
+   "quote": "GoodFit GoodFit helps companies gain a better understanding of companies and employees within their target market. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Google",
+   "purpose": "A multinational technology company that specializes in internet-related services and products, including search engines, online advertising technologies, cloud computing, and software.",
+   "from": "list",
+   "quote": "Google A multinational technology company that specializes in internet-related services and products, including search engines, online advertising technologies, cloud computing, and software. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Heap",
+   "catalog": "heap",
+   "purpose": "Provides web and mobile app analytics solutions to help businesses understand user behavior and improve their digital experiences.",
+   "from": "list",
+   "quote": "Heap Provides web and mobile app analytics solutions to help businesses understand user behavior and improve their digital experiences. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Offers inbound marketing, sales, and customer service software to help businesses attract, engage, and delight customers.",
+   "from": "list",
+   "quote": "Hubspot Offers inbound marketing, sales, and customer service software to help businesses attract, engage, and delight customers. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "LinkedIn",
+   "catalog": "linkedin",
+   "purpose": "A social networking platform designed for professionals, allowing users to connect with colleagues, network, and explore job opportunities.",
+   "from": "list",
+   "quote": "LinkedIn A social networking platform designed for professionals, allowing users to connect with colleagues, network, and explore job opportunities. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Meta Platforms, Inc.",
+   "purpose": "Website analytics and advertising attribution via Meta Pixel on public-facing pages.",
+   "from": "list",
+   "quote": "Meta Platforms, Inc. Website analytics and advertising attribution via Meta Pixel on public-facing pages. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Microsoft (Azure - various services)",
+   "catalog": "azure",
+   "purpose": "A multinational technology company that produces, licenses, and supports a wide range of software, hardware, and cloud services.",
+   "from": "list",
+   "quote": "Microsoft (Azure - various services) A multinational technology company that produces, licenses, and supports a wide range of software, hardware, and cloud services. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Developer of general AI systems and large language models.",
+   "from": "list",
+   "quote": "OpenAI Developer of general AI systems and large language models. Interactive Text and Audio View Policy",
+   "source": 2
+  },
+  {
+   "name": "Oracle (Oracle Cloud Infrastructure)",
+   "catalog": "oraclecloud",
+   "purpose": "A cloud computing platform offering a variety of services such as hosting, storage, computing, and databases, widely used by businesses and individuals for scalable, efficient, and flexible cloud solutions.",
+   "from": "list",
+   "quote": "Oracle (Oracle Cloud Infrastructure) A cloud computing platform offering a variety of services such as hosting, storage, computing, and databases, widely used by businesses and individuals for scalable, efficient, and flexible cloud solutions. Audio and Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Outreach",
+   "purpose": "Outreach AI Generates personalized sales emails for prospects, facilitating selling outreach.",
+   "from": "list",
+   "quote": "Outreach Outreach AI Generates personalized sales emails for prospects, facilitating selling outreach. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "PartnerStack",
+   "purpose": "PartnerStack helps attribute signups and purchases sourced by a company’s partners.",
+   "from": "list",
+   "quote": "PartnerStack PartnerStack helps attribute signups and purchases sourced by a company’s partners. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Productboard",
+   "catalog": "productboard",
+   "purpose": "Productboard is a product management software that helps teams understand user needs, prioritize what to build next, and align everyone around the roadmap.",
+   "from": "list",
+   "quote": "Productboard Productboard is a product management software that helps teams understand user needs, prioritize what to build next, and align everyone around the roadmap. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "RedHat (Quay)",
+   "purpose": "A security-focused and scalable private registry platform for managing content across globally distributed datacenter and cloud environments.",
+   "from": "list",
+   "quote": "RedHat (Quay) A security-focused and scalable private registry platform for managing content across globally distributed datacenter and cloud environments. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Rill",
+   "purpose": "A tool for effortlessly transforming data sets into powerful, opinionated dashboards using SQL.",
+   "from": "list",
+   "quote": "Rill A tool for effortlessly transforming data sets into powerful, opinionated dashboards using SQL. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "A customer relationship management (CRM) platform that provides tools for sales, customer service, marketing, and more to help businesses manage their relationships with customers and prospects.",
+   "from": "list",
+   "quote": "Salesforce A customer relationship management (CRM) platform that provides tools for sales, customer service, marketing, and more to help businesses manage their relationships with customers and prospects. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "A messaging app for businesses.",
+   "from": "list",
+   "quote": "Slack A messaging app for businesses. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "A technology company that builds economic infrastructure for the internet, providing online payment processing for businesses.",
+   "from": "list",
+   "quote": "Stripe A technology company that builds economic infrastructure for the internet, providing online payment processing for businesses. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Supabase",
+   "catalog": "supabase",
+   "purpose": "A firebase alternative for building production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings.",
+   "from": "list",
+   "quote": "Supabase A firebase alternative for building production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Syncari",
+   "purpose": "Provides a data automation platform that empowers operations professionals to unify, clean, manage, and distribute trusted customer data across the enterprise.",
+   "from": "list",
+   "quote": "Syncari Provides a data automation platform that empowers operations professionals to unify, clean, manage, and distribute trusted customer data across the enterprise. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Thena",
+   "purpose": "A customer engagement platform for Slack.",
+   "from": "list",
+   "quote": "Thena A customer engagement platform for Slack. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Typeform",
+   "catalog": "typeform",
+   "purpose": "Service for online form building and creating online surveys.",
+   "from": "list",
+   "quote": "Typeform Service for online form building and creating online surveys. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Wistia",
+   "catalog": "wistia",
+   "purpose": "Provides video hosting, marketing, and analytics tools for businesses looking to create and manage video content.",
+   "from": "list",
+   "quote": "Wistia Provides video hosting, marketing, and analytics tools for businesses looking to create and manage video content. Signup View Policy",
+   "source": 2
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "An online automation tool that connects various web apps to automate repetitive tasks without the need for coding.",
+   "from": "list",
+   "quote": "Zapier An online automation tool that connects various web apps to automate repetitive tasks without the need for coding. Signup View Policy",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://deepgram.com/privacy/subprocessors"
+ }
+}

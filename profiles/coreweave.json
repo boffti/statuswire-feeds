@@ -1,0 +1,57 @@
+{
+ "id": "coreweave",
+ "domain": "coreweave.com",
+ "sources": [
+  {
+   "url": "https://coreweave.com/",
+   "read": "2026-12-21",
+   "sha256": "6da7a1a9806a3c20a72905d3f413f0fe89f7808841f4a9a03397fc82f9c0b073",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.coreweave.com/policies/terms-of-service/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "4dcf174fb53412974aa0a43f106099f884180c080402136145fcd6b3a909f6cf",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The AI Cloud platform of technology and teams fully integrated and purpose-built to turn pioneers’ most complex AI workloads into discovery and creation.",
+  "quote": "The AI Cloud platform of technology and teams fully integrated and purpose-built to turn pioneers’ most complex AI workloads into discovery and creation.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coreweave.com/",
+   "https://coreweave.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coreweave.com/",
+   "https://coreweave.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Backblaze, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Backblaze, Inc. United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://coreweave.com/trust",
+  "subprocessors": "https://docs.coreweave.com/policies/terms-of-service/sub-processors"
+ }
+}

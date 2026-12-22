@@ -1,0 +1,48 @@
+{
+ "id": "confluent",
+ "domain": "confluent.io",
+ "sources": [
+  {
+   "url": "https://www.confluent.io/",
+   "read": "2026-12-21",
+   "sha256": "4587e9eac16ec931c7f5fc8d97fa8a3614948d44aafcc18e8c64f6faa857eb4b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Stream, connect, process, govern, and query real-time data with one unified, resilient, and open data streaming platform.",
+  "quote": "Stream, connect, process, govern, and query real-time data with one unified, resilient, and open data streaming platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://confluent.io/",
+   "https://www.confluent.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://confluent.io/",
+   "https://www.confluent.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://confluent.io/",
+   "https://www.confluent.io/llms.txt",
+   "https://www.confluent.io/legal/confluent-privacy-statement/",
+   "https://www.confluent.io/about/",
+   "https://www.confluent.io/sitemap.xml",
+   "https://docs.confluent.io/home/sitemap.xml",
+   "https://developer.confluent.io/sitemap.xml",
+   "https://docs.confluent.io/ja-jp/home/sitemap.xml",
+   "https://forum.confluent.io/sitemap.xml",
+   "https://forum.confluent.io/sitemap_recent.xml",
+   "https://forum.confluent.io/sitemap_1.xml"
+  ]
+ },
+ "lists": {}
+}

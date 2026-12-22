@@ -1,0 +1,42 @@
+{
+ "id": "paragon",
+ "domain": "useparagon.com",
+ "sources": [
+  {
+   "url": "https://www.useparagon.com/",
+   "read": "2026-12-21",
+   "sha256": "c6a6750f65c36d417f482259d4f3881846adaf5e8b7e72d85fabd11af292cbc1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Integration infrastructure for AI agents and SaaS products. Connect to the tools your customers use for tool-calling and RAG ingestion, and ship 10x faster.",
+  "quote": "Integration infrastructure for AI agents and SaaS products. Connect to the tools your customers use for tool-calling and RAG ingestion, and ship 10x faster.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://useparagon.com/",
+   "https://www.useparagon.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://useparagon.com/",
+   "https://www.useparagon.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://useparagon.com/",
+   "https://www.useparagon.com/llms.txt",
+   "https://www.useparagon.com/privacy-policy",
+   "https://www.useparagon.com/security",
+   "https://www.useparagon.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

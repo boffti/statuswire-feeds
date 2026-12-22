@@ -1,0 +1,171 @@
+{
+ "id": "moderntreasury",
+ "domain": "moderntreasury.com",
+ "sources": [
+  {
+   "url": "https://www.moderntreasury.com/",
+   "read": "2026-12-21",
+   "sha256": "fd6e45ff629a01d55148a8fdd2a58eadd66656229b180f04521e84ad05272b9e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.moderntreasury.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "2cddd363a173b2b94cc34683122b2cc71d951ed4e4dd2bee36f24acfe036534e",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.moderntreasury.com/legal/subprocessor-list",
+   "read": "2026-12-21",
+   "sha256": "27cd80f74f371c8fd185242f1fa45f9ee8028d641350de134b46b5193dfc56f0",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Full-stack money movement platform. Accounts, payments, payouts, reconciliation, and a ledger in one API, across ACH, wire, RTP, FedNow, and stablecoin.",
+  "quote": "Full-stack money movement platform. Accounts, payments, payouts, reconciliation, and a ledger in one API, across ACH, wire, RTP, FedNow, and stablecoin.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Modern Treasury is a money movement platform for businesses.",
+  "quote": "Modern Treasury is a money movement platform for businesses.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://moderntreasury.com/",
+   "https://www.moderntreasury.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. 410 Terry Avenue North, Seattle, WA",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, PBC 548 Market Street, PMB 90375",
+   "source": 2
+  },
+  {
+   "name": "Carry Technologies, Inc.",
+   "from": "list",
+   "quote": "Carry Technologies, Inc. dba Hightouch",
+   "source": 2
+  },
+  {
+   "name": "Cognition AI, Inc.",
+   "from": "list",
+   "quote": "Cognition AI, Inc. 550 Third Street",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog, Inc. 620 8th Ave 45th Floor",
+   "source": 2
+  },
+  {
+   "name": "Dependable AI, Inc",
+   "from": "list",
+   "quote": "Dependable AI, Inc dba MintMCP",
+   "source": 2
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran, Inc. 1221 Broadway Suite 2400",
+   "source": 2
+  },
+  {
+   "name": "Flatfile, Inc.",
+   "from": "list",
+   "quote": "Flatfile, Inc. 1624 Market Street Suite 202 PMB 91384",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC 1600 Amphitheatre Pkwy",
+   "source": 2
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "from": "list",
+   "quote": "Hex Technologies, Inc.",
+   "source": 2
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "from": "list",
+   "quote": "Linear Orbit, Inc.",
+   "source": 2
+  },
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "from": "list",
+   "quote": "Notion Labs, Inc. 685 Market Street, Suite 300",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, L. L.C.",
+   "source": 2
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. 144 Townsend St.",
+   "source": 2
+  },
+  {
+   "name": "Retake, Inc.",
+   "from": "list",
+   "quote": "Retake, Inc. (dba ParadeDB)",
+   "source": 2
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "(Slack) 415 Mission Street, 3rd Floor",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake, Inc. Suite 3A, 106 East Babcock Street",
+   "source": 2
+  },
+  {
+   "name": "Vigo Engineering Inc.",
+   "from": "list",
+   "quote": "Vigo Engineering Inc. dba Prequel",
+   "source": 2
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "from": "list",
+   "quote": "Zendesk, Inc. 989 Market St",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.moderntreasury.com/legal/subprocessor-list"
+ }
+}

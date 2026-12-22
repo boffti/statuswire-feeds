@@ -1,0 +1,51 @@
+{
+ "id": "teleport",
+ "domain": "goteleport.com",
+ "sources": [
+  {
+   "url": "https://goteleport.com/",
+   "read": "2026-12-21",
+   "sha256": "ed72b7545a0fa0cccbf514378a65ac5f4a836fd95175cb01053292ad625eb441",
+   "how": "home"
+  },
+  {
+   "url": "https://goteleport.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "ec0b756c2b6ef460fa7941891202cb64f28fe0fd980ebb465754949581fb4a0d",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Teleport unifies human, machine, and AI identities with strong identity implementation to speed up engineering, improve resiliency, and secure AI in production.",
+  "quote": "Teleport unifies human, machine, and AI identities with strong identity implementation to speed up engineering, improve resiliency, and secure AI in production.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Headquartered in Oakland, CA, Teleport operates globally and is trusted by industry-leading organizations including Nasdaq, Doordash, Elastic, and GoTo.",
+  "quote": "Headquartered in Oakland, CA, Teleport operates globally and is trusted by industry-leading organizations including Nasdaq, Doordash, Elastic, and GoTo.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goteleport.com/",
+   "https://goteleport.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goteleport.com/",
+   "https://goteleport.com/llms.txt",
+   "https://goteleport.com/legal/privacy/",
+   "https://goteleport.com/security/",
+   "https://goteleport.com/about/",
+   "https://goteleport.com/sitemapindex.xml",
+   "https://goteleport.com/next_sitemap.xml",
+   "https://goteleport.com/blog/sitemap.xml",
+   "https://goteleport.com/docs/sitemap.xml",
+   "https://goteleport.com/video-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

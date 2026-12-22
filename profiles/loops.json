@@ -1,0 +1,41 @@
+{
+ "id": "loops",
+ "domain": "loops.so",
+ "sources": [
+  {
+   "url": "https://loops.so/",
+   "read": "2026-12-21",
+   "sha256": "ca527d8932beb7a9c1edd6fd1208bda41653db9f04bb01fa2f3ec2d1cd64e9f5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Run marketing campaigns, trigger workflows from product events and send transactional email in Loops. One API and a visual editor for your team and your agents.",
+  "quote": "Run marketing campaigns, trigger workflows from product events and send transactional email in Loops. One API and a visual editor for your team and your agents.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://loops.so/",
+   "https://loops.so/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://loops.so/",
+   "https://loops.so/llms.txt",
+   "https://loops.so/dpa",
+   "https://loops.so/subprocessors",
+   "https://loops.so/privacy",
+   "https://loops.so/about"
+  ]
+ },
+ "lists": {}
+}

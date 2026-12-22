@@ -1,0 +1,43 @@
+{
+ "id": "braze",
+ "domain": "braze.com",
+ "sources": [
+  {
+   "url": "https://www.braze.com/",
+   "read": "2026-12-21",
+   "sha256": "abbad724da053c15e86914259030e7d6e426acc9ab7699a1e394196334803f37",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Power customer-centric interactions between consumers and brands in real-time.",
+  "quote": "Power customer-centric interactions between consumers and brands in real-time.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://braze.com/",
+   "https://www.braze.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://braze.com/",
+   "https://www.braze.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://braze.com/",
+   "https://www.braze.com/llms.txt",
+   "https://www.braze.com/company/legal",
+   "https://www.braze.com/company/legal/subprocessors",
+   "https://www.braze.com/company/legal/privacy",
+   "https://www.braze.com/company"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,188 @@
+{
+ "id": "iterable",
+ "domain": "iterable.com",
+ "sources": [
+  {
+   "url": "https://iterable.com/",
+   "read": "2026-12-21",
+   "sha256": "253a963e37638d317ad41f1768a0c868cc7aa324d6df46b8ad27d50596f40fa3",
+   "how": "home"
+  },
+  {
+   "url": "https://iterable.com/legal/iterable-sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "2a4315a2172ea30ff242d0690f0febc1cd485b40a7ff5c1062392f6c65e6edcc",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Iterable is an AI customer engagement platform built for how customers behave today, helping brands respond in real time with unified data and optimization.",
+  "quote": "Iterable is an AI customer engagement platform built for how customers behave today, helping brands respond in real time with unified data and optimization.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://iterable.com/",
+   "https://iterable.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://iterable.com/",
+   "https://iterable.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure as a service.",
+   "location": "United States. Ireland. Germany**",
+   "from": "list",
+   "quote": "Amazon Web Services Infrastructure as a service. United States. Ireland. Germany**",
+   "source": 1
+  },
+  {
+   "name": "Bird Email*",
+   "purpose": "Transactional and Marketing email delivery optimization and analytics.",
+   "location": "United States.Ireland.**",
+   "from": "list",
+   "quote": "Bird Email* Transactional and Marketing email delivery optimization and analytics. United States.Ireland.**",
+   "source": 1
+  },
+  {
+   "name": "Boldr",
+   "purpose": "User support services, including technical support, customer support, and customer success.",
+   "location": "Philippines.",
+   "from": "list",
+   "quote": "Boldr User support services, including technical support, customer support, and customer success. Philippines.",
+   "source": 1
+  },
+  {
+   "name": "DataBricks*",
+   "purpose": "Data science tool.",
+   "location": "United States.Ireland.**",
+   "from": "list",
+   "quote": "DataBricks* Data science tool. United States.Ireland.**",
+   "source": 1
+  },
+  {
+   "name": "DataDog",
+   "catalog": "datadog",
+   "purpose": "Application monitoring system.",
+   "location": "United States.",
+   "from": "list",
+   "quote": "DataDog Application monitoring system. United States.",
+   "source": 1
+  },
+  {
+   "name": "Digioh*",
+   "purpose": "Product marketing personalization, data collection, and engagement tools.",
+   "location": "United States.Ireland.**",
+   "from": "list",
+   "quote": "Digioh* Product marketing personalization, data collection, and engagement tools. United States.Ireland.**",
+   "source": 1
+  },
+  {
+   "name": "Hightouch*",
+   "purpose": "Data Import (Reverse ETL).",
+   "location": "United States.Ireland.**",
+   "from": "list",
+   "quote": "Hightouch* Data Import (Reverse ETL). United States.Ireland.**",
+   "source": 1
+  },
+  {
+   "name": "Infobip*",
+   "catalog": "infobip",
+   "purpose": "Provision of WhatsApp and RCS messaging, including message delivery, inbound replies, delivery reports, and template updates.",
+   "location": "United States. Germany.**",
+   "from": "list",
+   "quote": "Infobip* Provision of WhatsApp and RCS messaging, including message delivery, inbound replies, delivery reports, and template updates. United States. Germany.**",
+   "source": 1
+  },
+  {
+   "name": "Mailgun*",
+   "catalog": "mailgun",
+   "purpose": "Send and receive emails via API.",
+   "location": "United States.Belgium.**",
+   "from": "list",
+   "quote": "Mailgun* Send and receive emails via API. United States.Belgium.**",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "Provides large language models and artificial intelligence services.",
+   "location": "United States. EEA and Switzerland.**",
+   "from": "list",
+   "quote": "OpenAI, OpCo, LLC Provides large language models and artificial intelligence services. United States. EEA and Switzerland.**",
+   "source": 1
+  },
+  {
+   "name": "Prequel*",
+   "purpose": "Data Sync – Transfers for Iterable data into customer’s destination of choice.",
+   "location": "United States. Belgium.**",
+   "from": "list",
+   "quote": "Prequel* Data Sync – Transfers for Iterable data into customer’s destination of choice. United States. Belgium.**",
+   "source": 1
+  },
+  {
+   "name": "Prismatic*",
+   "purpose": "Integrations Hub: Integration execution and management between Iterable and external systems.",
+   "location": "United States. Ireland.**",
+   "from": "list",
+   "quote": "Prismatic* Integrations Hub: Integration execution and management between Iterable and external systems. United States. Ireland.**",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Analytics.",
+   "location": "United States. Ireland.**",
+   "from": "list",
+   "quote": "Snowflake Data Analytics. United States. Ireland.**",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Secure Data Share.*",
+   "location": "United States. Europe.***",
+   "from": "list",
+   "quote": "Snowflake Secure Data Share.* United States. Europe.***",
+   "source": 1
+  },
+  {
+   "name": "StreamNative",
+   "purpose": "Message queueing.",
+   "location": "United States.Ireland.**",
+   "from": "list",
+   "quote": "StreamNative Message queueing. United States.Ireland.**",
+   "source": 1
+  },
+  {
+   "name": "Telnyx*",
+   "catalog": "telnyx",
+   "purpose": "Send SMS via API.",
+   "location": "United States.Germany.**",
+   "from": "list",
+   "quote": "Telnyx* Send SMS via API. United States.Germany.**",
+   "source": 1
+  },
+  {
+   "name": "Twilio*",
+   "catalog": "twilio",
+   "purpose": "Send SMS via API.",
+   "location": "United States.",
+   "from": "list",
+   "quote": "Twilio* Send SMS via API. United States.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.iterable.com/",
+  "subprocessors": "https://iterable.com/legal/iterable-sub-processors/"
+ }
+}

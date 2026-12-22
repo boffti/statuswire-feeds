@@ -1,0 +1,138 @@
+{
+ "id": "tailscale",
+ "domain": "tailscale.com",
+ "sources": [
+  {
+   "url": "https://tailscale.com/",
+   "read": "2026-12-21",
+   "sha256": "bdf317b9aa59f4392624b1936fbc44c98160ef12aa2f654570a85a77d637d3e2",
+   "how": "home"
+  },
+  {
+   "url": "https://tailscale.com/dpa-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "080b78998f9402dd90e04e65da29dbdaac36fb7ae3f040782c0774bea3e5ffc0",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The connectivity platform for devs, IT, and security teams. Zero Trust identity-based access that deploys in minutes and scales to every resource. Start free.",
+  "quote": "The connectivity platform for devs, IT, and security teams. Zero Trust identity-based access that deploys in minutes and scales to every resource. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tailscale.com/",
+   "https://tailscale.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tailscale.com/",
+   "https://tailscale.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud hosting provider; AI model hosting and processing for certain PAM features",
+   "location": "United States, European Economic Area",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. All products Cloud hosting provider; AI model hosting and processing for certain PAM features Client device and node information; Configuration information; Customer AI Content (1); PAM Data (3) United States, European Economic Area",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean, LLC",
+   "catalog": "digitalocean",
+   "purpose": "Cloud hosting provider for DERP servers (2)",
+   "location": "United States, European Economic Area",
+   "from": "list",
+   "quote": "DigitalOcean, LLC All products Cloud hosting provider for DERP servers (2) Client device and node information; Configuration information United States, European Economic Area",
+   "source": 1
+  },
+  {
+   "name": "Hetzner Online GmbH",
+   "catalog": "hetzner",
+   "purpose": "Cloud hosting provider for DERP servers (2)",
+   "location": "United States, European Economic Area",
+   "from": "list",
+   "quote": "Hetzner Online GmbH All products Cloud hosting provider for DERP servers (2) Client device and node information; Configuration information United States, European Economic Area",
+   "source": 1
+  },
+  {
+   "name": "Akamai Technologies, Inc. (Linode)",
+   "catalog": "akamai",
+   "purpose": "Cloud hosting provider for DERP servers (2)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Akamai Technologies, Inc. (Linode) All products Cloud hosting provider for DERP servers (2) Client device and node information; Configuration information United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Cloud-based data warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Inc. All products Cloud-based data warehouse Client device and node information; Configuration information United States",
+   "source": 1
+  },
+  {
+   "name": "The Constant Company, LLC (Vultr)",
+   "purpose": "Cloud hosting provider for DERP servers (2)",
+   "location": "United States, European Economic Area",
+   "from": "list",
+   "quote": "The Constant Company, LLC (Vultr) All products Cloud hosting provider for DERP servers (2) Client device and node information; Configuration information United States, European Economic Area",
+   "source": 1
+  },
+  {
+   "name": "NetActuate, Inc.",
+   "purpose": "Cloud hosting provider for DERP servers (2)",
+   "location": "United States",
+   "from": "list",
+   "quote": "NetActuate, Inc. All products Cloud hosting provider for DERP servers (2) Client device and node information; Configuration information United States",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Corporation (Jira Service Management)",
+   "catalog": "atlassian",
+   "purpose": "Troubleshooting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian Corporation (Jira Service Management) All products Troubleshooting Contact information United States",
+   "source": 1
+  },
+  {
+   "name": "Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "Cloud hosting provider; AI gateway",
+   "location": "United States (requests may transit global edge locations)",
+   "from": "list",
+   "quote": "Vercel Inc. Aperture only Cloud hosting provider; AI gateway Client device and node information; Configuration information; Customer AI Content (1) United States (requests may transit global edge locations)",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI model provider for certain PAM features",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI PAM only AI model provider for certain PAM features PAM Data(3) United States",
+   "source": 1
+  },
+  {
+   "name": "ControlD Inc. (Control D)",
+   "purpose": "DNS resolution and filtering; enforcement of DNS security policies; DNS logging and analytics where enabled",
+   "location": "Global DNS processing; analytics stored in the United States, European Economic Area (Netherlands), or Singapore, depending on the configured storage region",
+   "from": "list",
+   "quote": "ControlD Inc. (Control D) Control D DNS filtering add-on only DNS resolution and filtering; enforcement of DNS security policies; DNS logging and analytics where enabled DNS queries and associated device/network metadata; configuration information; DNS logs where enabled Global DNS processing; analytics stored in the United States, European Economic Area (Netherlands), or Singapore, depending on",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://tailscale.com/dpa-subprocessors"
+ }
+}

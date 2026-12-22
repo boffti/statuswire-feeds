@@ -1,0 +1,128 @@
+{
+ "id": "upsun",
+ "domain": "upsun.com",
+ "sources": [
+  {
+   "url": "https://upsun.com/",
+   "read": "2026-12-21",
+   "sha256": "ce156453c11e3fa6e9f8788459812777cd1328f6ab301b297da7e9c01648faef",
+   "how": "home"
+  },
+  {
+   "url": "https://upsun.com/trust-center/privacy/subprocessor-list/",
+   "read": "2026-12-21",
+   "sha256": "c07132fafda477d62c35aad78afcac29ac52895726b87a93b0454bb98d657a05",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Ship at agent speed with humans in the loop. Upsun Dispatch runs agentic workflows with approval gates and cost tracking. Upsun Cloud runs your full stack across five clouds and 14 regions.",
+  "quote": "Ship at agent speed with humans in the loop. Upsun Dispatch runs agentic workflows with approval gates and cost tracking. Upsun Cloud runs your full stack across five clouds and 14 regions.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://upsun.com/",
+   "https://upsun.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://upsun.com/",
+   "https://upsun.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (AWS) (EU) 38 Avenue John F. Kennedy, L-1855 Luxembourg",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and storage; Secure execution of Upsun Dispatch AI agent runs in isolated microVM sandboxes; AI model inference for Upsun Dispatch through Amazon Bedrock ( models developed by Anthropic, and by OpenAI, run by AWS).",
+   "location": "EU, UK, USA, Canada, Australia EU (Ireland) AI inference: location depends on the model and configuration.",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) (EU) 38 Avenue John F. Kennedy, L-1855 Luxembourg Cloud hosting and storage; Secure execution of Upsun Dispatch AI agent runs in isolated microVM sandboxes; AI model inference for Upsun Dispatch through Amazon Bedrock ( models developed by Anthropic, and by OpenAI, run by AWS). EU, UK, USA, Canada, Australia EU (Ireland) AI inference: location depends on the model and",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure Microsoft Ireland Operations Limited 1 One Microsoft Place, 2 South County Industrial Park Dublin, Ireland",
+   "catalog": "azure",
+   "purpose": "Cloud hosting and storage.",
+   "location": "EU,US, Australia",
+   "from": "list",
+   "quote": "Microsoft Azure Microsoft Ireland Operations Limited 1 One Microsoft Place, 2 South County Industrial Park Dublin, Ireland Cloud hosting and storage. EU,US, Australia The customer selects the hosting region on a per-project basis.",
+   "source": 1
+  },
+  {
+   "name": "OVH Cloud 2 rue Kellermann, 59100 Roubaix, France",
+   "purpose": "Cloud hosting and storage.",
+   "location": "EU",
+   "from": "list",
+   "quote": "OVH Cloud 2 rue Kellermann, 59100 Roubaix, France Cloud hosting and storage. EU The customer selects the hosting region on a per-project basis.",
+   "source": 1
+  },
+  {
+   "name": "IBM Cloud 1 New Orchard Road Armonk, New York 10504-1722 United States",
+   "catalog": "ibmcloud",
+   "purpose": "Cloud hosting and storage.",
+   "from": "list",
+   "quote": "IBM Cloud 1 New Orchard Road Armonk, New York 10504-1722 United States Cloud hosting and storage. Currently only for Customers purchasing Upsun services via IBM Cloud marketplace.",
+   "source": 1
+  },
+  {
+   "name": "Fastly 475 Brannan St. #300 San Francisco, CA 94107",
+   "catalog": "fastly",
+   "purpose": "CDN/WAF",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Fastly 475 Brannan St. #300 San Francisco, CA 94107 CDN/WAF U.S. Optional",
+   "source": 1
+  },
+  {
+   "name": "Zendesk 181 Fremont St. San Francisco, CA 94105",
+   "purpose": "CRM/Support/Communication.",
+   "location": "EU",
+   "from": "list",
+   "quote": "Zendesk 181 Fremont St. San Francisco, CA 94105 CRM/Support/Communication. EU",
+   "source": 1
+  },
+  {
+   "name": "Sentry Functional Software, Inc., 45 Fremont Street, 8th Floor, San Francisco, CA 94105",
+   "catalog": "sentry",
+   "purpose": "Application monitoring.",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Sentry Functional Software, Inc., 45 Fremont Street, 8th Floor, San Francisco, CA 94105 Application monitoring. U.S.",
+   "source": 1
+  },
+  {
+   "name": "SendGrid 1801 California Street Denver, CO 80202",
+   "purpose": "Email delivery.",
+   "location": "U.S",
+   "from": "list",
+   "quote": "SendGrid 1801 California Street Denver, CO 80202 Email delivery. U.S Optional, determined by the customer",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare 101 Townsend St, San Francisco, CA 94107, United States",
+   "catalog": "cloudflare",
+   "purpose": "Web application security, CDN caching, DDoS mitigation; AI model inference (Workers AI) and AI request routing (AI Gateway) for Upsun Dispatch, using open-weight models and models developed by Cloudflare.",
+   "location": "EU,US; AI inference: may be processed in any Cloudflare region worldwide.",
+   "from": "list",
+   "quote": "Cloudflare 101 Townsend St, San Francisco, CA 94107, United States Web application security, CDN caching, DDoS mitigation; AI model inference (Workers AI) and AI request routing (AI Gateway) for Upsun Dispatch, using open-weight models and models developed by Cloudflare. EU,US; AI inference: may be processed in any Cloudflare region worldwide. Cloudflare does not use Input or Output to train",
+   "source": 1
+  },
+  {
+   "name": "Platform.sh Affiliates (intercompany)",
+   "purpose": "Support",
+   "location": "EU, UK, U.S, Canada, Australia.",
+   "from": "list",
+   "quote": "Platform.sh Affiliates (intercompany) Support EU, UK, U.S, Canada, Australia.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://upsun.com/trust-center/",
+  "subprocessors": "https://upsun.com/trust-center/privacy/subprocessor-list/"
+ }
+}

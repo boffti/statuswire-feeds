@@ -1,0 +1,53 @@
+{
+ "id": "coursera",
+ "domain": "coursera.org",
+ "sources": [
+  {
+   "url": "https://www.coursera.org/",
+   "read": "2026-12-21",
+   "sha256": "b8f7523f370b22198b9cdd2de294c5f4b5bd57b202c7c7db116b306afb157d0b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Learn job-ready skills with online courses, Professional Certificates, Specializations, and degrees from Google, Meta, Anthropic, DeepLearning.AI, Stanford, and more. Start learning today.",
+  "quote": "Learn job-ready skills with online courses, Professional Certificates, Specializations, and degrees from Google, Meta, Anthropic, DeepLearning.AI, Stanford, and more. Start learning today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coursera.org/",
+   "https://www.coursera.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coursera.org/",
+   "https://www.coursera.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coursera.org/",
+   "https://www.coursera.org/llms.txt",
+   "https://www.coursera.org/about/privacy",
+   "https://www.coursera.org/about",
+   "https://www.coursera.org/sitemap.xml",
+   "https://www.coursera.org/sitemap~www~about.xml",
+   "https://www.coursera.org/sitemap~www~articles.xml",
+   "https://www.coursera.org/sitemap~www~browse.xml",
+   "https://www.coursera.org/sitemap~www~certificates.xml",
+   "https://www.coursera.org/sitemap~www~collections.xml",
+   "https://www.coursera.org/sitemap~www~courses.xml",
+   "https://www.coursera.org/sitemap~www~degrees-info.xml",
+   "https://www.coursera.org/sitemap~www~degrees.xml",
+   "https://www.coursera.org/sitemap~www~enterprise.xml",
+   "https://www.coursera.org/sitemap~www~eqp.xml",
+   "https://www.coursera.org/sitemap~www~explore.xml"
+  ]
+ },
+ "lists": {}
+}

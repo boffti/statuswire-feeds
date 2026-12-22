@@ -1,0 +1,63 @@
+{
+ "id": "fivetran",
+ "domain": "fivetran.com",
+ "sources": [
+  {
+   "url": "https://www.fivetran.com/",
+   "read": "2026-12-21",
+   "sha256": "c8e5f7cc807a90e37d1dcca07a4bb8481f9d6f82d8bfbebf5453c27aa70b0557",
+   "how": "home"
+  },
+  {
+   "url": "https://www.fivetran.com/security",
+   "read": "2026-12-21",
+   "sha256": "64e4670e2c860393d582db32e07c0144a5abe3e0ea8096f47174898e76f27ca7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Effortlessly centralize all the data you need so your team can deliver better insights, faster. Start for free.",
+  "quote": "Effortlessly centralize all the data you need so your team can deliver better insights, faster. Start for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fivetran.com/",
+   "https://www.fivetran.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fivetran.com/",
+   "https://www.fivetran.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "prose",
+   "quote": "Cloud provider selection Fivetran’s default cloud service provider is Google Cloud Platform, or you can choose to run on Amazon Web Services or Azure on our Enterprise plan.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Cloud provider selection Fivetran’s default cloud service provider is Google Cloud Platform, or you can choose to run on Amazon Web Services or Azure on our Enterprise plan.",
+   "source": 1
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "Cloud provider selection Fivetran’s default cloud service provider is Google Cloud Platform, or you can choose to run on Amazon Web Services or Azure on our Enterprise plan.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.fivetran.com/"
+ }
+}

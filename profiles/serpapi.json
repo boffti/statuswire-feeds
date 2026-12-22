@@ -1,0 +1,119 @@
+{
+ "id": "serpapi",
+ "domain": "serpapi.com",
+ "sources": [
+  {
+   "url": "https://serpapi.com/",
+   "read": "2026-12-21",
+   "sha256": "4284d419b55a7b91f2ae44b6ae9e18290420b07d3607332e4500556ff5ec1597",
+   "how": "home"
+  },
+  {
+   "url": "https://serpapi.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "e22a7c85ad1b8705df48d940946270a662f761e075d4a7554e51531e33bc6435",
+   "how": "llms"
+  },
+  {
+   "url": "https://serpapi.com/legal#privacy-policy-section-4",
+   "read": "2026-12-21",
+   "sha256": "acb17078375dd52d652315e95885b79d58b3def27f023a12efc9e6bf20d0a386",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "SerpApi is a real-time API to access Google search results. We handle proxies, solve captchas, and parse all rich structured data for you.",
+  "quote": "SerpApi is a real-time API to access Google search results. We handle proxies, solve captchas, and parse all rich structured data for you.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by Nvidia, Shopify, Perplexity, Adobe, Samsung, KPMG, Ahrefs, Grubhub, AI21 Labs, Salesforce, Thomson Reuters, Morgan Stanley, United Nations, Experian, BrightLocal, and thousands of other companies.",
+  "quote": "Trusted by Nvidia, Shopify, Perplexity, Adobe, Samsung, KPMG, Ahrefs, Grubhub, AI21 Labs, Salesforce, Thomson Reuters, Morgan Stanley, United Nations, Experian, BrightLocal, and thousands of other companies.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://serpapi.com/",
+   "https://serpapi.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services : cloud infrastructure and website hosting",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. : content delivery network and web application firewall",
+   "source": 2
+  },
+  {
+   "name": "Wasabi",
+   "catalog": "wasabi",
+   "from": "list",
+   "quote": "Wasabi Holding Company, Inc. : cloud object storage",
+   "source": 2
+  },
+  {
+   "name": "Airbrake",
+   "catalog": "airbrake",
+   "from": "list",
+   "quote": "Airbrake Technologies, Inc. : error tracking and monitoring",
+   "source": 2
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Company : customer support and messaging",
+   "source": 2
+  },
+  {
+   "name": "FrontApp, Inc.",
+   "from": "list",
+   "quote": "FrontApp, Inc. : customer support communications",
+   "source": 2
+  },
+  {
+   "name": "ActiveCampaign",
+   "catalog": "activecampaign",
+   "from": "list",
+   "quote": "ActiveCampaign, LLC : transactional emails",
+   "source": 2
+  },
+  {
+   "name": "MaxMind, Inc.",
+   "from": "list",
+   "quote": "MaxMind, Inc. : email and IP address validation",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe, Inc. : subscription payments",
+   "source": 2
+  },
+  {
+   "name": "Postmark (AC PM LLC",
+   "from": "list",
+   "quote": "Postmark (AC PM LLC) : email delivery",
+   "source": 2
+  },
+  {
+   "name": "Prelude (DING SAS",
+   "from": "list",
+   "quote": "Prelude (DING SAS) : SMS delivery",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://serpapi.com/legal#privacy-policy-section-4"
+ }
+}

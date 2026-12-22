@@ -1,0 +1,34 @@
+{
+ "id": "poe",
+ "domain": "poe.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://poe.com/",
+   "https://www.poe.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://poe.com/",
+   "https://www.poe.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://poe.com/",
+   "https://www.poe.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://poe.com/",
+   "https://www.poe.com/"
+  ]
+ },
+ "lists": {}
+}

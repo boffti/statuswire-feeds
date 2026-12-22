@@ -1,0 +1,55 @@
+{
+ "id": "lastpass",
+ "domain": "lastpass.com",
+ "sources": [
+  {
+   "url": "https://www.lastpass.com/",
+   "read": "2026-12-21",
+   "sha256": "0951cb325999826b9da0c0c44bec83b7a08b4a76bcc47ad97bc3e3fc74d7c3ad",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "LastPass is a password manager that secures every login and gives you shadow IT visibility and AI governance across the SaaS and AI tools your employees actually use. Generate strong passwords, store them in an encrypted vault, and control access across 1,200+ apps.",
+  "quote": "LastPass is a password manager that secures every login and gives you shadow IT visibility and AI governance across the SaaS and AI tools your employees actually use. Generate strong passwords, store them in an encrypted vault, and control access across 1,200+ apps.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lastpass.com/",
+   "https://www.lastpass.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lastpass.com/",
+   "https://www.lastpass.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lastpass.com/",
+   "https://www.lastpass.com/llms.txt",
+   "https://www.lastpass.com/roles/legal",
+   "https://www.lastpass.com/legal-center/privacy-notice",
+   "https://www.lastpass.com/trust-center",
+   "https://www.lastpass.com/security",
+   "https://www.lastpass.com/company/about-us",
+   "https://www.lastpass.com/sitemap.xml",
+   "https://perspectives.lastpass.com/sitemap.xml",
+   "https://www.lastpass.com/en-sitemap.xml",
+   "https://www.lastpass.com/de-sitemap.xml",
+   "https://www.lastpass.com/es-sitemap.xml",
+   "https://www.lastpass.com/it-sitemap.xml",
+   "https://www.lastpass.com/nl-sitemap.xml",
+   "https://www.lastpass.com/pt-sitemap.xml",
+   "https://www.lastpass.com/fr-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.lastpass.com/trust-center"
+ }
+}

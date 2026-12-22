@@ -1,0 +1,40 @@
+{
+ "id": "dagster",
+ "domain": "dagster.io",
+ "sources": [
+  {
+   "url": "https://dagster.io/",
+   "read": "2026-12-21",
+   "sha256": "15e6c9ba67d9273352f57417da85d586fc3ad8519963e251fac06311e5991d6f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Dagster is the data orchestrator platform that helps you build, schedule, and monitor reliable data pipelines—fast, flexible, and built for teams.",
+  "quote": "Dagster is the data orchestrator platform that helps you build, schedule, and monitor reliable data pipelines—fast, flexible, and built for teams.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Dagster is the data orchestrator platform that helps you build, schedule, and monitor reliable data pipelines—fast, flexible, and built for teams.",
+  "quote": "Dagster is the data orchestrator platform that helps you build, schedule, and monitor reliable data pipelines—fast, flexible, and built for teams.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dagster.io/",
+   "https://dagster.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dagster.io/",
+   "https://dagster.io/llms.txt",
+   "https://dagster.io/security",
+   "https://dagster.io/sitemap.xml",
+   "https://dagster.io/docs/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

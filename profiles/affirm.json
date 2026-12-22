@@ -1,0 +1,50 @@
+{
+ "id": "affirm",
+ "domain": "affirm.com",
+ "sources": [
+  {
+   "url": "https://www.affirm.com/",
+   "read": "2026-12-21",
+   "sha256": "94a170e0e38e88a562f5d683cd5ca75574be1dd117ff59e11ca001c8488b5624",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Buy now pay later without the fees. Flexible payment options with longer plans, lower payments, and no fees. Pay in 4 interest-free or get more time and see your total cost upfront.",
+  "quote": "Buy now pay later without the fees. Flexible payment options with longer plans, lower payments, and no fees. Pay in 4 interest-free or get more time and see your total cost upfront.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://affirm.com/",
+   "https://www.affirm.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://affirm.com/",
+   "https://www.affirm.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://affirm.com/",
+   "https://www.affirm.com/llms.txt",
+   "https://www.affirm.com/privacy",
+   "https://www.affirm.com/security",
+   "https://www.affirm.com/about",
+   "https://www.affirm.com/sitemap-index.xml",
+   "https://www.affirm.com/en-ca/sitemap.xml",
+   "https://www.affirm.com/en-au/sitemap.xml",
+   "https://www.affirm.com/en-gb/sitemap.xml",
+   "https://www.affirm.com/sitemap.xml",
+   "https://www.affirm.com/fr-ca/sitemap.xml",
+   "https://www.affirm.com/sitemap-external.xml",
+   "https://www.affirm.com/sitemap-partners.xml"
+  ]
+ },
+ "lists": {}
+}

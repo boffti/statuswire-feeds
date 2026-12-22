@@ -1,0 +1,505 @@
+{
+ "id": "clickup",
+ "domain": "clickup.com",
+ "sources": [
+  {
+   "url": "https://clickup.com/",
+   "read": "2026-12-21",
+   "sha256": "19c48acba6771693ad4f901e8de2e1fef207f2f394675803a13d373a901aee33",
+   "how": "home"
+  },
+  {
+   "url": "https://clickup.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "9d4f1546de5f48ed019e56fd403e162745523f427f7c7ec52701480c7336497b",
+   "how": "llms"
+  },
+  {
+   "url": "https://clickup.com/terms/dpa/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "9849f4140e6725bc69922761acfffec08a71ae84ea6de3d8c2fed07592902ff5",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Our mission is to make the world more productive. To do this, we built the everything app for work - Tasks, Docs, Goals, and Chat.",
+  "quote": "Our mission is to make the world more productive. To do this, we built the everything app for work - Tasks, Docs, Goals, and Chat.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Used by 6M+ teams and 85% of Fortune 500 companies, ClickUp brings together tasks, docs, goals, chat, and AI in a single workspace to replace fragmented tools.",
+  "quote": "Used by 6M+ teams and 85% of Fortune 500 companies, ClickUp brings together tasks, docs, goals, chat, and AI in a single workspace to replace fragmented tools.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clickup.com/",
+   "https://clickup.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure (Cloud Service Provider)",
+   "location": "USA, Ireland, Germany, Australia, Singapore",
+   "from": "list",
+   "quote": "Amazon Web Services Infrastructure (Cloud Service Provider) USA, Ireland, Germany, Australia, Singapore https://aws.amazon.com/contact-us/compliance-support/",
+   "source": 2
+  },
+  {
+   "name": "Amplitude",
+   "purpose": "Analytics on product use",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amplitude Analytics on product use USA https://amplitude.com/amplitude-security-and-privacy",
+   "source": 2
+  },
+  {
+   "name": "APILayer",
+   "purpose": "IP Address Geolocation",
+   "location": "USA",
+   "from": "list",
+   "quote": "APILayer IP Address Geolocation USA https://apilayer.com/",
+   "source": 2
+  },
+  {
+   "name": "Artie",
+   "purpose": "Data Replication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Artie Data Replication USA https://www.artie.com",
+   "source": 2
+  },
+  {
+   "name": "Avalara",
+   "catalog": "avalara",
+   "purpose": "Sales tax reporting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Avalara Sales tax reporting USA https://www.avalara.com/us/en/legal/privacy-policy.html",
+   "source": 2
+  },
+  {
+   "name": "Braintree",
+   "purpose": "Credit card payments",
+   "location": "USA",
+   "from": "list",
+   "quote": "Braintree Credit card payments USA https://www.braintreepayments.com/ca/features/data-security",
+   "source": 2
+  },
+  {
+   "name": "Census",
+   "purpose": "Data warehouse integration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Census Data warehouse integration USA https://www.getcensus.com/security",
+   "source": 2
+  },
+  {
+   "name": "Chameleon",
+   "catalog": "chameleon",
+   "purpose": "Analytics on product use",
+   "location": "USA",
+   "from": "list",
+   "quote": "Chameleon Analytics on product use USA https://www.chameleon.io/",
+   "source": 2
+  },
+  {
+   "name": "Daily",
+   "catalog": "daily",
+   "purpose": "Audio/Video Streaming, Transcription and Recording services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Daily Audio/Video Streaming, Transcription and Recording services USA https://www.daily.co/",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Logging and Monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog Logging and Monitoring USA https://www.datadoghq.com/security/",
+   "source": 2
+  },
+  {
+   "name": "Flatfile",
+   "purpose": "Data imports",
+   "location": "USA",
+   "from": "list",
+   "quote": "Flatfile Data imports USA https://flatfile.com/privacy/",
+   "source": 2
+  },
+  {
+   "name": "Functional Software, Inc. - Sentry",
+   "catalog": "sentry",
+   "purpose": "Mobile application monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Functional Software, Inc. - Sentry Mobile application monitoring USA https://sentry.io/privacy/",
+   "source": 2
+  },
+  {
+   "name": "Google Firebase, Google Analytics, Google Gemini",
+   "purpose": "Mobile app notifications, analytics, Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Firebase, Google Analytics, Google Gemini Mobile app notifications, analytics, Application AI Functionality USA https://cloud.google.com/security/compliance",
+   "source": 2
+  },
+  {
+   "name": "Iterable",
+   "catalog": "iterable",
+   "purpose": "Customer engagement",
+   "location": "USA",
+   "from": "list",
+   "quote": "Iterable Customer engagement USA https://iterable.com/trust/privacy-policy/",
+   "source": 2
+  },
+  {
+   "name": "Nylas",
+   "catalog": "nylas",
+   "purpose": "Email, calendar, and contact integrations",
+   "location": "USA",
+   "from": "list",
+   "quote": "Nylas Email, calendar, and contact integrations USA https://www.nylas.com/platform/security",
+   "source": 2
+  },
+  {
+   "name": "Oracle Netsuite",
+   "purpose": "Subscription management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Oracle Netsuite Subscription management USA https://www.oracle.com/trust/",
+   "source": 2
+  },
+  {
+   "name": "Readme",
+   "catalog": "readme",
+   "purpose": "API docs and development",
+   "location": "USA",
+   "from": "list",
+   "quote": "Readme API docs and development USA https://www.readme.com",
+   "source": 2
+  },
+  {
+   "name": "Recall",
+   "purpose": "Transcription Services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Recall Transcription Services USA https://www.recall.ai",
+   "source": 2
+  },
+  {
+   "name": "Relyance AI",
+   "purpose": "Data Governance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Relyance AI Data Governance USA https://www.relyance.ai/",
+   "source": 2
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Data warehouse, customer data platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Segment Data warehouse, customer data platform USA https://segment.com/legal/privacy/",
+   "source": 2
+  },
+  {
+   "name": "Similarweb",
+   "purpose": "Business Intelligence (BI) Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Similarweb Business Intelligence (BI) Analytics USA https://www.similarweb.com/",
+   "source": 2
+  },
+  {
+   "name": "Singular Lab, Inc",
+   "purpose": "Analytics on product use",
+   "location": "USA",
+   "from": "list",
+   "quote": "Singular Lab, Inc Analytics on product use USA https://www.singular.net/data-security-privacy/",
+   "source": 2
+  },
+  {
+   "name": "SlashNext",
+   "purpose": "Application Security defense functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "SlashNext Application Security defense functionality USA https://www.slashnext.com/privacy-policy/",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Data warehouse USA https://www.snowflake.com/",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Credit card payments",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe Credit card payments USA https://stripe.com/privacy-center/legal",
+   "source": 2
+  },
+  {
+   "name": "strongDM",
+   "catalog": "strongdm",
+   "purpose": "Infrastructure access platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "strongDM Infrastructure access platform USA https://www.strongdm.com/privacy",
+   "source": 2
+  },
+  {
+   "name": "Tableau",
+   "purpose": "Data visualization",
+   "location": "USA",
+   "from": "list",
+   "quote": "Tableau Data visualization USA https://www.tableau.com/security",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Two-factor authentication codes",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Two-factor authentication codes USA https://www.twilio.com/legal/privacy",
+   "source": 2
+  },
+  {
+   "name": "Upwind",
+   "purpose": "Application and infrastructure monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Upwind Application and infrastructure monitoring USA https://www.upwind.io",
+   "source": 2
+  },
+  {
+   "name": "Nodedata",
+   "purpose": "Email Deliverability Checking",
+   "location": "USA",
+   "from": "list",
+   "quote": "Nodedata Email Deliverability Checking USA https://nodedata.io",
+   "source": 2
+  },
+  {
+   "name": "Vertex",
+   "catalog": "vertex",
+   "purpose": "Tax Calculation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Vertex Tax Calculation USA https://www.vertexinc.com",
+   "source": 2
+  },
+  {
+   "name": "Wistia, Inc.",
+   "catalog": "wistia",
+   "purpose": "Video Content Delivery Network",
+   "location": "USA",
+   "from": "list",
+   "quote": "Wistia, Inc. Video Content Delivery Network USA https://wistia.com/",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic Application AI Functionality USA https://www.anthropic.com/",
+   "source": 2
+  },
+  {
+   "name": "AssemblyAI",
+   "catalog": "assemblyai",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "AssemblyAI Application AI Functionality USA https://www.assemblyai.com",
+   "source": 2
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Baseten Application AI Functionality USA https://www.baseten.co",
+   "source": 2
+  },
+  {
+   "name": "Brave",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Brave Application AI Functionality USA https://brave.com",
+   "source": 2
+  },
+  {
+   "name": "Browserbase",
+   "catalog": "browserbase",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Browserbase Application AI Functionality USA https://www.browserbase.com",
+   "source": 2
+  },
+  {
+   "name": "Didit",
+   "purpose": "KYC Identity Verification",
+   "location": "EU (AWS)",
+   "from": "list",
+   "quote": "Didit KYC Identity Verification EU (AWS) https://www.didit.me",
+   "source": 2
+  },
+  {
+   "name": "Exa",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Exa Application AI Functionality USA https://www.exa.ai",
+   "source": 2
+  },
+  {
+   "name": "Foundry Labs, Inc",
+   "purpose": "Application AI Functionality - Code Interpreter",
+   "location": "USA",
+   "from": "list",
+   "quote": "Foundry Labs, Inc Application AI Functionality - Code Interpreter USA https://e2b.dev/",
+   "source": 2
+  },
+  {
+   "name": "Memori Labs",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Memori Labs Application AI Functionality USA https://memorilabs.ai/",
+   "source": 2
+  },
+  {
+   "name": "Modal Labs",
+   "catalog": "modal",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Modal Labs Application AI Functionality USA https://modal.com/",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Azure AI Foundry",
+   "catalog": "azure",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Azure AI Foundry Application AI Functionality USA https://azure.microsoft.com/en-us/products/ai-foundry",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI Application AI Functionality USA https://openai.com/privacy/",
+   "source": 2
+  },
+  {
+   "name": "Seedance 2.0",
+   "purpose": "Gen AI",
+   "location": "Malaysia",
+   "from": "list",
+   "quote": "Seedance 2.0 Gen AI Malaysia https://seedance2.ai/",
+   "source": 2
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Application AI Functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Vercel Application AI Functionality USA https://vercel.com/",
+   "source": 2
+  },
+  {
+   "name": "Canny",
+   "purpose": "Product feedback",
+   "location": "USA",
+   "from": "list",
+   "quote": "Canny Product feedback USA https://canny.io/privacy",
+   "source": 2
+  },
+  {
+   "name": "Maven AGI",
+   "purpose": "Chatbot",
+   "location": "USA",
+   "from": "list",
+   "quote": "Maven AGI Chatbot USA https://www.mavenagi.com/",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer relationship management (CRM)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce Customer relationship management (CRM) USA https://security.salesforce.com/",
+   "source": 2
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support communication (chat and email)",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk Customer support communication (chat and email) USA https://www.zendesk.com/trust-center/",
+   "source": 2
+  },
+  {
+   "name": "PDF.co",
+   "purpose": "Document Processing and Conversion",
+   "location": "USA",
+   "from": "list",
+   "quote": "PDF.co Document Processing and Conversion USA https://pdf.co/",
+   "source": 2
+  },
+  {
+   "name": "Replit Inc",
+   "catalog": "replit",
+   "purpose": "Application hosting and compute infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Replit Inc Application hosting and compute infrastructure USA https://replit.com/",
+   "source": 2
+  },
+  {
+   "name": "Skilljar for ClickUp University",
+   "purpose": "Learning management system",
+   "location": "USA",
+   "from": "list",
+   "quote": "Skilljar for ClickUp University Learning management system USA https://www.skilljar.com/privacy/",
+   "source": 2
+  },
+  {
+   "name": "Workato for ClickUp Professional Services",
+   "catalog": "workato",
+   "purpose": "Enterprise integration platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Workato for ClickUp Professional Services Enterprise integration platform USA https://www.workato.com/legal/security",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://clickup.com/terms/dpa/subprocessors"
+ }
+}

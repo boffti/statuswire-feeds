@@ -1,0 +1,40 @@
+{
+ "id": "anthropic",
+ "domain": "anthropic.com",
+ "sources": [
+  {
+   "url": "https://www.anthropic.com/",
+   "read": "2026-12-21",
+   "sha256": "9abf8151915c78da30f5cc11956bd9edf465e30d4b7b89e51cc686d111e4f116",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "quote": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anthropic.com/",
+   "https://www.anthropic.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anthropic.com/",
+   "https://www.anthropic.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://anthropic.com/",
+   "https://www.anthropic.com/llms.txt",
+   "https://www.anthropic.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

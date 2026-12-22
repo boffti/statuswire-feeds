@@ -1,0 +1,45 @@
+{
+ "id": "zuplo",
+ "domain": "zuplo.com",
+ "sources": [
+  {
+   "url": "https://zuplo.com/",
+   "read": "2026-12-21",
+   "sha256": "ff23a4a6cd89367c5b9fc07c04865b57f56e8e477f8e86114a8578636be9b2ac",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Secure, govern, and observe every API, LLM, and MCP call on one programmable policy engine. See practical implementation details and production tradeoffs.",
+  "quote": "Secure, govern, and observe every API, LLM, and MCP call on one programmable policy engine. See practical implementation details and production tradeoffs.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zuplo.com/",
+   "https://zuplo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zuplo.com/",
+   "https://zuplo.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://zuplo.com/",
+   "https://zuplo.com/llms.txt",
+   "https://zuplo.com/legal/privacy-policy",
+   "https://trust.zuplo.com/subprocessors",
+   "https://trust.zuplo.com/",
+   "https://zuplo.com/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.zuplo.com/"
+ }
+}

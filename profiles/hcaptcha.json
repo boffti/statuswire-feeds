@@ -1,0 +1,51 @@
+{
+ "id": "hcaptcha",
+ "domain": "hcaptcha.com",
+ "sources": [
+  {
+   "url": "https://www.hcaptcha.com/",
+   "read": "2026-12-21",
+   "sha256": "8057e27a02b867573929eb87f712aa3d1488e0d62bfd8f410751f1ac0cf4e5d3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "hCaptcha delivers real-time, privacy-first bot detection, AI-agent controls, account defense, and fraud prevention for websites, apps, and APIs. Book a demo.",
+  "quote": "hCaptcha delivers real-time, privacy-first bot detection, AI-agent controls, account defense, and fraud prevention for websites, apps, and APIs. Book a demo.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hcaptcha.com/",
+   "https://www.hcaptcha.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "SecurityApplication",
+  "quote": "SecurityApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hcaptcha.com/",
+   "https://www.hcaptcha.com/llms.txt",
+   "https://www.hcaptcha.com/account-defense",
+   "https://www.hcaptcha.com/about",
+   "https://www.hcaptcha.com/sitemap.xml",
+   "https://www.hcaptcha.com/sitemap-localized.xml",
+   "https://www.hcaptcha.com/sitemap-localized-en.xml",
+   "https://www.hcaptcha.com/sitemap-localized-af.xml",
+   "https://www.hcaptcha.com/sitemap-localized-am.xml",
+   "https://www.hcaptcha.com/sitemap-localized-ar.xml",
+   "https://www.hcaptcha.com/sitemap-localized-az.xml",
+   "https://www.hcaptcha.com/sitemap-localized-be.xml",
+   "https://www.hcaptcha.com/sitemap-localized-bg.xml",
+   "https://www.hcaptcha.com/sitemap-localized-bn.xml",
+   "https://www.hcaptcha.com/sitemap-localized-bs.xml",
+   "https://www.hcaptcha.com/sitemap-localized-ca.xml"
+  ]
+ },
+ "lists": {}
+}

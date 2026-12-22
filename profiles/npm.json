@@ -1,0 +1,34 @@
+{
+ "id": "npm",
+ "domain": "npmjs.org",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://npmjs.org/",
+   "https://www.npmjs.org/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://npmjs.org/",
+   "https://www.npmjs.org/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://npmjs.org/",
+   "https://www.npmjs.org/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://npmjs.org/",
+   "https://www.npmjs.org/"
+  ]
+ },
+ "lists": {}
+}

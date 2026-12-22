@@ -1,0 +1,140 @@
+{
+ "id": "liveblocks",
+ "domain": "liveblocks.io",
+ "sources": [
+  {
+   "url": "https://liveblocks.io/",
+   "read": "2026-12-21",
+   "sha256": "35b176b7be83874228e6462569edbd3e44f003f55807a414becc546c3f0adf11",
+   "how": "home"
+  },
+  {
+   "url": "https://liveblocks.io/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "36fa43af0f9ba0e6e187e3276fd77be4148fb547603df645a35762002bcd05e4",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Liveblocks provides the infrastructure to handle concurrent edits on shared data, so people and AI agents can collaborate without breaking your app.",
+  "quote": "Liveblocks provides the infrastructure to handle concurrent edits on shared data, so people and AI agents can collaborate without breaking your app.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://liveblocks.io/",
+   "https://liveblocks.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS United States Dashboard authentication",
+   "source": 1
+  },
+  {
+   "name": "Amazon",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Amazon United States, Europe Hosting and storage services",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "location": "Cloudflare edge locations",
+   "from": "list",
+   "quote": "Cloudflare Cloudflare edge locations Hosting and storage services",
+   "source": 1
+  },
+  {
+   "name": "Cohere",
+   "catalog": "cohere",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cohere United States AI Copilots embeddings",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog United States Cloud monitoring",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud United States AI Copilots knowledge file conversions",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB United States Database hosting",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel",
+   "catalog": "mixpanel",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mixpanel United States Analytics",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid United States Transactional and marketing emails",
+   "source": 1
+  },
+  {
+   "name": "Resend",
+   "catalog": "resend",
+   "location": "United States",
+   "from": "list",
+   "quote": "Resend United States Transactional emails",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe United States Payment processing services",
+   "source": 1
+  },
+  {
+   "name": "Timescale",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Timescale United States, Europe AI Copilots analytics database",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer",
+   "location": "United States, Europe",
+   "from": "list",
+   "quote": "Turbopuffer United States, Europe AI Copilots knowledge vector database",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://liveblocks.io/subprocessors"
+ }
+}

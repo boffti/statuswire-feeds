@@ -1,0 +1,34 @@
+{
+ "id": "constantcontact",
+ "domain": "constantcontact.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://constantcontact.com/",
+   "https://www.constantcontact.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://constantcontact.com/",
+   "https://www.constantcontact.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://constantcontact.com/",
+   "https://www.constantcontact.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://constantcontact.com/",
+   "https://www.constantcontact.com/"
+  ]
+ },
+ "lists": {}
+}

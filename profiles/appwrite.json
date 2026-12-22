@@ -1,0 +1,50 @@
+{
+ "id": "appwrite",
+ "domain": "appwrite.io",
+ "sources": [
+  {
+   "url": "https://appwrite.io/",
+   "read": "2026-12-21",
+   "sha256": "20d9c91da2e8f2b7dddd3d059fc385f704df6181680803a1c8cccafff9a9de4a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Appwrite is an open-source developer platform with Auth, Databases, Storage, Functions, Messaging, and Sites. The open-source cloud for agents and developers.",
+  "quote": "Appwrite is an open-source developer platform with Auth, Databases, Storage, Functions, Messaging, and Sites. The open-source cloud for agents and developers.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appwrite.io/",
+   "https://appwrite.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appwrite.io/",
+   "https://appwrite.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appwrite.io/",
+   "https://appwrite.io/llms.txt",
+   "https://appwrite.io/privacy",
+   "https://appwrite.io/docs/advanced/security",
+   "https://appwrite.io/company",
+   "https://appwrite.io/sitemap.xml",
+   "https://appwrite.io/sitemap/news.xml",
+   "https://appwrite.io/sitemap/pages.xml",
+   "https://appwrite.io/sitemap/docs.xml",
+   "https://appwrite.io/sitemap/blog.xml",
+   "https://appwrite.io/sitemap/changelog.xml",
+   "https://appwrite.io/sitemap/integrations.xml",
+   "https://appwrite.io/sitemap/threads.xml"
+  ]
+ },
+ "lists": {}
+}

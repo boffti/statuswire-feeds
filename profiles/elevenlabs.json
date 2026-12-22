@@ -1,0 +1,43 @@
+{
+ "id": "elevenlabs",
+ "domain": "elevenlabs.io",
+ "sources": [
+  {
+   "url": "https://elevenlabs.io/",
+   "read": "2026-12-21",
+   "sha256": "abe48fa6b485bed4d3cb31a0b5196428f12ef24abee236c4cea9dc51491de532",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Create lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs.",
+  "quote": "Create lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://elevenlabs.io/",
+   "https://elevenlabs.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "MultimediaApplication",
+  "quote": "MultimediaApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://elevenlabs.io/",
+   "https://elevenlabs.io/llms.txt",
+   "https://elevenlabs.io/privacy-policy",
+   "https://compliance.elevenlabs.io/subprocessors",
+   "https://compliance.elevenlabs.io/",
+   "https://elevenlabs.io/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://compliance.elevenlabs.io/"
+ }
+}

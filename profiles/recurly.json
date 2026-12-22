@@ -1,0 +1,141 @@
+{
+ "id": "recurly",
+ "domain": "recurly.com",
+ "sources": [
+  {
+   "url": "https://recurly.com/",
+   "read": "2026-12-21",
+   "sha256": "a2acdeeafb693b70d483c179f7d4e90dc50a84e83337b377107e79e786be9363",
+   "how": "home"
+  },
+  {
+   "url": "https://recurly.com/legal/privacy/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "520cd6422dde46067fb984b0fa98fbfba0ac261d93bc99fa81ec261ed639f3af",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Recurly manages plans, billing, failed-payment recovery, and churn reporting in one platform. Trusted by leading brands with high-volume subscriptions.",
+  "quote": "Recurly manages plans, billing, failed-payment recovery, and churn reporting in one platform. Trusted by leading brands with high-volume subscriptions.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by leading brands with high-volume subscriptions.",
+  "quote": "Trusted by leading brands with high-volume subscriptions.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://recurly.com/",
+   "https://recurly.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Appcues",
+   "catalog": "appcues",
+   "purpose": "In-app messaging tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Appcues In-app messaging tool United States United States",
+   "source": 1
+  },
+  {
+   "name": "Avalara",
+   "catalog": "avalara",
+   "purpose": "Sales taxes automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Avalara Sales taxes automation United States United States",
+   "source": 1
+  },
+  {
+   "name": "Elastic.co",
+   "catalog": "elastic",
+   "purpose": "Cloud hosted elasticsearch",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Elastic.co Cloud hosted elasticsearch Netherlands United States",
+   "source": 1
+  },
+  {
+   "name": "Juspay",
+   "purpose": "Payment orchestration service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Juspay Payment orchestration service United States United States",
+   "source": 1
+  },
+  {
+   "name": "Kount",
+   "purpose": "Fraud management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kount Fraud management United States United States",
+   "source": 1
+  },
+  {
+   "name": "Omni Analytics",
+   "purpose": "Business Intelligence, analytics, and reporting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Omni Analytics Business Intelligence, analytics, and reporting United States United States",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Email notification services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid Email notification services United States United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry.io",
+   "catalog": "sentry",
+   "purpose": "Error monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry.io Error monitoring United States United States & Europe",
+   "source": 1
+  },
+  {
+   "name": "Tableau",
+   "purpose": "Data visualization and business intelligence tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tableau Data visualization and business intelligence tool United States United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Service Portal",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Customer Service Portal United States United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud hosting provider for Recurly Engage",
+   "location": "United States Europe",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud hosting provider for Recurly Engage United States Europe United States Europe",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Cloud hosting provider Business Intelligence, analytics, and reporting",
+   "location": "United States Europe",
+   "from": "list",
+   "quote": "Google Cloud hosting provider Business Intelligence, analytics, and reporting United States Europe United States Europe",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://recurly.com/legal/privacy/subprocessors/"
+ }
+}

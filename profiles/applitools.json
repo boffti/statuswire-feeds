@@ -1,0 +1,56 @@
+{
+ "id": "applitools",
+ "domain": "applitools.com",
+ "sources": [
+  {
+   "url": "https://applitools.com/",
+   "read": "2026-12-21",
+   "sha256": "912ced27cda98f997baf90962e8f46a3d0271c8af3dfd3ebe581ff19d4d48ae4",
+   "how": "home"
+  },
+  {
+   "url": "https://applitools.com/legal/privacy-policy/",
+   "read": "2026-12-21",
+   "sha256": "a4d7a66452e1747d3c4b1fb32d087f44d716afff7262278e08b1ebf7e11f3cf4",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Applitools is an AI-powered end-to-end testing platform that combines our proven Visual AI with the latest GenAI and no-code approaches to maximize your test coverage while automating maintenance and reducing false positives.",
+  "quote": "Applitools is an AI-powered end-to-end testing platform that combines our proven Visual AI with the latest GenAI and no-code approaches to maximize your test coverage while automating maintenance and reducing false positives.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://applitools.com/",
+   "https://applitools.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://applitools.com/",
+   "https://applitools.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "We share information collected through the Website with third party platforms, such as Microsoft Azure which is our hosting provider or Salesforce, our CRM.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "prose",
+   "quote": "ADDITIONAL INFORMATION REGARDING TRANSFERS OF PERSONAL DATA Storage: Our Website is hosted on Cloudflare, which serves it from data centers in the US and around the world.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.applitools.com/"
+ }
+}

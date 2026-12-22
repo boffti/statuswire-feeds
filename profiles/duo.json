@@ -1,0 +1,49 @@
+{
+ "id": "duo",
+ "domain": "duo.com",
+ "sources": [
+  {
+   "url": "https://duo.com/",
+   "read": "2026-12-21",
+   "sha256": "54edb029732520091311fd60eeb8ae54a74ded37c33db971f4af4b138e478537",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cisco Duo secures workforce access and defends against advanced identity threats with IAM, phishing-resistant MFA, SSO, passwordless, and device trust.",
+  "quote": "Cisco Duo secures workforce access and defends against advanced identity threats with IAM, phishing-resistant MFA, SSO, passwordless, and device trust.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://duo.com/",
+   "https://duo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "SecurityApplication",
+  "quote": "SecurityApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://duo.com/",
+   "https://duo.com/llms.txt",
+   "https://duo.com/solutions/legal",
+   "https://duo.com/legal/cisco-online-privacy-statement",
+   "https://duo.com/about",
+   "https://duo.com/sitemap_index.xml",
+   "https://duo.com/sitemap_pages.xml?page=1",
+   "https://duo.com/sitemap_pages.xml?page=2",
+   "https://duo.com/sitemap_docs.xml?page=1",
+   "https://duo.com/sitemap_docs.xml?page=2",
+   "https://duo.com/sitemap_docs.xml?page=3",
+   "https://duo.com/sitemap_docs.xml?page=4",
+   "https://duo.com/sitemap_blog.xml",
+   "https://duo.com/sitemap_resources.xml"
+  ]
+ },
+ "lists": {}
+}

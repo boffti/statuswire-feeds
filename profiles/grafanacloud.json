@@ -1,0 +1,113 @@
+{
+ "id": "grafanacloud",
+ "domain": "grafana.com",
+ "sources": [
+  {
+   "url": "https://grafana.com/",
+   "read": "2026-12-21",
+   "sha256": "5ec2b74bb986bf537934fa0a077fc0a6900476d7decab4859d127e57a706a07e",
+   "how": "home"
+  },
+  {
+   "url": "https://grafana.com/legal/list-of-subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "e997333b42795990ffa0222e8957688abb974993d011338d19446afbdfb5a508",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Avoid lock-in and ensure reliability with Grafana Cloud, the AI-powered platform built on open standards unifies metrics, logs, traces, profiles, and business data.",
+  "quote": "Avoid lock-in and ensure reliability with Grafana Cloud, the AI-powered platform built on open standards unifies metrics, logs, traces, profiles, and business data.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://grafana.com/",
+   "https://grafana.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://grafana.com/",
+   "https://grafana.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AlphaAI Technologies (Tavily)",
+   "catalog": "tavily",
+   "purpose": "Optional: AI feature",
+   "location": "USA (Default)",
+   "from": "list",
+   "quote": "AlphaAI Technologies (Tavily) USA (Default) Optional: AI feature",
+   "source": 1
+  },
+  {
+   "name": "Alphabet Inc., Google (GCP) 1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "purpose": "Infrastructure, Cloud Service Provider, Optional: AI feature",
+   "location": "USA (Default)*",
+   "from": "list",
+   "quote": "Alphabet Inc., Google (GCP) 1600 Amphitheatre Parkway Mountain View, CA 94043 USA (Default)* Infrastructure, Cloud Service Provider, Optional: AI feature",
+   "source": 1
+  },
+  {
+   "name": "Amazon.com Inc. (AWS) 410 Terry Ave N, Seattle, WA 98109-5210",
+   "catalog": "aws",
+   "purpose": "Infrastructure, Cloud Service Provider, Optional: AI feature",
+   "location": "USA (Default)*",
+   "from": "list",
+   "quote": "Amazon.com Inc. (AWS) 410 Terry Ave N, Seattle, WA 98109-5210 USA (Default)* Infrastructure, Cloud Service Provider, Optional: AI feature",
+   "source": 1
+  },
+  {
+   "name": "Anthropic 548 Market St, PMB 90375, San Francisco, CA 94104",
+   "catalog": "anthropic",
+   "purpose": "Optional: AI feature",
+   "location": "USA (Default)",
+   "from": "list",
+   "quote": "Anthropic 548 Market St, PMB 90375, San Francisco, CA 94104 USA (Default) Optional: AI feature",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure) One Microsoft Way, Redmond, WA 98052-6399",
+   "catalog": "azure",
+   "purpose": "Infrastructure, Cloud Service Provider",
+   "location": "USA (Default)*",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure) One Microsoft Way, Redmond, WA 98052-6399 USA (Default)* Infrastructure, Cloud Service Provider",
+   "source": 1
+  },
+  {
+   "name": "OpenAI 3180 18th St., San Francisco, CA 94101",
+   "catalog": "openai",
+   "purpose": "Optional: AI feature",
+   "location": "USA (Default)",
+   "from": "list",
+   "quote": "OpenAI 3180 18th St., San Francisco, CA 94101 USA (Default) Optional: AI feature",
+   "source": 1
+  },
+  {
+   "name": "Palantir Technologies Inc. 100 Hamilton Ave. Suite 300 Palo Alto, CA 94301",
+   "purpose": "For customers using Grafana’s Federal Cloud offering",
+   "location": "USA (Default)",
+   "from": "list",
+   "quote": "Palantir Technologies Inc. 100 Hamilton Ave. Suite 300 Palo Alto, CA 94301 USA (Default) For customers using Grafana’s Federal Cloud offering",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc. (Sendgrid) 375 Beale St Suite 300 San Francisco, CA 94105",
+   "catalog": "twilio",
+   "purpose": "Email, Alerting for SaaS",
+   "location": "USA (Default)",
+   "from": "list",
+   "quote": "Twilio Inc. (Sendgrid) 375 Beale St Suite 300 San Francisco, CA 94105 USA (Default) Email, Alerting for SaaS",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.grafana.com/?pg=hp&plcmt=secure-compliant-proven-button",
+  "subprocessors": "https://grafana.com/legal/list-of-subprocessors/"
+ }
+}

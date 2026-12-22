@@ -1,0 +1,43 @@
+{
+ "id": "radar",
+ "domain": "radar.com",
+ "sources": [
+  {
+   "url": "https://radar.com/",
+   "read": "2026-12-21",
+   "sha256": "ddcd93016067e44c05fda949f82cc26fe5d5bc6ea3f0117f2d857ee924e7e5e3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Radar helps teams fight fraud, optimize operations, and engage customers, powered by the most accurate, real-time location and device signals.",
+  "quote": "Radar helps teams fight fraud, optimize operations, and engage customers, powered by the most accurate, real-time location and device signals.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Radar helps teams fight fraud, optimize operations, and engage customers, powered by the most accurate, real-time location and device signals.",
+  "quote": "Radar helps teams fight fraud, optimize operations, and engage customers, powered by the most accurate, real-time location and device signals.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://radar.com/",
+   "https://radar.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://radar.com/",
+   "https://radar.com/llms.txt",
+   "https://radar.com/privacy",
+   "https://trust.radar.com/",
+   "https://radar.com/about",
+   "https://radar.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.radar.com/"
+ }
+}

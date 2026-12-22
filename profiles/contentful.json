@@ -1,0 +1,34 @@
+{
+ "id": "contentful",
+ "domain": "contentful.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://contentful.com/",
+   "https://www.contentful.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://contentful.com/",
+   "https://www.contentful.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://contentful.com/",
+   "https://www.contentful.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://contentful.com/",
+   "https://www.contentful.com/"
+  ]
+ },
+ "lists": {}
+}

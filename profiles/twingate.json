@@ -1,0 +1,223 @@
+{
+ "id": "twingate",
+ "domain": "twingate.com",
+ "sources": [
+  {
+   "url": "https://www.twingate.com/",
+   "read": "2026-12-21",
+   "sha256": "5e4c180b6ee6ae2b16fa4bf48ee170ef74da3edfbae121961beb494b5e02d1f2",
+   "how": "home"
+  },
+  {
+   "url": "https://www.twingate.com/privacy/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "4d3d3dc5df80d0e84c47b77e175e8dc7fb2180e316de9ff4b04a98d6e80d4985",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Identity-based access for users, services, and AI agents that deploys in minutes, scales to every resource, and finally lets you retire your VPN.",
+  "quote": "Identity-based access for users, services, and AI agents that deploys in minutes, scales to every resource, and finally lets you retire your VPN.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://twingate.com/",
+   "https://www.twingate.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://twingate.com/",
+   "https://www.twingate.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC (United States) Provides infrastructure on which Twingate production systems, databases, and customer data are hosted. Provides corporate email, office apps, and file storage services. Google Cloud Platform also provides infrastructure on which the Twingate global relay network operates. No data or network-identifiable information is stored in relays, and Twingate has no visibility into",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean",
+   "catalog": "digitalocean",
+   "from": "list",
+   "quote": "DigitalOcean, LLC (United States) Provides infrastructure for part of the Twingate global relay network",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (United States) Provides infrastructure for hosted connectors",
+   "source": 1
+  },
+  {
+   "name": "FrontApp, Inc.",
+   "from": "list",
+   "quote": "FrontApp, Inc. (United States) Customer communications system",
+   "source": 1
+  },
+  {
+   "name": "Elasticsearch, Inc.",
+   "from": "list",
+   "quote": "Elasticsearch, Inc. (United States) Database hosting and management",
+   "source": 1
+  },
+  {
+   "name": "Functional Software",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) (United States) Application crash and error reporting",
+   "source": 1
+  },
+  {
+   "name": "NextDNS, Inc.",
+   "from": "list",
+   "quote": "NextDNS, Inc. (United States) DNS-related security services",
+   "source": 1
+  },
+  {
+   "name": "Mouseflow, Inc.",
+   "from": "list",
+   "quote": "Mouseflow, Inc. (United States) Product user interface analytics",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio Inc. (Sendgrid) (United States) Email service provider",
+   "source": 1
+  },
+  {
+   "name": "Proofpoint, Inc.",
+   "from": "list",
+   "quote": "Proofpoint, Inc. (United States) Email security services",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom, Inc. (United States) Customer communications system",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. (United States) Customer communications system",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "from": "list",
+   "quote": "Zendesk, Inc. (United States) Customer communications system",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "from": "list",
+   "quote": "Linear Orbit, Inc. (United States) Customer support issue management",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Technologies, LLC (United States) Customer communications system",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "from": "list",
+   "quote": "Microsoft Corporation (United States) Customer communications system (Microsoft Teams) and office apps",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. (United States) Customer communications system",
+   "source": 1
+  },
+  {
+   "name": "WorkRamp, Inc.",
+   "from": "list",
+   "quote": "WorkRamp, Inc. (United States) Customer learning management platform",
+   "source": 1
+  },
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "from": "list",
+   "quote": "Notion Labs, Inc. (United States) Internal knowledge platform",
+   "source": 1
+  },
+  {
+   "name": "Gong",
+   "catalog": "gong",
+   "from": "list",
+   "quote": "Gong.io, Inc. (United States) Revenue intelligence platform",
+   "source": 1
+  },
+  {
+   "name": "Vitally, Inc.",
+   "from": "list",
+   "quote": "Vitally, Inc. (United States) Customer collaboration system",
+   "source": 1
+  },
+  {
+   "name": "Hevo Data, Inc.",
+   "from": "list",
+   "quote": "Hevo Data, Inc. (United States) Data extraction and transformation system",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic PBC (United States) Artificial intelligence services",
+   "source": 1
+  },
+  {
+   "name": "Dell Technologies Inc.",
+   "from": "list",
+   "quote": "Dell Technologies Inc. (APEX Backup) (United States) Backup solution provider",
+   "source": 1
+  },
+  {
+   "name": "Oyster",
+   "catalog": "oyster",
+   "from": "list",
+   "quote": "Oyster HR, Inc. (United States) Supplemental technical support, engineering and consulting services",
+   "source": 1
+  },
+  {
+   "name": "Team Beam Technologies B.V.",
+   "from": "list",
+   "quote": "Team Beam Technologies B.V. (The Netherlands) Engineering services",
+   "source": 1
+  },
+  {
+   "name": "MWDN Ltd.",
+   "from": "list",
+   "quote": "MWDN Ltd. (United Kingdom) Engineering services",
+   "source": 1
+  },
+  {
+   "name": "ClemTech Pte Ltd",
+   "from": "list",
+   "quote": "ClemTech Pte Ltd (Singapore) Engineering services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.twingate.com/privacy/subprocessors"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "instapage",
+ "domain": "instapage.com",
+ "sources": [
+  {
+   "url": "https://instapage.com/",
+   "read": "2026-12-21",
+   "sha256": "8a699b6e525a21d92c8905fb2522cd192b385255cb20b6d73e48f236b86597eb",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build high-converting landing pages with the best landing page creator and software. Drag-and-drop builder, 500+ templates, AI content, A/B testing, and personalization tools. Start your 14-day free trial.",
+  "quote": "Build high-converting landing pages with the best landing page creator and software. Drag-and-drop builder, 500+ templates, AI content, A/B testing, and personalization tools. Start your 14-day free trial.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://instapage.com/",
+   "https://instapage.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://instapage.com/",
+   "https://instapage.com/llms.txt",
+   "https://instapage.com/privacy-policy",
+   "https://instapage.com/security",
+   "https://instapage.com/about",
+   "https://instapage.com/sitemap.xml",
+   "https://instapage.com/sitemap-blog.xml",
+   "https://instapage.com/sitemap-categories.xml",
+   "https://instapage.com/sitemap-en.xml",
+   "https://instapage.com/sitemap-podcast.xml",
+   "https://instapage.com/sitemap-customer-stories.xml",
+   "https://instapage.com/sitemap-help.xml",
+   "https://instapage.com/sitemap-main.xml",
+   "https://legal.instapage.com/subprocessors"
+  ]
+ },
+ "lists": {}
+}

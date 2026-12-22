@@ -1,0 +1,47 @@
+{
+ "id": "peopledatalabs",
+ "domain": "peopledatalabs.com",
+ "sources": [
+  {
+   "url": "https://www.peopledatalabs.com/",
+   "read": "2026-12-21",
+   "sha256": "33cf51b3dc99cf877bf6e2a83ac50a9c2d805eb05e0a9ad79587d705836e3390",
+   "how": "home"
+  },
+  {
+   "url": "https://www.peopledatalabs.com/security",
+   "read": "2026-12-21",
+   "sha256": "66c2d648ac710c10b271917c655a503af37031f3b69bbb2f778b87b0745e1c34",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "People Data Labs is a B2B data provider with person, company, and job posting datasets available via APIs and Data License Feeds.",
+  "quote": "People Data Labs is a B2B data provider with person, company, and job posting datasets available via APIs and Data License Feeds.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://peopledatalabs.com/",
+   "https://www.peopledatalabs.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://peopledatalabs.com/",
+   "https://www.peopledatalabs.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "People Data Labs leverages AWS and Elastic Cloud data centers for our customer data and production systems.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

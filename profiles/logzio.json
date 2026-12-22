@@ -1,0 +1,50 @@
+{
+ "id": "logzio",
+ "domain": "logz.io",
+ "sources": [
+  {
+   "url": "https://logz.io/",
+   "read": "2026-12-21",
+   "sha256": "7db13a227905001e367b1ffab2d5e357a81f8e2f474178501a6203c9f9836d21",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Stop chasing alerts. Logz.io's AI-powered observability platform unifies logs, metrics, and traces to cut MTTR, automate root cause analysis, and get ahead of issues before they impact users.",
+  "quote": "Stop chasing alerts. Logz.io's AI-powered observability platform unifies logs, metrics, and traces to cut MTTR, automate root cause analysis, and get ahead of issues before they impact users.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://logz.io/",
+   "https://logz.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://logz.io/",
+   "https://logz.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://logz.io/",
+   "https://logz.io/llms.txt",
+   "https://logz.io/about-us/privacy-policy/",
+   "https://logz.io/about-us/",
+   "https://logz.io/sitemap_index.xml",
+   "https://logz.io/page-sitemap.xml",
+   "https://logz.io/post-sitemap.xml",
+   "https://logz.io/post-sitemap2.xml",
+   "https://logz.io/case-studies-sitemap.xml",
+   "https://logz.io/newsroom-sitemap.xml",
+   "https://logz.io/category-sitemap.xml",
+   "https://logz.io/post_tag-sitemap.xml",
+   "https://logz.io/author-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

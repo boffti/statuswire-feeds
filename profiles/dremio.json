@@ -1,0 +1,54 @@
+{
+ "id": "dremio",
+ "domain": "dremio.com",
+ "sources": [
+  {
+   "url": "https://www.dremio.com/",
+   "read": "2026-12-21",
+   "sha256": "d4e00706e8df10fc34e9fc9b47bcf2b581aaab8ac5556f20739a12e2b3eaa39b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Open, high-performance data lakehouse platform built to accelerate AI and analytical workloads across all enterprise data.",
+  "quote": "Open, high-performance data lakehouse platform built to accelerate AI and analytical workloads across all enterprise data.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dremio.com/",
+   "https://www.dremio.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dremio.com/",
+   "https://www.dremio.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dremio.com/",
+   "https://www.dremio.com/llms.txt",
+   "https://www.dremio.com/legal/",
+   "https://www.dremio.com/legal/privacy-policy/",
+   "https://www.dremio.com/cloud/security/",
+   "https://www.dremio.com/sitemap_index.xml",
+   "https://www.dremio.com/page-sitemap.xml",
+   "https://www.dremio.com/customer_company_size-sitemap.xml",
+   "https://www.dremio.com/post-sitemap.xml",
+   "https://www.dremio.com/session-sitemap.xml",
+   "https://www.dremio.com/news-sitemap.xml",
+   "https://www.dremio.com/resource-sitemap.xml",
+   "https://www.dremio.com/press_release-sitemap.xml",
+   "https://www.dremio.com/awards-sitemap.xml",
+   "https://www.dremio.com/gnarly-data-waves-sitemap.xml",
+   "https://www.dremio.com/wiki-sitemap.xml",
+   "https://www.dremio.com/customer-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

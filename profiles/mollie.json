@@ -1,0 +1,51 @@
+{
+ "id": "mollie",
+ "domain": "mollie.com",
+ "sources": [
+  {
+   "url": "https://www.mollie.com/",
+   "read": "2026-12-21",
+   "sha256": "71de9f434d6877393872d2dac9a44b2a0698a018c581a18df3f4a5d179b54b1e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "One platform to accept payments, manage money, and access funding. Eliminate financial friction and grow your business with Mollie.",
+  "quote": "One platform to accept payments, manage money, and access funding. Eliminate financial friction and grow your business with Mollie.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mollie.com/",
+   "https://www.mollie.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mollie.com/",
+   "https://www.mollie.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mollie.com/",
+   "https://www.mollie.com/llms.txt",
+   "https://www.mollie.com/sitemap.xml",
+   "https://www.mollie.com/sitemap_en.xml",
+   "https://www.mollie.com/sitemap_en-GB.xml",
+   "https://www.mollie.com/sitemap_bg-BG.xml",
+   "https://www.mollie.com/sitemap_cs-CZ.xml",
+   "https://www.mollie.com/sitemap_da-DK.xml",
+   "https://www.mollie.com/sitemap_de-DE.xml",
+   "https://www.mollie.com/sitemap_de-AT.xml",
+   "https://www.mollie.com/sitemap_et-EE.xml",
+   "https://www.mollie.com/sitemap_el-GR.xml",
+   "https://www.mollie.com/sitemap_es-ES.xml",
+   "https://www.mollie.com/sitemap_fr-BE.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,54 @@
+{
+ "id": "patreon",
+ "domain": "patreon.com",
+ "sources": [
+  {
+   "url": "https://www.patreon.com/",
+   "read": "2026-12-21",
+   "sha256": "f83965067adee0569815565c51a7053b89121f0a78f9a075d141e362912a3bd2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build a community, share exclusive work, and turn your passion into a thriving business with Patreon. Get started today!",
+  "quote": "Build a community, share exclusive work, and turn your passion into a thriving business with Patreon. Get started today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://patreon.com/",
+   "https://www.patreon.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://patreon.com/",
+   "https://www.patreon.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://patreon.com/",
+   "https://www.patreon.com/llms.txt",
+   "https://www.patreon.com/policy/legal",
+   "https://privacy.patreon.com/",
+   "https://www.patreon.com/about",
+   "https://www.patreon.com/sitemap.xml",
+   "https://www.patreon.com/sitemap_static.xml",
+   "https://www.patreon.com/sitemap_explore_static.xml",
+   "https://www.patreon.com/sitemap_recent_posts_0.xml",
+   "https://www.patreon.com/sitemap_recent_posts_1.xml",
+   "https://www.patreon.com/sitemap_recent_posts_2.xml",
+   "https://www.patreon.com/sitemap_campaigns_0.xml",
+   "https://www.patreon.com/sitemap_campaigns_1.xml",
+   "https://www.patreon.com/sitemap_campaigns_2.xml",
+   "https://www.patreon.com/sitemap_campaigns_3.xml",
+   "https://www.patreon.com/sitemap_campaigns_4.xml",
+   "https://www.patreon.com/sitemap_campaigns_5.xml"
+  ]
+ },
+ "lists": {}
+}

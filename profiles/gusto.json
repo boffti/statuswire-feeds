@@ -1,0 +1,34 @@
+{
+ "id": "gusto",
+ "domain": "gusto.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://gusto.com/",
+   "https://www.gusto.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://gusto.com/",
+   "https://www.gusto.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://gusto.com/",
+   "https://www.gusto.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://gusto.com/",
+   "https://www.gusto.com/"
+  ]
+ },
+ "lists": {}
+}

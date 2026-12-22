@@ -1,0 +1,60 @@
+{
+ "id": "procurify",
+ "domain": "procurify.com",
+ "sources": [
+  {
+   "url": "https://www.procurify.com/",
+   "read": "2026-12-21",
+   "sha256": "2888f9fbe9dcd4aab7d1754276134bcf7b4a86054e8c9530a0d37228287a8056",
+   "how": "home"
+  },
+  {
+   "url": "https://www.procurify.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "809adea22b09431793a401dd1622d0147bcf0a5e031743293265053131c6f76e",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "See what your company is spending before the money moves. Procurement software that runs intake, approvals, POs and payment on one agentic platform.",
+  "quote": "See what your company is spending before the money moves. Procurement software that runs intake, approvals, POs and payment on one agentic platform.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Procurify is the AI-powered Intelligent Spend Management platform that helps organizations control spend, save money, and streamline purchasing.",
+  "quote": "Procurify is the AI-powered Intelligent Spend Management platform that helps organizations control spend, save money, and streamline purchasing.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://procurify.com/",
+   "https://www.procurify.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://procurify.com/",
+   "https://www.procurify.com/llms.txt",
+   "https://www.procurify.com/privacy/2026-08-01/",
+   "https://trust.procurify.com/",
+   "https://www.procurify.com/company/",
+   "https://www.procurify.com/sitemap_index.xml",
+   "https://www.procurify.com/page-sitemap.xml",
+   "https://www.procurify.com/legal-sitemap.xml",
+   "https://www.procurify.com/customer-sitemap.xml",
+   "https://www.procurify.com/resource-sitemap.xml",
+   "https://www.procurify.com/press_release-sitemap.xml",
+   "https://www.procurify.com/blog-sitemap.xml",
+   "https://www.procurify.com/tools-sitemap.xml",
+   "https://www.procurify.com/events-sitemap.xml",
+   "https://www.procurify.com/changelog-sitemap.xml",
+   "https://www.procurify.com/product-tour-sitemap.xml",
+   "https://www.procurify.com/category-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.procurify.com/"
+ }
+}

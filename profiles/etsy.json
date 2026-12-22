@@ -1,0 +1,34 @@
+{
+ "id": "etsy",
+ "domain": "etsy.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://etsy.com/",
+   "https://www.etsy.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://etsy.com/",
+   "https://www.etsy.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://etsy.com/",
+   "https://www.etsy.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://etsy.com/",
+   "https://www.etsy.com/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,43 @@
+{
+ "id": "slab",
+ "domain": "slab.com",
+ "sources": [
+  {
+   "url": "https://slab.com/",
+   "read": "2026-12-21",
+   "sha256": "fc070769a7b188bdd607bd5432d4be6f2b3bbd8c857d5f0757c5c7e691d632ec",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Discover why our easy creation, organization, and numerous integrations, make us so popular with non-technical and tech-savvy teams alike.",
+  "quote": "Discover why our easy creation, organization, and numerous integrations, make us so popular with non-technical and tech-savvy teams alike.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://slab.com/",
+   "https://slab.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://slab.com/",
+   "https://slab.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://slab.com/",
+   "https://slab.com/llms.txt",
+   "https://slab.com/privacy/",
+   "https://slab.com/security/",
+   "https://slab.com/sitemap/sitemap-index.xml",
+   "https://slab.com/sitemap/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

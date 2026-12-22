@@ -1,0 +1,42 @@
+{
+ "id": "qovery",
+ "domain": "qovery.com",
+ "sources": [
+  {
+   "url": "https://www.qovery.com/",
+   "read": "2026-12-21",
+   "sha256": "ec4a2e00c26083d7c284e49da7472372d0a41da2ec4ed491dbce15bf31214ea8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Qovery is an Agentic DevOps platform. Engineers and AI coding agents deploy and run apps on Kubernetes in your own cloud, with every action policy-checked.",
+  "quote": "Qovery is an Agentic DevOps platform. Engineers and AI coding agents deploy and run apps on Kubernetes in your own cloud, with every action policy-checked.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qovery.com/",
+   "https://www.qovery.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qovery.com/",
+   "https://www.qovery.com/llms.txt",
+   "https://www.qovery.com/privacy",
+   "https://www.qovery.com/security",
+   "https://www.qovery.com/about",
+   "https://www.qovery.com/sitemap.xml",
+   "https://www.qovery.com/docs/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

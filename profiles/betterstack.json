@@ -1,0 +1,45 @@
+{
+ "id": "betterstack",
+ "domain": "betterstack.com",
+ "sources": [
+  {
+   "url": "https://betterstack.com/",
+   "read": "2026-12-21",
+   "sha256": "027703cb0ef6479e1a69ce8b895fd625a4d6854d286185ddae490120121d713e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Everything you need to build formidable software. Predictable pricing. Exceptional customer support.",
+  "quote": "Everything you need to build formidable software. Predictable pricing. Exceptional customer support.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://betterstack.com/",
+   "https://betterstack.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://betterstack.com/",
+   "https://betterstack.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://betterstack.com/",
+   "https://betterstack.com/llms.txt",
+   "https://betterstack.com/dpa",
+   "https://betterstack.com/privacy",
+   "https://betterstack.com/security",
+   "https://betterstack.com/sitemap.xml",
+   "https://betterstack.com/articles-sitemap.xml",
+   "https://betterstack.com/docs-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,226 @@
+{
+ "id": "gorgias",
+ "domain": "gorgias.com",
+ "sources": [
+  {
+   "url": "https://www.gorgias.com/",
+   "read": "2026-12-21",
+   "sha256": "670a2631a284238c4f1bf4fa88402c0b24be45b97593162824f444a3d69ba85d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.gorgias.com/legal/list-of-data-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "e3d31a0cef8f9bc30890aecef8bc88ad15a7c552f1bf9eebca06e88518193baf",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Drive more sales and automate support with AI Agent, Helpdesk integrated to your stack, Chat, FAQ and more. Trusted by top 17,000 brands and counting.",
+  "quote": "Drive more sales and automate support with AI Agent, Helpdesk integrated to your stack, Chat, FAQ and more. Trusted by top 17,000 brands and counting.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by top 17,000 brands and counting.",
+  "quote": "Trusted by top 17,000 brands and counting.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gorgias.com/",
+   "https://www.gorgias.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Third-party content delivery network",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Third-party content delivery network United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Cloud Service Provider",
+   "location": "United States, European Union and Australia",
+   "from": "list",
+   "quote": "Google Cloud Platform Cloud Service Provider United States, European Union and Australia",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Data Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Segment Data Infrastructure United States",
+   "source": 1
+  },
+  {
+   "name": "Confluent",
+   "catalog": "confluent",
+   "purpose": "Full-scale data streaming platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Confluent Full-scale data streaming platform United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Language model processing for AI features within Gorgias",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Language model processing for AI features within Gorgias United States",
+   "source": 1
+  },
+  {
+   "name": "AssemblyAI",
+   "catalog": "assemblyai",
+   "purpose": "Voice AI infrastructure and APIs",
+   "location": "United States",
+   "from": "list",
+   "quote": "AssemblyAI Voice AI infrastructure and APIs United States",
+   "source": 1
+  },
+  {
+   "name": "Candu",
+   "purpose": "In-app guidance and product education",
+   "location": "United States",
+   "from": "list",
+   "quote": "Candu In-app guidance and product education United States",
+   "source": 1
+  },
+  {
+   "name": "Circle",
+   "catalog": "circle",
+   "purpose": "Community hosting platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Circle Community hosting platform United States",
+   "source": 1
+  },
+  {
+   "name": "Chargebee",
+   "catalog": "chargebee",
+   "purpose": "Subscription billing and revenue management platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Chargebee Subscription billing and revenue management platform United States",
+   "source": 1
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Customer communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer.io Customer communication United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Querying and performing analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog Querying and performing analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data ingestion for analytics purpose",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran Data ingestion for analytics purpose United States",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace and Analytics",
+   "catalog": "googleworkspace",
+   "purpose": "Email, file storage, video",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Workspace and Analytics Email, file storage, video United States",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Third-party CRM",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hubspot Third-party CRM United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Product analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Product analytics United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI research and deployment company",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI research and deployment company United States",
+   "source": 1
+  },
+  {
+   "name": "PandaDoc",
+   "catalog": "pandadoc",
+   "purpose": "E-Signature legal",
+   "location": "United States",
+   "from": "list",
+   "quote": "PandaDoc E-Signature legal United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Application error logging",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Application error logging United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Customer payments",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Customer payments United States",
+   "source": 1
+  },
+  {
+   "name": "Smooch",
+   "purpose": "Chat data",
+   "location": "United States",
+   "from": "list",
+   "quote": "Smooch Chat data United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Voice functionality and SMS",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. Voice functionality and SMS United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.gorgias.com/legal/list-of-data-subprocessors"
+ }
+}

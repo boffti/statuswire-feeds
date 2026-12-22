@@ -1,0 +1,41 @@
+{
+ "id": "basecamp",
+ "domain": "basecamp.com",
+ "sources": [
+  {
+   "url": "https://basecamp.com/",
+   "read": "2026-12-21",
+   "sha256": "1ba5e179ee4b9ccb4f9a2e3f2eceb0217970b0dd2547a798a524d9e253cbf592",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Trusted by millions, Basecamp puts everything you need to get work done in one place. It’s the calm, organized way to manage projects, work with clients, and communicate company-wide.",
+  "quote": "Trusted by millions, Basecamp puts everything you need to get work done in one place. It’s the calm, organized way to manage projects, work with clients, and communicate company-wide.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by millions, Basecamp puts everything you need to get work done in one place.",
+  "quote": "Trusted by millions, Basecamp puts everything you need to get work done in one place.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://basecamp.com/",
+   "https://basecamp.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://basecamp.com/",
+   "https://basecamp.com/llms.txt",
+   "https://basecamp.com/privacy",
+   "https://basecamp.com/security",
+   "https://basecamp.com/about",
+   "https://basecamp.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,198 @@
+{
+ "id": "openai",
+ "domain": "openai.com",
+ "sources": [
+  {
+   "url": "https://openai.com/",
+   "read": "2026-12-21",
+   "sha256": "62aa390eff44caf41cde8d95af8c2d6745db6c105b8d1885c06dc81e224ca96e",
+   "how": "home"
+  },
+  {
+   "url": "https://openai.com/policies/sub-processor-list/",
+   "read": "2026-12-21",
+   "sha256": "0ed1a237583faef2271c4e53320e2efaa048c23b321dc19c665442ee64813c67",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.",
+  "quote": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://openai.com/",
+   "https://openai.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://openai.com/",
+   "https://openai.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Cloudflare, Ltd.",
+   "catalog": "cloudflare",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "Processing is performed at the data center ⁠ (opens in a new window) that is closest to the End User. For requests sent to us.api.openai.com or eu.api.openai.com, OpenAI uses Cloudflare Regional Services ⁠ (opens in a new window) so that TLS termination and HTTPS decryption occur within the selected processing region.",
+   "from": "list",
+   "quote": "Cloudflare, Ltd. API ChatGPT Enterprise ChatGPT Edu ChatGPT Business Processing is performed at the data center ⁠ (opens in a new window) that is closest to the End User. For requests sent to us.api.openai.com or eu.api.openai.com, OpenAI uses Cloudflare Regional Services ⁠ (opens in a new window) so that TLS termination and HTTPS decryption occur within the selected processing region. Content",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Ltd.",
+   "catalog": "cloudflare",
+   "purpose": "ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Ltd. ChatGPT Enterprise ChatGPT Edu ChatGPT Business United States Web Hosting",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "Australia Belgium Brazil Canada Denmark France Germany India Indonesia Ireland Italy Japan Malaysia Mexico Netherlands New Zealand Norway Poland Singapore South Africa South Korea Spain Sweden Switzerland United Arab Emirates United Kingdom United States",
+   "from": "list",
+   "quote": "Microsoft Corporation API ChatGPT Enterprise ChatGPT Edu ChatGPT Business Australia Belgium Brazil Canada Denmark France Germany India Indonesia Ireland Italy Japan Malaysia Mexico Netherlands New Zealand Norway Poland Singapore South Africa South Korea Spain Sweden Switzerland United Arab Emirates United Kingdom United States Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "CoreWeave, Inc.",
+   "catalog": "coreweave",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "Norway Spain Sweden United Kingdom United States",
+   "from": "list",
+   "quote": "CoreWeave, Inc. API ChatGPT Enterprise ChatGPT Edu ChatGPT Business Norway Spain Sweden United Kingdom United States Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Oracle Cloud Infrastructure",
+   "catalog": "oraclecloud",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "Brazil Japan Malaysia Netherlands United Kingdom United States",
+   "from": "list",
+   "quote": "Oracle Cloud Infrastructure API ChatGPT Enterprise ChatGPT Edu ChatGPT Business Brazil Japan Malaysia Netherlands United Kingdom United States Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "Finland Japan Netherlands Norway Singapore United Kingdom United States",
+   "from": "list",
+   "quote": "Google Cloud Platform API ChatGPT Enterprise ChatGPT Edu ChatGPT Business Finland Japan Netherlands Norway Singapore United Kingdom United States Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. API ChatGPT Enterprise ChatGPT Edu ChatGPT Business United States Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Cerebras",
+   "catalog": "cerebras",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "United States Canada",
+   "from": "list",
+   "quote": "Cerebras API ChatGPT Enterprise ChatGPT Edu ChatGPT Business United States Canada Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "API* ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake, Inc. API* ChatGPT Enterprise ChatGPT Edu ChatGPT Business United States Data warehousing",
+   "source": 1
+  },
+  {
+   "name": "TaskUs, LLC",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "India Philippines",
+   "from": "list",
+   "quote": "TaskUs, LLC API ChatGPT Enterprise ChatGPT Edu ChatGPT Business India Philippines All Services : Customer support API & ChatGPT Business: Moderation of content ChatGPT Enterprise, Edu & ChatGPT Business : Moderation of GPTs",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "Australia Brazil Canada France Germany India Indonesia Ireland Italy Japan Singapore South Africa South Korea Sweden Switzerland The Netherlands United Arab Emirates United Kingdom United States",
+   "from": "list",
+   "quote": "Salesforce API ChatGPT Enterprise ChatGPT Edu ChatGPT Business Australia Brazil Canada France Germany India Indonesia Ireland Italy Japan Singapore South Africa South Korea Sweden Switzerland The Netherlands United Arab Emirates United Kingdom United States Customer support",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs",
+   "catalog": "pylon",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon Labs API ChatGPT Enterprise ChatGPT Edu United States Customer support***",
+   "source": 1
+  },
+  {
+   "name": "Accenture International Limited",
+   "purpose": "API ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "United States Canada Philippines",
+   "from": "list",
+   "quote": "Accenture International Limited API ChatGPT Enterprise ChatGPT Edu ChatGPT Business United States Canada Philippines Customer support API & ChatGPT Business: Moderation of content",
+   "source": 1
+  },
+  {
+   "name": "Fivetran, Inc.",
+   "catalog": "fivetran",
+   "purpose": "API* ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran, Inc. API* ChatGPT Enterprise ChatGPT Edu ChatGPT Business United States ETL provider",
+   "source": 1
+  },
+  {
+   "name": "Cinder Technologies, Inc.",
+   "purpose": "API* ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cinder Technologies, Inc. API* ChatGPT Enterprise ChatGPT Edu ChatGPT Business United States API & ChatGPT Business: Platform for content moderation ChatGPT Enterprise, Edu & ChatGPT Business : Platform for moderation of GPTs",
+   "source": 1
+  },
+  {
+   "name": "WorkOS, Inc.**",
+   "catalog": "workos",
+   "purpose": "ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "United States",
+   "from": "list",
+   "quote": "WorkOS, Inc.** ChatGPT Enterprise ChatGPT Edu ChatGPT Business United States Cross-domain identity management",
+   "source": 1
+  },
+  {
+   "name": "Merge API, Inc.**",
+   "purpose": "ChatGPT Enterprise ChatGPT Edu ChatGPT Business",
+   "location": "Australia Canada France India Ireland Japan Singapore South Korea Sweden United Kingdom United States",
+   "from": "list",
+   "quote": "Merge API, Inc.** ChatGPT Enterprise ChatGPT Edu ChatGPT Business Australia Canada France India Ireland Japan Singapore South Korea Sweden United Kingdom United States Infrastructure management",
+   "source": 1
+  },
+  {
+   "name": "Linq App Inc.",
+   "purpose": "ChatGPT Enterprise ChatGPT Business",
+   "location": "United States",
+   "from": "list",
+   "quote": "Linq App Inc. ChatGPT Enterprise ChatGPT Business United States Messaging infrastructure for Dot Texting",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://openai.com/policies/sub-processor-list/"
+ }
+}

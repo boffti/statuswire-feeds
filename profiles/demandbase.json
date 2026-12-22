@@ -1,0 +1,43 @@
+{
+ "id": "demandbase",
+ "domain": "demandbase.com",
+ "sources": [
+  {
+   "url": "https://www.demandbase.com/",
+   "read": "2026-12-21",
+   "sha256": "bdd0468be08f9f2a9e8186e57b08b17bb1a327b077740f5b790ccf45d1ea22df",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Elevate your B2B go-to-market strategy with Demandbase’s agentic marketing and ABM platform—combining account intelligence, AI-powered insights, and agent-led automation to drive pipeline.",
+  "quote": "Elevate your B2B go-to-market strategy with Demandbase’s agentic marketing and ABM platform—combining account intelligence, AI-powered insights, and agent-led automation to drive pipeline.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://demandbase.com/",
+   "https://www.demandbase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://demandbase.com/",
+   "https://www.demandbase.com/llms.txt",
+   "https://www.demandbase.com/privacy/",
+   "https://trust.demandbase.com/",
+   "https://trust.demandbase.com/?itemName=documents&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&itemname=data_privacy&itemuid=e3fae2ca-94a9-416b-b577-5c90e382df57%2F&source=click",
+   "https://www.demandbase.com/about-us/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.demandbase.com/"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "builderio",
+ "domain": "builder.io",
+ "sources": [
+  {
+   "url": "https://www.builder.io/",
+   "read": "2026-12-21",
+   "sha256": "00832e232ea5b303a0340cdb36dc8216aadae88507a0f17c947070fbd338012c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "One codebase for engineers, designers, PMs, and marketers. Everyone works from one source of truth, on brand and in code, with no handoffs to clean up.",
+  "quote": "One codebase for engineers, designers, PMs, and marketers. Everyone works from one source of truth, on brand and in code, with no handoffs to clean up.",
+  "source": 0
+ },
+ "audience": {
+  "value": "One codebase for engineers, designers, PMs, and marketers.",
+  "quote": "One codebase for engineers, designers, PMs, and marketers.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://builder.io/",
+   "https://www.builder.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://builder.io/",
+   "https://www.builder.io/llms.txt",
+   "https://www.builder.io/legal/privacy",
+   "https://trust.builder.io/",
+   "https://www.builder.io/c/security",
+   "https://www.builder.io/about",
+   "https://www.builder.io/sitemap.xml",
+   "https://www.builder.io/sitemap.pages.xml",
+   "https://www.builder.io/sitemap.blog.xml",
+   "https://www.builder.io/sitemap.docs.xml",
+   "https://www.builder.io/sitemap.content.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.builder.io/"
+ }
+}

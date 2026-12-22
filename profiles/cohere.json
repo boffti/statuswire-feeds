@@ -1,0 +1,92 @@
+{
+ "id": "cohere",
+ "domain": "cohere.com",
+ "sources": [
+  {
+   "url": "https://cohere.com/",
+   "read": "2026-12-21",
+   "sha256": "88f4e09a2e3457650ce36ed72c53d6144e2098aa6f133144cc6088c570893595",
+   "how": "home"
+  },
+  {
+   "url": "https://trustcenter.cohere.com/?format=html",
+   "read": "2026-12-21",
+   "sha256": "e1e5f19572981ba3d77c1f111a32e0ce037dcdd50705b0323abe51384c0db29b",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Cohere builds powerful models and AI solutions enabling enterprises to automate processes, empower employees, and turn fragmented data into actionable insights.",
+  "quote": "Cohere builds powerful models and AI solutions enabling enterprises to automate processes, empower employees, and turn fragmented data into actionable insights.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cohere.com/",
+   "https://cohere.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cohere.com/",
+   "https://cohere.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud Infrastructure Service Provider Location: USA",
+   "source": 1
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "from": "list",
+   "quote": "Fullstory Software Delivery Platform Location: USA",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "from": "list",
+   "quote": "LaunchDarkly Feature Flagging Location: USA",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "from": "list",
+   "quote": "Retool Software Delivery Platform Location: USA",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry IO Software Delivery Platform Location: USA",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "from": "list",
+   "quote": "Segment Event and Error Handling Location: USA",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel Web Application Hosting Location: USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trustcenter.cohere.com/",
+  "subprocessors": "https://trustcenter.cohere.com/?format=html"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "voiceflow",
+ "domain": "voiceflow.com",
+ "sources": [
+  {
+   "url": "https://www.voiceflow.com/",
+   "read": "2026-12-21",
+   "sha256": "3bf4c187c7cce4108825fedd024efc18eeb591bae21d4a942dd96f08f50f32ab",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Voiceflow is the AI agent platform for customer experience automation. Build, launch, and scale chat and voice AI agents for customer support and CX. Book a demo.",
+  "quote": "Voiceflow is the AI agent platform for customer experience automation. Build, launch, and scale chat and voice AI agents for customer support and CX. Book a demo.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://voiceflow.com/",
+   "https://www.voiceflow.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://voiceflow.com/",
+   "https://www.voiceflow.com/llms.txt",
+   "https://www.voiceflow.com/privacy",
+   "https://trust.voiceflow.com/",
+   "https://trust.voiceflow.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://www.voiceflow.com/security",
+   "https://www.voiceflow.com/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.voiceflow.com/"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "ngrok",
+ "domain": "ngrok.com",
+ "sources": [
+  {
+   "url": "https://ngrok.com/",
+   "read": "2026-12-21",
+   "sha256": "a8786b4f10a59b5ccd2a88543345bfa3429b936e83df9695b171761f68127246",
+   "how": "home"
+  },
+  {
+   "url": "https://trust.ngrok.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "read": "2026-12-21",
+   "sha256": "cc75321f54d88c7390447ad7cb3bba462caef37f8373a9e73ce8635e45bb0838",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "ngrok is developer infrastructure that routes and secures traffic to your apps, APIs, and AI models, wherever they run. Start on localhost, ship to prod.",
+  "quote": "ngrok is developer infrastructure that routes and secures traffic to your apps, APIs, and AI models, wherever they run. Start on localhost, ship to prod.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ngrok.com/",
+   "https://ngrok.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "xAI",
+   "catalog": "xai",
+   "from": "list",
+   "quote": "xAI and Typesafe AI are already available on ngrok-managed keys. Meta and Morph become available on ngrok-managed keys in November",
+   "source": 1
+  },
+  {
+   "name": "xAI",
+   "catalog": "xai",
+   "from": "list",
+   "quote": "Data processing locations: xAI, United States (xAI may route requests between regions). Meta, United States, Australia, Finland, Indonesia and Malaysia. Typesafe AI, United States. Morph, United States and other countries where its service providers operate. Full details are on our Subprocessors list.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.ngrok.com/",
+  "subprocessors": "https://trust.ngrok.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click"
+ }
+}

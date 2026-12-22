@@ -1,0 +1,83 @@
+{
+ "id": "activecampaign",
+ "domain": "activecampaign.com",
+ "sources": [
+  {
+   "url": "https://www.activecampaign.com/",
+   "read": "2026-12-21",
+   "sha256": "13d77e0ce9f3b4de01ceabbf8c621c4969e784915beef9ff49863b545b13f747",
+   "how": "home"
+  },
+  {
+   "url": "https://www.activecampaign.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "7c5c6c995fb53dfdb23874f9dfb681948eda1104515c6960465e595d7692fb7f",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.activecampaign.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "ecf299209be5a50103235ca81e8095cfea70d84451565bd7526cf9bcaff5ffce",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Go beyond marketing automation with ActiveCampaign's autonomous marketing platform. Your team of AI agents handles email, SMS, WhatsApp and more for you, backed by billions of data points.",
+  "quote": "Go beyond marketing automation with ActiveCampaign's autonomous marketing platform. Your team of AI agents handles email, SMS, WhatsApp and more for you, backed by billions of data points.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Its AI, Active Intelligence, handles email, SMS and WhatsApp campaigns, marketing automation and CRM work for marketers.",
+  "quote": "Its AI, Active Intelligence, handles email, SMS and WhatsApp campaigns, marketing automation and CRM work for marketers.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://activecampaign.com/",
+   "https://www.activecampaign.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services Data Storage Service United States, European Union, Australia",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehouse Service",
+   "from": "list",
+   "quote": "Snowflake Data Warehouse Service United States, European Union, Australia",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio SMS Delivery Service United States",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services (for AWS Bedrock and open-weight models)",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (for AWS Bedrock and open-weight models) Artificial Intelligence Service United States",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI Artificial Intelligence Service United States",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.activecampaign.com/",
+  "subprocessors": "https://www.activecampaign.com/legal/subprocessors"
+ }
+}

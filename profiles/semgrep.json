@@ -1,0 +1,47 @@
+{
+ "id": "semgrep",
+ "domain": "semgrep.dev",
+ "sources": [
+  {
+   "url": "https://semgrep.dev/",
+   "read": "2026-12-21",
+   "sha256": "dae3c9ec2a80c923d07f13eb2720ba84f7d5adda81b0dfccae23a26544b1c504",
+   "how": "home"
+  },
+  {
+   "url": "https://semgrep.dev/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "b1e6d0c336a3f4ce57f9118c95d7f43660dd7ac33070912f8a9cf05e92133d50",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "An extensible developer-friendly application security platform that scans source code to surface true and actionable security issues with AI-assisted SAST, SCA, and Secrets Detection solutions.",
+  "quote": "An extensible developer-friendly application security platform that scans source code to surface true and actionable security issues with AI-assisted SAST, SCA, and Secrets Detection solutions.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Semgrep is an application security platform that finds and helps fix vulnerabilities in code.",
+  "quote": "Semgrep is an application security platform that finds and helps fix vulnerabilities in code.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://semgrep.dev/",
+   "https://semgrep.dev/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://semgrep.dev/",
+   "https://semgrep.dev/llms.txt",
+   "https://semgrep.dev/legal/privacy/",
+   "https://semgrep.dev/about/",
+   "https://semgrep.dev/assets/sitemap",
+   "https://semgrep.dev/docs/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

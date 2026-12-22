@@ -1,0 +1,49 @@
+{
+ "id": "mx",
+ "domain": "mx.com",
+ "sources": [
+  {
+   "url": "https://www.mx.com/",
+   "read": "2026-12-21",
+   "sha256": "1bc8a1c27619ff950d2156092b405d4fd5b8f19e1a8408ef5dd631210ff66c22",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mx.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "4a54e01cfbb0c0594bb6d64eeb2ad8a7208f0dc13cda6c00f926faef6d8f46a3",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "MX is rated the #1 Financial Data Platform. Convert Your Data into More Deposits, Loans, and Lifetime Value. Build stronger financial relationships with the right message at the right moment",
+  "quote": "MX is rated the #1 Financial Data Platform. Convert Your Data into More Deposits, Loans, and Lifetime Value. Build stronger financial relationships with the right message at the right moment",
+  "source": 0
+ },
+ "audience": {
+  "value": "MX serves financial institutions across the US and Canada, powering 14.7M+ consumers through its clients.",
+  "quote": "MX serves financial institutions across the US and Canada, powering 14.7M+ consumers through its clients.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mx.com/",
+   "https://www.mx.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mx.com/",
+   "https://www.mx.com/llms.txt",
+   "https://www.mx.com/privacy/",
+   "https://www.mx.com/trust/",
+   "https://www.mx.com/company/",
+   "https://www.mx.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.mx.com/trust/"
+ }
+}

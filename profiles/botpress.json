@@ -1,0 +1,53 @@
+{
+ "id": "botpress",
+ "domain": "botpress.com",
+ "sources": [
+  {
+   "url": "https://botpress.com/",
+   "read": "2026-12-21",
+   "sha256": "52c1810945b0a5a0c37e99f046baf4ea89cbddadc493031ce5fb46b660007182",
+   "how": "home"
+  },
+  {
+   "url": "https://botpress.com/legal/privacy-statement",
+   "read": "2026-12-21",
+   "sha256": "58773aab1955c7afe89d1d29e924a4acf9da8843d62db833efc857c1ccbcc5e3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Botpress is the AI agent platform for customer support. It resolves complex tickets, takes action in your systems, and has no per-seat cost.",
+  "quote": "Botpress is the AI agent platform for customer support. It resolves complex tickets, takes action in your systems, and has no per-seat cost.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://botpress.com/",
+   "https://botpress.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Google LLC",
+   "from": "prose",
+   "quote": "Additional Information Schedule 1 - List of Service Providers (Subprocessors) ‍ ‍ Data collected through the Website Google LLC We use Google Analytics services on the Website and on our software platform.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Intercom Intercom is used to provide live support to visitors of the service and the Website. ‍ Data collected through the Service Amazon Web Services AWS hosts our cloud services and all Customer Data.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.botpress.com/"
+ }
+}

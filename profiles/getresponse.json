@@ -1,0 +1,43 @@
+{
+ "id": "getresponse",
+ "domain": "getresponse.com",
+ "sources": [
+  {
+   "url": "https://www.getresponse.com/",
+   "read": "2026-12-21",
+   "sha256": "5748eb5cf27f15b9367a7b2f0c07c26c2ac858899fbc9159af8e5ff07e5a4f0a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Unlock your revenue potential with GetResponse's marketing software. Automate sales, track revenue, and convert leads into loyal customers with ease.",
+  "quote": "Unlock your revenue potential with GetResponse's marketing software. Automate sales, track revenue, and convert leads into loyal customers with ease.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getresponse.com/",
+   "https://www.getresponse.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getresponse.com/",
+   "https://www.getresponse.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getresponse.com/",
+   "https://www.getresponse.com/llms.txt",
+   "https://www.getresponse.com/legal",
+   "https://www.getresponse.com/legal/privacy",
+   "https://www.getresponse.com/about",
+   "https://www.getresponse.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

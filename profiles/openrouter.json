@@ -1,0 +1,45 @@
+{
+ "id": "openrouter",
+ "domain": "openrouter.ai",
+ "sources": [
+  {
+   "url": "https://openrouter.ai/",
+   "read": "2026-12-21",
+   "sha256": "67fa3b5e4e0a15e71c458f1e60d3b48e001e3064f9d541f509719a82aaf3943c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The unified interface for every model. Find the best models & prices for your prompts",
+  "quote": "The unified interface for every model. Find the best models & prices for your prompts",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://openrouter.ai/",
+   "https://openrouter.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://openrouter.ai/",
+   "https://openrouter.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://openrouter.ai/",
+   "https://openrouter.ai/llms.txt",
+   "https://openrouter.ai/privacy",
+   "https://trust.openrouter.ai/",
+   "https://trust.openrouter.ai/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://openrouter.ai/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.openrouter.ai/"
+ }
+}

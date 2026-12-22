@@ -1,0 +1,43 @@
+{
+ "id": "convex",
+ "domain": "convex.dev",
+ "sources": [
+  {
+   "url": "https://www.convex.dev/",
+   "read": "2026-12-21",
+   "sha256": "aaa5868d9a2d73cbbf9982d6c2c979a1ff354ca6189b99a74fd8f5fc89b99257",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "All gas, no breakages. Convex is the reactive backend platform that keeps up with you and your agents.",
+  "quote": "All gas, no breakages. Convex is the reactive backend platform that keeps up with you and your agents.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://convex.dev/",
+   "https://www.convex.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://convex.dev/",
+   "https://www.convex.dev/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://convex.dev/",
+   "https://www.convex.dev/llms.txt",
+   "https://www.convex.dev/legal",
+   "https://www.convex.dev/legal/subprocessors",
+   "https://www.convex.dev/security",
+   "https://www.convex.dev/about-us"
+  ]
+ },
+ "lists": {}
+}

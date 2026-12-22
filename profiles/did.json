@@ -1,0 +1,58 @@
+{
+ "id": "did",
+ "domain": "d-id.com",
+ "sources": [
+  {
+   "url": "https://www.d-id.com/",
+   "read": "2026-12-21",
+   "sha256": "8a586f14ef28c80209b2e2fe969c633f886918b1ebf612f44483e9624d87315a",
+   "how": "home"
+  },
+  {
+   "url": "https://www.d-id.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "a13e4b22e3e5c8148ea9699229a6ef2d414793de8040b12e9ae2ad17f14313cc",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Introducing NUI the Natural User Interface, aimed at revolutionizing how people interact with anything digital leveraging the power of AI",
+  "quote": "Introducing NUI the Natural User Interface, aimed at revolutionizing how people interact with anything digital leveraging the power of AI",
+  "source": 0
+ },
+ "audience": {
+  "value": "Custom AI-powered digital people at scale for businesses and creators.",
+  "quote": "Custom AI-powered digital people at scale for businesses and creators.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://d-id.com/",
+   "https://www.d-id.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://d-id.com/",
+   "https://www.d-id.com/llms.txt",
+   "https://www.d-id.com/security-and-privacy-compliance/",
+   "https://www.d-id.com/about-us/",
+   "https://www.d-id.com/sitemap_index.xml",
+   "https://www.d-id.com/page-sitemap.xml",
+   "https://www.d-id.com/landpage-sitemap.xml",
+   "https://www.d-id.com/post-sitemap.xml",
+   "https://www.d-id.com/news-sitemap.xml",
+   "https://www.d-id.com/af-resource-sitemap.xml",
+   "https://www.d-id.com/alternative-sitemap.xml",
+   "https://www.d-id.com/af-integration-sitemap.xml",
+   "https://www.d-id.com/af-partner-sitemap.xml",
+   "https://www.d-id.com/category-sitemap.xml",
+   "https://www.d-id.com/af-resource-category-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.d-id.com/security-and-privacy-compliance/"
+ }
+}

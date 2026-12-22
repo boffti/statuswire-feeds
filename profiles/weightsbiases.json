@@ -1,0 +1,63 @@
+{
+ "id": "weightsbiases",
+ "domain": "wandb.ai",
+ "sources": [
+  {
+   "url": "https://wandb.ai/site",
+   "read": "2026-12-21",
+   "sha256": "6f46f44c275470d37359fe1189e06f8e0c6d9001f2f1152b5233906d752f2ad1",
+   "how": "home"
+  },
+  {
+   "url": "https://wandb.ai/site/wb-subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "facc25d4a164fff8aae49e9cb54b31df5bf9da211a29b82b09ea3e32cd42117f",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Learn why thousands of companies rely on W&B as their system of record for training AI models and developing AI applications with confidence.",
+  "quote": "Learn why thousands of companies rely on W&B as their system of record for training AI models and developing AI applications with confidence.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wandb.ai/",
+   "https://wandb.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wandb.ai/",
+   "https://wandb.ai/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Close",
+   "catalog": "close",
+   "from": "list",
+   "quote": "Close Ecosystem Open Ecosystem",
+   "source": 1
+  },
+  {
+   "name": "Close",
+   "catalog": "close",
+   "from": "list",
+   "quote": "Close Enterprise Open Enterprise",
+   "source": 1
+  },
+  {
+   "name": "Close",
+   "catalog": "close",
+   "from": "list",
+   "quote": "Close Company Open Company",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://wandb.ai/site/wb-subprocessors/"
+ }
+}

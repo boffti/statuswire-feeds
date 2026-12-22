@@ -1,0 +1,100 @@
+{
+ "id": "mapbox",
+ "domain": "mapbox.com",
+ "sources": [
+  {
+   "url": "https://www.mapbox.com/",
+   "read": "2026-12-21",
+   "sha256": "e2eb24aa3f4ce3d04c49eb8d30928244cec6fd90298a97a478b3c61910c1b543",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mapbox.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "9c3ae6cb2c36b9583756457c47a83506c25224b69d0c60116562a5b0eea32480",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.mapbox.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "1d4b0653c4d7be757b3d57a73a900091cf550dc78aec2c4025ef1743ba3aee35",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "APIs and SDKs for AI-powered maps, location search, turn-by-turn navigation, and geospatial data in mobile or web apps. Get started for free.",
+  "quote": "APIs and SDKs for AI-powered maps, location search, turn-by-turn navigation, and geospatial data in mobile or web apps. Get started for free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Mapbox is a location platform for developers and enterprises.",
+  "quote": "Mapbox is a location platform for developers and enterprises.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (“AWS”) , Hosting provider, USA",
+   "source": 2
+  },
+  {
+   "name": "Astronomer",
+   "catalog": "astronomer",
+   "from": "list",
+   "quote": "Astronomer, data orchestration platform provider, USA",
+   "source": 2
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "from": "list",
+   "quote": "Atlassian, Project management tool, code development, and bug tracking, USA",
+   "source": 2
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran, Data aggregation service, USA",
+   "source": 2
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "Github, Code development, testing, and ticketing system, USA",
+   "source": 2
+  },
+  {
+   "name": "Panther",
+   "catalog": "panther",
+   "from": "list",
+   "quote": "Panther Labs , Web server and platform infrastructure log aggregator, USA ‍",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake , Service provider for data analytics and processing, USA ‍",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio (Segment.io) , Data aggregation service, USA ‍",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.mapbox.com/legal/subprocessors"
+ }
+}

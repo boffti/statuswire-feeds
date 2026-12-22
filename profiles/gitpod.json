@@ -1,0 +1,56 @@
+{
+ "id": "gitpod",
+ "domain": "gitpod.io",
+ "moved": "ona.com",
+ "sources": [
+  {
+   "url": "https://ona.com/",
+   "read": "2026-12-21",
+   "sha256": "f6ffbeb64310e2c9ec6a4bce7c19b4dedf5ee08d21aaaa77879c411e7bc93fff",
+   "how": "home"
+  },
+  {
+   "url": "https://ona.com/legal/privacy-policy",
+   "read": "2026-12-21",
+   "sha256": "1889bd481621c67874c92ee4dfca302c8c4e37f9cf95c4a4adc55437ffc34952",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Run a team of AI software engineers in the cloud. Orchestrated, governed, secured at the kernel.",
+  "quote": "Run a team of AI software engineers in the cloud. Orchestrated, governed, secured at the kernel.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gitpod.io/",
+   "https://www.gitpod.io/",
+   "https://ona.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "prose",
+   "quote": "Use of Vercel: Our Website and certain parts of the Ona Website are hosted and delivered using the cloud platform provider \"Vercel\" by Vercel Inc.",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "For orchestration and management purposes, certain metadata and interactions are transmitted to the Ona management plane, hosted in AWS us east 1 (N.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.ona.com/"
+ }
+}

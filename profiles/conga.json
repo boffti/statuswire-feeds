@@ -1,0 +1,199 @@
+{
+ "id": "conga",
+ "domain": "conga.com",
+ "sources": [
+  {
+   "url": "https://conga.com/",
+   "read": "2026-12-21",
+   "sha256": "1ada165334b9f49b4c19e9b59d41659b4d2e5e40fe2ce70b4c510c714814a938",
+   "how": "home"
+  },
+  {
+   "url": "https://conga.com/privacy/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "15bc24283e3d282e10fcb791eb2a7fee9a6a2a24764343553c6fcde7654da3c5",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Drive commerce excellence with the Conga platform. Align pricing, CPQ, CLM, and document automation with purpose-built AI to scale your enterprise growth.",
+  "quote": "Drive commerce excellence with the Conga platform. Align pricing, CPQ, CLM, and document automation with purpose-built AI to scale your enterprise growth.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://conga.com/",
+   "https://conga.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://conga.com/",
+   "https://conga.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Hosting Services",
+   "location": "USA, Germany, Australia",
+   "from": "list",
+   "quote": "All Conga Products (except Conga Contracts) Salesforce, Inc. USA, Germany, Australia [email] Hosting Services",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting Services",
+   "location": "USA, Germany, Ireland, Australia",
+   "from": "list",
+   "quote": "Approvals, Billings, Contracts for Salesforce, Collaborate, Composer, CPQ, Conga Contracts, Conga Contracts Intelligence, CLM, Deal Maximizer (non-Salesforce versions), Digital Commerce (non-Salesforce versions), Order Management, Partner Commerce, Revenue Recognition, Conga Sign (all versions), X-Author for Contracts (Salesforce) Amazon Web Services, Inc. USA, Germany, Ireland, Australia",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Hosting Services",
+   "location": "USA, Germany, Ireland, Australia",
+   "from": "list",
+   "quote": "Approvals, Billings, CPQ, Conga Quote to Cash for Dynamics, Conga-Dynamics 365 Connector, Conga Contract Intelligence, CLM, Order Management, Partner Commerce, Smart Search, X-Author for Contracts (Salesforce), Conga Intelligent Cloud. Microsoft Corporation USA, Germany, Ireland, Australia [email] Hosting Services",
+   "source": 1
+  },
+  {
+   "name": "PROS, Inc",
+   "purpose": "Hosting Services",
+   "location": "USA, Australia, Ireland, Netherlands",
+   "from": "list",
+   "quote": "Price Optimization & Management, Contribution Management System (CMS), Rental Optimizer, Smart Configure, Price, Quote, Smart Rebate Management. PROS, Inc USA, Australia, Ireland, Netherlands [email] Hosting Services",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Cloud Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Collaborate Box, Inc. United States [email] Cloud Services",
+   "source": 1
+  },
+  {
+   "name": "BCL Technologies, Inc.",
+   "purpose": "Document Conversion Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Collaborate BCL Technologies, Inc. United States [email] Document Conversion Service",
+   "source": 1
+  },
+  {
+   "name": "ConvertAPI, UAB",
+   "purpose": "File Conversion",
+   "location": "United States",
+   "from": "list",
+   "quote": "Collaborate ConvertAPI, UAB United States [email] File Conversion",
+   "source": 1
+  },
+  {
+   "name": "Formstack, LLC",
+   "purpose": "API Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Collaborate Formstack, LLC United States [email] API Service",
+   "source": 1
+  },
+  {
+   "name": "Pusher Limited",
+   "catalog": "pusher",
+   "purpose": "API Service",
+   "location": "England",
+   "from": "list",
+   "quote": "Collaborate Pusher Limited England [email] API Service",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Communication Functions",
+   "location": "United States",
+   "from": "list",
+   "quote": "Collaborate, Conga Contract Intelligence, X-Author for Contracts (Salesforce) Twilio, Inc. United States [email] Communication Functions",
+   "source": 1
+  },
+  {
+   "name": "Zuva, Inc.",
+   "purpose": "Embeddable AI",
+   "location": "United States Europe",
+   "from": "list",
+   "quote": "Conga Contract Intelligence, X-Author for Contracts (Salesforce) Zuva, Inc. United States Europe [email] Embeddable AI",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Text Recognition",
+   "location": "United States",
+   "from": "list",
+   "quote": "Conga Contract Intelligence, X-Author for Contracts (Salesforce) Google LLC United States [email] Text Recognition",
+   "source": 1
+  },
+  {
+   "name": "OneSpan",
+   "purpose": "E-sign Integration",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sign (for Web) OneSpan United States [email] E-sign Integration",
+   "source": 1
+  },
+  {
+   "name": "GMO GlobalSign, Inc.",
+   "purpose": "Certificate Authority",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sign GMO GlobalSign, Inc. United States [email] Certificate Authority",
+   "source": 1
+  },
+  {
+   "name": "Docebo NA, Inc.",
+   "purpose": "LMS (Learning Management System) Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer Learning Pass Docebo NA, Inc. United States [email] LMS (Learning Management System) Provider",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "AI Powered Contract Analysis",
+   "location": "United States Germany Australia",
+   "from": "list",
+   "quote": "Conga Contract Intelligence (RLC Version) Microsoft Corporation United States Germany Australia [email] AI Powered Contract Analysis",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "AI Powered Contract Analysis",
+   "location": "United States Germany Australia",
+   "from": "list",
+   "quote": "Contract AI Microsoft Corporation United States Germany Australia [email] AI Powered Contract Analysis",
+   "source": 1
+  },
+  {
+   "name": "Ninja Partners, LLC",
+   "purpose": "Technical support, customer management and operations",
+   "location": "United States, Philippines",
+   "from": "list",
+   "quote": "Ninja Partners, LLC United States, Philippines [email] Technical support, customer management and operations",
+   "source": 1
+  },
+  {
+   "name": "Frontline Call Center, LLC",
+   "purpose": "Collecting and providing data to technicaI support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Frontline Call Center, LLC United States [email] Collecting and providing data to technicaI support",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://conga.com/privacy/subprocessors"
+ }
+}

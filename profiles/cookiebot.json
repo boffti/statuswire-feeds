@@ -1,0 +1,58 @@
+{
+ "id": "cookiebot",
+ "domain": "cookiebot.com",
+ "sources": [
+  {
+   "url": "https://www.cookiebot.com/",
+   "read": "2026-12-21",
+   "sha256": "b526efae32036cfdb36382508c2386f29fec0c9f39eb4d14e4070e009c3a2850",
+   "how": "home"
+  },
+  {
+   "url": "https://www.cookiebot.com/llms.txt/",
+   "read": "2026-12-21",
+   "sha256": "27392367a79dc945039fec0d6ce22f5d555153d6eb58a53c5ec60d39ab361fd7",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Cookiebot CMP by Usercentrics is your CMP for effortless GDPR compliance. Try Cookiebot for free to manage cookies and consent preferences on your website.",
+  "quote": "Cookiebot CMP by Usercentrics is your CMP for effortless GDPR compliance. Try Cookiebot for free to manage cookies and consent preferences on your website.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Cookiebot CMP (Consent Management Platform) is a Google-certified consent management solution that helps websites support compliance with global privacy regulations — including GDPR, ePrivacy, FADP, CCPA/CPRA and other U.S. state laws, PIPEDA, LGPD, and POPIA — through automated cookie scanning, customizable consent banners, and detailed consent logging.",
+  "quote": "Cookiebot CMP (Consent Management Platform) is a Google-certified consent management solution that helps websites support compliance with global privacy regulations — including GDPR, ePrivacy, FADP, CCPA/CPRA and other U.S. state laws, PIPEDA, LGPD, and POPIA — through automated cookie scanning, customizable consent banners, and detailed consent logging.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cookiebot.com/",
+   "https://www.cookiebot.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cookiebot.com/",
+   "https://www.cookiebot.com/llms.txt",
+   "https://www.cookiebot.com/en/data-processing-agreement/",
+   "https://www.cookiebot.com/en/privacy-policy-generator-add-on/",
+   "https://www.cookiebot.com/en/about/",
+   "https://www.cookiebot.com/sitemap_index.xml",
+   "https://www.cookiebot.com/de/sitemap_index.xml",
+   "https://www.cookiebot.com/da/sitemap_index.xml",
+   "https://www.cookiebot.com/es/sitemap_index.xml",
+   "https://www.cookiebot.com/fr/sitemap_index.xml",
+   "https://www.cookiebot.com/it/sitemap_index.xml",
+   "https://www.cookiebot.com/en/sitemap_index.xml",
+   "https://www.cookiebot.com/us/sitemap_index.xml",
+   "https://www.cookiebot.com/page-sitemap.xml",
+   "https://www.cookiebot.com/team_member-sitemap.xml",
+   "https://www.cookiebot.com/de/page-sitemap.xml",
+   "https://www.cookiebot.com/de/post-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

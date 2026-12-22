@@ -1,0 +1,44 @@
+{
+ "id": "nhost",
+ "domain": "nhost.io",
+ "sources": [
+  {
+   "url": "https://nhost.io/",
+   "read": "2026-12-21",
+   "sha256": "e44e338cdaf32c807f8e75aeafb88a57a66910ed7ef507cd7190138604c2aa7d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Nhost is a managed backend platform with Postgres, GraphQL, Auth, Storage, and serverless Functions. Launch in minutes and scale without limits.",
+  "quote": "Nhost is a managed backend platform with Postgres, GraphQL, Auth, Storage, and serverless Functions. Launch in minutes and scale without limits.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nhost.io/",
+   "https://nhost.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nhost.io/",
+   "https://nhost.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nhost.io/",
+   "https://nhost.io/llms.txt",
+   "https://nhost.io/legal",
+   "https://nhost.io/security",
+   "https://nhost.io/about",
+   "https://nhost.io/sitemap.xml",
+   "https://nhost.io/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

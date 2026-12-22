@@ -1,0 +1,46 @@
+{
+ "id": "qwilr",
+ "domain": "qwilr.com",
+ "sources": [
+  {
+   "url": "https://qwilr.com/",
+   "read": "2026-12-21",
+   "sha256": "344e75b9c67cec13dda895a7f5f33fe49a878514ceaf249ee294f6c8096b1eba",
+   "how": "home"
+  },
+  {
+   "url": "https://qwilr.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "ee9898d4c6a9e8da98f130954ea606efbcd98d4a5772e698ec3e564da0b5bd8c",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Boost deal velocity with Qwilr's interactive proposal software. Get real-time buyer analytics & close deals faster. Start your free 14-day trial.",
+  "quote": "Boost deal velocity with Qwilr's interactive proposal software. Get real-time buyer analytics & close deals faster. Start your free 14-day trial.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Qwilr is proposal and document automation software that helps sales teams create interactive proposals and quotes, collect signatures and payments, automate workflows, and track buyer engagement.",
+  "quote": "Qwilr is proposal and document automation software that helps sales teams create interactive proposals and quotes, collect signatures and payments, automate workflows, and track buyer engagement.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qwilr.com/",
+   "https://qwilr.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://qwilr.com/",
+   "https://qwilr.com/llms.txt",
+   "https://qwilr.com/privacy-policy/",
+   "https://qwilr.com/about/",
+   "https://qwilr.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

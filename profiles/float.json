@@ -1,0 +1,49 @@
+{
+ "id": "float",
+ "domain": "float.com",
+ "sources": [
+  {
+   "url": "https://www.float.com/",
+   "read": "2026-12-21",
+   "sha256": "4efebe0135f3a1465888ae80c268adf61f337b649bc64a9dc07ec6d2901cd712",
+   "how": "home"
+  },
+  {
+   "url": "https://www.float.com/privacy",
+   "read": "2026-12-21",
+   "sha256": "945818dd320127a9eb61b532c215081d6cbc7fa5d84f877536beca1cb8c68c1b",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The #1 rated resource management software. Get a clear view of who’s working on what, whether things are on track, and how to take on what’s next. 30-day trial.",
+  "quote": "The #1 rated resource management software. Get a clear view of who’s working on what, whether things are on track, and how to take on what’s next. 30-day trial.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://float.com/",
+   "https://www.float.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://float.com/",
+   "https://www.float.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "prose",
+   "quote": "Our Website and Service are hosted by Google Cloud Platform in the United States.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.float.com/"
+ }
+}

@@ -1,0 +1,486 @@
+{
+ "id": "replit",
+ "domain": "replit.com",
+ "sources": [
+  {
+   "url": "https://replit.com/",
+   "read": "2026-12-21",
+   "sha256": "07aa9a7f4b949ebcba33ec08fe53fbfaac6d8d2248ca8790800acf5606b88bef",
+   "how": "home"
+  },
+  {
+   "url": "https://replit.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "7270b6ff522fa1af713a1f89169fdb0bf4c6e94e8cb94d0472273222d41de590",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Replit is the AI platform for transforming how businesses work, with people setting direction and agents executing the work. Works in ChatGPT and Claude via MCP.",
+  "quote": "Replit is the AI platform for transforming how businesses work, with people setting direction and agents executing the work. Works in ChatGPT and Claude via MCP.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://replit.com/",
+   "https://replit.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://replit.com/",
+   "https://replit.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amplitude",
+   "purpose": "Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amplitude USA Analytics",
+   "source": 1
+  },
+  {
+   "name": "Anima App, Inc.",
+   "purpose": "Design system imports",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anima App, Inc. USA Design system imports",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI models",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic USA AI models",
+   "source": 1
+  },
+  {
+   "name": "Attribution Inc.",
+   "purpose": "Marketing and analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Attribution Inc. USA Marketing and analytics",
+   "source": 1
+  },
+  {
+   "name": "Brave Software, Inc.",
+   "purpose": "Web search",
+   "location": "USA",
+   "from": "list",
+   "quote": "Brave Software, Inc. USA Web search",
+   "source": 1
+  },
+  {
+   "name": "Browserbase, Inc.",
+   "catalog": "browserbase",
+   "purpose": "Cloud browser infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Browserbase, Inc. USA Cloud browser infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Catamorphic Co. DBA LaunchDarkly",
+   "purpose": "Engineering",
+   "location": "USA",
+   "from": "list",
+   "quote": "Catamorphic Co. DBA LaunchDarkly USA Engineering",
+   "source": 1
+  },
+  {
+   "name": "Celigo, Inc.",
+   "catalog": "celigo",
+   "purpose": "CRM and billing data integration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Celigo, Inc. USA CRM and billing data integration",
+   "source": 1
+  },
+  {
+   "name": "Civilized Discourse Construction Kit, Inc",
+   "purpose": "Customer support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Civilized Discourse Construction Kit, Inc USA Customer support",
+   "source": 1
+  },
+  {
+   "name": "Clazar",
+   "purpose": "Billing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clazar USA Billing",
+   "source": 1
+  },
+  {
+   "name": "Clerk",
+   "catalog": "clerk",
+   "purpose": "Enterprise SSO",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clerk USA Enterprise SSO",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Cloud infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare USA Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Common Room",
+   "purpose": "Customer support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Common Room USA Customer support",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog, Inc. USA Analytics",
+   "source": 1
+  },
+  {
+   "name": "Eleven Labs Inc.",
+   "purpose": "Voice AI",
+   "location": "USA",
+   "from": "list",
+   "quote": "Eleven Labs Inc. USA Voice AI",
+   "source": 1
+  },
+  {
+   "name": "Enterpret",
+   "purpose": "Customer feedback",
+   "location": "USA",
+   "from": "list",
+   "quote": "Enterpret USA Customer feedback",
+   "source": 1
+  },
+  {
+   "name": "Features & Labels, Inc. d/b/a fal.ai",
+   "purpose": "AI infrastructure platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Features & Labels, Inc. d/b/a fal.ai USA AI infrastructure platform",
+   "source": 1
+  },
+  {
+   "name": "Fireworks AI, Inc.",
+   "catalog": "fireworksai",
+   "purpose": "AI infrastructure platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fireworks AI, Inc. USA AI infrastructure platform",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data storage and processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran USA Data storage and processing",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc",
+   "purpose": "Cloud Infrastructure for our apps and services, AI models; analytics and customer interactions",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google, Inc USA Cloud Infrastructure for our apps and services, AI models; analytics and customer interactions",
+   "source": 1
+  },
+  {
+   "name": "Grafana Labs",
+   "purpose": "Cloud monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Grafana Labs USA Cloud monitoring",
+   "source": 1
+  },
+  {
+   "name": "Hashboard",
+   "purpose": "Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hashboard USA Analytics",
+   "source": 1
+  },
+  {
+   "name": "HashiCorp Cloud",
+   "purpose": "Cloud infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "HashiCorp Cloud USA Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "Marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "HubSpot USA Marketing",
+   "source": 1
+  },
+  {
+   "name": "Inngest",
+   "catalog": "inngest",
+   "purpose": "Engineering",
+   "location": "USA",
+   "from": "list",
+   "quote": "Inngest USA Engineering",
+   "source": 1
+  },
+  {
+   "name": "IntouchCX Inc.",
+   "purpose": "Customer support",
+   "location": "Canada",
+   "from": "list",
+   "quote": "IntouchCX Inc. Canada Customer support",
+   "source": 1
+  },
+  {
+   "name": "Iterable",
+   "catalog": "iterable",
+   "purpose": "Marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Iterable USA Marketing",
+   "source": 1
+  },
+  {
+   "name": "Looker Studio",
+   "purpose": "Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Looker Studio USA Analytics",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. USA Marketing",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Azure USA Cloud infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Name.com",
+   "purpose": "Domain registrar",
+   "location": "USA",
+   "from": "list",
+   "quote": "Name.com USA Domain registrar",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "purpose": "Database management and AI Infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Databricks USA Database management and AI Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI models",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI USA AI models",
+   "source": 1
+  },
+  {
+   "name": "OpenRouter",
+   "catalog": "openrouter",
+   "purpose": "AI model selection for Integrations",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenRouter USA AI model selection for Integrations",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "purpose": "Billing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Orb USA Billing",
+   "source": 1
+  },
+  {
+   "name": "OWND ApS (Parahelp)",
+   "purpose": "Customer Support",
+   "location": "USA",
+   "from": "list",
+   "quote": "OWND ApS (Parahelp) USA Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Parallel Web Systems",
+   "purpose": "AI infrastructure platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Parallel Web Systems USA AI infrastructure platform",
+   "source": 1
+  },
+  {
+   "name": "Persona Identities, Inc.",
+   "catalog": "persona",
+   "purpose": "Identity verification",
+   "location": "USA",
+   "from": "list",
+   "quote": "Persona Identities, Inc. USA Identity verification",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Segment USA Analytics",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Cloud monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sentry USA Cloud monitoring",
+   "source": 1
+  },
+  {
+   "name": "SideGuide Technologies, Inc. d/b/a Firecrawl",
+   "purpose": "Web data extraction for AI applications",
+   "location": "USA",
+   "from": "list",
+   "quote": "SideGuide Technologies, Inc. d/b/a Firecrawl USA Web data extraction for AI applications",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe USA Payment processing",
+   "source": 1
+  },
+  {
+   "name": "Stytch",
+   "catalog": "stytch",
+   "purpose": "Analytics and identity",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stytch USA Analytics and identity",
+   "source": 1
+  },
+  {
+   "name": "Synadia Cloud",
+   "purpose": "Cloud services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Synadia Cloud USA Cloud services",
+   "source": 1
+  },
+  {
+   "name": "Temporal Technologies Inc.",
+   "catalog": "temporal",
+   "purpose": "Engineering",
+   "location": "USA",
+   "from": "list",
+   "quote": "Temporal Technologies Inc. USA Engineering",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "SMS verification",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio USA SMS verification",
+   "source": 1
+  },
+  {
+   "name": "Vanta Inc.",
+   "catalog": "vanta",
+   "purpose": "Trust center and security compliance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Vanta Inc. USA Trust center and security compliance",
+   "source": 1
+  },
+  {
+   "name": "Verifi Inc.",
+   "purpose": "Payments",
+   "location": "USA",
+   "from": "list",
+   "quote": "Verifi Inc. USA Payments",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "Engineering",
+   "location": "USA",
+   "from": "list",
+   "quote": "WorkOS USA Engineering",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "Collaboration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zapier USA Collaboration",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk USA Customer support",
+   "source": 1
+  },
+  {
+   "name": "ZoomInfo",
+   "catalog": "zoominfo",
+   "purpose": "Analytics and marketing",
+   "location": "USA",
+   "from": "list",
+   "quote": "ZoomInfo USA Analytics and marketing",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://replit.com/subprocessors"
+ }
+}

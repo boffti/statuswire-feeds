@@ -1,0 +1,57 @@
+{
+ "id": "trustarc",
+ "domain": "trustarc.com",
+ "sources": [
+  {
+   "url": "https://trustarc.com/",
+   "read": "2026-12-21",
+   "sha256": "240582ae8385a9bce84bc92f8a4abc03eca18f598cd0866217576bf09c45148f",
+   "how": "home"
+  },
+  {
+   "url": "https://trustarc.com/affiliate-subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "05ab80842ec2293ef1f2ee63d640e64505c065c5660144c92c9e1be8b7324f25",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "TrustArc bridges the gap between privacy and data for deeper insights, broader access, and continuous compliance. Contact us for more information!",
+  "quote": "TrustArc bridges the gap between privacy and data for deeper insights, broader access, and continuous compliance. Contact us for more information!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trustarc.com/",
+   "https://trustarc.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trustarc.com/",
+   "https://trustarc.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Truste Europe Ltd",
+   "location": "United Kingdom, Spain",
+   "from": "list",
+   "quote": "Truste Europe Ltd United Kingdom, Spain",
+   "source": 1
+  },
+  {
+   "name": "Truste Web Services Technologies, Inc.",
+   "location": "Philippines, India",
+   "from": "list",
+   "quote": "Truste Web Services Technologies, Inc. Philippines, India",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trustarc.com/products/consent-consumer-rights/trust-center/",
+  "subprocessors": "https://trustarc.com/affiliate-subprocessors/"
+ }
+}

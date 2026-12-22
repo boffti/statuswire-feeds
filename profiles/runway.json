@@ -1,0 +1,43 @@
+{
+ "id": "runway",
+ "domain": "runwayml.com",
+ "moved": "runway.com",
+ "sources": [
+  {
+   "url": "https://runway.com/",
+   "read": "2026-12-21",
+   "sha256": "9e650242bcd0be5f59abacc602012a4a7523510fa66e56fec2e3ed6810971006",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Runway is building foundational Real-World Intelligence that is changing how the world’s top brands, companies, agencies and studios are able to tell their stories.",
+  "quote": "Runway is building foundational Real-World Intelligence that is changing how the world’s top brands, companies, agencies and studios are able to tell their stories.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://runwayml.com/",
+   "https://runway.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "MultimediaApplication",
+  "quote": "MultimediaApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://runwayml.com/",
+   "https://runway.com/llms.txt",
+   "https://runway.com/privacy-policy",
+   "https://runway.com/about",
+   "https://runway.com/sitemap.xml",
+   "https://runway.com/sitemap-pages.xml",
+   "https://runway.com/sitemap-sanity.xml"
+  ]
+ },
+ "lists": {}
+}

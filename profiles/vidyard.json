@@ -1,0 +1,51 @@
+{
+ "id": "vidyard",
+ "domain": "vidyard.com",
+ "sources": [
+  {
+   "url": "https://www.vidyard.com/",
+   "read": "2026-12-21",
+   "sha256": "7c842b17f71d294210ca82ada5b393a67fb849cd401ceea0b4929957719bf34b",
+   "how": "home"
+  },
+  {
+   "url": "https://www.vidyard.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "5e4a1d974e9ffe41f4a2759f64a8b9b20b9889cfe5817f323f8839c5c3f5bb62",
+   "how": "llms"
+  },
+  {
+   "url": "https://trust.vidyard.com/",
+   "read": "2026-12-21",
+   "sha256": "7b040e2ef78984dc3ae2ce39c43fe565a730464210a0a5861568939f0eda6e46",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Vidyard is an online video platform for business which allows you to increase leads, accelerate your pipeline and delight your customers. Learn more!",
+  "quote": "Vidyard is an online video platform for business which allows you to increase leads, accelerate your pipeline and delight your customers. Learn more!",
+  "source": 0
+ },
+ "audience": {
+  "value": "Vidyard is an online video platform for business that helps teams increase leads, accelerate pipeline, and engage customers with video.",
+  "quote": "Vidyard is an online video platform for business that helps teams increase leads, accelerate pipeline, and engage customers with video.",
+  "source": 1
+ },
+ "kind": {
+  "value": "Video platform",
+  "quote": "Video platform",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Our production environment is hosted on Linux in AWS.",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.vidyard.com/"
+ }
+}

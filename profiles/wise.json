@@ -1,0 +1,52 @@
+{
+ "id": "wise",
+ "domain": "wise.com",
+ "sources": [
+  {
+   "url": "https://wise.com/",
+   "read": "2026-12-21",
+   "sha256": "92bbc72f333394f45412bdbbff52eaca931c8b38c52a28342def8c6826b4468d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "150+ countries, 40 currencies, one account. Save when you send, spend and manage your money internationally.",
+  "quote": "150+ countries, 40 currencies, one account. Save when you send, spend and manage your money internationally.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wise.com/",
+   "https://wise.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wise.com/",
+   "https://wise.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wise.com/",
+   "https://wise.com/llms.txt",
+   "https://wise.com/gb/legal/privacy-notices",
+   "https://wise.com/sitemap",
+   "https://wise.com/currency-account-pages-sitemap/sitemap-index.xml",
+   "https://wise.com/landing-pages/sitemap.xml",
+   "https://wise.com/gateway/v1/help-center/sitemap/en",
+   "https://wise.com/send-money-sitemaps/sitemap-index.xml",
+   "https://wise.com/blog-assets/sitemap-index.xml",
+   "https://wise.com/swift-codes-assets/wise-sitemaps/sitemap-index.xml",
+   "https://wise.com/currency-converter-sitemap/sitemap-index.xml",
+   "https://wise.com/cost-of-living-sitemap/sitemap-index.xml",
+   "https://wise.com/stock-ticker-sitemap/sitemap-index.xml",
+   "https://wise.com/currency-exchange-sitemap/sitemap-index.xml",
+   "https://wise.com/airport-in-city-sitemap/sitemap-index.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,310 @@
+{
+ "id": "hackerone",
+ "domain": "hackerone.com",
+ "sources": [
+  {
+   "url": "https://www.hackerone.com/",
+   "read": "2026-12-21",
+   "sha256": "6d4b0f054c0f0619f56b58bd8b22f7e42edcc98b74cf2a30950a1d5ae7d201ba",
+   "how": "home"
+  },
+  {
+   "url": "https://www.hackerone.com/terms/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "1e11bd1552e3c0248a2cefb2d1af779aa0e355c6d3003e259fc2bc9381af7bb1",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "HackerOne combines AI with the ingenuity of the largest community of security researchers to find and fix security, privacy, and AI vulnerabilities across the SDLC. HackerOne offers AI red teaming, crowdsourced security, bug bounty, vulnerability disclosure and pentesting.",
+  "quote": "HackerOne combines AI with the ingenuity of the largest community of security researchers to find and fix security, privacy, and AI vulnerabilities across the SDLC. HackerOne offers AI red teaming, crowdsourced security, bug bounty, vulnerability disclosure and pentesting.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hackerone.com/",
+   "https://www.hackerone.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hackerone.com/",
+   "https://www.hackerone.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Adobe/Marketo",
+   "purpose": "Marketing Automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Adobe/Marketo Marketing Automation United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "AI Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. AI Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc.",
+   "purpose": "Product Analytics; Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude, Inc. Product Analytics; Communication United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic AI Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Atlassian, Inc.",
+   "catalog": "atlassian",
+   "purpose": "Collaboration",
+   "location": "United States, Germany, Ireland, Singapore, Australia",
+   "from": "list",
+   "quote": "Atlassian, Inc. Collaboration United States, Germany, Ireland, Singapore, Australia",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Content Management and File Sharing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Box, Inc. Content Management and File Sharing United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content Delivery Network and DDoS Prevention",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Content Delivery Network and DDoS Prevention United States",
+   "source": 1
+  },
+  {
+   "name": "Componentlab Inc. (Outreach)",
+   "purpose": "Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Componentlab Inc. (Outreach) Communication United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Infrastructure Monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc. Infrastructure Monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Fivetran, Inc.",
+   "catalog": "fivetran",
+   "purpose": "Data Pipeline",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran, Inc. Data Pipeline United States",
+   "source": 1
+  },
+  {
+   "name": "Freshworks, Inc.",
+   "purpose": "Customer Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Freshworks, Inc. Customer Service United States",
+   "source": 1
+  },
+  {
+   "name": "Gainsight, Inc.",
+   "catalog": "gainsight",
+   "purpose": "Customer Success",
+   "location": "United States, Ireland, Germany",
+   "from": "list",
+   "quote": "Gainsight, Inc. Customer Success United States, Ireland, Germany",
+   "source": 1
+  },
+  {
+   "name": "Gong.io Inc.",
+   "catalog": "gong",
+   "purpose": "Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gong.io Inc. Communication United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Business Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Business Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Highspot, Inc.",
+   "purpose": "Sales Enablement",
+   "location": "Ireland, United States",
+   "from": "list",
+   "quote": "Highspot, Inc. Sales Enablement Ireland, United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom R&D Unlimited Company",
+   "catalog": "intercom",
+   "purpose": "Customer Service",
+   "location": "Ireland, United States",
+   "from": "list",
+   "quote": "Intercom R&D Unlimited Company Customer Service Ireland, United States",
+   "source": 1
+  },
+  {
+   "name": "Monday",
+   "purpose": "Project & Work Management",
+   "location": "United States, Israel, Australia",
+   "from": "list",
+   "quote": "Monday Project & Work Management United States, Israel, Australia",
+   "source": 1
+  },
+  {
+   "name": "Onna Technologies, Inc.",
+   "purpose": "Information Management",
+   "location": "United States, Sweden",
+   "from": "list",
+   "quote": "Onna Technologies, Inc. Information Management United States, Sweden",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Printfection, LLC",
+   "purpose": "Swag Management Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Printfection, LLC Swag Management Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Reachdesk LTD",
+   "purpose": "Automated Gifting Platform",
+   "location": "United States, England, Luxembourg, Ireland",
+   "from": "list",
+   "quote": "Reachdesk LTD Automated Gifting Platform United States, England, Luxembourg, Ireland",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Customer Service United States",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Collaboration and Communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Collaboration and Communication United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data Warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Inc. Data Warehouse United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment Processor",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment Processor United States",
+   "source": 1
+  },
+  {
+   "name": "Tray.io, Inc.",
+   "catalog": "trayio",
+   "purpose": "Integration Automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tray.io, Inc. Integration Automation United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "SMS Notification",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. SMS Notification United States",
+   "source": 1
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "Workflow Automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Workato, Inc. Workflow Automation United States",
+   "source": 1
+  },
+  {
+   "name": "Workday, Inc.",
+   "purpose": "Enterprise Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Workday, Inc. Enterprise Management United States",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Collaboration and Communication",
+   "location": "United States, Germany, Netherlands, Ireland, Japan",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. Collaboration and Communication United States, Germany, Netherlands, Ireland, Japan",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.hackerone.com/terms/subprocessors"
+ }
+}

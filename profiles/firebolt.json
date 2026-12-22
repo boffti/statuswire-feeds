@@ -1,0 +1,40 @@
+{
+ "id": "firebolt",
+ "domain": "firebolt.io",
+ "sources": [
+  {
+   "url": "https://www.firebolt.io/",
+   "read": "2026-12-21",
+   "sha256": "68f2cf89dfb1e19aad2e12a3093b5881cc3ab4393dbd1fe248a2296c9559d18b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The analytical database for engineers, built for AI agents, real-time analytics, and efficient ELT, with the best price-performance in the market.",
+  "quote": "The analytical database for engineers, built for AI agents, real-time analytics, and efficient ELT, with the best price-performance in the market.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The analytical database for engineers, built for AI agents, real-time analytics, and efficient ELT, with the best price-performance in the market.",
+  "quote": "The analytical database for engineers, built for AI agents, real-time analytics, and efficient ELT, with the best price-performance in the market.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://firebolt.io/",
+   "https://www.firebolt.io/llms.txt",
+   "https://www.firebolt.io/legal/privacy",
+   "https://www.firebolt.io/security",
+   "https://www.firebolt.io/about",
+   "https://www.firebolt.io/sitemap.xml",
+   "https://docs.firebolt.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

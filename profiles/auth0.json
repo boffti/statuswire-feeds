@@ -1,0 +1,50 @@
+{
+ "id": "auth0",
+ "domain": "auth0.com",
+ "sources": [
+  {
+   "url": "https://auth0.com/",
+   "read": "2026-12-21",
+   "sha256": "304295726d3308a6a243307a8fb6a724dc9670ee72e29248ca2fa0db8d49c4fa",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Secure users, AI agents, and more with Auth0, a production-ready authentication and authorization platform built to help you ship faster and drive sign-ups.",
+  "quote": "Secure users, AI agents, and more with Auth0, a production-ready authentication and authorization platform built to help you ship faster and drive sign-ups.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://auth0.com/",
+   "https://auth0.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "SecurityApplication",
+  "quote": "SecurityApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://auth0.com/",
+   "https://auth0.com/llms.txt",
+   "https://auth0.com/privacy",
+   "https://auth0.com/sitemap.xml",
+   "https://auth0.com/sitemap-new-root.xml",
+   "https://auth0.com/sitemap-root.xml",
+   "https://auth0.com/jp/sitemap-root.xml",
+   "https://auth0.com/de/sitemap-root.xml",
+   "https://auth0.com/fr/sitemap-root.xml",
+   "https://auth0.com/es/sitemap-root.xml",
+   "https://auth0.com/pt/sitemap-root.xml",
+   "https://auth0.com/blog/sitemap.xml",
+   "https://auth0.com/docs/sitemap.xml",
+   "https://auth0.com/developers/hub/sitemap.xml",
+   "https://auth0.com/sitemap-new.xml"
+  ]
+ },
+ "lists": {}
+}

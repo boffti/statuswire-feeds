@@ -1,0 +1,153 @@
+{
+ "id": "stream",
+ "domain": "getstream.io",
+ "sources": [
+  {
+   "url": "https://getstream.io/",
+   "read": "2026-12-21",
+   "sha256": "46458214d2802cee6c7bce356f000489b1f6d5b8032887a0684e6716c368586e",
+   "how": "home"
+  },
+  {
+   "url": "https://getstream.io/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "26a93a3ce60deb8f4ea7e4bd2e9ac105cd24feaf3777e687bbd1cc20ccf23efa",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Stream provides APIs and SDKs for in-app chat, video calling, livestreaming, activity feeds and AI moderation. Trusted by 2,000+ apps. Start free.",
+  "quote": "Stream provides APIs and SDKs for in-app chat, video calling, livestreaming, activity feeds and AI moderation. Trusted by 2,000+ apps. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 2,000+ apps.",
+  "quote": "Trusted by 2,000+ apps.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getstream.io/",
+   "https://getstream.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider and Amazon Rekognition (when opted in using the dashboard) - applicable to ChatAPI, Feeds API, Video API",
+   "location": "US, EMEA, APAC and LATAM",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider and Amazon Rekognition (when opted in using the dashboard) - applicable to ChatAPI, Feeds API, Video API US, EMEA, APAC and LATAM Processes API data for Chat API, Feeds API, Video API, Moderation API",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Engine",
+   "catalog": "gcp",
+   "purpose": "Cloud Service Provider",
+   "location": "US, EMEA, APAC and LATAM",
+   "from": "list",
+   "quote": "Google Cloud Engine Cloud Service Provider US, EMEA, APAC and LATAM Processes API data for Chat API, Feeds API, Video API, Moderation API",
+   "source": 1
+  },
+  {
+   "name": "Oracle (OCI)",
+   "purpose": "Server Provider - applicable to Video API",
+   "location": "US, EMEA, APAC and LATAM",
+   "from": "list",
+   "quote": "Oracle (OCI) Server Provider - applicable to Video API US, EMEA, APAC and LATAM Process audio/video stream",
+   "source": 1
+  },
+  {
+   "name": "Servers.com",
+   "purpose": "Server Provider - applicable to Video API",
+   "location": "US, EU, APAC",
+   "from": "list",
+   "quote": "Servers.com Server Provider - applicable to Video API US, EU, APAC Processes audio/video stream",
+   "source": 1
+  },
+  {
+   "name": "Datapacket",
+   "purpose": "Server Provider - applicable to Video API",
+   "location": "US, EMEA, APAC and LATAM",
+   "from": "list",
+   "quote": "Datapacket Server Provider - applicable to Video API US, EMEA, APAC and LATAM Processes audio/video stream",
+   "source": 1
+  },
+  {
+   "name": "OVH",
+   "purpose": "Server Provider - applicable to Video API",
+   "location": "US, EU, APAC",
+   "from": "list",
+   "quote": "OVH Server Provider - applicable to Video API US, EU, APAC Processes audio/video stream",
+   "source": 1
+  },
+  {
+   "name": "Hetzner",
+   "catalog": "hetzner",
+   "purpose": "Server Provider - applicable to Video API",
+   "location": "EU",
+   "from": "list",
+   "quote": "Hetzner Server Provider - applicable to Video API EU Processes audio/video stream",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud Service Provider - applicable to Video API",
+   "location": "US, EMEA, APAC and LATAM",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud Service Provider - applicable to Video API US, EMEA, APAC and LATAM Processes audio/video stream",
+   "source": 1
+  },
+  {
+   "name": "Bodyguard.ai",
+   "purpose": "AI Service Provider - applicable to Chat API, Feed API, and Moderation API",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Bodyguard.ai AI Service Provider - applicable to Chat API, Feed API, and Moderation API US, EU Processes incoming messages (or activities) when Moderation feature is enabled",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Service Provider - applicable to Video and Moderation API",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "OpenAI AI Service Provider - applicable to Video and Moderation API US, EU Process messages for transcription, translation or moderation purpose (opt-in)",
+   "source": 1
+  },
+  {
+   "name": "Linode",
+   "catalog": "linode",
+   "purpose": "Server Provider - applicable to Video API",
+   "location": "US, EMEA, APAC and LATAM",
+   "from": "list",
+   "quote": "Linode Server Provider - applicable to Video API US, EMEA, APAC and LATAM Process audio/video stream",
+   "source": 1
+  },
+  {
+   "name": "Planetscale, Inc",
+   "catalog": "planetscale",
+   "purpose": "Database provider",
+   "location": "US, EU and APAC",
+   "from": "list",
+   "quote": "Planetscale, Inc Database provider US, EU and APAC Processes API data for Chat API, Feeds API, Video API and Moderation API",
+   "source": 1
+  },
+  {
+   "name": "Baseten Labs, Inc",
+   "catalog": "baseten",
+   "purpose": "AI/Inference provider",
+   "location": "US and EU",
+   "from": "list",
+   "quote": "Baseten Labs, Inc AI/Inference provider US and EU Processes API data for Chat API, Feeds API, Video API and Moderation API",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.getstream.io/",
+  "subprocessors": "https://getstream.io/legal/subprocessors/"
+ }
+}

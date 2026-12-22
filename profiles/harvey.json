@@ -1,0 +1,171 @@
+{
+ "id": "harvey",
+ "domain": "harvey.ai",
+ "sources": [
+  {
+   "url": "https://www.harvey.ai/",
+   "read": "2026-12-21",
+   "sha256": "f32beeb2b9b70de40a52dedd51779cb9e5b77a05a1dee96b1df918b797f9f97d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.harvey.ai/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "e4804ab3fd69382a79254cfb60ab69bdfd4b04e064cbad82d4922018fc330f37",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Legal AI tailored for leading law firms and corporate legal teams worldwide. Harvey streamlines contract analysis, due diligence, compliance, and litigation.",
+  "quote": "Legal AI tailored for leading law firms and corporate legal teams worldwide. Harvey streamlines contract analysis, due diligence, compliance, and litigation.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://harvey.ai/",
+   "https://www.harvey.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://harvey.ai/",
+   "https://www.harvey.ai/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Corp",
+   "purpose": "AI provider and cloud services provider",
+   "location": "US, EU, Switzerland, Australia",
+   "from": "list",
+   "quote": "Microsoft Corp AI provider and cloud services provider US, EU, Switzerland, Australia",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI provider",
+   "location": "US, EU, Switzerland, Australia",
+   "from": "list",
+   "quote": "OpenAI, LLC AI provider US, EU, Switzerland, Australia",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "AI provider",
+   "location": "US, EU, Switzerland, Australia",
+   "from": "list",
+   "quote": "Google Cloud Platform AI provider US, EU, Switzerland, Australia",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "AI provider and cloud services provider",
+   "location": "US, EU, Switzerland, Australia",
+   "from": "list",
+   "quote": "Amazon Web Services AI provider and cloud services provider US, EU, Switzerland, Australia",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC*",
+   "catalog": "anthropic",
+   "purpose": "AI provider",
+   "location": "US",
+   "from": "list",
+   "quote": "Anthropic, PBC* AI provider US",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs Inc.",
+   "catalog": "elevenlabs",
+   "purpose": "AI provider (including voice services)",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "ElevenLabs Inc. AI provider (including voice services) US, EU",
+   "source": 1
+  },
+  {
+   "name": "DeepL SE",
+   "catalog": "deepl",
+   "purpose": "AI provider (machine translation)",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "DeepL SE AI provider (machine translation) US, EU",
+   "source": 1
+  },
+  {
+   "name": "Mistral AI SAS*",
+   "catalog": "mistral",
+   "purpose": "AI provider (including voice services)",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Mistral AI SAS* AI provider (including voice services) US, EU",
+   "source": 1
+  },
+  {
+   "name": "Baseten Labs, Inc.",
+   "catalog": "baseten",
+   "purpose": "AI provider",
+   "location": "US, EU, Australia",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. AI provider US, EU, Australia",
+   "source": 1
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "purpose": "AI provider",
+   "location": "US, EU, Australia",
+   "from": "list",
+   "quote": "Fireworks.ai, Inc. AI provider US, EU, Australia",
+   "source": 1
+  },
+  {
+   "name": "Applied Compute, Inc.",
+   "purpose": "AI provider",
+   "location": "US, EU, Australia",
+   "from": "list",
+   "quote": "Applied Compute, Inc. AI provider US, EU, Australia",
+   "source": 1
+  },
+  {
+   "name": "Confluent, Inc.",
+   "catalog": "confluent",
+   "purpose": "Data and Infrastructure provider",
+   "location": "US, EU, Australia",
+   "from": "list",
+   "quote": "Confluent, Inc. Data and Infrastructure provider US, EU, Australia",
+   "source": 1
+  },
+  {
+   "name": "SuSea, Inc (you.com)",
+   "purpose": "Web browsing",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "SuSea, Inc (you.com) Web browsing US, EU",
+   "source": 1
+  },
+  {
+   "name": "Parallel Web Systems Inc.",
+   "purpose": "Knowledge Sources and Web browsing",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Parallel Web Systems Inc. Knowledge Sources and Web browsing US, EU",
+   "source": 1
+  },
+  {
+   "name": "RELX Inc., d.b.a. LexisNexis",
+   "purpose": "Ask LexisNexis",
+   "location": "US",
+   "from": "list",
+   "quote": "RELX Inc., d.b.a. LexisNexis Ask LexisNexis US",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.harvey.ai/legal/subprocessors"
+ }
+}

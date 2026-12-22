@@ -1,0 +1,43 @@
+{
+ "id": "honeybadger",
+ "domain": "honeybadger.io",
+ "sources": [
+  {
+   "url": "https://www.honeybadger.io/",
+   "read": "2026-12-21",
+   "sha256": "3806d12e0425e13ff37b5047b3dd4190759a955a0061a1397c05c7bfb05cd56e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Real-time error tracking, APM & logging for your favorite stack. Helps developers find and fix issues faster. Get started for free.",
+  "quote": "Real-time error tracking, APM & logging for your favorite stack. Helps developers find and fix issues faster. Get started for free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Helps developers find and fix issues faster.",
+  "quote": "Helps developers find and fix issues faster.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://honeybadger.io/",
+   "https://www.honeybadger.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://honeybadger.io/",
+   "https://www.honeybadger.io/llms.txt",
+   "https://www.honeybadger.io/privacy/",
+   "https://www.honeybadger.io/security/",
+   "https://www.honeybadger.io/about/",
+   "https://www.honeybadger.io/sitemap-index.xml",
+   "https://www.honeybadger.io/sitemap-0.xml",
+   "https://www.honeybadger.io/gdpr/sub-processor-updates/"
+  ]
+ },
+ "lists": {}
+}

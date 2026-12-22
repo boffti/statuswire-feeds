@@ -1,0 +1,104 @@
+{
+ "id": "okendo",
+ "domain": "okendo.io",
+ "sources": [
+  {
+   "url": "https://okendo.io/",
+   "read": "2026-12-21",
+   "sha256": "10273ccebe3c3a163b26c078a50490755ee548c9413068445d26fc9cca42e2a2",
+   "how": "home"
+  },
+  {
+   "url": "https://okendo.io/legal-merchants/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "e963d416939a494bc611fc9639a8e73ee975fdcc40c6b8a3b187e61bf17e499c",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "The Shopify marketing platform that turns customers into Superfans. Reviews, Loyalty, Referrals, Surveys and Quizzes, unified in one place.",
+  "quote": "The Shopify marketing platform that turns customers into Superfans. Reviews, Loyalty, Referrals, Surveys and Quizzes, unified in one place.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://okendo.io/",
+   "https://okendo.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://okendo.io/",
+   "https://okendo.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Shopify",
+   "catalog": "shopify",
+   "from": "list",
+   "quote": "Shopify Inc. Location: Toronto, Canada",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio Inc. Location: Denver, USA",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC Location: California, USA",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "HubSpot, Inc. Location: Massachusetts, USA",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom, Inc. Location: California, USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Location: Washington, USA",
+   "source": 1
+  },
+  {
+   "name": "Meta Platforms, Inc.",
+   "from": "list",
+   "quote": "Meta Platforms, Inc. Location: California, USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, PBC Location: California, USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. Location: California, USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://okendo.io/security/",
+  "subprocessors": "https://okendo.io/legal-merchants/sub-processors/"
+ }
+}

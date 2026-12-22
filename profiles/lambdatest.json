@@ -1,0 +1,365 @@
+{
+ "id": "lambdatest",
+ "domain": "lambdatest.com",
+ "moved": "testmuai.com",
+ "sources": [
+  {
+   "url": "https://www.testmuai.com/",
+   "read": "2026-12-21",
+   "sha256": "b2af62c377a07076b49bfbc1e962cb139190453a0f64fb591398c23924756f18",
+   "how": "home"
+  },
+  {
+   "url": "https://www.testmuai.com/legal/sub-processor/",
+   "read": "2026-12-21",
+   "sha256": "22691e9bbacbf3aff2cd04923b9204f4871a84f3264e2ddc9b0dd327db3c8b94",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "TestMu AI (formerly LambdaTest) is an AI testing platform for apps and AI agents: KaneAI, Agent Testing, Rook, HyperExecute and 50,000+ real devices.",
+  "quote": "TestMu AI (formerly LambdaTest) is an AI testing platform for apps and AI agents: KaneAI, Agent Testing, Rook, HyperExecute and 50,000+ real devices.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lambdatest.com/",
+   "https://www.testmuai.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lambdatest.com/",
+   "https://www.testmuai.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud data hosting Services, Infrastructure, and Storage.",
+   "location": "United States, Frankfurt, India & Ireland",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud data hosting Services, Infrastructure, and Storage. United States, Frankfurt, India & Ireland AWS Compliance Programs AWS Sub-processors",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud data hosting Services, Infrastructure, and Storage",
+   "location": "Customer Selected (United States,Frankfurt, Ireland, India, Australia etc.)",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud data hosting Services, Infrastructure, and Storage Customer Selected (United States,Frankfurt, Ireland, India, Australia etc.) Microsoft Trust Center Service Trust Portal",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc",
+   "catalog": "cloudflare",
+   "purpose": "Provides content distribution (CDN), security and DNS services for web traffic transmitted to and from the Services. OR Secure and manage traffic to the Services, with access to URL interactions and IP addresses.",
+   "location": "Global",
+   "from": "list",
+   "quote": "Cloudflare, Inc Provides content distribution (CDN), security and DNS services for web traffic transmitted to and from the Services. OR Secure and manage traffic to the Services, with access to URL interactions and IP addresses. Global Certifications and Compliance Resources Cloudflare Sub-Processors",
+   "source": 1
+  },
+  {
+   "name": "SumoLogic,Inc.",
+   "purpose": "Event tracking and Logs management for platform for service improvement, and Infrastructure monitoring.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SumoLogic,Inc. Event tracking and Logs management for platform for service improvement, and Infrastructure monitoring. United States SumoLogic SubProcessors",
+   "source": 1
+  },
+  {
+   "name": "MacStadium, Inc",
+   "purpose": "Cloud Infrastructure services, Devices hosting, and data center services",
+   "location": "United States",
+   "from": "list",
+   "quote": "MacStadium, Inc Cloud Infrastructure services, Devices hosting, and data center services United States MacStadium Sub-processors",
+   "source": 1
+  },
+  {
+   "name": "Leaseweb",
+   "purpose": "Cloud Infrastructure services, Devices hosting, and data center services",
+   "location": "United States, UK and Singapore",
+   "from": "list",
+   "quote": "Leaseweb Cloud Infrastructure services, Devices hosting, and data center services United States, UK and Singapore Leaseweb Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "CtrlS",
+   "purpose": "Cloud Infrastructure services, Devices hosting, and data center services",
+   "location": "India",
+   "from": "list",
+   "quote": "CtrlS Cloud Infrastructure services, Devices hosting, and data center services India CtrlS Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Servecentric",
+   "purpose": "Cloud Infrastructure services, Devices hosting, and data center services",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Servecentric Cloud Infrastructure services, Devices hosting, and data center services Europe Servecentric",
+   "source": 1
+  },
+  {
+   "name": "Okta",
+   "purpose": "SSO and user authentication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Okta SSO and user authentication United States Okta Sub-processors",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc.",
+   "purpose": "Analytics & visualization software and customer platform experience",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude, Inc. Analytics & visualization software and customer platform experience United States Amplitude Subprocessor",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Project management and product & engineering related activity tracking, product quality documentation.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian Project management and product & engineering related activity tracking, product quality documentation. United States Atlassian Sub-processors",
+   "source": 1
+  },
+  {
+   "name": "OpsGenie",
+   "purpose": "Infrastructure Capacity Monitoring & Alerting",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpsGenie Infrastructure Capacity Monitoring & Alerting United States Opsgenie Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "HashiCorp Vault",
+   "purpose": "Security Vault for",
+   "location": "United States",
+   "from": "list",
+   "quote": "HashiCorp Vault Security Vault for United States HashiCorp Sub processor list",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "purpose": "Web-based version control and collaboration platform for software developers",
+   "location": "United States",
+   "from": "list",
+   "quote": "GitHub Web-based version control and collaboration platform for software developers United States Github Subprocessors list",
+   "source": 1
+  },
+  {
+   "name": "Brightdata",
+   "purpose": "Data collection and proxy services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Brightdata Data collection and proxy services United States",
+   "source": 1
+  },
+  {
+   "name": "SalesForce Service Desk",
+   "purpose": "Cloud-based Customer Support Services, used as a ticketing platform by our Customer Success team.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SalesForce Service Desk Cloud-based Customer Support Services, used as a ticketing platform by our Customer Success team. United States SalesForce Sub processors",
+   "source": 1
+  },
+  {
+   "name": "SalesForce CRM",
+   "purpose": "Live Customer Chat platform, used for providing real time chat support for prospects/customers.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SalesForce CRM Live Customer Chat platform, used for providing real time chat support for prospects/customers. United States SalesForce Sub processors",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Communication tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Communication tool United States Slack Subprocessor",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Generative AI",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Generative AI United States https://openai.com/policies/terms-of-use",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud data hosting Services, Infrastructure, and Storage for Generative AI",
+   "location": "United States and Global",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud data hosting Services, Infrastructure, and Storage for Generative AI United States and Global Azure Security & Supplemental Measures",
+   "source": 1
+  },
+  {
+   "name": "Sales Force CRM",
+   "purpose": "Customer relationship management (CRM) platform, with access to name, email, role, and affiliation.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sales Force CRM Customer relationship management (CRM) platform, with access to name, email, role, and affiliation. United States SalesForce Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "SalesForce Analytics",
+   "purpose": "Analytics purposes",
+   "location": "United States",
+   "from": "list",
+   "quote": "SalesForce Analytics Analytics purposes United States SalesForce Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn Sales Navigator",
+   "catalog": "linkedin",
+   "purpose": "Social selling platform. Sales team find people on LinkedIn using this platform and reach out to them",
+   "location": "United States",
+   "from": "list",
+   "quote": "LinkedIn Sales Navigator Social selling platform. Sales team find people on LinkedIn using this platform and reach out to them United States LinkedIn Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processor & platform to accept and manage online payments",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment Processor & platform to accept and manage online payments United States Stripe Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "JustCall",
+   "purpose": "Provides telephony service on the cloud to make and receive phone calls for sales and support services",
+   "location": "United States",
+   "from": "list",
+   "quote": "JustCall Provides telephony service on the cloud to make and receive phone calls for sales and support services United States JustCall Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Ring Central",
+   "purpose": "Customer calling platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ring Central Customer calling platform United States Ring Central Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "DocuSign",
+   "purpose": "Digital Transaction Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "DocuSign Digital Transaction Management United States DocuSign Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (G Suite)",
+   "purpose": "Email communication, cloud collaboration, calendar management and Internal productivity platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC (G Suite) Email communication, cloud collaboration, calendar management and Internal productivity platform United States Google Workspace and Cloud Identity Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "JumpCloud IAM",
+   "catalog": "jumpcloud",
+   "purpose": "Provides multifactor authentication and Identity and Access Management (IAM) capability Software-as-a-Service (SaaS)",
+   "location": "United States, India",
+   "from": "list",
+   "quote": "JumpCloud IAM Provides multifactor authentication and Identity and Access Management (IAM) capability Software-as-a-Service (SaaS) United States, India JumpCloud’s Sub-processors",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Messaging platform for internal communication, chat & notifications.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Messaging platform for internal communication, chat & notifications. United States Slack Subprocessor",
+   "source": 1
+  },
+  {
+   "name": "1Password",
+   "catalog": "1password",
+   "purpose": "Provides secure credential storage application internally.",
+   "location": "United States",
+   "from": "list",
+   "quote": "1Password Provides secure credential storage application internally. United States 1Password Subprocessor List",
+   "source": 1
+  },
+  {
+   "name": "Keka",
+   "purpose": "Provides people resources management Software-as-a-Service (SaaS)",
+   "location": "India",
+   "from": "list",
+   "quote": "Keka Provides people resources management Software-as-a-Service (SaaS) India Keka Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Spotdraft",
+   "purpose": "Contract Management Software",
+   "location": "United States",
+   "from": "list",
+   "quote": "Spotdraft Contract Management Software United States https://www.spotdraft.com/",
+   "source": 1
+  },
+  {
+   "name": "Braze",
+   "catalog": "braze",
+   "purpose": "Customer Engagement application for email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Braze Customer Engagement application for email United States Braze Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Lusha",
+   "catalog": "lusha",
+   "purpose": "Contact database/platform. We don’t share any information with them. We take the information of prospects from this portal and reach out to them.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Lusha Contact database/platform. We don’t share any information with them. We take the information of prospects from this portal and reach out to them. United States Lusha Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Apollo.io",
+   "catalog": "apollo",
+   "purpose": "Apollo.io is used to enrich our incoming leads and existing database to add more demographic attributes. The primary service data processed by Apollo.io includes lead name, lead email address and lead company name.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Apollo.io Apollo.io is used to enrich our incoming leads and existing database to add more demographic attributes. The primary service data processed by Apollo.io includes lead name, lead email address and lead company name. United States Apollo.io Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Calendly",
+   "catalog": "calendly",
+   "purpose": "Online appointment scheduling software",
+   "location": "United States",
+   "from": "list",
+   "quote": "Calendly Online appointment scheduling software United States Calendly sub-processors",
+   "source": 1
+  },
+  {
+   "name": "Superhuman",
+   "catalog": "superhuman",
+   "purpose": "With Superhuman, you can get back to the top of their inbox. When you send an email, just choose a time",
+   "location": "United States",
+   "from": "list",
+   "quote": "Superhuman With Superhuman, you can get back to the top of their inbox. When you send an email, just choose a time United States Superhuman Subprocessors",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.testmuai.com/legal/sub-processor/"
+ }
+}

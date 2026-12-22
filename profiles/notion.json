@@ -1,0 +1,219 @@
+{
+ "id": "notion",
+ "domain": "notion.so",
+ "moved": "notion.com",
+ "sources": [
+  {
+   "url": "https://www.notion.com/",
+   "read": "2026-12-21",
+   "sha256": "39ad180fd8eb46d29aaa2bad39cb06f53fa15d7f010b962fa4385e96050051f7",
+   "how": "home"
+  },
+  {
+   "url": "https://www.notion.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "e5dd85ea11cfd395ab412687caf83b24deef894a83ee6032503dae6728866d44",
+   "how": "llms"
+  },
+  {
+   "url": "https://trust.notion.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "8464a068e46a075c41d44f92821d5e0309aa314f3acc0e2dd01f82c177cc2792",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
+  "quote": "Notion is where your company’s knowledge and context lives so your team and agents can get more done, faster.",
+  "source": 0
+ },
+ "audience": {
+  "value": "From notes and docs to projects and wikis, Notion's highly customizable building blocks make it the all-in-one workspace for modern teams.",
+  "quote": "From notes and docs to projects and wikis, Notion's highly customizable building blocks make it the all-in-one workspace for modern teams.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS · USA, European Union, Korea, Japan",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic · Global",
+   "source": 2
+  },
+  {
+   "name": "Anysource Inc.",
+   "from": "list",
+   "quote": "Anysource Inc., dba Runlayer",
+   "source": 2
+  },
+  {
+   "name": "AssemblyAI",
+   "catalog": "assemblyai",
+   "from": "list",
+   "quote": "AssemblyAI Inc. · USA",
+   "source": 2
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "from": "list",
+   "quote": "Baseten Labs, Inc. · Global",
+   "source": 2
+  },
+  {
+   "name": "Browserbase",
+   "catalog": "browserbase",
+   "from": "list",
+   "quote": "Browserbase, Inc. · USA, Spain",
+   "source": 2
+  },
+  {
+   "name": "Cerebras",
+   "catalog": "cerebras",
+   "from": "list",
+   "quote": "Cerebras Systems Inc.",
+   "source": 2
+  },
+  {
+   "name": "Cinder Technologies Inc.",
+   "from": "list",
+   "quote": "Cinder Technologies Inc. · USA",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare · Global",
+   "source": 2
+  },
+  {
+   "name": "Confluent",
+   "catalog": "confluent",
+   "from": "list",
+   "quote": "Confluent · USA, Germany, Korea, Japan",
+   "source": 2
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "from": "list",
+   "quote": "Databricks, Inc. · USA, Germany, Korea, Japan",
+   "source": 2
+  },
+  {
+   "name": "DeepL",
+   "catalog": "deepl",
+   "from": "list",
+   "quote": "DeepL · USA",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC · Global",
+   "source": 2
+  },
+  {
+   "name": "Mathpix, Inc.",
+   "from": "list",
+   "quote": "Mathpix, Inc. · USA, Germany, Singapore",
+   "source": 2
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "from": "list",
+   "quote": "Modal Labs, Inc. · Global",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI · Global",
+   "source": 2
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "PlanetScale, Inc. · USA, Germany, Japan",
+   "source": 2
+  },
+  {
+   "name": "StarTree, Inc.",
+   "from": "list",
+   "quote": "StarTree, Inc. · USA, Germany, Korea, Japan",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio · USA",
+   "source": 2
+  },
+  {
+   "name": "TypeSafe AI, Inc.",
+   "from": "list",
+   "quote": "TypeSafe AI, Inc. · Global",
+   "source": 2
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel Inc. · USA",
+   "source": 2
+  },
+  {
+   "name": "X.AI LLC",
+   "from": "list",
+   "quote": "X.AI LLC · USA, UK",
+   "source": 2
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "from": "list",
+   "quote": "Customer.io · USA",
+   "source": 2
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran · USA, Germany, Korea, Japan",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc.",
+   "source": 2
+  },
+  {
+   "name": "Brain Capital Labs PVT Ltd.",
+   "from": "list",
+   "quote": "Brain Capital Labs PVT Ltd. · India",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://trust.notion.com/subprocessors"
+ }
+}

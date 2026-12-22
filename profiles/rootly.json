@@ -1,0 +1,321 @@
+{
+ "id": "rootly",
+ "domain": "rootly.com",
+ "sources": [
+  {
+   "url": "https://rootly.com/",
+   "read": "2026-12-21",
+   "sha256": "11455e0ff6cbcaefc530a7ea2b4aef50971a4fe494a6b3961ccb9fdfcf19e323",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.rootly.com/configuration/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "004d3e718da43540d9997bbcd71783751d9c603d1816a2445162ae59fae58772",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The all-in-one AI incident management platform for fast-moving engineering teams to detect, manage, resolve, and learn from incidents faster.",
+  "quote": "The all-in-one AI incident management platform for fast-moving engineering teams to detect, manage, resolve, and learn from incidents faster.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rootly.com/",
+   "https://rootly.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (Amazon Web Services, Inc.)",
+   "catalog": "aws",
+   "purpose": "Hosting. Rootly’s primary cloud infrastructure: compute, application databases, object storage, queuing, and event routing.",
+   "location": "US",
+   "from": "list",
+   "quote": "Amazon Web Services (Amazon Web Services, Inc.) Hosting. Rootly’s primary cloud infrastructure: compute, application databases, object storage, queuing, and event routing. All customer data stored in Rootly, encrypted at rest US",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud (Google, Inc.)",
+   "catalog": "gcp",
+   "purpose": "Hosting",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Cloud (Google, Inc.) Hosting Customer data processed by the hosted services US",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure (Microsoft Corporation)",
+   "catalog": "azure",
+   "purpose": "Hosting",
+   "location": "US",
+   "from": "list",
+   "quote": "Microsoft Azure (Microsoft Corporation) Hosting Customer data processed by the hosted services US",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare (Cloudflare Inc.)",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network, edge networking, and web application firewall",
+   "location": "US",
+   "from": "list",
+   "quote": "Cloudflare (Cloudflare Inc.) Content delivery network, edge networking, and web application firewall HTTP request data and tenant identifiers US",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse Cloud",
+   "catalog": "clickhouse",
+   "purpose": "Columnar analytics database for AI evaluation and product analytics",
+   "location": "—",
+   "from": "list",
+   "quote": "ClickHouse Cloud Columnar analytics database for AI evaluation and product analytics AI evaluation datasets and product usage metrics —",
+   "source": 1
+  },
+  {
+   "name": "QuotaGuard",
+   "purpose": "Static IP proxy for outbound integration traffic",
+   "location": "—",
+   "from": "list",
+   "quote": "QuotaGuard Static IP proxy for outbound integration traffic HTTP request payloads transiting to customer-connected integrations —",
+   "source": 1
+  },
+  {
+   "name": "OpenAI (OpenAI, Inc.)",
+   "catalog": "openai",
+   "purpose": "AI functionality: LLM inference for summarization, catchup, and generative features",
+   "location": "US",
+   "from": "list",
+   "quote": "OpenAI (OpenAI, Inc.) AI functionality: LLM inference for summarization, catchup, and generative features Incident content submitted for AI processing US",
+   "source": 1
+  },
+  {
+   "name": "Anthropic (Anthropic, PBC)",
+   "catalog": "anthropic",
+   "purpose": "AI functionality: LLM inference for summarization, catchup, and generative features",
+   "location": "US",
+   "from": "list",
+   "quote": "Anthropic (Anthropic, PBC) AI functionality: LLM inference for summarization, catchup, and generative features Incident content submitted for AI processing US",
+   "source": 1
+  },
+  {
+   "name": "Braintrust (Braintrust Data, Inc.)",
+   "catalog": "braintrust",
+   "purpose": "AI functionality: LLM request routing, tracing, and evaluation",
+   "location": "US",
+   "from": "list",
+   "quote": "Braintrust (Braintrust Data, Inc.) AI functionality: LLM request routing, tracing, and evaluation Incident content and other data submitted for AI processing US",
+   "source": 1
+  },
+  {
+   "name": "Recall.ai (Hyperdoc Inc.)",
+   "purpose": "Meeting transcription: meeting orchestration, recording capture, and platform connectivity for AI Meeting Scribe",
+   "location": "US",
+   "from": "list",
+   "quote": "Recall.ai (Hyperdoc Inc.) Meeting transcription: meeting orchestration, recording capture, and platform connectivity for AI Meeting Scribe Meeting audio/video streams, bot lifecycle events US",
+   "source": 1
+  },
+  {
+   "name": "AssemblyAI (AssemblyAI, Inc.)",
+   "catalog": "assemblyai",
+   "purpose": "AI functionality for the AI Meeting Scribe meeting tool",
+   "location": "US",
+   "from": "list",
+   "quote": "AssemblyAI (AssemblyAI, Inc.) AI functionality for the AI Meeting Scribe meeting tool — US",
+   "source": 1
+  },
+  {
+   "name": "TypeSafe AI (TypeSafe AI, Inc.)",
+   "purpose": "AI functionality",
+   "location": "US",
+   "from": "list",
+   "quote": "TypeSafe AI (TypeSafe AI, Inc.) AI functionality — US",
+   "source": 1
+  },
+  {
+   "name": "Twilio (Twilio, Inc.)",
+   "catalog": "twilio",
+   "purpose": "In-app calling and SMS for on-call paging and live call routing",
+   "location": "US",
+   "from": "list",
+   "quote": "Twilio (Twilio, Inc.) In-app calling and SMS for on-call paging and live call routing Phone numbers, alert and notification content US",
+   "source": 1
+  },
+  {
+   "name": "SendGrid (SendGrid Inc., a Twilio subsidiary)",
+   "purpose": "Email delivery for transactional and notification email",
+   "location": "US",
+   "from": "list",
+   "quote": "SendGrid (SendGrid Inc., a Twilio subsidiary) Email delivery for transactional and notification email Email addresses, notification content US",
+   "source": 1
+  },
+  {
+   "name": "Mailgun (Mailgun Technologies, Inc.)",
+   "catalog": "mailgun",
+   "purpose": "Transactional email delivery",
+   "location": "US",
+   "from": "list",
+   "quote": "Mailgun (Mailgun Technologies, Inc.) Transactional email delivery Email addresses, notification content US",
+   "source": 1
+  },
+  {
+   "name": "Datadog (Datadog, Inc.)",
+   "catalog": "datadog",
+   "purpose": "Monitoring: application performance, logging, and infrastructure observability",
+   "location": "US",
+   "from": "list",
+   "quote": "Datadog (Datadog, Inc.) Monitoring: application performance, logging, and infrastructure observability Application logs and telemetry, which may include user and team identifiers US",
+   "source": 1
+  },
+  {
+   "name": "Sentry (Functional Software, Inc.)",
+   "catalog": "sentry",
+   "purpose": "Monitoring: application error and exception tracking",
+   "location": "US",
+   "from": "list",
+   "quote": "Sentry (Functional Software, Inc.) Monitoring: application error and exception tracking Error traces and request context, which may include user and team identifiers US",
+   "source": 1
+  },
+  {
+   "name": "pganalyze (Duboce Labs Inc.)",
+   "purpose": "Monitoring: database performance and query analytics",
+   "location": "US",
+   "from": "list",
+   "quote": "pganalyze (Duboce Labs Inc.) Monitoring: database performance and query analytics Database query patterns and telemetry, which may include user and team identifiers US",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly (Catamorphic Co.)",
+   "catalog": "launchdarkly",
+   "purpose": "Feature management: feature flag evaluation and progressive rollout targeting",
+   "location": "US",
+   "from": "list",
+   "quote": "LaunchDarkly (Catamorphic Co.) Feature management: feature flag evaluation and progressive rollout targeting Team and user identifiers used as targeting keys US",
+   "source": 1
+  },
+  {
+   "name": "Segment (Segment.io, Inc.)",
+   "catalog": "segment",
+   "purpose": "Analytics: customer data platform for product analytics event routing",
+   "location": "US (Oregon)",
+   "from": "list",
+   "quote": "Segment (Segment.io, Inc.) Analytics: customer data platform for product analytics event routing User profile data, product usage events US (Oregon)",
+   "source": 1
+  },
+  {
+   "name": "PostHog (PostHog, Inc.)",
+   "catalog": "posthog",
+   "purpose": "Analytics: product analytics and user behavior tracking",
+   "location": "US",
+   "from": "list",
+   "quote": "PostHog (PostHog, Inc.) Analytics: product analytics and user behavior tracking User and team identifiers, product usage events US",
+   "source": 1
+  },
+  {
+   "name": "Oliv.ai",
+   "purpose": "Analytics: product and customer analytics",
+   "location": "US",
+   "from": "list",
+   "quote": "Oliv.ai Analytics: product and customer analytics User profile data and product usage metrics US",
+   "source": 1
+  },
+  {
+   "name": "HubSpot (HubSpot, Inc.)",
+   "catalog": "hubspot",
+   "purpose": "Emails: CRM and customer communication",
+   "location": "US",
+   "from": "list",
+   "quote": "HubSpot (HubSpot, Inc.) Emails: CRM and customer communication User profile data and account metadata US",
+   "source": 1
+  },
+  {
+   "name": "Pylon (Pylon Labs, Inc.)",
+   "catalog": "pylon",
+   "purpose": "Customer support platform",
+   "location": "US",
+   "from": "list",
+   "quote": "Pylon (Pylon Labs, Inc.) Customer support platform User profile data, support ticket content US",
+   "source": 1
+  },
+  {
+   "name": "Linear (Linear Orbit, Inc.)",
+   "catalog": "linear",
+   "purpose": "Support ticket tracking",
+   "location": "US",
+   "from": "list",
+   "quote": "Linear (Linear Orbit, Inc.) Support ticket tracking User profile data, support ticket content US",
+   "source": 1
+  },
+  {
+   "name": "Metabase (Metabase, Inc.)",
+   "catalog": "metabase",
+   "purpose": "Business intelligence. Rootly personnel run read-only queries against production application data to support customer accounts, troubleshoot issues, and analyze product usage.",
+   "location": "US",
+   "from": "list",
+   "quote": "Metabase (Metabase, Inc.) Business intelligence. Rootly personnel run read-only queries against production application data to support customer accounts, troubleshoot issues, and analyze product usage. User profile data (names, email addresses, phone numbers), incident and alert records, and associated metadata US",
+   "source": 1
+  },
+  {
+   "name": "Snowflake (Snowflake, Inc.)",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse for aggregated product usage and account health analytics",
+   "location": "US",
+   "from": "list",
+   "quote": "Snowflake (Snowflake, Inc.) Data warehouse for aggregated product usage and account health analytics Product usage metrics and account metadata US",
+   "source": 1
+  },
+  {
+   "name": "Fivetran (Fivetran Inc.)",
+   "catalog": "fivetran",
+   "purpose": "Data pipeline (ETL) for Rootly’s internal analytics. This is separate from the Fivetran integration you can connect yourself.",
+   "location": "US",
+   "from": "list",
+   "quote": "Fivetran (Fivetran Inc.) Data pipeline (ETL) for Rootly’s internal analytics. This is separate from the Fivetran integration you can connect yourself. — US",
+   "source": 1
+  },
+  {
+   "name": "dbt (dbt Labs, Inc.)",
+   "purpose": "Data transformation",
+   "location": "US",
+   "from": "list",
+   "quote": "dbt (dbt Labs, Inc.) Data transformation — US",
+   "source": 1
+  },
+  {
+   "name": "Stripe (Stripe, Inc.)",
+   "catalog": "stripe",
+   "purpose": "Payment processing and subscription billing",
+   "location": "US",
+   "from": "list",
+   "quote": "Stripe (Stripe, Inc.) Payment processing and subscription billing Billing contact details and payment metadata US",
+   "source": 1
+  },
+  {
+   "name": "Slack (Slack Technologies, LLC)",
+   "catalog": "slack",
+   "purpose": "Communication: internal team communication and incident coordination",
+   "location": "US",
+   "from": "list",
+   "quote": "Slack (Slack Technologies, LLC) Communication: internal team communication and incident coordination User identifiers, message content US",
+   "source": 1
+  },
+  {
+   "name": "Intercom (Intercom, Inc.)",
+   "catalog": "intercom",
+   "purpose": "Live chat and customer support",
+   "location": "AWS us-east-1",
+   "from": "list",
+   "quote": "Intercom (Intercom, Inc.) Live chat and customer support User profile data, support conversation content AWS us-east-1",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://docs.rootly.com/configuration/subprocessors"
+ }
+}

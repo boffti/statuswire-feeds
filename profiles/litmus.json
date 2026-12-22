@@ -1,0 +1,51 @@
+{
+ "id": "litmus",
+ "domain": "litmus.com",
+ "sources": [
+  {
+   "url": "https://www.litmus.com/",
+   "read": "2026-12-21",
+   "sha256": "84618db40e144c6c04d759e71e658e4c8ff7ba63dba127915a8cc053f637b778",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Litmus is the all-in-one email marketing platform that provides the tools and solutions your team needs to make every send count.",
+  "quote": "Litmus is the all-in-one email marketing platform that provides the tools and solutions your team needs to make every send count.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://litmus.com/",
+   "https://www.litmus.com/",
+   "https://www.litmus.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://litmus.com/",
+   "https://www.litmus.com/",
+   "https://www.litmus.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://litmus.com/",
+   "https://www.litmus.com/",
+   "https://www.litmus.com/llms.txt",
+   "https://www.litmus.com/apple-mail-privacy-protection-resources",
+   "https://www.litmus.com/about",
+   "https://www.litmus.com/sitemap_index.xml",
+   "https://www.litmus.com/page-sitemap.xml",
+   "https://www.litmus.com/post-sitemap.xml",
+   "https://www.litmus.com/resource-sitemap.xml",
+   "https://www.litmus.com/story-sitemap.xml",
+   "https://www.litmus.com/news-sitemap.xml",
+   "https://www.litmus.com/email-templates-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

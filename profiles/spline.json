@@ -1,0 +1,41 @@
+{
+ "id": "spline",
+ "domain": "spline.design",
+ "sources": [
+  {
+   "url": "https://spline.design/",
+   "read": "2026-12-21",
+   "sha256": "1827254df5d9bda471f376ca23cb3961fe86725c2dd2819e69076a6cb62cd501",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Spline is free 3D design and 3D modeling software in your browser. Animation, textures and real-time collaboration with AI agents for interactive web experiences.",
+  "quote": "Spline is free 3D design and 3D modeling software in your browser. Animation, textures and real-time collaboration with AI agents for interactive web experiences.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://spline.design/",
+   "https://spline.design/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DesignApplication",
+  "quote": "DesignApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://spline.design/",
+   "https://spline.design/llms.txt",
+   "https://spline.design/privacy",
+   "https://spline.design/security",
+   "https://spline.design/sitemap.xml",
+   "https://spline.design/academy/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,45 @@
+{
+ "id": "fireworksai",
+ "domain": "fireworks.ai",
+ "sources": [
+  {
+   "url": "https://fireworks.ai/",
+   "read": "2026-12-21",
+   "sha256": "517eb686a6b3b63a8bebe17ea8ddc3132fe4069c3fed53ead9ce915b800d1b5e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Fireworks’ state of the art training and inference platform take you beyond the frontier, transforming open models into your specialized intelligence.",
+  "quote": "Fireworks’ state of the art training and inference platform take you beyond the frontier, transforming open models into your specialized intelligence.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fireworks.ai/",
+   "https://fireworks.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fireworks.ai/",
+   "https://fireworks.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fireworks.ai/",
+   "https://fireworks.ai/llms.txt",
+   "https://trust.fireworks.ai/resources?s=f5rvm70k5cztzgxip9haw0&name=security,-privacy,-and-compliance-at-fireworks",
+   "https://fireworks.ai/security",
+   "https://fireworks.ai/about",
+   "https://fireworks.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.fireworks.ai/resources?s=f5rvm70k5cztzgxip9haw0&name=security,-privacy,-and-compliance-at-fireworks"
+ }
+}

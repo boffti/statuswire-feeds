@@ -1,0 +1,200 @@
+{
+ "id": "browserstack",
+ "domain": "browserstack.com",
+ "sources": [
+  {
+   "url": "https://www.browserstack.com/",
+   "read": "2026-12-21",
+   "sha256": "41142b40da0e102a2aab174ad431a3c22ecc390f8790bb7c4bc7a76e36767dea",
+   "how": "home"
+  },
+  {
+   "url": "https://www.browserstack.com/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "77ffc231843736f6a8faabe2f08e7faa50e07d182233e85f1b583265666a4c9b",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Instant access to 3500+ browsers and real iOS and Android devices for cross browser testing. Ship apps and websites that work for everyone, every time. Get Free Trial.",
+  "quote": "Instant access to 3500+ browsers and real iOS and Android devices for cross browser testing. Ship apps and websites that work for everyone, every time. Get Free Trial.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://browserstack.com/",
+   "https://www.browserstack.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://browserstack.com/",
+   "https://www.browserstack.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon AWS",
+   "purpose": "Infrastructure",
+   "from": "list",
+   "quote": "Amazon AWS Infrastructure USA, Ireland https://aws.amazon.com/",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Infrastructure",
+   "from": "list",
+   "quote": "Google LLC Infrastructure USA https://cloud.google.com/",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processor",
+   "from": "list",
+   "quote": "Stripe Payment Processor USA https://stripe.com/",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Email Service",
+   "from": "list",
+   "quote": "Mailgun Email Service USA https://www.mailgun.com/",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "CRM",
+   "from": "list",
+   "quote": "Salesforce CRM USA https://www.salesforce.com/",
+   "source": 1
+  },
+  {
+   "name": "Zuora",
+   "catalog": "zuora",
+   "purpose": "Billing Application",
+   "from": "list",
+   "quote": "Zuora Billing Application USA https://www.zuora.com/",
+   "source": 1
+  },
+  {
+   "name": "Freshworks Inc",
+   "purpose": "Customer Support",
+   "from": "list",
+   "quote": "Freshworks Inc Customer Support USA https://www.freshworks.com/",
+   "source": 1
+  },
+  {
+   "name": "Mailchimp",
+   "purpose": "Marketing Email Service",
+   "from": "list",
+   "quote": "Mailchimp Marketing Email Service USA https://mailchimp.com/",
+   "source": 1
+  },
+  {
+   "name": "Validity",
+   "purpose": "Email Validation",
+   "from": "list",
+   "quote": "Validity Email Validation USA https://www.validity.com/",
+   "source": 1
+  },
+  {
+   "name": "Adobe e-sign",
+   "purpose": "E-Signing Documents",
+   "from": "list",
+   "quote": "Adobe e-sign E-Signing Documents USA https://www.adobe.com/",
+   "source": 1
+  },
+  {
+   "name": "Salesloft",
+   "catalog": "salesloft",
+   "purpose": "Sales Engagement Platform",
+   "from": "list",
+   "quote": "Salesloft Sales Engagement Platform USA, EU https://www.salesloft.com/",
+   "source": 1
+  },
+  {
+   "name": "Redis",
+   "purpose": "Caching (ephemeral data storage)",
+   "from": "list",
+   "quote": "Redis Caching (ephemeral data storage) USA https://redis.io/",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies LLC.",
+   "catalog": "slack",
+   "purpose": "Communication services",
+   "from": "list",
+   "quote": "Slack Technologies LLC. Communication services USA https://slack.com/",
+   "source": 1
+  },
+  {
+   "name": "Twilio Segment",
+   "catalog": "twilio",
+   "purpose": "Communications technology provider for product notifications",
+   "from": "list",
+   "quote": "Twilio Segment Communications technology provider for product notifications USA https://segment.com/",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Email notifications for enterprise customers",
+   "from": "list",
+   "quote": "Postmark Email notifications for enterprise customers USA https://postmarkapp.com/",
+   "source": 1
+  },
+  {
+   "name": "Zoom Communications Inc.",
+   "catalog": "zoom",
+   "purpose": "Web meeting and communication",
+   "from": "list",
+   "quote": "Zoom Communications Inc. Web meeting and communication USA https://www.zoom.com",
+   "source": 1
+  },
+  {
+   "name": "SurveySensum [Neurosensum International PTE LTD]",
+   "purpose": "NPS Survey",
+   "from": "list",
+   "quote": "SurveySensum [Neurosensum International PTE LTD] NPS Survey Singapore https://www.surveysensum.com/",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI services",
+   "from": "list",
+   "quote": "Anthropic AI services USA https://www.anthropic.com/",
+   "source": 1
+  },
+  {
+   "name": "Relevance AI",
+   "purpose": "AI services",
+   "from": "list",
+   "quote": "Relevance AI AI services USA https://relevanceai.com/",
+   "source": 1
+  },
+  {
+   "name": "Orum",
+   "purpose": "Sales Dialer",
+   "from": "list",
+   "quote": "Orum Sales Dialer USA https://www.orum.com/",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Project management, activity tracking, and documentation",
+   "from": "list",
+   "quote": "Atlassian Project management, activity tracking, and documentation USA https://www.atlassian.com/",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.browserstack.com/trust",
+  "subprocessors": "https://www.browserstack.com/sub-processors"
+ }
+}

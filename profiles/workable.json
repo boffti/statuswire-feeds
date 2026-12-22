@@ -1,0 +1,272 @@
+{
+ "id": "workable",
+ "domain": "workable.com",
+ "sources": [
+  {
+   "url": "https://www.workable.com/",
+   "read": "2026-12-21",
+   "sha256": "b74e585f0781f982cb2c50eee349423e0acbf44896380404f6a1921bb3aaf2cf",
+   "how": "home"
+  },
+  {
+   "url": "https://www.workable.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "ccfe7aec648aeab837c25abd64f776e8bbc9a192f20f6587321a80a0ef436ba3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Workable is your system of record for everything HR. Find, hire, and manage top talent effortlessly. Trusted by 35,000+ companies across 100+ countries. Start your free trial today.",
+  "quote": "Workable is your system of record for everything HR. Find, hire, and manage top talent effortlessly. Trusted by 35,000+ companies across 100+ countries. Start your free trial today.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 35,000+ companies across 100+ countries.",
+  "quote": "Trusted by 35,000+ companies across 100+ countries.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workable.com/",
+   "https://www.workable.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Aiven",
+   "catalog": "aiven",
+   "purpose": "A publication/subscriber (pub/sub) system for Workable applications to exchange data (Kafka Service).",
+   "location": "Finland",
+   "from": "list",
+   "quote": "Aiven Finland A publication/subscriber (pub/sub) system for Workable applications to exchange data (Kafka Service).",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "A cloud data storage, including Application / Web Servers. Also providing a Global Content Delivery Network service used for caching of traffic. Hosting facilities are located in the AWS US East zone.",
+   "location": "Luxembourg",
+   "from": "list",
+   "quote": "Amazon Web Services Luxembourg A cloud data storage, including Application / Web Servers. Also providing a Global Content Delivery Network service used for caching of traffic. Hosting facilities are located in the AWS US East zone.",
+   "source": 1
+  },
+  {
+   "name": "84codes / (DBA CloudAMQP)",
+   "purpose": "A messaging service for Workable applications.",
+   "location": "Sweden",
+   "from": "list",
+   "quote": "84codes / (DBA CloudAMQP) Sweden A messaging service for Workable applications.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Performance and security services, including content delivery network (CDN), caching and DDoS protection.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare United States Performance and security services, including content delivery network (CDN), caching and DDoS protection.",
+   "source": 1
+  },
+  {
+   "name": "ContactOut",
+   "purpose": "A data enrichment provider.",
+   "location": "United States",
+   "from": "list",
+   "quote": "ContactOut United States A data enrichment provider.",
+   "source": 1
+  },
+  {
+   "name": "Content Square",
+   "purpose": "An analytics provider.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Content Square United States An analytics provider.",
+   "source": 1
+  },
+  {
+   "name": "DataDog",
+   "catalog": "datadog",
+   "purpose": "A monitoring and logging service for applications, servers, databases and tools.",
+   "location": "United States",
+   "from": "list",
+   "quote": "DataDog United States A monitoring and logging service for applications, servers, databases and tools.",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "An audio transcription provider.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Deepgram United States An audio transcription provider.",
+   "source": 1
+  },
+  {
+   "name": "Deeptrace (DBA Coresignal)",
+   "purpose": "A data enrichment provider.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Deeptrace (DBA Coresignal) United States A data enrichment provider.",
+   "source": 1
+  },
+  {
+   "name": "Dropbox International",
+   "catalog": "dropbox",
+   "purpose": "Dropbox Sign services are used to obtain digital signatures.",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Dropbox International Ireland Dropbox Sign services are used to obtain digital signatures.",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs",
+   "catalog": "elevenlabs",
+   "purpose": "An audio transcription (speech-to-text) provider.",
+   "location": "United States",
+   "from": "list",
+   "quote": "ElevenLabs United States An audio transcription (speech-to-text) provider.",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "The Google Cloud Platform is used for Application / Web servers as well as Backup servers/ Hosting services. Cloud storage. Hosting facilities are located in the GCP US East zone. Google Gemini may be used for CV parsing.",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Google Cloud Platform Ireland The Google Cloud Platform is used for Application / Web servers as well as Backup servers/ Hosting services. Cloud storage. Hosting facilities are located in the GCP US East zone. Google Gemini may be used for CV parsing.",
+   "source": 1
+  },
+  {
+   "name": "Honeybadger Industries",
+   "catalog": "honeybadger",
+   "purpose": "Website applications monitoring, error reporting and logging.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Honeybadger Industries United States Website applications monitoring, error reporting and logging.",
+   "source": 1
+  },
+  {
+   "name": "LangChain",
+   "purpose": "AI orchestration and monitoring services.",
+   "location": "United States",
+   "from": "list",
+   "quote": "LangChain United States AI orchestration and monitoring services.",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies",
+   "catalog": "mailgun",
+   "purpose": "An e-mail service provider.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Technologies United States An e-mail service provider.",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "To provide AI model inference services.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Azure United States To provide AI model inference services.",
+   "source": 1
+  },
+  {
+   "name": "MongoDB (MongoLab)",
+   "catalog": "mongodb",
+   "purpose": "A cloud data store. Hosting facilities are located in the US East.",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "MongoDB (MongoLab) Ireland A cloud data store. Hosting facilities are located in the US East.",
+   "source": 1
+  },
+  {
+   "name": "RocketReach",
+   "purpose": "A data enrichment provider.",
+   "location": "United States",
+   "from": "list",
+   "quote": "RocketReach United States A data enrichment provider.",
+   "source": 1
+  },
+  {
+   "name": "Rollbar",
+   "catalog": "rollbar",
+   "purpose": "A monitoring and error tracking service.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rollbar United States A monitoring and error tracking service.",
+   "source": 1
+  },
+  {
+   "name": "Recall.ai",
+   "purpose": "An audio and video recording provider for interviews.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Recall.ai United States An audio and video recording provider for interviews.",
+   "source": 1
+  },
+  {
+   "name": "Redis Labs",
+   "purpose": "A caching service that stores data for quick retrieval (storage is ephemeral).",
+   "location": "United States",
+   "from": "list",
+   "quote": "Redis Labs United States A caching service that stores data for quick retrieval (storage is ephemeral).",
+   "source": 1
+  },
+  {
+   "name": "SendSafely",
+   "purpose": "Sending/receiving customer files securely.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendSafely United States Sending/receiving customer files securely.",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing services for self-service customers.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe United States Payment processing services for self-service customers.",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "A texting provider used for the texting feature.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio United States A texting provider used for the texting feature.",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "To provide AI model inference services.",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI United States To provide AI model inference services.",
+   "source": 1
+  },
+  {
+   "name": "Vonage Business (TokBox)",
+   "purpose": "Video recording and archiving.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vonage Business (TokBox) United States Video recording and archiving.",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support communications.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk United States Customer support communications.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.workable.com/subprocessors"
+ }
+}

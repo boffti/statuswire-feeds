@@ -1,0 +1,47 @@
+{
+ "id": "proton",
+ "domain": "proton.me",
+ "sources": [
+  {
+   "url": "https://proton.me/",
+   "read": "2026-12-21",
+   "sha256": "e5dd00a1ffbbdeb2e2afa33a08a9d7a5555ca2867c940dc26e6d590476224dd0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Over 100 million people use Proton to stay private and secure online. Get a free Proton account and take back your privacy.",
+  "quote": "Over 100 million people use Proton to stay private and secure online. Get a free Proton account and take back your privacy.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://proton.me/",
+   "https://proton.me/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "SecurityApplication",
+  "quote": "SecurityApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://proton.me/",
+   "https://proton.me/llms.txt",
+   "https://proton.me/blog/switzerland",
+   "https://proton.me/business/trust",
+   "https://proton.me/mail/security",
+   "https://proton.me/about",
+   "https://proton.me/sitemap.xml",
+   "https://proton.me/home/sitemap.xml",
+   "https://proton.me/blog/sitemap.xml",
+   "https://proton.me/support/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://proton.me/business/trust"
+ }
+}

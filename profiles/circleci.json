@@ -1,0 +1,52 @@
+{
+ "id": "circleci",
+ "domain": "circleci.com",
+ "sources": [
+  {
+   "url": "https://circleci.com/",
+   "read": "2026-12-21",
+   "sha256": "67099f689c4570280a8f7a62659c11c4ec69569d30b532f9eab29cd1d0120a4b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Deliver production-ready software at AI speed. CircleCI helps modern teams validate, test, and ship every change with intelligent automation.",
+  "quote": "Deliver production-ready software at AI speed. CircleCI helps modern teams validate, test, and ship every change with intelligent automation.",
+  "source": 0
+ },
+ "audience": {
+  "value": "CircleCI helps modern teams validate, test, and ship every change with intelligent automation.",
+  "quote": "CircleCI helps modern teams validate, test, and ship every change with intelligent automation.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://circleci.com/",
+   "https://circleci.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://circleci.com/",
+   "https://circleci.com/llms.txt",
+   "https://circleci.com/legal/privacy/",
+   "https://circleci.com/security/",
+   "https://circleci.com/about/",
+   "https://circleci.com/sitemap.xml",
+   "https://circleci.com/de/sitemap.xml",
+   "https://circleci.com/es/sitemap.xml",
+   "https://circleci.com/ja/sitemap.xml",
+   "https://circleci.com/ko/sitemap.xml",
+   "https://circleci.com/ru/sitemap.xml",
+   "https://circleci.com/zh/sitemap.xml",
+   "https://circleci.com/blog/sitemap.xml",
+   "https://circleci.com/ja/blog/sitemap.xml",
+   "https://circleci.com/changelog/sitemap.xml",
+   "https://circleci.com/docs/sitemap.xml",
+   "https://circleci.com/developer/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

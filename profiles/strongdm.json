@@ -1,0 +1,46 @@
+{
+ "id": "strongdm",
+ "domain": "strongdm.com",
+ "moved": "delinea.com",
+ "sources": [
+  {
+   "url": "https://delinea.com/strongdm",
+   "read": "2026-12-21",
+   "sha256": "1c0c637605b851cba0572f98b5eeec2d264555d5fdf5d0e42c7f4ef2286efd75",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Delinea and StrongDM will empower ephemeral and credential-based access models, enabling continuous, context-aware, policy-based authorization",
+  "quote": "Delinea and StrongDM will empower ephemeral and credential-based access models, enabling continuous, context-aware, policy-based authorization",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://strongdm.com/",
+   "https://delinea.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://strongdm.com/",
+   "https://delinea.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://strongdm.com/",
+   "https://delinea.com/llms.txt",
+   "https://delinea.com/legal",
+   "https://trust.delinea.com/",
+   "https://trust.delinea.com/?itemName=legal&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&itemname=certifications&source=click",
+   "https://delinea.com/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.delinea.com/"
+ }
+}

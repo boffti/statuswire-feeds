@@ -1,0 +1,56 @@
+{
+ "id": "hostinger",
+ "domain": "hostinger.com",
+ "sources": [
+  {
+   "url": "https://www.hostinger.com/",
+   "read": "2026-12-21",
+   "sha256": "4dfb6a134ac39f001da8e0737d9cbcdf057f9f3c8747fb26ffa0a7caef6230f5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Hostinger is an AI-powered platform to build, run, and grow your business online: AI Builder, web hosting, domains, and email in one place.",
+  "quote": "Hostinger is an AI-powered platform to build, run, and grow your business online: AI Builder, web hosting, domains, and email in one place.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hostinger.com/",
+   "https://www.hostinger.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hostinger.com/",
+   "https://www.hostinger.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hostinger.com/",
+   "https://www.hostinger.com/llms.txt",
+   "https://www.hostinger.com/legal/privacy-policy",
+   "https://trust.hostinger.com/",
+   "https://www.hostinger.com/about",
+   "https://www.hostinger.com/sitemap.xml",
+   "https://www.hostinger.com/tutorials/sitemap_index.xml",
+   "https://www.hostinger.com/blog/sitemap_index.xml",
+   "https://www.hostinger.com/support/sitemap_index.xml",
+   "https://www.hostinger.com/sitemap_index.xml",
+   "https://www.hostinger.com/ae/sitemap.xml",
+   "https://www.hostinger.com/ae/tutorials/sitemap_index.xml",
+   "https://www.hostinger.com/ar/sitemap.xml",
+   "https://www.hostinger.com/ar/tutoriales/sitemap_index.xml",
+   "https://www.hostinger.com/at/sitemap.xml",
+   "https://www.hostinger.com/au/sitemap.xml",
+   "https://www.hostinger.com/au/tutorials/sitemap_index.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.hostinger.com/"
+ }
+}

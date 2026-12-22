@@ -1,0 +1,50 @@
+{
+ "id": "e2b",
+ "domain": "e2b.dev",
+ "sources": [
+  {
+   "url": "https://e2b.dev/",
+   "read": "2026-12-21",
+   "sha256": "6241d6f340bdec9d175757164bd3718b4337938a29e60dbb0ce73b2cf7ec70cc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The AI Agent Cloud. An isolated machine for every AI agent: run code, browse, use tools, pause, fork. In our cloud or your AWS, GCP, or Azure account. 100K+ teams, 3B+ sandboxes started.",
+  "quote": "The AI Agent Cloud. An isolated machine for every AI agent: run code, browse, use tools, pause, fork. In our cloud or your AWS, GCP, or Azure account. 100K+ teams, 3B+ sandboxes started.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://e2b.dev/",
+   "https://e2b.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://e2b.dev/",
+   "https://e2b.dev/llms.txt",
+   "https://e2b.dev/privacy",
+   "https://trust.e2b.dev/",
+   "https://e2b.dev/security",
+   "https://e2b.dev/about",
+   "https://e2b.dev/sitemap_index.xml",
+   "https://e2b.dev/sitemap-static.xml",
+   "https://e2b.dev/sitemap-legal.xml",
+   "https://e2b.dev/sitemap-resources.xml",
+   "https://e2b.dev/sitemap-customers.xml",
+   "https://e2b.dev/sitemap-newsletter.xml",
+   "https://e2b.dev/sitemap-integrations.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.e2b.dev/"
+ }
+}

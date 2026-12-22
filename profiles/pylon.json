@@ -1,0 +1,242 @@
+{
+ "id": "pylon",
+ "domain": "usepylon.com",
+ "sources": [
+  {
+   "url": "https://www.usepylon.com/",
+   "read": "2026-12-21",
+   "sha256": "e53f8265742e00d91e4f054260a6198a1d8d3b861da82e195c901c2107d32753",
+   "how": "home"
+  },
+  {
+   "url": "https://www.usepylon.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "0763834a5423fe3a469d43fc2918f9b15b9f999a1ca8c2d97a685b5a9de5f973",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Slack, Teams, email, and chat in one queue, with agents that investigate and resolve issues while your team stays in control. Trusted by 1,800+ B2B customers.",
+  "quote": "Slack, Teams, email, and chat in one queue, with agents that investigate and resolve issues while your team stays in control. Trusted by 1,800+ B2B customers.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 1,800+ B2B customers.",
+  "quote": "Trusted by 1,800+ B2B customers.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://usepylon.com/",
+   "https://www.usepylon.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure",
+   "location": "USA, Germany",
+   "from": "list",
+   "quote": "Amazon Web Services Infrastructure USA, Germany https://aws.amazon.com/",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Customer Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "PostHog Customer Analytics USA https://posthog.com/",
+   "source": 1
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "Authentication",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Auth0 Authentication USA, Europe https://auth0.com/",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Inference",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "OpenAI AI Inference USA, Europe https://openai.com/",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI Inference",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic AI Inference USA https://www.anthropic.com/ Only used in USA",
+   "source": 1
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "purpose": "AI Inference",
+   "location": "USA",
+   "from": "list",
+   "quote": "Azure AI Inference USA https://azure.com/ Only used in USA",
+   "source": 1
+  },
+  {
+   "name": "Pusher",
+   "catalog": "pusher",
+   "purpose": "API hosting",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Pusher API hosting USA, Europe https://pusher.com/",
+   "source": 1
+  },
+  {
+   "name": "Postmark",
+   "purpose": "Email",
+   "location": "USA",
+   "from": "list",
+   "quote": "Postmark Email USA https://postmarkapp.com/ Only used in USA",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer",
+   "purpose": "AI Vector Database",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Turbopuffer AI Vector Database USA, Europe https://turbopuffer.com/",
+   "source": 1
+  },
+  {
+   "name": "Voyage AI",
+   "catalog": "voyageai",
+   "purpose": "AI Inference",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Voyage AI AI Inference USA, Europe https://www.voyageai.com/",
+   "source": 1
+  },
+  {
+   "name": "Braintrust",
+   "catalog": "braintrust",
+   "purpose": "AI Monitoring",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Braintrust AI Monitoring USA, Europe https://www.braintrust.dev/",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "Authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "WorkOS Authentication USA https://workos.com/",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehouse",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Snowflake Data Warehouse USA, Europe https://www.snowflake.com/",
+   "source": 1
+  },
+  {
+   "name": "dbt Labs",
+   "purpose": "Data ETL",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "dbt Labs Data ETL USA, Europe https://www.getdbt.com/",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "purpose": "Data Analytics",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Hex Data Analytics USA, Europe https://hex.tech/",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "AI Inference",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Google Cloud Platform AI Inference USA, Europe https://cloud.google.com/",
+   "source": 1
+  },
+  {
+   "name": "Telnyx",
+   "catalog": "telnyx",
+   "purpose": "Phone & SMS",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Telnyx Phone & SMS USA, Europe https://telnyx.com/",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Email",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Mailgun Email USA, Europe https://www.mailgun.com",
+   "source": 1
+  },
+  {
+   "name": "Planetscale",
+   "catalog": "planetscale",
+   "purpose": "Database Operations",
+   "location": "USA, Germany",
+   "from": "list",
+   "quote": "Planetscale Database Operations USA, Germany https://planetscale.com/",
+   "source": 1
+  },
+  {
+   "name": "Together AI",
+   "catalog": "togetherai",
+   "purpose": "AI Inference",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Together AI AI Inference USA, Europe https://www.together.ai/",
+   "source": 1
+  },
+  {
+   "name": "Modal Labs",
+   "catalog": "modal",
+   "purpose": "AI Sandbox Infrastructure",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Modal Labs AI Sandbox Infrastructure USA, Europe https://modal.com/",
+   "source": 1
+  },
+  {
+   "name": "Matia",
+   "purpose": "Data ETL",
+   "location": "USA, Europe",
+   "from": "list",
+   "quote": "Matia Data ETL USA, Europe https://www.matia.io/",
+   "source": 1
+  },
+  {
+   "name": "Typesafe AI",
+   "purpose": "AI Inference",
+   "location": "USA",
+   "from": "list",
+   "quote": "Typesafe AI AI Inference USA http://typesafe.ai/ Only used in USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.usepylon.com/subprocessors"
+ }
+}

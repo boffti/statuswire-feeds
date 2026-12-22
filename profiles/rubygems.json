@@ -1,0 +1,43 @@
+{
+ "id": "rubygems",
+ "domain": "rubygems.org",
+ "sources": [
+  {
+   "url": "https://rubygems.org/pages/about",
+   "read": "2026-12-21",
+   "sha256": "60eae4468b0f9881e37b04c3d0b729d56dd6465f2882cb75c516b92ccecace8c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rubygems.org/",
+   "https://rubygems.org/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rubygems.org/",
+   "https://rubygems.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rubygems.org/",
+   "https://rubygems.org/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Our infrastructure is currently hosted on AWS .",
+   "source": 0
+  }
+ ],
+ "lists": {}
+}

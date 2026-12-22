@@ -1,0 +1,45 @@
+{
+ "id": "raycast",
+ "domain": "raycast.com",
+ "sources": [
+  {
+   "url": "https://www.raycast.com/",
+   "read": "2026-12-21",
+   "sha256": "16335725c5f9e3ee01e446fe1847a985c8321c413760cc55d94e8128ec896c24",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Replace Spotlight with Raycast: one shortcut for apps, files, windows, clipboard history, AI and thousands of free extensions. Free for Mac and Windows.",
+  "quote": "Replace Spotlight with Raycast: one shortcut for apps, files, windows, clipboard history, AI and thousands of free extensions. Free for Mac and Windows.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://raycast.com/",
+   "https://www.raycast.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://raycast.com/",
+   "https://www.raycast.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://raycast.com/",
+   "https://www.raycast.com/llms.txt",
+   "https://www.raycast.com/dpa",
+   "https://trust.raycast.com/subprocessors",
+   "https://www.raycast.com/privacy",
+   "https://trust.raycast.com/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.raycast.com/"
+ }
+}

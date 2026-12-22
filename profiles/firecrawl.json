@@ -1,0 +1,44 @@
+{
+ "id": "firecrawl",
+ "domain": "firecrawl.dev",
+ "sources": [
+  {
+   "url": "https://www.firecrawl.dev/",
+   "read": "2026-12-21",
+   "sha256": "0a2d6ba9fbdcb58989a7ef59b4119c491d4d13bce4c6f2221353be3ae2790bdf",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "quote": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://firecrawl.dev/",
+   "https://www.firecrawl.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://firecrawl.dev/",
+   "https://www.firecrawl.dev/llms.txt",
+   "https://www.firecrawl.dev/privacy-policy",
+   "https://www.firecrawl.dev/security",
+   "https://www.firecrawl.dev/about",
+   "https://www.firecrawl.dev/sitemap.xml",
+   "https://alexandria.firecrawl.dev/sitemap.xml",
+   "https://alexandria.firecrawl.dev/sitemap-providers.xml",
+   "https://alexandria.firecrawl.dev/sitemap-provider-connect.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,445 @@
+{
+ "id": "kaltura",
+ "domain": "kaltura.com",
+ "sources": [
+  {
+   "url": "https://corp.kaltura.com/",
+   "read": "2026-12-21",
+   "sha256": "ef01a7a00de77d1ae985fa2e404624201a0b994b0cdd361bfe3168f64a77ebed",
+   "how": "home"
+  },
+  {
+   "url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
+   "read": "2026-12-21",
+   "sha256": "63e16b841852ce1b845edd47d175a42c1345aa10c902d640739844621f243a76",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Fully branded, AI-infused marketing, communication, learning, and TV experiences that bring brands and audiences closer for top engagement, reach, and ROI.",
+  "quote": "Fully branded, AI-infused marketing, communication, learning, and TV experiences that bring brands and audiences closer for top engagement, reach, and ROI.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kaltura.com/",
+   "https://www.kaltura.com/",
+   "https://corp.kaltura.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kaltura.com/",
+   "https://www.kaltura.com/",
+   "https://corp.kaltura.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure provider; content delivery network ; AI Services",
+   "location": "U.S., E.U., Canada, Australia, Singapore, CDN services provided globally ,",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud infrastructure provider; content delivery network ; AI Services U.S., E.U., Canada, Australia, Singapore, CDN services provided globally ,",
+   "source": 1
+  },
+  {
+   "name": "Akamai Technologies, Inc.",
+   "catalog": "akamai",
+   "purpose": "Content delivery network",
+   "location": "U.S., CDN services provided globally",
+   "from": "list",
+   "quote": "Akamai Technologies, Inc. Content delivery network U.S., CDN services provided globally",
+   "source": 1
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "purpose": "Content delivery network",
+   "location": "U.S., CDN services provided globally",
+   "from": "list",
+   "quote": "Fastly, Inc. Content delivery network U.S., CDN services provided globally",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network",
+   "location": "Services provided globally",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Content delivery network Services provided globally",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud infrastructure Automated speech to text and translation ; optional AI services; fonts",
+   "location": "Services provided globally",
+   "from": "list",
+   "quote": "Google LLC Cloud infrastructure Automated speech to text and translation ; optional AI services; fonts Services provided globally",
+   "source": 1
+  },
+  {
+   "name": "Coralogix",
+   "purpose": "Logs and monitoring",
+   "location": "U.S., E.U",
+   "from": "list",
+   "quote": "Coralogix Logs and monitoring U.S., E.U",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Email Automation and optional phone integration",
+   "location": "U.S ., E.U",
+   "from": "list",
+   "quote": "Twilio Inc. Email Automation and optional phone integration U.S ., E.U",
+   "source": 1
+  },
+  {
+   "name": "DataBricks",
+   "purpose": "Cloud-based data and AI platform to process, store, analyse, and govern data",
+   "location": "US. E.U",
+   "from": "list",
+   "quote": "DataBricks Cloud-based data and AI platform to process, store, analyse, and govern data US. E.U",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment gateway",
+   "location": "U.S., E.U.",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment gateway U.S., E.U.",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com",
+   "catalog": "salesforce",
+   "purpose": "CRM platform",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Salesforce.com CRM platform U.S.",
+   "source": 1
+  },
+  {
+   "name": "Sage Intacct, Inc.",
+   "catalog": "sage",
+   "purpose": "Billing and accounting",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Sage Intacct, Inc. Billing and accounting U.S.",
+   "source": 1
+  },
+  {
+   "name": "Marketo, Inc.",
+   "purpose": "Email automation",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Marketo, Inc. Email automation U.S.",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Email automation",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Hubspot Email automation U.S.",
+   "source": 1
+  },
+  {
+   "name": "Atlassian, Inc.; Atlassian Pty Ltd.",
+   "catalog": "atlassian",
+   "purpose": "Project management and collaboration",
+   "location": "U.S., Australia",
+   "from": "list",
+   "quote": "Atlassian, Inc.; Atlassian Pty Ltd. Project management and collaboration U.S., Australia",
+   "source": 1
+  },
+  {
+   "name": "DocuSign, Inc.",
+   "purpose": "Electronic signature and contract management",
+   "location": "U.S., E.U.",
+   "from": "list",
+   "quote": "DocuSign, Inc. Electronic signature and contract management U.S., E.U.",
+   "source": 1
+  },
+  {
+   "name": "SurveyMonkey, Inc .",
+   "catalog": "surveymonkey",
+   "purpose": "Customer feedback surveys",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "SurveyMonkey, Inc . Customer feedback surveys U.S.",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Chat bot support",
+   "location": "U.S,, E.U, AUS.",
+   "from": "list",
+   "quote": "Intercom Chat bot support U.S,, E.U, AUS.",
+   "source": 1
+  },
+  {
+   "name": "Gainsight",
+   "catalog": "gainsight",
+   "purpose": "Customer Support",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Gainsight Customer Support U.S",
+   "source": 1
+  },
+  {
+   "name": "Verbit Software Ltd.",
+   "purpose": "Transcription and translation services",
+   "location": "U.S., E.U., Israel",
+   "from": "list",
+   "quote": "Verbit Software Ltd. Transcription and translation services U.S., E.U., Israel",
+   "source": 1
+  },
+  {
+   "name": "AmberScript, B.V.",
+   "purpose": "Transcription and translation services",
+   "location": "E.U.",
+   "from": "list",
+   "quote": "AmberScript, B.V. Transcription and translation services E.U.",
+   "source": 1
+  },
+  {
+   "name": "Descript, Inc.",
+   "catalog": "descript",
+   "purpose": "Audio/video editing platform, automatic transcription, clip creation",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Descript, Inc. Audio/video editing platform, automatic transcription, clip creation U.S.",
+   "source": 1
+  },
+  {
+   "name": "11Labs",
+   "purpose": "AI voice service",
+   "location": "U.S,, E.U",
+   "from": "list",
+   "quote": "11Labs AI voice service U.S,, E.U",
+   "source": 1
+  },
+  {
+   "name": "Cartesia",
+   "catalog": "cartesia",
+   "purpose": "AI voice service",
+   "location": "U.S,, E.U",
+   "from": "list",
+   "quote": "Cartesia AI voice service U.S,, E.U",
+   "source": 1
+  },
+  {
+   "name": "Soniox",
+   "purpose": "AI voice service",
+   "location": "U.S,, E.U",
+   "from": "list",
+   "quote": "Soniox AI voice service U.S,, E.U",
+   "source": 1
+  },
+  {
+   "name": "Mailchimp",
+   "purpose": "Email automation",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Mailchimp Email automation U.S",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Research; Optional Infrastructure",
+   "location": "Services provided globally",
+   "from": "list",
+   "quote": "OpenAI AI Research; Optional Infrastructure Services provided globally",
+   "source": 1
+  },
+  {
+   "name": "OpenRouter",
+   "catalog": "openrouter",
+   "purpose": "AI Gateway",
+   "location": "Services provided globally",
+   "from": "list",
+   "quote": "OpenRouter AI Gateway Services provided globally",
+   "source": 1
+  },
+  {
+   "name": "Replicate",
+   "purpose": "AI Cloud",
+   "location": "Services provided globally",
+   "from": "list",
+   "quote": "Replicate AI Cloud Services provided globally",
+   "source": 1
+  },
+  {
+   "name": "FAL",
+   "purpose": "AI Infrastructure",
+   "location": "Services provided globally",
+   "from": "list",
+   "quote": "FAL AI Infrastructure Services provided globally",
+   "source": 1
+  },
+  {
+   "name": "6sense",
+   "purpose": "For Pathfactory product support infrastructure",
+   "location": "U.S",
+   "from": "list",
+   "quote": "6sense For Pathfactory product support infrastructure U.S",
+   "source": 1
+  },
+  {
+   "name": "Cloudinary",
+   "catalog": "cloudinary",
+   "purpose": "For Pathfactory product support infrastructure",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Cloudinary For Pathfactory product support infrastructure U.S",
+   "source": 1
+  },
+  {
+   "name": "Sigma",
+   "catalog": "sigma",
+   "purpose": "For Pathfactory product support infrastructure",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Sigma For Pathfactory product support infrastructure U.S",
+   "source": 1
+  },
+  {
+   "name": "Looker",
+   "purpose": "For Pathfactory product support infrastructure",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Looker For Pathfactory product support infrastructure U.S",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "For Pathfactory product support infrastructure",
+   "location": "U.S, Ireland",
+   "from": "list",
+   "quote": "Snowflake For Pathfactory product support infrastructure U.S, Ireland",
+   "source": 1
+  },
+  {
+   "name": "FiveTran",
+   "purpose": "For Pathfactory product support infrastructure",
+   "location": "U.S, Ireland",
+   "from": "list",
+   "quote": "FiveTran For Pathfactory product support infrastructure U.S, Ireland",
+   "source": 1
+  },
+  {
+   "name": "Demandbase Inc.",
+   "catalog": "demandbase",
+   "purpose": "For Pathfactory product support infrastructure",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Demandbase Inc. For Pathfactory product support infrastructure U.S",
+   "source": 1
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "purpose": "Optional Infrastructure",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Azure Optional Infrastructure U.S",
+   "source": 1
+  },
+  {
+   "name": "Groq",
+   "catalog": "groq",
+   "purpose": "Optional Infrastructure",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Groq Optional Infrastructure U.S",
+   "source": 1
+  },
+  {
+   "name": "Firecrawl",
+   "catalog": "firecrawl",
+   "purpose": "Optional Infrastructure",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Firecrawl Optional Infrastructure U.S",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Pathfactory product support infrastructure",
+   "location": "U.S, Ireland",
+   "from": "list",
+   "quote": "MongoDB Pathfactory product support infrastructure U.S, Ireland",
+   "source": 1
+  },
+  {
+   "name": "Cloudconvert",
+   "purpose": "Optional Infrastructre",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Cloudconvert Optional Infrastructre U.S",
+   "source": 1
+  },
+  {
+   "name": "Annoto, Ltd.",
+   "purpose": "Content annotation feature",
+   "location": "U.S., Israel",
+   "from": "list",
+   "quote": "Annoto, Ltd. Content annotation feature U.S., Israel",
+   "source": 1
+  },
+  {
+   "name": "PowToon, Ltd.",
+   "purpose": "Content creation tool",
+   "location": "U.K.",
+   "from": "list",
+   "quote": "PowToon, Ltd. Content creation tool U.K.",
+   "source": 1
+  },
+  {
+   "name": "Hive Streaming AB",
+   "purpose": "P2P eCDN solution",
+   "location": "Sweden",
+   "from": "list",
+   "quote": "Hive Streaming AB P2P eCDN solution Sweden",
+   "source": 1
+  },
+  {
+   "name": "Virtuvent LLC",
+   "purpose": "Webcasting, live event services, live content captioning and transcription",
+   "location": "U.S.",
+   "from": "list",
+   "quote": "Virtuvent LLC Webcasting, live event services, live content captioning and transcription U.S.",
+   "source": 1
+  },
+  {
+   "name": "Idomoo",
+   "purpose": "Content delivery, interactive, and AI generated videos at scale",
+   "location": "U.S",
+   "from": "list",
+   "quote": "Idomoo Content delivery, interactive, and AI generated videos at scale U.S",
+   "source": 1
+  },
+  {
+   "name": "Kollective Technology, Inc",
+   "purpose": "eCDN and content delivery solutions",
+   "location": "U.S., Netherlands",
+   "from": "list",
+   "quote": "Kollective Technology, Inc eCDN and content delivery solutions U.S., Netherlands",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://corp.kaltura.com/legal/privacy/subprocessors-list/"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "alchemy",
+ "domain": "alchemy.com",
+ "sources": [
+  {
+   "url": "https://www.alchemy.com/",
+   "read": "2026-12-21",
+   "sha256": "e69eddedd85835b656dd2190cd1918c6b9ba0f1a9d1a02c02cd385bcc839fd4f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.alchemy.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "d6559a68fa7dcb854a523544a5e3fb9dd5b6358782de1394e2528a8dcaccf32d",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Build and scale apps onchain with Alchemy's RPC APIs, data APIs, and developer tools across 100+ blockchains. Get started for free.",
+  "quote": "Build and scale apps onchain with Alchemy's RPC APIs, data APIs, and developer tools across 100+ blockchains. Get started for free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Alchemy is a blockchain development platform providing RPC APIs, node infrastructure, and developer tools across Ethereum, Solana, Base, Polygon, and 50+ other networks, used by leading fintechs, enterprises, and web3 startups to build onchain applications.",
+  "quote": "Alchemy is a blockchain development platform providing RPC APIs, node infrastructure, and developer tools across Ethereum, Solana, Base, Polygon, and 50+ other networks, used by leading fintechs, enterprises, and web3 startups to build onchain applications.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://alchemy.com/",
+   "https://www.alchemy.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://alchemy.com/",
+   "https://www.alchemy.com/llms.txt",
+   "https://www.alchemy.com/security",
+   "https://www.alchemy.com/company",
+   "https://www.alchemy.com/sitemap.xml",
+   "https://www.alchemy.com/dapps/sitemap.xml",
+   "https://www.alchemy.com/docs/sitemap.xml",
+   "https://www.alchemy.com/sitemap-0.xml",
+   "https://www.alchemy.com/sitemap-1.xml",
+   "https://www.alchemy.com/docs/sitemap-0.xml",
+   "https://www.alchemy.com/docs/sitemap-1.xml"
+  ]
+ },
+ "lists": {}
+}

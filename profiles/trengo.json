@@ -1,0 +1,47 @@
+{
+ "id": "trengo",
+ "domain": "trengo.com",
+ "sources": [
+  {
+   "url": "https://trengo.com/",
+   "read": "2026-12-21",
+   "sha256": "544dc3ed44b77399cec72fc60443685cb2aa8e6bef27c22f93b31c2b0c4444dc",
+   "how": "home"
+  },
+  {
+   "url": "https://trengo.com/security",
+   "read": "2026-12-21",
+   "sha256": "9fe2df761cd6917322599a619c265c8e0c627d8c7f64ad9e3ac0b4b082057674",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Enhance customer interactions with Trengo’s AI-powered engagement platform. Automate workflows and manage omnichannel communication effortlessly from a single dashboard.",
+  "quote": "Enhance customer interactions with Trengo’s AI-powered engagement platform. Automate workflows and manage omnichannel communication effortlessly from a single dashboard.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trengo.com/",
+   "https://trengo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trengo.com/",
+   "https://trengo.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Physical security Our application is hosted on Amazon Web Services (AWS).",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

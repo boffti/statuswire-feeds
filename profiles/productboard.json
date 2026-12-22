@@ -1,0 +1,53 @@
+{
+ "id": "productboard",
+ "domain": "productboard.com",
+ "sources": [
+  {
+   "url": "https://www.productboard.com/",
+   "read": "2026-12-21",
+   "sha256": "096887d7a8f3459a77173ae289063ce85a7cfe3178f153437d72df02d4f8a28a",
+   "how": "home"
+  },
+  {
+   "url": "https://www.productboard.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "1d7bb355b376c482ca660e423de3e95c3dd4b292b04e96de3496b9a78f560a29",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.productboard.com/platform/security/",
+   "read": "2026-12-21",
+   "sha256": "77f606752ecb5765ba5c66695b8ad4b085c17389eaaf70ebfa8cf3e9a7a9487c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Productboard connects customer feedback, usage, and revenue in one agentic product management system so teams can decide what to build and measure what they ship.",
+  "quote": "Productboard connects customer feedback, usage, and revenue in one agentic product management system so teams can decide what to build and measure what they ship.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Productboard is the product management platform that helps product teams understand what customers need, prioritize the right work, and align everyone around a clear product strategy.",
+  "quote": "Productboard is the product management platform that helps product teams understand what customers need, prioritize the right work, and align everyone around a clear product strategy.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://productboard.com/",
+   "https://www.productboard.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "The services and data are hosted in Amazon Web Services (AWS) facilities (us-east-1) in the USA.",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.productboard.com/?_gl=1*pl3jxd*_gcl_au*MTQ2NjIyMzc5MC4xNzc5ODE4MDk4Li0uLS4xNzg0NjU3MjgyLjUzMDMwMDU5My4xNzg3MDAxNjQ4LjE3ODcwMDE2NTc.*_ga*MzM4NTA3NTc1LjE3NzE5NTQzNzc.*_ga_BDSCD095P0*czE3ODcwMDE2NDQkbzMxNCRnMSR0MTc4NzAwMzQ1OCRqNTkkbDAkaDIwOTc0NjkwNjk."
+ }
+}

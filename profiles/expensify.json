@@ -1,0 +1,39 @@
+{
+ "id": "expensify",
+ "domain": "expensify.com",
+ "sources": [
+  {
+   "url": "https://www.expensify.com/",
+   "read": "2026-12-21",
+   "sha256": "79fba3f15921cb0a73d71fa7526d5136b46ce0530764c3573a4654bec4587ba6",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Expensify's spend management software simplifies receipt and expense tracking. Automate reports, control spending, and save time with our easy-to-use platform.",
+  "quote": "Expensify's spend management software simplifies receipt and expense tracking. Automate reports, control spending, and save time with our easy-to-use platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://expensify.com/",
+   "https://www.expensify.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://expensify.com/",
+   "https://www.expensify.com/llms.txt",
+   "https://www.expensify.com/privacy",
+   "https://www.expensify.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

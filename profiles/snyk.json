@@ -1,0 +1,372 @@
+{
+ "id": "snyk",
+ "domain": "snyk.io",
+ "sources": [
+  {
+   "url": "https://snyk.io/",
+   "read": "2026-12-21",
+   "sha256": "004a2e01669605ce46b78bea51f1f8f746b1d11c439654415c20d14b445e63c7",
+   "how": "home"
+  },
+  {
+   "url": "https://snyk.io/policies/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "d839926ffb6fa657190e75d5f15fd9d740666877e41d6b4bea12f0f4c8d2a9bf",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Every AI-building team faces one question: can you trust what you're shipping? Snyk secures the code AI writes, the agents it runs, and the apps it builds. Get started for free or book a demo.",
+  "quote": "Every AI-building team faces one question: can you trust what you're shipping? Snyk secures the code AI writes, the agents it runs, and the apps it builds. Get started for free or book a demo.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://snyk.io/",
+   "https://snyk.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://snyk.io/",
+   "https://snyk.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amplitude, Inc.",
+   "purpose": "Snyk uses Amplitude to obtain usage analytics in relation to its products and services. To compile these analytics, Amplitude may access personal data relating to a user’s use of Snyk’s services, their features and functionality. Snyk uses these analytics to optimize and improve its offerings.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Amplitude, Inc. Hosted in the U.S. May be accessed globally by Snyk employees. Snyk uses Amplitude to obtain usage analytics in relation to its products and services. To compile these analytics, Amplitude may access personal data relating to a user’s use of Snyk’s services, their features and functionality. Snyk uses these analytics to optimize and improve its offerings.",
+   "source": 1
+  },
+  {
+   "name": "Akamai Technologies Limited and its affiliates",
+   "catalog": "akamai",
+   "purpose": "SnykContent Delivery Network provider - Snyk uses the CDN for managing user traffic on its products and services. Developer personal data may be included in the short term data cache for this service.",
+   "location": "The nature of the Akamai solution, for optimizing traffic management, means that Akamai processes Snyk’s customer data from the region closest to where the user is located.",
+   "from": "list",
+   "quote": "Akamai Technologies Limited and its affiliates The nature of the Akamai solution, for optimizing traffic management, means that Akamai processes Snyk’s customer data from the region closest to where the user is located. SnykContent Delivery Network provider - Snyk uses the CDN for managing user traffic on its products and services. Developer personal data may be included in the short term data",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. and Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "SaaS Services hosting provider serving as the backbone of our infrastructure for several of our products and Services. AWS may have access to all Customer Data. However, as a general principle, AWS will not access any Customer instances of the Snyk Services except in limited cases such as to investigate service issues.",
+   "location": "Data can be hosted in the U.S., EU or Australia at Customer’s election. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. and Amazon Web Services EMEA SARL Data can be hosted in the U.S., EU or Australia at Customer’s election. May be accessed globally by Snyk employees. SaaS Services hosting provider serving as the backbone of our infrastructure for several of our products and Services. AWS may have access to all Customer Data. However, as a general principle, AWS will not access any",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. and Amazon Web Services EMEA SARL (Bedrock)",
+   "catalog": "aws",
+   "purpose": "AWS Bedrock is a generative AI service that supports certain Snyk features more fully described in the Documentation. Processing of personal data is not Bedrock’s primary purpose, but may occur incidentally as part of the services.",
+   "location": "Hosted in the U.S., EU or Australia at Customer’s election. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. and Amazon Web Services EMEA SARL (Bedrock) Hosted in the U.S., EU or Australia at Customer’s election. May be accessed globally by Snyk employees. AWS Bedrock is a generative AI service that supports certain Snyk features more fully described in the Documentation. Processing of personal data is not Bedrock’s primary purpose, but may occur incidentally as part of the",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Anthropic is a generative AI service that supports certain Snyk features more fully described in the Documentation. Processing of personal data is not Anthropic’s primary purpose, but may occur incidentally as part of the services.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Anthropic, PBC Hosted in the U.S. May be accessed globally by Snyk employees. Anthropic is a generative AI service that supports certain Snyk features more fully described in the Documentation. Processing of personal data is not Anthropic’s primary purpose, but may occur incidentally as part of the services.",
+   "source": 1
+  },
+  {
+   "name": "Okta, Inc. (Auth0)",
+   "catalog": "auth0",
+   "purpose": "Auth0 serves as an identity provider which is used to authenticate users of Snyk’s services. To perform this authentication, Auth0 will have access to personal data of the users.",
+   "location": "Hosted in the U.S, EU or Australia at Customer’s election. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Okta, Inc. (Auth0) Hosted in the U.S, EU or Australia at Customer’s election. May be accessed globally by Snyk employees. Auth0 serves as an identity provider which is used to authenticate users of Snyk’s services. To perform this authentication, Auth0 will have access to personal data of the users.",
+   "source": 1
+  },
+  {
+   "name": "Confluent, Inc.",
+   "catalog": "confluent",
+   "purpose": "Snyk uses Confluent, a data pipeline service, for real-time communication and data streaming between systems that compose the Services. Confluent keeps disparate data sources at Snyk in sync.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Confluent, Inc. Hosted in the U.S. May be accessed globally by Snyk employees. Snyk uses Confluent, a data pipeline service, for real-time communication and data streaming between systems that compose the Services. Confluent keeps disparate data sources at Snyk in sync.",
+   "source": 1
+  },
+  {
+   "name": "CrowdStrike, Inc.",
+   "purpose": "CrowdStrike provides cybersecurity services to Snyk, including threat intelligence and endpoint protection, to safeguard Snyk's digital infrastructure, products and services. Processing of developer personal data is not its primary purpose, but may occur incidentally as part of the services.",
+   "location": "Hosted in the US or EU (Frankfurt, Germany). May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "CrowdStrike, Inc. Hosted in the US or EU (Frankfurt, Germany). May be accessed globally by Snyk employees. CrowdStrike provides cybersecurity services to Snyk, including threat intelligence and endpoint protection, to safeguard Snyk's digital infrastructure, products and services. Processing of developer personal data is not its primary purpose, but may occur incidentally as part of the services.",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Datadog provides application monitoring and logging services for the Snyk products and services. Processing of developer personal data is not its primary purpose, but may occur incidentally as part of the services.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Datadog, Inc. Hosted in the U.S. May be accessed globally by Snyk employees. Datadog provides application monitoring and logging services for the Snyk products and services. Processing of developer personal data is not its primary purpose, but may occur incidentally as part of the services.",
+   "source": 1
+  },
+  {
+   "name": "DBT Labs, Inc.",
+   "purpose": "DBT is a transformation tool used to configure data, which may include developer personal data, stored in Snowflake. DBT serves as a tool to provide meaningful insights on our products and services.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "DBT Labs, Inc. Hosted in the U.S. May be accessed globally by Snyk employees. DBT is a transformation tool used to configure data, which may include developer personal data, stored in Snowflake. DBT serves as a tool to provide meaningful insights on our products and services.",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Sentry is a debugging and support tool used by Snyk to collect automated error reports relating to users of Snyk’s services. This allows Snyk to obtain details about these errors and to resolve them more efficiently. Processing of developer personal data is not its primary purpose, but may occur incidentally as part of the services.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) Hosted in the U.S. May be accessed globally by Snyk employees. Sentry is a debugging and support tool used by Snyk to collect automated error reports relating to users of Snyk’s services. This allows Snyk to obtain details about these errors and to resolve them more efficiently. Processing of developer personal data is not its primary purpose, but may occur",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "SaaS Services hosting provider serving as the backbone of our infrastructure for several of our products and Services. GCP may have access to all Customer Data. However, as a general principle, GCP will not access any Customer instances of the Snyk Services except in limited cases such as to investigate service issues.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Google Cloud Platform Hosted in the U.S. May be accessed globally by Snyk employees. SaaS Services hosting provider serving as the backbone of our infrastructure for several of our products and Services. GCP may have access to all Customer Data. However, as a general principle, GCP will not access any Customer instances of the Snyk Services except in limited cases such as to investigate service",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform (Vertex)",
+   "catalog": "gcp",
+   "purpose": "GCP Vertex is a generative AI service that supports certain Snyk features more fully described in the Documentation. Processing of personal data is not Vertex's primary purpose, but may occur incidentally as part of the services.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Google Cloud Platform (Vertex) Hosted in the U.S. May be accessed globally by Snyk employees. GCP Vertex is a generative AI service that supports certain Snyk features more fully described in the Documentation. Processing of personal data is not Vertex's primary purpose, but may occur incidentally as part of the services.",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Communication tool for all employees within the organization. Gmail, a part of Google Workspace, offers a user-friendly interface and robust features that enhance productivity, collaboration, and information sharing among team members. Overall, Gmail serves as our organization’s primary internal email subprocessor, fostering efficient communication and collaboration while maintaining a high level of security and data privacy. Snyk also uses Google Drive and other products in the Workspace suite to facilitate collaboration and information sharing internally and with customers.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Google Workspace Hosted in the U.S. May be accessed globally by Snyk employees. Communication tool for all employees within the organization. Gmail, a part of Google Workspace, offers a user-friendly interface and robust features that enhance productivity, collaboration, and information sharing among team members. Overall, Gmail serves as our organization’s primary internal email subprocessor,",
+   "source": 1
+  },
+  {
+   "name": "Grepr, Inc.",
+   "purpose": "Grepr processes, filters and aggregates observability data from Snyk’s products and services before passing it to Datadog. Snyk uses Grepr primarily to reduce the volume of observability data sent to Datadog. Processing of developer personal data is not its primary purpose, but may occur incidentally as part of the services.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Grepr, Inc. Hosted in the U.S. May be accessed globally by Snyk employees. Grepr processes, filters and aggregates observability data from Snyk’s products and services before passing it to Datadog. Snyk uses Grepr primarily to reduce the volume of observability data sent to Datadog. Processing of developer personal data is not its primary purpose, but may occur incidentally as part of the",
+   "source": 1
+  },
+  {
+   "name": "Looker",
+   "purpose": "Looker is a modern data platform that enables Snyk to explore, analyze, and visualize data. It streamlines data-driven decision-making by providing insights across various departments. In Looker, Snyk creates dashboards, making it easier to understand complex datasets, discover trends and support day-to-day operation of our products and services. Personal data may be an input into Looker via Snowflake and DBT.",
+   "location": "Hosted in the EU. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Looker Hosted in the EU. May be accessed globally by Snyk employees. Looker is a modern data platform that enables Snyk to explore, analyze, and visualize data. It streamlines data-driven decision-making by providing insights across various departments. In Looker, Snyk creates dashboards, making it easier to understand complex datasets, discover trends and support day-to-day operation of our",
+   "source": 1
+  },
+  {
+   "name": "MongoDB Ltd.",
+   "catalog": "mongodb",
+   "purpose": "Snyk’s products and services rely on MongoDB’s Atlas tool to efficiently manage and store diverse data types as part of our data processing pipeline. MongoDB plays a crucial role in enabling seamless data storage, retrieval, and manipulation, contributing to our ability to handle high volumes of data with ease.",
+   "location": "Data can be hosted in the U.S., EU or Australia depending on Customer’s selection with respect to Customer’s hosting location.",
+   "from": "list",
+   "quote": "MongoDB Ltd. Data can be hosted in the U.S., EU or Australia depending on Customer’s selection with respect to Customer’s hosting location. Snyk’s products and services rely on MongoDB’s Atlas tool to efficiently manage and store diverse data types as part of our data processing pipeline. MongoDB plays a crucial role in enabling seamless data storage, retrieval, and manipulation, contributing to",
+   "source": 1
+  },
+  {
+   "name": "Shoreline Labs, Inc. (d/b/a Nightfall)",
+   "purpose": "Nightfall is a data security and compliance platform that helps detect and protect sensitive data (including Personal Data). It is integrated with various internal tools used by Snyk, for example, Slack, and scans these tools to detect if sensitive data is shared within them. If any such data is detected, an alert will be generated, which could contain Personal Data.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Shoreline Labs, Inc. (d/b/a Nightfall) Hosted in the U.S. May be accessed globally by Snyk employees. Nightfall is a data security and compliance platform that helps detect and protect sensitive data (including Personal Data). It is integrated with various internal tools used by Snyk, for example, Slack, and scans these tools to detect if sensitive data is shared within them. If any such data is",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "OpenAI is a generative AI service that supports certain Snyk features more fully described in the Documentation. Processing of personal data is not OpenAI’s primary purpose, but may occur incidentally as part of the services.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "OpenAI, LLC Hosted in the U.S. May be accessed globally by Snyk employees. OpenAI is a generative AI service that supports certain Snyk features more fully described in the Documentation. Processing of personal data is not OpenAI’s primary purpose, but may occur incidentally as part of the services.",
+   "source": 1
+  },
+  {
+   "name": "Orca Security UK Ltd",
+   "purpose": "Orca is a Cloud Security Posture Management tool that facilitates Snyk’s managing and monitoring of its cloud assets which host and process Customer Data.",
+   "location": "Hosted in the EU. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Orca Security UK Ltd Hosted in the EU. May be accessed globally by Snyk employees. Orca is a Cloud Security Posture Management tool that facilitates Snyk’s managing and monitoring of its cloud assets which host and process Customer Data.",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer Relationship Management System - Salesforce will process all personal data listed on Schedule 1 of the DPA. Salesforce allows Snyk to manage all of our customer relationships and engagements as a central repository and source of truth. Details such as the products and services customers have purchased, Snyk’s engagement with customers and key points of contact are all managed in Salesforce. Snyk also uses Salesforce to operate its service desk and as its ticketing provider for professional and technical support. Customer details are requested as part of creating and handling a ticket.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Hosted in the U.S. May be accessed globally by Snyk employees. Customer Relationship Management System - Salesforce will process all personal data listed on Schedule 1 of the DPA. Salesforce allows Snyk to manage all of our customer relationships and engagements as a central repository and source of truth. Details such as the products and services customers have purchased,",
+   "source": 1
+  },
+  {
+   "name": "Sigma Computing, Inc.",
+   "catalog": "sigma",
+   "purpose": "Sigma is a business intelligence platform used to analyze and visualize data stored in Snowflake, which may include developer personal data, through dashboards and reports.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Sigma Computing, Inc. Hosted in the U.S. May be accessed globally by Snyk employees. Sigma is a business intelligence platform used to analyze and visualize data stored in Snowflake, which may include developer personal data, through dashboards and reports.",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies Limited",
+   "catalog": "slack",
+   "purpose": "Slack is one of Snyk’s key internal communications systems. Snyk team members use Slack to facilitate service provision and provide customer support expeditiously. Team members may include Customer Data and personal data in internal conversations to optimize service provision.",
+   "location": "Slack services are hosted in the United States, but processing may occur globally wherever Snyk users access the services.",
+   "from": "list",
+   "quote": "Slack Technologies Limited Slack services are hosted in the United States, but processing may occur globally wherever Snyk users access the services. Slack is one of Snyk’s key internal communications systems. Snyk team members use Slack to facilitate service provision and provide customer support expeditiously. Team members may include Customer Data and personal data in internal conversations to",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Snowflake is our data warehouse where we host data to facilitate business intelligence and analytics. Personal data is hosted within Snowflake for the purposes of providing and optimizing the Snyk products and services.",
+   "location": "As embedded in the Snyk Services, data can be hosted in the U.S., EU or Australia depending on Customer’s selection with respect to Customer’s hosting location. May be accessed globally by Snyk employees. As used by Snyk for business intelligence and analytics purposes, data is hosted in the U.S., and may be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Snowflake, Inc. As embedded in the Snyk Services, data can be hosted in the U.S., EU or Australia depending on Customer’s selection with respect to Customer’s hosting location. May be accessed globally by Snyk employees. As used by Snyk for business intelligence and analytics purposes, data is hosted in the U.S., and may be accessed globally by Snyk employees. Snowflake is our data warehouse where",
+   "source": 1
+  },
+  {
+   "name": "Sublime, Security Inc.",
+   "purpose": "Sublime Security provides email security solutions to Snyk. It conducts security scans of emails transmitted to Snyk’s Gmail accounts to detect and flag potentially dangerous emails. If customer data or personal data is transmitted to Snyk in any such emails, Sublime Security may scan that data.",
+   "location": "Hosted in the EU. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Sublime, Security Inc. Hosted in the EU. May be accessed globally by Snyk employees. Sublime Security provides email security solutions to Snyk. It conducts security scans of emails transmitted to Snyk’s Gmail accounts to detect and flag potentially dangerous emails. If customer data or personal data is transmitted to Snyk in any such emails, Sublime Security may scan that data.",
+   "source": 1
+  },
+  {
+   "name": "Twilio Ireland Limited (Segment.io)",
+   "catalog": "twilio",
+   "purpose": "Segment facilitates managing customer data, enabling Snyk to collect, centralize, and unify data from various system inputs. As a customer data platform, Segment plays an instrumental role in enhancing our understanding of customer behavior.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Twilio Ireland Limited (Segment.io) Hosted in the U.S. May be accessed globally by Snyk employees. Segment facilitates managing customer data, enabling Snyk to collect, centralize, and unify data from various system inputs. As a customer data platform, Segment plays an instrumental role in enhancing our understanding of customer behavior.",
+   "source": 1
+  },
+  {
+   "name": "Upwind Security, Inc.",
+   "purpose": "Upwind is a Cloud Security Posture Management tool that facilitates Snyk’s managing and monitoring of its cloud assets which host and process Customer Data.",
+   "location": "Hosted in the U.S. May be accessed globally by Snyk employees.",
+   "from": "list",
+   "quote": "Upwind Security, Inc. Hosted in the U.S. May be accessed globally by Snyk employees. Upwind is a Cloud Security Posture Management tool that facilitates Snyk’s managing and monitoring of its cloud assets which host and process Customer Data.",
+   "source": 1
+  },
+  {
+   "name": "BastionX, Inc",
+   "purpose": "If Customer purchases implementation and support services, including fixed-fee / fixed-scope implementation services (i.e. Jumpstart), as described and agreed in the applicable ordering documents, such services may be provided by BastionX. To perform the services, BastionX may have access to limited amounts of personal data listed in Schedule 1 of the DPA.",
+   "location": "Hosted in the Customer’s designated hosting region, but the services, if any, will be remotely performed from (and data may be viewed and processed in) the U.S.",
+   "from": "list",
+   "quote": "BastionX, Inc Hosted in the Customer’s designated hosting region, but the services, if any, will be remotely performed from (and data may be viewed and processed in) the U.S. If Customer purchases implementation and support services, including fixed-fee / fixed-scope implementation services (i.e. Jumpstart), as described and agreed in the applicable ordering documents, such services may be",
+   "source": 1
+  },
+  {
+   "name": "Sentry LLC",
+   "catalog": "sentry",
+   "purpose": "If Customer purchases implementation and support services, including fixed-fee / fixed-scope implementation services (i.e. Jumpstart), as described and agreed in the applicable ordering documents, such services may be provided by Sentry. To perform the services, Sentry may have access to limited amounts of personal data listed in Schedule 1 of the DPA.",
+   "location": "Hosted in the Customer’s designated hosting region, but the services, if any, will be remotely performed from (and data may be viewed and processed in) Kosovo.",
+   "from": "list",
+   "quote": "Sentry LLC Hosted in the Customer’s designated hosting region, but the services, if any, will be remotely performed from (and data may be viewed and processed in) Kosovo. If Customer purchases implementation and support services, including fixed-fee / fixed-scope implementation services (i.e. Jumpstart), as described and agreed in the applicable ordering documents, such services may be provided by",
+   "source": 1
+  },
+  {
+   "name": "Chargebee, Inc.",
+   "catalog": "chargebee",
+   "purpose": "Snyk uses Chargebee for subscription management, billing, and invoicing",
+   "location": "EU, US",
+   "from": "list",
+   "quote": "Chargebee, Inc. EU, US Snyk uses Chargebee for subscription management, billing, and invoicing",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc.",
+   "catalog": "intercom",
+   "purpose": "Snyk uses Intercom for customer support, marketing, and CRM",
+   "location": "US",
+   "from": "list",
+   "quote": "Intercom, Inc. US Snyk uses Intercom for customer support, marketing, and CRM",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Snyk uses Hubspot for marketing and CRM",
+   "location": "US",
+   "from": "list",
+   "quote": "Hubspot US Snyk uses Hubspot for marketing and CRM",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Snyk uses Stripe for processing payments",
+   "location": "US",
+   "from": "list",
+   "quote": "Stripe, Inc. US Snyk uses Stripe for processing payments",
+   "source": 1
+  },
+  {
+   "name": "Sentry LLC",
+   "catalog": "sentry",
+   "purpose": "Snyk uses Sentry to provide implementation, support, and managed scan services to customers",
+   "location": "Hosted in the Customer’s designated hosting region, but the services, if any, will be remotely performed from (and data may be viewed and processed in) Kosovo",
+   "from": "list",
+   "quote": "Sentry LLC Hosted in the Customer’s designated hosting region, but the services, if any, will be remotely performed from (and data may be viewed and processed in) Kosovo Snyk uses Sentry to provide implementation, support, and managed scan services to customers",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Snyk uses Cloudflare for content delivery and website security",
+   "location": "Cloudflare processes Snyk’s customer data from the region closest to where the user is located",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Cloudflare processes Snyk’s customer data from the region closest to where the user is located Snyk uses Cloudflare for content delivery and website security",
+   "source": 1
+  },
+  {
+   "name": "Invoiceexpress",
+   "purpose": "Snyk uses Invoiceexpress for invoicing purposes",
+   "location": "EU",
+   "from": "list",
+   "quote": "Invoiceexpress EU Snyk uses Invoiceexpress for invoicing purposes",
+   "source": 1
+  },
+  {
+   "name": "Chartmogul",
+   "purpose": "Snyk uses Chartmogul for subscription analytics",
+   "location": "EU",
+   "from": "list",
+   "quote": "Chartmogul EU Snyk uses Chartmogul for subscription analytics",
+   "source": 1
+  },
+  {
+   "name": "Oracle Netsuite",
+   "purpose": "Snyk uses Oracle Netsuite for Enterprise Resource Planning",
+   "location": "EU, USA",
+   "from": "list",
+   "quote": "Oracle Netsuite EU, USA Snyk uses Oracle Netsuite for Enterprise Resource Planning",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.snyk.io/home",
+  "subprocessors": "https://snyk.io/policies/subprocessors/"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "checkly",
+ "domain": "checklyhq.com",
+ "sources": [
+  {
+   "url": "https://www.checklyhq.com/",
+   "read": "2026-12-21",
+   "sha256": "bbce1b73dc1c7c9216d89cc0ccaec20bd9cdd7c40557167b55a71372908d7da8",
+   "how": "home"
+  },
+  {
+   "url": "https://www.checklyhq.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "7bf6c905e2195543d73ac3ec8669a33b46ea39705793e30fde307988958740fa",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.checklyhq.com/security/",
+   "read": "2026-12-21",
+   "sha256": "989a34293d32ada922578045dc113f0acb46a8b31e1d720c1f69740f22e8dbd9",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The only monitoring platform built from the ground up to be operated by developers and agents to give teams a clear signal of application health.",
+  "quote": "The only monitoring platform built from the ground up to be operated by developers and agents to give teams a clear signal of application health.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Checkly is a synthetic monitoring and continuous testing platform for developer-owned reliability.",
+  "quote": "Checkly is a synthetic monitoring and continuous testing platform for developer-owned reliability.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Our infrastructure provider AWS maintains numerous certifications, including PCI, HIPAA, ISO, and SOC compliance.",
+   "source": 2
+  }
+ ],
+ "lists": {}
+}

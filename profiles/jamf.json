@@ -1,0 +1,221 @@
+{
+ "id": "jamf",
+ "domain": "jamf.com",
+ "sources": [
+  {
+   "url": "https://www.jamf.com/",
+   "read": "2026-12-21",
+   "sha256": "59ff9b86dd9407e8502a3d03341598b0648e247f90081710c89178d11559c158",
+   "how": "home"
+  },
+  {
+   "url": "https://www.jamf.com/trust-center/legal/jamf-sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "78ed2ce02cc3f93afccd68fda92a5bd4e2a04e5daa018721caf4c9b79dd67d53",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "We help organizations succeed with Apple providing ability to manage Apple devices, connect users to resources and protect your business from cyber threats.",
+  "quote": "We help organizations succeed with Apple providing ability to manage Apple devices, connect users to resources and protect your business from cyber threats.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jamf.com/",
+   "https://www.jamf.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jamf.com/",
+   "https://www.jamf.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud hosting [1]",
+   "location": "Australia, Germany, Ireland, Japan, Sweden, United Kingdom, United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. All Product Offerings except Jamf Connect Basic, Jamf Manager for Android Australia, Germany, Ireland, Japan, Sweden, United Kingdom, United States Cloud hosting [1]",
+   "source": 1
+  },
+  {
+   "name": "Astronomer, Inc.",
+   "catalog": "astronomer",
+   "purpose": "Orchestration and workflow management for data pipelines",
+   "location": "United States",
+   "from": "list",
+   "quote": "Astronomer, Inc. All Product Offerings United States Orchestration and workflow management for data pipelines",
+   "source": 1
+  },
+  {
+   "name": "Auth0, Inc.",
+   "catalog": "auth0",
+   "purpose": "Authentication broker",
+   "location": "Australia, Germany, Japan, United States",
+   "from": "list",
+   "quote": "Auth0, Inc. All Product Offerings Australia, Germany, Japan, United States Authentication broker",
+   "source": 1
+  },
+  {
+   "name": "Clickhouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Managed database services [4]",
+   "location": "Australia, Belgium, Germany, Ireland, Japan, United Kingdom, United States",
+   "from": "list",
+   "quote": "Clickhouse, Inc. All Product Offerings Australia, Belgium, Germany, Ireland, Japan, United Kingdom, United States Managed database services [4]",
+   "source": 1
+  },
+  {
+   "name": "Elastic.io GmbH",
+   "catalog": "elastic",
+   "purpose": "Log aggregation for support and service maintenance",
+   "location": "United States",
+   "from": "list",
+   "quote": "Elastic.io GmbH Jamf Seamless Learning Access PhishID RapidID SafeID Security Manager ShieldID United States Log aggregation for support and service maintenance",
+   "source": 1
+  },
+  {
+   "name": "Gainsight, Inc.",
+   "catalog": "gainsight",
+   "purpose": "Customer experience analytics and in-product communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gainsight, Inc. All Product Offerings United States Customer experience analytics and in-product communications",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Cloud hosting [1]",
+   "location": "Belgium, United States",
+   "from": "list",
+   "quote": "Google, LLC Jamf Manager for Android Belgium, United States Cloud hosting [1]",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Cloud hosting [1]",
+   "location": "Germany, United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Jamf Elevate Jamf Pro Jamf for K-12 Jamf for Mac Jamf for Small Business Germany, United States Cloud hosting [1]",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Managed database services",
+   "location": "Australia, Germany, Ireland, Japan, United Kingdom, United States",
+   "from": "list",
+   "quote": "MongoDB, Inc. All Product Offerings Australia, Germany, Ireland, Japan, United Kingdom, United States Managed database services",
+   "source": 1
+  },
+  {
+   "name": "Open Text Corporation",
+   "purpose": "SIEM service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Open Text Corporation Security Manager United States SIEM service",
+   "source": 1
+  },
+  {
+   "name": "PIXM Software, Inc.",
+   "purpose": "Phishing protection",
+   "location": "United States",
+   "from": "list",
+   "quote": "PIXM Software, Inc. Security Manager (PhishID) United States Phishing protection",
+   "source": 1
+  },
+  {
+   "name": "PMG.net",
+   "purpose": "Workflow management",
+   "location": "United States",
+   "from": "list",
+   "quote": "PMG.net Jamf Routines Legacy United States Workflow management",
+   "source": 1
+  },
+  {
+   "name": "SpyCloud, Inc.",
+   "purpose": "Username/password breach validation",
+   "location": "United States",
+   "from": "list",
+   "quote": "SpyCloud, Inc. Security Manager (SafeID) United States Username/password breach validation",
+   "source": 1
+  },
+  {
+   "name": "Tableau Software, LLC",
+   "purpose": "Ad-hoc requests by customers for reports",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Tableau Software, LLC Jamf Connect Jamf Data Policy Jamf Now Jamf Protect Jamf Safe Internet Jamf Threat Defense Jamf for K-12 Jamf for Mac Jamf for Mobile Jamf for Small Business Ireland Ad-hoc requests by customers for reports",
+   "source": 1
+  },
+  {
+   "name": "The Rocket Science Group, LLC",
+   "purpose": "Email notifications",
+   "location": "United States",
+   "from": "list",
+   "quote": "The Rocket Science Group, LLC Jamf Connect Jamf Data Policy Jamf Now Jamf Protect Jamf Safe Internet Jamf Threat Defense Jamf for K-12 Jamf for Mac Jamf for Mobile Jamf for Small Business United States Email notifications",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Email notifications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. Jamf Data Policy Jamf Mobile Forensics Jamf Now Jamf Protect Jamf Safe Internet Jamf Seamless Learning Jamf for K-12 Jamf for Mac Jamf for Mobile Jamf for Small Business RapidID United States Email notifications",
+   "source": 1
+  },
+  {
+   "name": "UberEther, Inc.",
+   "purpose": "FedRAMP infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "UberEther, Inc. FedRAMP hosted products United States FedRAMP infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Wizy.io",
+   "purpose": "Android device management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Wizy.io Jamf Manager for Android United States Android device management",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc.",
+   "catalog": "intercom",
+   "purpose": "Customer support case management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom, Inc. United States Customer support case management",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Email communication, file sharing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation United States Email communication, file sharing",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Online meetings",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. United States Online meetings",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.jamf.com/trust-center/",
+  "subprocessors": "https://www.jamf.com/trust-center/legal/jamf-sub-processors/"
+ }
+}

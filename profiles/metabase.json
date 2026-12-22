@@ -1,0 +1,300 @@
+{
+ "id": "metabase",
+ "domain": "metabase.com",
+ "sources": [
+  {
+   "url": "https://www.metabase.com/",
+   "read": "2026-12-21",
+   "sha256": "f99d372bd32c672d927c39cb6b242bbdc701fd1453d39b589dd3403bc4e5872f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.metabase.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "2296286cfbbe79f5128827348a01c8c65a8e6a87fdd172bc09d1774bac2142ac",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.metabase.com/hosting/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "5c0e4318858a6f4bbf618cfe49aae8b7b3e7cae7d5d07da24e282b82f1188db2",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Metabase grounds every answer in your semantic layer — your metrics and business logic — so you can inspect the query behind it.",
+  "quote": "Metabase grounds every answer in your semantic layer — your metrics and business logic — so you can inspect the query behind it.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Metabase is an open-source business intelligence platform trusted by over 100,000 companies.",
+  "quote": "Metabase is an open-source business intelligence platform trusted by over 100,000 companies.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Apollo.io",
+   "catalog": "apollo",
+   "purpose": "Apollo.io",
+   "location": "United States",
+   "from": "list",
+   "quote": "Apollo.io United States Enrichment of customer data.",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services United States Hosting for Metabase Cloud accounts, data warehouse for analytics.",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Anthropic",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic United States AI and semantic processing.",
+   "source": 2
+  },
+  {
+   "name": "Census",
+   "purpose": "Census",
+   "location": "United States",
+   "from": "list",
+   "quote": "Census United States Data transfer from internal tools to hosted applications.",
+   "source": 2
+  },
+  {
+   "name": "Clickhouse",
+   "catalog": "clickhouse",
+   "purpose": "Clickhouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Clickhouse United States Data warehouse for Metabase Storage option.",
+   "source": 2
+  },
+  {
+   "name": "Common Room",
+   "purpose": "Common Room",
+   "location": "United States",
+   "from": "list",
+   "quote": "Common Room United States Community engagement.",
+   "source": 2
+  },
+  {
+   "name": "Contrast",
+   "purpose": "Contrast",
+   "location": "United States",
+   "from": "list",
+   "quote": "Contrast United States Webinars.",
+   "source": 2
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Customer.io",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer.io United States Email communications.",
+   "source": 2
+  },
+  {
+   "name": "Docusign",
+   "purpose": "Docusign",
+   "location": "United States",
+   "from": "list",
+   "quote": "Docusign United States E-signatures for contracts.",
+   "source": 2
+  },
+  {
+   "name": "Fillout",
+   "purpose": "Fillout",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fillout United States Forms used for marketing and product research purposes.",
+   "source": 2
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Fivetran",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran United States Data ingestion for analytics purposes.",
+   "source": 2
+  },
+  {
+   "name": "Google Analytics",
+   "purpose": "Google Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Analytics United States Anonymous url and product usage analytics.",
+   "source": 2
+  },
+  {
+   "name": "Grain",
+   "catalog": "grain",
+   "purpose": "Grain",
+   "location": "United States",
+   "from": "list",
+   "quote": "Grain United States Summarization and analysis of calls.",
+   "source": 2
+  },
+  {
+   "name": "HotJar",
+   "purpose": "HotJar",
+   "location": "United States",
+   "from": "list",
+   "quote": "HotJar United States Understanding website visitor behavior.",
+   "source": 2
+  },
+  {
+   "name": "Inkeep",
+   "purpose": "Inkeep",
+   "location": "United States",
+   "from": "list",
+   "quote": "Inkeep United States AI-backed documentation search and assistant.",
+   "source": 2
+  },
+  {
+   "name": "Mailchimp",
+   "purpose": "Mailchimp",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailchimp United States Email communications.",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "OpenAI",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI United States Semantic processing.",
+   "source": 2
+  },
+  {
+   "name": "PandaDoc",
+   "catalog": "pandadoc",
+   "purpose": "PandaDoc",
+   "location": "United States",
+   "from": "list",
+   "quote": "PandaDoc United States Document management and e-signatures.",
+   "source": 2
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Pylon",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon United States Customer support.",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Salesforce",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce United States CRM and sales pipeline management.",
+   "source": 2
+  },
+  {
+   "name": "Scratchpad",
+   "purpose": "Scratchpad",
+   "location": "United States",
+   "from": "list",
+   "quote": "Scratchpad United States Sales workspace and productivity.",
+   "source": 2
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Sentry",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry United States Application error logging.",
+   "source": 2
+  },
+  {
+   "name": "Snowcat",
+   "purpose": "Snowcat",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowcat United States Anonymous url and product usage analytics.",
+   "source": 2
+  },
+  {
+   "name": "StitchData",
+   "purpose": "StitchData",
+   "location": "United States",
+   "from": "list",
+   "quote": "StitchData United States Data ingestion for analytics purposes.",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Stripe",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe United States Customer payments.",
+   "source": 2
+  },
+  {
+   "name": "Unify",
+   "purpose": "Unify",
+   "location": "United States",
+   "from": "list",
+   "quote": "Unify United States Visitor signal collection.",
+   "source": 2
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Vercel",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vercel United States Hosting for parts of metabase.com and internal tools.",
+   "source": 2
+  },
+  {
+   "name": "VWO",
+   "purpose": "VWO",
+   "location": "United States",
+   "from": "list",
+   "quote": "VWO United States Website experimentation.",
+   "source": 2
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "Zapier",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zapier United States Internal business process automation.",
+   "source": 2
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "purpose": "Zoom",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom United States Video conferencing.",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.metabase.com/hosting/subprocessors"
+ }
+}

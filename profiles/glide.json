@@ -1,0 +1,51 @@
+{
+ "id": "glide",
+ "domain": "glideapps.com",
+ "sources": [
+  {
+   "url": "https://www.glideapps.com/",
+   "read": "2026-12-21",
+   "sha256": "f027f1b532316e4af45d746c8b77efdb04e9ee2d76284085e1c71bb0d421977d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.glideapps.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "de3fd2b565292422124b076e257defb7ac436dbc9110b32ead494f2fa9de5766",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Build custom business apps & agents with AI from a spreadsheet or a prompt. Ready in minutes, not months. Start free.",
+  "quote": "Build custom business apps & agents with AI from a spreadsheet or a prompt. Ready in minutes, not months. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Glide is an AI software development platform for building custom business apps and agents, used by over 100,000 organizations.",
+  "quote": "Glide is an AI software development platform for building custom business apps and agents, used by over 100,000 organizations.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://glideapps.com/",
+   "https://www.glideapps.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://glideapps.com/",
+   "https://www.glideapps.com/llms.txt",
+   "https://www.glideapps.com/legal/glide-os/privacy",
+   "https://trust.glideapps.com/",
+   "https://www.glideapps.com/sitemap.xml",
+   "https://www.glideapps.com/docs/sitemap.xml",
+   "https://www.glideapps.com/solutions/sitemap.xml",
+   "https://www.glideapps.com/news/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.glideapps.com/"
+ }
+}

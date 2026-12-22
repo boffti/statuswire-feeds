@@ -1,0 +1,39 @@
+{
+ "id": "flutterwave",
+ "domain": "flutterwave.com",
+ "sources": [
+  {
+   "url": "https://flutterwave.com/us/",
+   "read": "2026-12-21",
+   "sha256": "192178f7a4d75344a7373b7ab5ef7e40c754ae87579b88abcd4a107680264d38",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Unlocking boundless payment opportunities for enterprises, individuals, small businesses, emerging markets, and startups alike.",
+  "quote": "Unlocking boundless payment opportunities for enterprises, individuals, small businesses, emerging markets, and startups alike.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Unlocking boundless payment opportunities for enterprises, individuals, small businesses, emerging markets, and startups alike.",
+  "quote": "Unlocking boundless payment opportunities for enterprises, individuals, small businesses, emerging markets, and startups alike.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://flutterwave.com/",
+   "https://flutterwave.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://flutterwave.com/",
+   "https://flutterwave.com/llms.txt",
+   "https://flutterwave.com/us/privacy-notice",
+   "https://flutterwave.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

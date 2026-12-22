@@ -1,0 +1,42 @@
+{
+ "id": "linear",
+ "domain": "linear.app",
+ "sources": [
+  {
+   "url": "https://linear.app/",
+   "read": "2026-12-21",
+   "sha256": "059ed5d3bb5759b0fd297ff3a95178c16dbfb1c47973a1936ee58ef76abde62e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Linear is the product development system for teams and agents. Bring customers, plans, code, and reviews together in one purpose-built system.",
+  "quote": "Linear is the product development system for teams and agents. Bring customers, plans, code, and reviews together in one purpose-built system.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Linear is the product development system for teams and agents.",
+  "quote": "Linear is the product development system for teams and agents.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://linear.app/",
+   "https://linear.app/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://linear.app/",
+   "https://linear.app/llms.txt",
+   "https://trust.linear.app/",
+   "https://linear.app/legal",
+   "https://linear.app/privacy",
+   "https://linear.app/security",
+   "https://linear.app/about"
+  ]
+ },
+ "lists": {}
+}

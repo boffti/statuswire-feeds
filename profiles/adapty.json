@@ -1,0 +1,49 @@
+{
+ "id": "adapty",
+ "domain": "adapty.io",
+ "sources": [
+  {
+   "url": "https://adapty.io/",
+   "read": "2026-12-21",
+   "sha256": "bc42674f4631581fa84e3cc9381c1373b3f42724c71adf54e61816981d323362",
+   "how": "home"
+  },
+  {
+   "url": "https://adapty.io/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "fb6693579b86a5c853a7e6783cc5fcaca9b082634596b41d83b2f1d84e1017e7",
+   "how": "llms"
+  },
+  {
+   "url": "https://adapty.io/privacy/",
+   "read": "2026-12-21",
+   "sha256": "010725fb13ec8e3f0ac4c0b2eb3ba0050752c7e73a68da78fd8874afa70300dd",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The all-in-one service for in-app subscriptions. Develop, optimize and grow apps with iOS, Android, React Native, Flutter, Unity and Web support.",
+  "quote": "The all-in-one service for in-app subscriptions. Develop, optimize and grow apps with iOS, Android, React Native, Flutter, Unity and Web support.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 30,000+ apps.",
+  "quote": "Trusted by 30,000+ apps.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "To host personal data and enable our Service to operate and be distributed we use Amazon Web Services , which is a hosting and backend service provided by Amazon.",
+   "source": 2
+  }
+ ],
+ "lists": {}
+}

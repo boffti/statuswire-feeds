@@ -1,0 +1,174 @@
+{
+ "id": "langfuse",
+ "domain": "langfuse.com",
+ "sources": [
+  {
+   "url": "https://langfuse.com/",
+   "read": "2026-12-21",
+   "sha256": "5b3d27ffc28cfe8628b313dd611f0c6c3160285bc48b7840ead7bd62a1c17a2b",
+   "how": "home"
+  },
+  {
+   "url": "https://clickhouse.com/legal/agreements/langfuse-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "500be3603b9f8096fb831f11d04ed881db49a2417c782d612c7a1bcb4ada5885",
+   "via": "https://langfuse.com/security",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Trace, evaluate, and improve AI agents with one open platform. Use production data to understand behavior, collaborate on fixes, and ship better quality at lower cost and latency.",
+  "quote": "Trace, evaluate, and improve AI agents with one open platform. Use production data to understand behavior, collaborate on fixes, and ship better quality at lower cost and latency.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://langfuse.com/",
+   "https://langfuse.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and infrastructure provider",
+   "location": "Customer Selected",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud hosting and infrastructure provider Langfuse Cloud runs on hosting and infrastructure resources provided by AWS. AWS hosts Customer Personal Data that Customer ingests for processing by Langfuse Cloud. Customer Selected",
+   "source": 1
+  },
+  {
+   "name": "AWS Bedrock",
+   "catalog": "aws",
+   "purpose": "Generative AI services",
+   "location": "Same as Customer Selected Location for Cloud Provider",
+   "from": "list",
+   "quote": "AWS Bedrock Generative AI services AI features use models hosted by AWS Bedrock to process Customer Personal Data when generating outputs from user inputs. Same as Customer Selected Location for Cloud Provider",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support case management, messaging services (Slack)",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer support case management, messaging services (Slack) Customer Personal Data in support tickets and support communications United States of America",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs, Inc.",
+   "catalog": "pylon",
+   "purpose": "Customer support chat platform",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. Customer support chat platform Customer Personal Data in support tickets and support communications United States of America",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Workspace)",
+   "purpose": "Email and office applications",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Google LLC (Workspace) Email and office applications Customer Personal Data in support communications and documentation United States of America",
+   "source": 1
+  },
+  {
+   "name": "Waypoint Tech Inc.",
+   "purpose": "Support knowledge management",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Waypoint Tech Inc. Support knowledge management Customer Personal Data in support tickets United States of America",
+   "source": 1
+  },
+  {
+   "name": "Github, Inc.",
+   "catalog": "github",
+   "purpose": "Support escalations",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Github, Inc. Support escalations Customer Personal Data in support tickets United States of America",
+   "source": 1
+  },
+  {
+   "name": "kapa.ai, Inc.",
+   "purpose": "Support deflection with AI",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "kapa.ai, Inc. Support deflection with AI AI models process Customer Personal Data when generating outputs from user inputs. United States of America",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc. – United States of America",
+   "catalog": "clickhouse",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "from": "list",
+   "quote": "ClickHouse, Inc. – United States of America Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse Australia Pty Ltd – Australia",
+   "catalog": "clickhouse",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "from": "list",
+   "quote": "ClickHouse Australia Pty Ltd – Australia Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse BV – The Netherlands",
+   "catalog": "clickhouse",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "from": "list",
+   "quote": "ClickHouse BV – The Netherlands Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse GmbH – Germany",
+   "catalog": "clickhouse",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "from": "list",
+   "quote": "ClickHouse GmbH – Germany Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse India Private Limited – India",
+   "catalog": "clickhouse",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "from": "list",
+   "quote": "ClickHouse India Private Limited – India Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse KK - Japan",
+   "catalog": "clickhouse",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "from": "list",
+   "quote": "ClickHouse KK - Japan Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse Pte Ltd – Singapore",
+   "catalog": "clickhouse",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "from": "list",
+   "quote": "ClickHouse Pte Ltd – Singapore Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse UK Co. Ltd. – United Kingdom",
+   "catalog": "clickhouse",
+   "purpose": "Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "from": "list",
+   "quote": "ClickHouse UK Co. Ltd. – United Kingdom Provision of technical services, support services, and supporting the provision, management and maintenance of the Langfuse Cloud Services.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://clickhouse.com/legal/agreements/langfuse-subprocessors"
+ }
+}

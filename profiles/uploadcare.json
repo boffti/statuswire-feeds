@@ -1,0 +1,264 @@
+{
+ "id": "uploadcare",
+ "domain": "uploadcare.com",
+ "sources": [
+  {
+   "url": "https://uploadcare.com/",
+   "read": "2026-12-21",
+   "sha256": "21bce5c4da5ecaf9ed09b8d5db55b01aa4f5983caf3d245eb7e4957c28b152ac",
+   "how": "home"
+  },
+  {
+   "url": "https://uploadcare.com/about/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "381e5eafd15be8b47ab25546f3682ede646ae77e486d3b32d6909cc17928e830",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Uploadcare handles file uploading, processing, and delivery for web and mobile apps: a drop-in uploader, image CDN, video delivery, and a URL API.",
+  "quote": "Uploadcare handles file uploading, processing, and delivery for web and mobile apps: a drop-in uploader, image CDN, video delivery, and a URL API.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://uploadcare.com/",
+   "https://uploadcare.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://uploadcare.com/",
+   "https://uploadcare.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud service provider United States",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "Content delivery network",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fastly Content delivery network United States",
+   "source": 1
+  },
+  {
+   "name": "Kaleido",
+   "purpose": "Visual AI solution tool",
+   "location": "Austria",
+   "from": "list",
+   "quote": "Kaleido Visual AI solution tool Austria",
+   "source": 1
+  },
+  {
+   "name": "Photoroom",
+   "purpose": "Background removal tool",
+   "location": "France",
+   "from": "list",
+   "quote": "Photoroom Background removal tool France",
+   "source": 1
+  },
+  {
+   "name": "Zamzar",
+   "purpose": "Online document conversion tool",
+   "location": "UK",
+   "from": "list",
+   "quote": "Zamzar Online document conversion tool UK",
+   "source": 1
+  },
+  {
+   "name": "Zencoder",
+   "purpose": "Video processing tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zencoder Video processing tool United States",
+   "source": 1
+  },
+  {
+   "name": "Black Forest Labs",
+   "purpose": "Image generation tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Black Forest Labs Image generation tool United States",
+   "source": 1
+  },
+  {
+   "name": "Facebook for Business",
+   "purpose": "Advertising platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Facebook for Business Advertising platform United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Cloud storage provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Cloud storage provider United States",
+   "source": 1
+  },
+  {
+   "name": "Google Marketing Platform",
+   "purpose": "Unified advertising and analytics platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Marketing Platform Unified advertising and analytics platform United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Advertising",
+   "purpose": "Advertising platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Advertising Advertising platform United States",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Customer data aggregation platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Segment Customer data aggregation platform United States",
+   "source": 1
+  },
+  {
+   "name": "Tableau",
+   "purpose": "Analytics platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tableau Analytics platform United States",
+   "source": 1
+  },
+  {
+   "name": "Talend",
+   "purpose": "Analytics platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Talend Analytics platform United States",
+   "source": 1
+  },
+  {
+   "name": "Calendly",
+   "catalog": "calendly",
+   "purpose": "Meeting scheduling tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Calendly Meeting scheduling tool United States",
+   "source": 1
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Automated email platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Customer.io Automated email platform United States",
+   "source": 1
+  },
+  {
+   "name": "Fern",
+   "purpose": "Documentation engine",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fern Documentation engine United States",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Email and documents for business",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Workspace Email and documents for business United States",
+   "source": 1
+  },
+  {
+   "name": "Help Scout",
+   "catalog": "helpscout",
+   "purpose": "Customer support services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Help Scout Customer support services United States",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "CRM platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "HubSpot CRM platform United States",
+   "source": 1
+  },
+  {
+   "name": "Kickbox",
+   "purpose": "Email verification",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kickbox Email verification United States",
+   "source": 1
+  },
+  {
+   "name": "Mezmo",
+   "purpose": "Platform to control log data",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mezmo Platform to control log data United States",
+   "source": 1
+  },
+  {
+   "name": "Rollbar",
+   "catalog": "rollbar",
+   "purpose": "Continuous code improvement platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rollbar Continuous code improvement platform United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Internal communication platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Internal communication platform United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment infrastructure United States",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "purpose": "Workflow automation tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zapier Workflow automation tool United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.uploadcare.com/",
+  "subprocessors": "https://uploadcare.com/about/sub-processors/"
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "id": "airtable",
+ "domain": "airtable.com",
+ "sources": [
+  {
+   "url": "https://www.airtable.com/",
+   "read": "2026-12-21",
+   "sha256": "5adf73bd753c8b583b96e53b0f018ed0249e03db40dd16d7319dd16805d55fc2",
+   "how": "home"
+  },
+  {
+   "url": "https://www.airtable.com/company/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "fe43cae613dcb61dc4fcfb2008de49dadfa450aa7b4903afad8a33912ad03cd8",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "500,000+ brands use Airtable to enable real-time collaboration, automate repetitive tasks & manual work, and streamline business processes in minutes. Join them.",
+  "quote": "500,000+ brands use Airtable to enable real-time collaboration, automate repetitive tasks & manual work, and streamline business processes in minutes. Join them.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airtable.com/",
+   "https://www.airtable.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airtable.com/",
+   "https://www.airtable.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure, transactional email",
+   "location": "USA, Germany*, Ireland*, Australia*",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc Cloud infrastructure, transactional email USA, Germany*, Ireland*, Australia*",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc",
+   "catalog": "mailgun",
+   "purpose": "Transactional email",
+   "location": "USA, Germany*, Belgium*",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc Transactional email USA, Germany*, Belgium*",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc",
+   "catalog": "twilio",
+   "purpose": "Two-factor authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio, Inc Two-factor authentication USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc",
+   "catalog": "aws",
+   "purpose": "AI model provider",
+   "location": "Global",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc AI model provider Global",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI model provider",
+   "location": "Global",
+   "from": "list",
+   "quote": "Anthropic, PBC AI model provider Global",
+   "source": 1
+  },
+  {
+   "name": "Castle Global Inc.**",
+   "purpose": "AI content moderation Note: this applies only to Enterprise and Business plan customers",
+   "location": "USA",
+   "from": "list",
+   "quote": "Castle Global Inc.** AI content moderation Note: this applies only to Enterprise and Business plan customers USA",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "AI model provider and request routing from Airtable’s AI features to AI model providers (via Google Cloud Platform)",
+   "location": "Global",
+   "from": "list",
+   "quote": "Google LLC AI model provider and request routing from Airtable’s AI features to AI model providers (via Google Cloud Platform) Global",
+   "source": 1
+  },
+  {
+   "name": "International Business Machines Corporation (IBM)",
+   "purpose": "AI model provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "International Business Machines Corporation (IBM) AI model provider USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI model provider",
+   "location": "Global",
+   "from": "list",
+   "quote": "OpenAI, LLC AI model provider Global",
+   "source": 1
+  },
+  {
+   "name": "Parallel Web Systems Inc.**",
+   "purpose": "AI-powered internet search and browsing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Parallel Web Systems Inc.** AI-powered internet search and browsing USA",
+   "source": 1
+  },
+  {
+   "name": "Reducto, Inc.**",
+   "purpose": "AI-powered data extraction",
+   "location": "USA",
+   "from": "list",
+   "quote": "Reducto, Inc.** AI-powered data extraction USA",
+   "source": 1
+  },
+  {
+   "name": "Vercel Inc.**",
+   "catalog": "vercel",
+   "purpose": "Isolated code execution environment for Airtable’s AI features and routing of requests to AI model providers",
+   "location": "USA",
+   "from": "list",
+   "quote": "Vercel Inc.** Isolated code execution environment for Airtable’s AI features and routing of requests to AI model providers USA",
+   "source": 1
+  },
+  {
+   "name": "Bright Data Ltd.**",
+   "purpose": "Internet search and browse functionality",
+   "location": "USA, Germany, Singapore",
+   "from": "list",
+   "quote": "Bright Data Ltd.** Internet search and browse functionality USA, Germany, Singapore",
+   "source": 1
+  },
+  {
+   "name": "Forethought Technologies, Inc.",
+   "catalog": "forethought",
+   "purpose": "Customer support services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Forethought Technologies, Inc. Customer support services USA",
+   "source": 1
+  },
+  {
+   "name": "Gong.io, Inc.",
+   "catalog": "gong",
+   "purpose": "Video conferencing, call recording",
+   "location": "USA, Germany",
+   "from": "list",
+   "quote": "Gong.io, Inc. Video conferencing, call recording USA, Germany",
+   "source": 1
+  },
+  {
+   "name": "Mapbox, Inc.**",
+   "catalog": "mapbox",
+   "purpose": "Map and location data generation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mapbox, Inc.** Map and location data generation USA",
+   "source": 1
+  },
+  {
+   "name": "PartnerHero, Inc.",
+   "purpose": "Customer support services",
+   "location": "USA, Germany, Honduras, Romania, Philippines",
+   "from": "list",
+   "quote": "PartnerHero, Inc. Customer support services USA, Germany, Honduras, Romania, Philippines",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs, Inc.",
+   "catalog": "pylon",
+   "purpose": "Customer support services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. Customer support services USA",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Customer support services USA",
+   "source": 1
+  },
+  {
+   "name": "Sierra Technologies, Inc.",
+   "purpose": "Customer support services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sierra Technologies, Inc. Customer support services USA",
+   "source": 1
+  },
+  {
+   "name": "Workato Inc.",
+   "catalog": "workato",
+   "purpose": "Premium Support services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Workato Inc. Premium Support services USA",
+   "source": 1
+  },
+  {
+   "name": "Zight, Inc. (formerly CloudPlus, Inc.)",
+   "purpose": "Customer support, professional services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zight, Inc. (formerly CloudPlus, Inc.) Customer support, professional services USA",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications, Inc.",
+   "catalog": "zoom",
+   "purpose": "Video conferencing, call recording",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. Video conferencing, call recording USA",
+   "source": 1
+  },
+  {
+   "name": "Bending Spoons S.p.A",
+   "purpose": "Airtable affiliates",
+   "location": "Italy, United Kingdom, United States",
+   "from": "list",
+   "quote": "Bending Spoons S.p.A Airtable affiliates Italy, United Kingdom, United States",
+   "source": 1
+  },
+  {
+   "name": "Formagrid Australia Pty Ltd",
+   "purpose": "Airtable subsidiary",
+   "location": "Australia",
+   "from": "list",
+   "quote": "Formagrid Australia Pty Ltd Airtable subsidiary Australia",
+   "source": 1
+  },
+  {
+   "name": "Formagrid Canada Ltd.",
+   "purpose": "Airtable subsidiary",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Formagrid Canada Ltd. Airtable subsidiary Canada",
+   "source": 1
+  },
+  {
+   "name": "Formagrid UK Ltd.",
+   "purpose": "Airtable subsidiary",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Formagrid UK Ltd. Airtable subsidiary United Kingdom",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.airtable.com/company/subprocessors"
+ }
+}

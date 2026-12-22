@@ -1,0 +1,164 @@
+{
+ "id": "imperva",
+ "domain": "imperva.com",
+ "sources": [
+  {
+   "url": "https://www.imperva.com/",
+   "read": "2026-12-21",
+   "sha256": "f0b518680b761ae06a874be2dedacc48ac803e68c668530a9787b916259f3b3a",
+   "how": "home"
+  },
+  {
+   "url": "https://www.imperva.com/trust-center/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "75fbd63ae233535fa33a69269ad51b8168241ae3b4fd5177feefd46312e7f1ca",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Imperva provides complete cyber security by protecting what really matters most—your data and applications—whether on-premises or in the cloud.",
+  "quote": "Imperva provides complete cyber security by protecting what really matters most—your data and applications—whether on-premises or in the cloud.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imperva.com/",
+   "https://www.imperva.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imperva.com/",
+   "https://www.imperva.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc. (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud computing, analytic, and storage services",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS) Cloud computing, analytic, and storage services 410 Terry Ave. N. Seattle, WA 98109 United States",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Pty Ltd",
+   "catalog": "atlassian",
+   "purpose": "Customer support management services",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd Customer support management services Level 6 341 George Street Sydney, NSW 2000 Australia",
+   "source": 1
+  },
+  {
+   "name": "Boomi",
+   "catalog": "boomi",
+   "purpose": "Connections between cloud and on-premises applications and data.",
+   "from": "list",
+   "quote": "Boomi Connections between cloud and on-premises applications and data. 1400 Liberty Ridge Dr. STE 200 Chesterbrook, PA 19087 United States",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Cloud hosting services.",
+   "from": "list",
+   "quote": "Box, Inc. Cloud hosting services. 900 Jefferson Ave. Redwood City, CA 94063 United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc",
+   "catalog": "datadog",
+   "purpose": "Log management services.",
+   "from": "list",
+   "quote": "Datadog, Inc Log management services. 620 8th Avenue Floor 45 New York, NY 10018 United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud computing services",
+   "from": "list",
+   "quote": "Google LLC Cloud computing services Attn: Legal Department 1600 Amphitheatre Parkway Mountain View, CA 94043 United States",
+   "source": 1
+  },
+  {
+   "name": "Intuition Machines, Inc. (hCaptcha)",
+   "catalog": "hcaptcha",
+   "purpose": "Security Services",
+   "from": "list",
+   "quote": "Intuition Machines, Inc. (hCaptcha) Security Services 1065 SW 8th Street #704 Miami, FL 33130 United States",
+   "source": 1
+  },
+  {
+   "name": "Kentik",
+   "purpose": "Network observability, network monitoring and anomaly detection",
+   "from": "list",
+   "quote": "Kentik Network observability, network monitoring and anomaly detection 548 Market St. PMB 78595 San Francisco, CA 94104 United States",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Cloud database services",
+   "from": "list",
+   "quote": "MongoDB Cloud database services 1633 Broadway 38th Floor New York, NY 10019 United States",
+   "source": 1
+  },
+  {
+   "name": "NewRelic Inc",
+   "purpose": "Performance and availability monitoring",
+   "from": "list",
+   "quote": "NewRelic Inc Performance and availability monitoring 188 Spear St. Suite 1000 San Francisco, CA 94105 United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer account management and support",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer account management and support 415 Mission Street 3rd Floor San Francisco, CA 94105 United States",
+   "source": 1
+  },
+  {
+   "name": "ServiceNow Inc.",
+   "purpose": "Support and maintenance portal.",
+   "from": "list",
+   "quote": "ServiceNow Inc. Support and maintenance portal. 2225 Lawson Lane Santa Clara, CA 95054 United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing",
+   "from": "list",
+   "quote": "Stripe Payment processing 354 Oyster Point Boulevard South San Francisco, CA 94080 United States",
+   "source": 1
+  },
+  {
+   "name": "Talend Inc.",
+   "purpose": "Data management platform",
+   "from": "list",
+   "quote": "Talend Inc. Data management platform 400 South El Camino Real Suite 1400 San Mateo, CA 94402 United States",
+   "source": 1
+  },
+  {
+   "name": "zAgile, Inc.",
+   "purpose": "Customer support management services",
+   "from": "list",
+   "quote": "zAgile, Inc. Customer support management services One Sansome St. Suite 3500 San Francisco, CA 94104 United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support management services",
+   "from": "list",
+   "quote": "Zendesk Customer support management services 989 Market St. San Francisco, CA 94103 United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.imperva.com/trust-center/",
+  "subprocessors": "https://www.imperva.com/trust-center/sub-processors/"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "supabase",
+ "domain": "supabase.com",
+ "sources": [
+  {
+   "url": "https://supabase.com/",
+   "read": "2026-12-21",
+   "sha256": "513168b13eb0fa5a95ccb620d121f3451c84c834704a2fc4cd09c872d15d0bbc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
+  "quote": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://supabase.com/",
+   "https://supabase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://supabase.com/",
+   "https://supabase.com/llms.txt",
+   "https://supabase.com/legal",
+   "https://supabase.com/legal/customer-resources/subprocessor-list",
+   "https://supabase.com/privacy",
+   "https://supabase.com/security",
+   "https://supabase.com/company"
+  ]
+ },
+ "lists": {}
+}

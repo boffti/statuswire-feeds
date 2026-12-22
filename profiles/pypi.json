@@ -1,0 +1,47 @@
+{
+ "id": "pypi",
+ "domain": "python.org",
+ "sources": [
+  {
+   "url": "https://www.python.org/",
+   "read": "2026-12-21",
+   "sha256": "0703c35dc01e3caf3256a5e5f19718e5e2aef49bf68dcd908ae81f333f06aaa0",
+   "how": "home"
+  },
+  {
+   "url": "https://policies.python.org/python.org/Privacy-Notice/",
+   "read": "2026-12-21",
+   "sha256": "05758cde763364c1177242823f49a0522a1ce7e9965247f63c3750249fe6c4f2",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The official home of the Python Programming Language",
+  "quote": "The official home of the Python Programming Language",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://python.org/",
+   "https://www.python.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://python.org/",
+   "https://www.python.org/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Specifically, we use: Amazon Web Services (AWS) to host the PyCon US website.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

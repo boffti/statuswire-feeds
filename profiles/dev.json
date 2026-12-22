@@ -1,0 +1,126 @@
+{
+ "id": "dev",
+ "domain": "dev.to",
+ "sources": [
+  {
+   "url": "https://dev.to/",
+   "read": "2026-12-21",
+   "sha256": "3234d8a5c40c5e506c6e00eba2d57313bf0798e3264b498afa82312dd7f32dec",
+   "how": "home"
+  },
+  {
+   "url": "https://dev.to/alejandro_puertas_02f582e/we-tracked-177-verified-subprocessor-changes-in-15-days-17-were-aiml-vendors-1igf",
+   "read": "2026-12-21",
+   "sha256": "2ec8e6158831ca1a2c71196157777688972c2628267776297e70b527fd450eb0",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "A space to discuss and keep up software development and manage your software career",
+  "quote": "A space to discuss and keep up software development and manage your software career",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dev.to/",
+   "https://dev.to/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dev.to/",
+   "https://dev.to/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Other B2B",
+   "purpose": "Other B2B",
+   "from": "list",
+   "quote": "Other B2B 52 29.4%",
+   "source": 1
+  },
+  {
+   "name": "Cloud Infrastructure",
+   "purpose": "Cloud Infrastructure",
+   "from": "list",
+   "quote": "Cloud Infrastructure 40 22.6%",
+   "source": 1
+  },
+  {
+   "name": "AI / ML",
+   "purpose": "AI / ML",
+   "from": "list",
+   "quote": "AI / ML 30 16.9%",
+   "source": 1
+  },
+  {
+   "name": "Database & Data",
+   "purpose": "Database & Data",
+   "from": "list",
+   "quote": "Database & Data 11 6.2%",
+   "source": 1
+  },
+  {
+   "name": "Communications & Email",
+   "purpose": "Communications & Email",
+   "from": "list",
+   "quote": "Communications & Email 11 6.2%",
+   "source": 1
+  },
+  {
+   "name": "Observability",
+   "purpose": "Observability",
+   "from": "list",
+   "quote": "Observability 9 5.1%",
+   "source": 1
+  },
+  {
+   "name": "Customer Support",
+   "purpose": "Customer Support",
+   "from": "list",
+   "quote": "Customer Support 6 3.4%",
+   "source": 1
+  },
+  {
+   "name": "DevTools / CI",
+   "purpose": "DevTools / CI",
+   "from": "list",
+   "quote": "DevTools / CI 5 2.8%",
+   "source": 1
+  },
+  {
+   "name": "Auth & Security",
+   "purpose": "Auth & Security",
+   "from": "list",
+   "quote": "Auth & Security 4 2.3%",
+   "source": 1
+  },
+  {
+   "name": "Payments & Billing",
+   "purpose": "Payments & Billing",
+   "from": "list",
+   "quote": "Payments & Billing 4 2.3%",
+   "source": 1
+  },
+  {
+   "name": "CRM / Marketing",
+   "purpose": "CRM / Marketing",
+   "from": "list",
+   "quote": "CRM / Marketing 3 1.7%",
+   "source": 1
+  },
+  {
+   "name": "Analytics / Product",
+   "purpose": "Analytics / Product",
+   "from": "list",
+   "quote": "Analytics / Product 2 1.1%",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://dev.to/alejandro_puertas_02f582e/we-tracked-177-verified-subprocessor-changes-in-15-days-17-were-aiml-vendors-1igf"
+ }
+}

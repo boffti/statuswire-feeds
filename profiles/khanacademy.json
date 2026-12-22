@@ -1,0 +1,35 @@
+{
+ "id": "khanacademy",
+ "domain": "khanacademy.org",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://khanacademy.org/",
+   "https://www.khanacademy.org/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://khanacademy.org/",
+   "https://www.khanacademy.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://khanacademy.org/",
+   "https://www.khanacademy.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://khanacademy.org/",
+   "https://www.khanacademy.org/llms.txt",
+   "https://www.khanacademy.org/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

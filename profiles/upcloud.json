@@ -1,0 +1,51 @@
+{
+ "id": "upcloud",
+ "domain": "upcloud.com",
+ "sources": [
+  {
+   "url": "https://upcloud.com/",
+   "read": "2026-12-21",
+   "sha256": "6abc861b9653a993e154960a9e1d22466b4586047176c07b5f651ae6da87e77f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Discover UpCloud's high-performance cloud infrastructure, built for developers and businesses. Get reliable, fast, and secure cloud hosting with flexible pricing, 100% uptime SLA, and 24/7 support. Start your cloud journey with UpCloud today.",
+  "quote": "Discover UpCloud's high-performance cloud infrastructure, built for developers and businesses. Get reliable, fast, and secure cloud hosting with flexible pricing, 100% uptime SLA, and 24/7 support. Start your cloud journey with UpCloud today.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Discover UpCloud's high-performance cloud infrastructure, built for developers and businesses.",
+  "quote": "Discover UpCloud's high-performance cloud infrastructure, built for developers and businesses.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://upcloud.com/",
+   "https://upcloud.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://upcloud.com/",
+   "https://upcloud.com/llms.txt",
+   "https://upcloud.com/privacy-notice/",
+   "https://upcloud.com/about/",
+   "https://upcloud.com/sitemap_index.xml",
+   "https://upcloud.com/global/sitemap_index.xml",
+   "https://upcloud.com/docs/sitemap.xml",
+   "https://upcloud.com/page-sitemap.xml",
+   "https://upcloud.com/post-sitemap1.xml",
+   "https://upcloud.com/post-sitemap2.xml",
+   "https://upcloud.com/case-study-sitemap.xml",
+   "https://upcloud.com/partner-sitemap.xml",
+   "https://upcloud.com/event-sitemap.xml",
+   "https://upcloud.com/tutorial-sitemap.xml",
+   "https://upcloud.com/author-sitemap.xml",
+   "https://upcloud.com/video-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,46 @@
+{
+ "id": "airbrake",
+ "domain": "airbrake.io",
+ "sources": [
+  {
+   "url": "https://www.airbrake.io/privacy",
+   "read": "2026-12-21",
+   "sha256": "c9113d963556feb76c9229aef6e5ea23d636ae28691c09d71efe2ad3034577d8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airbrake.io/",
+   "https://www.airbrake.io/",
+   "https://www.airbrake.io/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airbrake.io/",
+   "https://www.airbrake.io/",
+   "https://www.airbrake.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airbrake.io/",
+   "https://www.airbrake.io/",
+   "https://www.airbrake.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "For example, we use third parties such as Amazon Web Services for hosting and third parties to bill you for the Airbrake software.",
+   "source": 0
+  }
+ ],
+ "lists": {}
+}

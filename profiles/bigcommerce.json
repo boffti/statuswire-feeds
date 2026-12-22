@@ -1,0 +1,44 @@
+{
+ "id": "bigcommerce",
+ "domain": "bigcommerce.com",
+ "sources": [
+  {
+   "url": "https://www.bigcommerce.com/",
+   "read": "2026-12-21",
+   "sha256": "5ff51579d0e832a386c7e75107315eb2382aa2106b39216cd8eae3440590dd00",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Power modern buying experiences across brands, regions, and channels — all from a single, scalable foundation. Learn more.",
+  "quote": "Power modern buying experiences across brands, regions, and channels — all from a single, scalable foundation. Learn more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bigcommerce.com/",
+   "https://www.bigcommerce.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bigcommerce.com/",
+   "https://www.bigcommerce.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://bigcommerce.com/",
+   "https://www.bigcommerce.com/llms.txt",
+   "https://security.bigcommerce.com/?_ga=2.8519157.1745768724.1680545346-963162758.1680295371&_gl=1*14ficbl*_ga*OTYzMTYyNzU4LjE2ODAyOTUzNzE.*_ga_WS2VZYPC6G*MTY4MDY2NjkyNi4xMS4xLjE2ODA2NjY5NzkuNy4wLjA.https://security.bigcommerce.com/?_ga=2.8519157.1745768724.1680545346-963162758.1680295371&_gl=1*14ficbl*_ga*OTYzMTYyNzU4LjE2ODAyOTUzNzE.*_ga_WS2VZYPC6G*MTY4MDY2NjkyNi4xMS4xLjE2ODA2NjY5NzkuNy4wLjA.",
+   "https://security.bigcommerce.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://www.bigcommerce.com/company/"
+  ]
+ },
+ "lists": {
+  "trust": "https://security.bigcommerce.com/?_ga=2.8519157.1745768724.1680545346-963162758.1680295371&_gl=1*14ficbl*_ga*OTYzMTYyNzU4LjE2ODAyOTUzNzE.*_ga_WS2VZYPC6G*MTY4MDY2NjkyNi4xMS4xLjE2ODA2NjY5NzkuNy4wLjA.https://security.bigcommerce.com/?_ga=2.8519157.1745768724.1680545346-963162758.1680295371&_gl=1*14ficbl*_ga*OTYzMTYyNzU4LjE2ODAyOTUzNzE.*_ga_WS2VZYPC6G*MTY4MDY2NjkyNi4xMS4xLjE2ODA2NjY5NzkuNy4wLjA."
+ }
+}

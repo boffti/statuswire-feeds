@@ -1,0 +1,234 @@
+{
+ "id": "motion",
+ "domain": "usemotion.com",
+ "sources": [
+  {
+   "url": "https://www.usemotion.com/",
+   "read": "2026-12-21",
+   "sha256": "a78ece1f1cf3809adfd9296ba5e0f9d6cc8792c37c369d5763012a3da8473c86",
+   "how": "home"
+  },
+  {
+   "url": "https://www.usemotion.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "b4d1944e5de629afc17342b08138debb524757020aac62902eed079e96e1e333",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Motion is the #1 Rated Productivity Platform for the AI Era. AI Projects, AI Tasks, AI Calendar, AI Meetings, AI Docs, AI Notes, AI Reports, AI Workflows, and more.",
+  "quote": "Motion is the #1 Rated Productivity Platform for the AI Era. AI Projects, AI Tasks, AI Calendar, AI Meetings, AI Docs, AI Notes, AI Reports, AI Workflows, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://usemotion.com/",
+   "https://www.usemotion.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://usemotion.com/",
+   "https://www.usemotion.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amplitude",
+   "purpose": "Experimentation platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude Experimentation platform United States",
+   "source": 1
+  },
+  {
+   "name": "Bright Data",
+   "purpose": "Web scraping vendor for AI Employees",
+   "location": "United States",
+   "from": "list",
+   "quote": "Bright Data Web scraping vendor for AI Employees United States",
+   "source": 1
+  },
+  {
+   "name": "CircleCI",
+   "catalog": "circleci",
+   "purpose": "Continuous integration platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "CircleCI Continuous integration platform United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Content delivery network United States",
+   "source": 1
+  },
+  {
+   "name": "Crunchy Data",
+   "purpose": "Encrypted database",
+   "location": "United States",
+   "from": "list",
+   "quote": "Crunchy Data Encrypted database United States",
+   "source": 1
+  },
+  {
+   "name": "DataDog",
+   "catalog": "datadog",
+   "purpose": "Application monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "DataDog Application monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Expo",
+   "catalog": "expo",
+   "purpose": "Push notifications for mobile",
+   "location": "United States",
+   "from": "list",
+   "quote": "Expo Push notifications for mobile United States",
+   "source": 1
+  },
+  {
+   "name": "FiveTran",
+   "purpose": "Data synchronization",
+   "location": "United States",
+   "from": "list",
+   "quote": "FiveTran Data synchronization United States",
+   "source": 1
+  },
+  {
+   "name": "Front",
+   "catalog": "front",
+   "purpose": "Customer support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Front Customer support United States",
+   "source": 1
+  },
+  {
+   "name": "Github",
+   "catalog": "github",
+   "purpose": "Code hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Github Code hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Compute platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Platform Compute platform United States",
+   "source": 1
+  },
+  {
+   "name": "Hatchet",
+   "purpose": "Async background job processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hatchet Async background job processing United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Customer support & chat",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom Customer support & chat United States",
+   "source": 1
+  },
+  {
+   "name": "Kurrent",
+   "purpose": "Stream updates to the app",
+   "location": "United States",
+   "from": "list",
+   "quote": "Kurrent Stream updates to the app United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Internal communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Internal communication United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment processing platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment processing platform United States",
+   "source": 1
+  },
+  {
+   "name": "Temporal",
+   "catalog": "temporal",
+   "purpose": "Async background job processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Temporal Async background job processing United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Automated voice calling and SMS",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Automated voice calling and SMS United States",
+   "source": 1
+  },
+  {
+   "name": "Vanta",
+   "catalog": "vanta",
+   "purpose": "Security management platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vanta Security management platform United States",
+   "source": 1
+  },
+  {
+   "name": "Webflow",
+   "catalog": "webflow",
+   "purpose": "Website hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Webflow Website hosting United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.usemotion.com/legal/subprocessors"
+ }
+}

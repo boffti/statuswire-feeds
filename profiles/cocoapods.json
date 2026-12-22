@@ -1,0 +1,42 @@
+{
+ "id": "cocoapods",
+ "domain": "cocoapods.org",
+ "sources": [
+  {
+   "url": "https://cocoapods.org/",
+   "read": "2026-12-21",
+   "sha256": "fa32f51c0662b85093ab1d546ae67b2dabd271bb9aefbbc31faddf2f35f71f68",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The Dependency Manager for iOS & Mac projects",
+  "quote": "The Dependency Manager for iOS & Mac projects",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cocoapods.org/",
+   "https://cocoapods.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cocoapods.org/",
+   "https://cocoapods.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cocoapods.org/",
+   "https://cocoapods.org/llms.txt",
+   "https://cocoapods.org/legal",
+   "https://cocoapods.org/about",
+   "https://cocoapods.org/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

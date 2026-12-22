@@ -1,0 +1,187 @@
+{
+ "id": "nango",
+ "domain": "nango.dev",
+ "sources": [
+  {
+   "url": "https://nango.dev/",
+   "read": "2026-12-21",
+   "sha256": "d0c55b6c5e9747186e892d9936cedefdc391acaae44146ed4dcddf4dfc54b10d",
+   "how": "home"
+  },
+  {
+   "url": "https://nango.dev/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "18cc32eeed0ca741c64ca2cc5572dbd4962efae2f78d99792cae392e1b762b3f",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Nango is the tool-calling layer for AI agents, with 27,000+ tools across 1,800+ APIs.",
+  "quote": "Nango is the tool-calling layer for AI agents, with 27,000+ tools across 1,800+ APIs.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nango.dev/",
+   "https://nango.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nango.dev/",
+   "https://nango.dev/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Clickhouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "Clickhouse Logs & Metrics USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI AI model provider USA",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "from": "list",
+   "quote": "Google Email support USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Payment processing USA",
+   "source": 1
+  },
+  {
+   "name": "Posthog",
+   "catalog": "posthog",
+   "from": "list",
+   "quote": "Posthog Product analytics USA",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry Error reporting USA",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "from": "list",
+   "quote": "Mailgun Transactional emails USA",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS Cloud computing USA",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog Monitoring & alerting USA",
+   "source": 1
+  },
+  {
+   "name": "Elastic Cloud",
+   "catalog": "elastic",
+   "from": "list",
+   "quote": "Elastic Cloud Log management USA",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "from": "list",
+   "quote": "WorkOS SSO & SAML USA",
+   "source": 1
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "from": "list",
+   "quote": "Metabase Business intelligence USA",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "from": "list",
+   "quote": "Orb Billing USA",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "Hubspot CRM USA",
+   "source": 1
+  },
+  {
+   "name": "Betterstack",
+   "from": "list",
+   "quote": "Betterstack Incident management USA",
+   "source": 1
+  },
+  {
+   "name": "Resend",
+   "catalog": "resend",
+   "from": "list",
+   "quote": "Resend Marketing emails USA",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "from": "list",
+   "quote": "Retool Workflow automation USA",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "from": "list",
+   "quote": "Zapier Workflow automation USA",
+   "source": 1
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "from": "list",
+   "quote": "Plain Customer support UK",
+   "source": 1
+  },
+  {
+   "name": "GCP",
+   "from": "list",
+   "quote": "GCP Data warehousing USA",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Communication USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.nango.dev/",
+  "subprocessors": "https://nango.dev/subprocessors/"
+ }
+}

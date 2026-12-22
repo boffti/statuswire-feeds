@@ -1,0 +1,49 @@
+{
+ "id": "heroku",
+ "domain": "heroku.com",
+ "sources": [
+  {
+   "url": "https://www.heroku.com/",
+   "read": "2026-12-21",
+   "sha256": "60ecf0a62a6862c00715404dab334b1a99ff9e9a4b2b11b49e5019231211a925",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Experience fully managed app hosting that just works. Build, deploy, and scale on the battle-tested platform that defines the industry.",
+  "quote": "Experience fully managed app hosting that just works. Build, deploy, and scale on the battle-tested platform that defines the industry.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://heroku.com/",
+   "https://www.heroku.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://heroku.com/",
+   "https://www.heroku.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://heroku.com/",
+   "https://www.heroku.com/llms.txt",
+   "https://www.heroku.com/about/",
+   "https://www.heroku.com/sitemap_index.xml",
+   "https://www.heroku.com/page-sitemap.xml",
+   "https://www.heroku.com/post-sitemap.xml",
+   "https://www.heroku.com/heroku-art-sitemap.xml",
+   "https://www.heroku.com/heroku_customers-sitemap.xml",
+   "https://www.heroku.com/heroku_event-sitemap.xml",
+   "https://www.heroku.com/podcast-sitemap.xml",
+   "https://www.heroku.com/category-sitemap.xml",
+   "https://www.heroku.com/author-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

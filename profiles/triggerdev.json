@@ -1,0 +1,213 @@
+{
+ "id": "triggerdev",
+ "domain": "trigger.dev",
+ "sources": [
+  {
+   "url": "https://trigger.dev/",
+   "read": "2026-12-21",
+   "sha256": "47f070f920d5a751550aa563d674ac303b907723ea3374320b3013186c07bb00",
+   "how": "home"
+  },
+  {
+   "url": "https://trigger.dev/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "af26ce9bfaec2b4848268836ab16c8a29e72432422e41c39300fda98f79c525c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Trigger.dev is the open source platform for durable AI agents and workflows in TypeScript. Long-running tasks with retries, queues, and LLM observability.",
+  "quote": "Trigger.dev is the open source platform for durable AI agents and workflows in TypeScript. Long-running tasks with retries, queues, and LLM observability.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trigger.dev/",
+   "https://trigger.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc (USA) : Cloud computing infrastructure and services",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic PBC (USA) : Generative AI services",
+   "source": 1
+  },
+  {
+   "name": "Archil, Inc.",
+   "from": "list",
+   "quote": "Archil, Inc. (USA) : Cloud file system and storage infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Astrodon Inc.",
+   "from": "list",
+   "quote": "Astrodon Inc. (USA) : Email service provider (Loops)",
+   "source": 1
+  },
+  {
+   "name": "Attio",
+   "catalog": "attio",
+   "from": "list",
+   "quote": "Attio Limited (UK) : AI-native CRM platform",
+   "source": 1
+  },
+  {
+   "name": "Axiom",
+   "catalog": "axiom",
+   "from": "list",
+   "quote": "Axiom, Inc. (USA) : Logging and observability",
+   "source": 1
+  },
+  {
+   "name": "Bandar Systems Inc.",
+   "from": "list",
+   "quote": "Bandar Systems Inc. (USA) : Real-time data streaming and storage infrastructure (S2)",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc (USA) : CDN, security, and DNS services",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "ClickHouse, Inc. (USA) : Database provider for real-time analytics",
+   "source": 1
+  },
+  {
+   "name": "Depot",
+   "catalog": "depot",
+   "from": "list",
+   "quote": "Depot Technologies Inc. (USA) : CI/CD infrastructure and services",
+   "source": 1
+  },
+  {
+   "name": "Discord",
+   "catalog": "discord",
+   "from": "list",
+   "quote": "Discord Inc. (USA) : Communication and support services",
+   "source": 1
+  },
+  {
+   "name": "Duboce Labs, Inc.",
+   "from": "list",
+   "quote": "Duboce Labs, Inc. (USA) : Observability and monitoring (pganalyze)",
+   "source": 1
+  },
+  {
+   "name": "Functional Software",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Functional Software Inc. (USA) : Monitoring, error tracking, and debugging services (Sentry)",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc",
+   "from": "list",
+   "quote": "Google, Inc. (USA) : Email and collaboration services",
+   "source": 1
+  },
+  {
+   "name": "Granola",
+   "catalog": "granola",
+   "from": "list",
+   "quote": "Granola, Inc. (UK) : AI-powered note-taking service provider",
+   "source": 1
+  },
+  {
+   "name": "Metronome Technologies, Inc.",
+   "from": "list",
+   "quote": "Metronome Technologies, Inc. (USA) : Usage-based billing and metering platform (a Stripe company)",
+   "source": 1
+  },
+  {
+   "name": "Not Just Tickets Limited",
+   "from": "list",
+   "quote": "Not Just Tickets Limited (UK) : Communication and support services (Plain)",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, Inc. (USA) : Generative AI services",
+   "source": 1
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "PlanetScale, Inc. (USA) : Database hosting services",
+   "source": 1
+  },
+  {
+   "name": "Plus Five Five, Inc.",
+   "from": "list",
+   "quote": "Plus Five Five, Inc. (USA) : Email service providers (Resend)",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "from": "list",
+   "quote": "PostHog, Inc. (EU) : Analytics and event logging",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce, Inc. (USA) : Communication and support services (Slack)",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe, Inc. (USA) : Payments processing and subscription management",
+   "source": 1
+  },
+  {
+   "name": "Timescale, Inc.",
+   "from": "list",
+   "quote": "Timescale, Inc. (USA) : Analytics visualization services (PopSQL)",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel, Inc. (USA) : Hosting and deployment services",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "from": "list",
+   "quote": "WorkOS, Inc. (USA) : Authentication and user identity services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://trigger.dev/legal/subprocessors"
+ }
+}

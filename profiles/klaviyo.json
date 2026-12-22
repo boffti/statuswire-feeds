@@ -1,0 +1,322 @@
+{
+ "id": "klaviyo",
+ "domain": "klaviyo.com",
+ "sources": [
+  {
+   "url": "https://www.klaviyo.com/",
+   "read": "2026-12-21",
+   "sha256": "e77ecde5ae782f8bb51c66dd73ef8860bcad7ad701c97c89e2bae66517315f32",
+   "how": "home"
+  },
+  {
+   "url": "https://www.klaviyo.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "ea55c31cc825508ea01cc0a06d6e069b82d402344dbc049f3da280627884de2e",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.klaviyo.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "83ed1dfa49a7c186bcdc83bf5eb9c5deca5565625c704d6cc38b6944b437d0d0",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Klaviyo unifies AI-powered email marketing and SMS to drive growth, retention, and measurable results. Build personalized, omnichannel experiences across WhatsApp, ecommerce, and more with K:AI Agents.",
+  "quote": "Klaviyo unifies AI-powered email marketing and SMS to drive growth, retention, and measurable results. Build personalized, omnichannel experiences across WhatsApp, ecommerce, and more with K:AI Agents.",
+  "source": 0
+ },
+ "audience": {
+  "value": "This file points LLMs to the most reliable Klaviyo pages for product info, availability, pricing, developer documentation, support content, and legal/trust details.",
+  "quote": "This file points LLMs to the most reliable Klaviyo pages for product info, availability, pricing, developer documentation, support content, and legal/trust details.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://klaviyo.com/",
+   "https://www.klaviyo.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Ada Support, Inc.",
+   "purpose": "Customer Service Automation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ada Support, Inc. Customer Service Automation United States United States",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Hosting Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Hosting Provider United States United States",
+   "source": 2
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Features and Functionality; Customer Success and Support Services; Security Operations and Testing",
+   "location": "Asia Australia Europe United States",
+   "from": "list",
+   "quote": "Anthropic, PBC AI Features and Functionality; Customer Success and Support Services; Security Operations and Testing Asia Australia Europe United States United States",
+   "source": 2
+  },
+  {
+   "name": "Braintrust Data, Inc.",
+   "catalog": "braintrust",
+   "purpose": "AI Response Tracing, Monitoring and Evaluation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Braintrust Data, Inc. AI Response Tracing, Monitoring and Evaluation United States United States",
+   "source": 2
+  },
+  {
+   "name": "Chronosphere, Inc.",
+   "purpose": "Data Analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "Chronosphere, Inc. Data Analysis United States United States",
+   "source": 2
+  },
+  {
+   "name": "ClickHouse, Inc",
+   "catalog": "clickhouse",
+   "purpose": "Database and Analytics Service (Real-Time Storage, Querying, and Reporting)",
+   "location": "United States Germany¹",
+   "from": "list",
+   "quote": "ClickHouse, Inc Database and Analytics Service (Real-Time Storage, Querying, and Reporting) United States Germany¹ United States Germany²",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Web Application Firewall",
+   "location": "European Economic Area United States Other Locations as required³",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Web Application Firewall European Economic Area United States Other Locations as required³ European Economic Area United States Other Locations as required⁴",
+   "source": 2
+  },
+  {
+   "name": "Concentrix Solutions Corporation",
+   "purpose": "Customer Support",
+   "location": "Costa Rica Philippines Poland",
+   "from": "list",
+   "quote": "Concentrix Solutions Corporation Customer Support Costa Rica Philippines Poland United States",
+   "source": 2
+  },
+  {
+   "name": "Dropbox, Inc.",
+   "catalog": "dropbox",
+   "purpose": "File Hosting for Professional Services and Enablement",
+   "location": "United States India",
+   "from": "list",
+   "quote": "Dropbox, Inc. File Hosting for Professional Services and Enablement United States India United States",
+   "source": 2
+  },
+  {
+   "name": "Fireworks.ai, Inc.",
+   "purpose": "AI Features and Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fireworks.ai, Inc. AI Features and Functionality United States United States",
+   "source": 2
+  },
+  {
+   "name": "Fivetran, Inc.",
+   "catalog": "fivetran",
+   "purpose": "Automated Data Movement",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran, Inc. Automated Data Movement United States United States",
+   "source": 2
+  },
+  {
+   "name": "Functional Software, Inc. (d/b/a Sentry.io)",
+   "catalog": "sentry",
+   "purpose": "Error Logging",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. (d/b/a Sentry.io) Error Logging United States United States",
+   "source": 2
+  },
+  {
+   "name": "Glean Technologies, Inc.",
+   "purpose": "Customer Success and Support Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Glean Technologies, Inc. Customer Success and Support Services United States United States",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "AI Features and Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC AI Features and Functionality United States United States",
+   "source": 2
+  },
+  {
+   "name": "Infobip, Inc.",
+   "catalog": "infobip",
+   "purpose": "Communications Services",
+   "location": "Bosnia and Herzegovina Brazil Colombia Croatia India Indonesia Malaysia Mexico Philippines Thailand United Kingdom United States",
+   "from": "list",
+   "quote": "Infobip, Inc. Communications Services Bosnia and Herzegovina Brazil Colombia Croatia India Indonesia Malaysia Mexico Philippines Thailand United Kingdom United States United States",
+   "source": 2
+  },
+  {
+   "name": "Linear Orbit, Inc.",
+   "catalog": "linear",
+   "purpose": "Project Management and Issue Tracking",
+   "location": "United States",
+   "from": "list",
+   "quote": "Linear Orbit, Inc. Project Management and Issue Tracking United States United States",
+   "source": 2
+  },
+  {
+   "name": "Loom, Inc. (Atlassian)",
+   "catalog": "loom",
+   "purpose": "Call Recording Customer Support (Customer Optional)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Loom, Inc. (Atlassian) Call Recording Customer Support (Customer Optional) United States United States",
+   "source": 2
+  },
+  {
+   "name": "MaestroQA Inc. dba Rippit",
+   "purpose": "Customer Support Quality Assurance",
+   "location": "United States",
+   "from": "list",
+   "quote": "MaestroQA Inc. dba Rippit Customer Support Quality Assurance United States United States",
+   "source": 2
+  },
+  {
+   "name": "Mailgun Technologies, Inc. (d/b/a Sinch Email)",
+   "catalog": "mailgun",
+   "purpose": "Email Review and Analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. (d/b/a Sinch Email) Email Review and Analysis United States United States",
+   "source": 2
+  },
+  {
+   "name": "Meta, Inc.",
+   "purpose": "WhatsApp Messaging",
+   "location": "Denmark Ireland United States Singapore Sweden",
+   "from": "list",
+   "quote": "Meta, Inc. WhatsApp Messaging Denmark Ireland United States Singapore Sweden Denmark Ireland United States Singapore Sweden",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Windows Virtual Desktops Cloud Infrastructure for Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation Windows Virtual Desktops Cloud Infrastructure for Customer Support United States United States",
+   "source": 2
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI Features and Functionality; Customer Success and Support Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, LLC AI Features and Functionality; Customer Success and Support Services United States United States",
+   "source": 2
+  },
+  {
+   "name": "Pinecone Systems, Inc.",
+   "catalog": "pinecone",
+   "purpose": "Vector Database for AI Features and Functionality",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pinecone Systems, Inc. Vector Database for AI Features and Functionality United States United States",
+   "source": 2
+  },
+  {
+   "name": "Sendgrid, Inc.",
+   "purpose": "Email Delivery",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid, Inc. Email Delivery United States United States",
+   "source": 2
+  },
+  {
+   "name": "SendSafely, Inc.",
+   "purpose": "File Sharing Encryption Platform (Customer Optional)",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendSafely, Inc. File Sharing Encryption Platform (Customer Optional) United States United States",
+   "source": 2
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Slack Connect for Customer Success and Support Services; Customer-Facing Notification Integration",
+   "location": "United States⁵ Australia Brazil Canada France Germany India Japan Singapore South Korea Sweden Switzerland United Arab Emirates United Kingdom Ireland South Africa",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Slack Connect for Customer Success and Support Services; Customer-Facing Notification Integration United States⁵ Australia Brazil Canada France Germany India Japan Singapore South Korea Sweden Switzerland United Arab Emirates United Kingdom Ireland South Africa United States⁶ Australia Brazil Canada France Germany India Japan Singapore South Korea Sweden Switzerland United",
+   "source": 2
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Data Analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake, Inc. Data Analysis United States United States",
+   "source": 2
+  },
+  {
+   "name": "Splunk, Inc.",
+   "purpose": "Logging Tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Splunk, Inc. Logging Tool United States United States",
+   "source": 2
+  },
+  {
+   "name": "Statsig, Inc.",
+   "catalog": "statsig",
+   "purpose": "Product Feature Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Statsig, Inc. Product Feature Management United States United States",
+   "source": 2
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Communications Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. Communications Services United States United States",
+   "source": 2
+  },
+  {
+   "name": "Wiz, Inc.",
+   "catalog": "wiz",
+   "purpose": "Cloud Security Posture Management and Vulnerability Scanning",
+   "location": "United States Israel United Kingdom",
+   "from": "list",
+   "quote": "Wiz, Inc. Cloud Security Posture Management and Vulnerability Scanning United States Israel United Kingdom United States",
+   "source": 2
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Customer Success and Support Services",
+   "location": "Argentina Australia Brazil Canada Japan Mexico Philippines Singapore United Kingdom United States",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer Success and Support Services Argentina Australia Brazil Canada Japan Mexico Philippines Singapore United Kingdom United States United States Other Locations as Required⁷",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://www.klaviyo.com/trust",
+  "subprocessors": "https://www.klaviyo.com/legal/subprocessors"
+ }
+}

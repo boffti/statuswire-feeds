@@ -1,0 +1,235 @@
+{
+ "id": "salesloft",
+ "domain": "salesloft.com",
+ "sources": [
+  {
+   "url": "https://www.salesloft.com/",
+   "read": "2026-12-21",
+   "sha256": "43e7627a91d7a18c0e9e3d61eeb151d2d6225de60ad9cfbde8c116cae2c112d7",
+   "how": "home"
+  },
+  {
+   "url": "https://www.salesloft.com/legal/clari-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "cd0117727b9691431dee7d0aad38522f79b3ae4fbcfc963628af79d634793cf4",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Turn buyer signals into action with Salesloft's AI Predictive Revenue System. Learn how top revenue teams close deals faster and explore the platform.",
+  "quote": "Turn buyer signals into action with Salesloft's AI Predictive Revenue System. Learn how top revenue teams close deals faster and explore the platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://salesloft.com/",
+   "https://www.salesloft.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://salesloft.com/",
+   "https://www.salesloft.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Ada Chatbot",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Ada Chatbot USA Service provider AI-powered chatbot platform to deliver automated customer support, manage customer interactions, and provide self-service options",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. USA Service provider Provides cloud-based hosting, storage, and processing services. Artificial Intelligence analysis and insights",
+   "source": 1
+  },
+  {
+   "name": "Clearbit",
+   "catalog": "clearbit",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clearbit USA Service provider Data enrichment based on the contact email address; Clearbit provides further detailed information about the user (e.g. first name, last name, job title, location, etc.)",
+   "source": 1
+  },
+  {
+   "name": "Confluent Cloud Kafka",
+   "catalog": "confluent",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Confluent Cloud Kafka USA Service provider Stream processing, real-time data pipelines, and data integration at scale",
+   "source": 1
+  },
+  {
+   "name": "Courier",
+   "catalog": "courier",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Courier USA Service provider Provides Salesloft users with the ability to subscribe and receive notifications for various use cases (such as subscribing to field updates of specific opportunities of interest), with full notification configuration and management options",
+   "source": 1
+  },
+  {
+   "name": "Estuary",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Estuary USA Service provider Data integration and data change management platform that is used to bring various internal systems data to a central data repository",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data extraction and loading platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fivetran USA Data extraction and loading platform Data extraction and loading platform to transfer various data sources to a central repository",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Service Provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Cloud USA Service Provider Cloud infrastructure, Data warehouse, Speech-to-text transcription provider, Artificial Intelligence analysis and insights",
+   "source": 1
+  },
+  {
+   "name": "Gainsight, Inc.",
+   "catalog": "gainsight",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Gainsight, Inc. USA Service provider Customer health scoring to forecast churn rates and customer communicatons",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "LaunchDarkly USA Service provider Feature management for products",
+   "source": 1
+  },
+  {
+   "name": "MailChimp",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "MailChimp USA Service provider Customer communications",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Azure USA Service provider Artificial Intelligence analysis and insights",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel",
+   "catalog": "mixpanel",
+   "purpose": "Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Mixpanel USA Analytics Provides usage metrics for Salesloft application",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "MongoDB USA Service provider SaaS solution used only for cloud-based hosting and storage",
+   "source": 1
+  },
+  {
+   "name": "Okta",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Okta USA Service provider SSO/identity management",
+   "source": 1
+  },
+  {
+   "name": "1Mind",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "1Mind USA Service provider AI-powered Superhuman to deliver automated guidance, best practices and assistance",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pendo USA Service provider Pendo in-app guides allow product teams to highlight new features, drive desired behavior, and provide in-context support across all screens and devices, and personalized guidance offers users help when and where it's most needed; it simplifies the user experience and improves overall usability of a product experience and is also used to collect survey responses",
+   "source": 1
+  },
+  {
+   "name": "PubNub",
+   "catalog": "pubnub",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "PubNub USA Service provider Real-time messaging bus service; Salesloft uses PubNub to securely synchronize signals in its infrastructure backend and for secure message exchange in Clari Connect",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce USA Service provider Stores merchant contact information as well as other supporting information about the business relationship",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake USA Service provider Stores merchant contact information as well as other supporting information about the business relationship",
+   "source": 1
+  },
+  {
+   "name": "Splunk",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Splunk USA Service provider Analyzes telemetry data to increase product availability, performance and reliability",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio USA Service provider Enables SMS to customers in order to send link to download mobile app",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.salesloft.com/",
+  "subprocessors": "https://www.salesloft.com/legal/clari-subprocessors"
+ }
+}

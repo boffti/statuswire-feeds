@@ -1,0 +1,42 @@
+{
+ "id": "paperspace",
+ "domain": "paperspace.com",
+ "sources": [
+  {
+   "url": "https://www.paperspace.com/",
+   "read": "2026-12-21",
+   "sha256": "9ca9ad5fb963cd4dae6f45fc3e8389c7eb9fa258ceeab95e69993c8ab88a37f9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Accelerate AI training, power complex simulations, and render faster with NVIDIA H100 GPUs on Paperspace. Easy setup, cost-effective cloud compute.",
+  "quote": "Accelerate AI training, power complex simulations, and render faster with NVIDIA H100 GPUs on Paperspace. Easy setup, cost-effective cloud compute.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://paperspace.com/",
+   "https://www.paperspace.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://paperspace.com/",
+   "https://www.paperspace.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://paperspace.com/",
+   "https://www.paperspace.com/llms.txt",
+   "https://www.paperspace.com/legal/privacy-policy",
+   "https://www.paperspace.com/security",
+   "https://www.paperspace.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

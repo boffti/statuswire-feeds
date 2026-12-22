@@ -1,0 +1,173 @@
+{
+ "id": "showpad",
+ "domain": "showpad.com",
+ "sources": [
+  {
+   "url": "https://www.showpad.com/",
+   "read": "2026-12-21",
+   "sha256": "c858beff75de99acf3fadddf256ed51baf0acdc0dd3da60206bed08b2f1aa23e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.showpad.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "2fb2838db0c62130d7434916ca0cbb7e868826e534bbbb1ed628edd3ff60ef82",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Build predictable performance with an AI-powered sales enablement platform designed for the complex reality of field sales. Learn more!",
+  "quote": "Build predictable performance with an AI-powered sales enablement platform designed for the complex reality of field sales. Learn more!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://showpad.com/",
+   "https://www.showpad.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://showpad.com/",
+   "https://www.showpad.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Hosting services",
+   "location": "EU",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Hosting services EU",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland Ltd.",
+   "purpose": "Google fonts",
+   "location": "EU",
+   "from": "list",
+   "quote": "Google Ireland Ltd. Google fonts EU optional / feature dependent",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid Inc.",
+   "purpose": "SMTP gateway",
+   "location": "US",
+   "from": "list",
+   "quote": "Sendgrid Inc. SMTP gateway US",
+   "source": 1
+  },
+  {
+   "name": "Box Inc. / Box UK Ltd.",
+   "catalog": "box",
+   "purpose": "Boxview PDF rendering",
+   "location": "US",
+   "from": "list",
+   "quote": "Box Inc. / Box UK Ltd. Boxview PDF rendering US",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "logging & logging management",
+   "location": "US",
+   "from": "list",
+   "quote": "Datadog logging & logging management US",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "User activation",
+   "location": "US",
+   "from": "list",
+   "quote": "Pendo User activation US",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "purpose": "Reporting & analytics",
+   "location": "EU",
+   "from": "list",
+   "quote": "ClickHouse Reporting & analytics EU as of March 2025",
+   "source": 1
+  },
+  {
+   "name": "Luzmo",
+   "purpose": "Reporting & analytics",
+   "location": "EU",
+   "from": "list",
+   "quote": "Luzmo Reporting & analytics EU as of September 2025",
+   "source": 1
+  },
+  {
+   "name": "Nylas",
+   "catalog": "nylas",
+   "purpose": "Calendar integration",
+   "location": "EU",
+   "from": "list",
+   "quote": "Nylas Calendar integration EU optional / feature dependent as of March 2026",
+   "source": 1
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "purpose": "Translation and TTS",
+   "location": "EU/US",
+   "from": "list",
+   "quote": "Azure Translation and TTS EU/US optional / feature dependent as of March 2026",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs",
+   "catalog": "elevenlabs",
+   "purpose": "Translation and TTS",
+   "location": "US",
+   "from": "list",
+   "quote": "ElevenLabs Translation and TTS US optional / feature dependent as of March 2026",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Natural Language Processing (NLP)",
+   "location": "US",
+   "from": "list",
+   "quote": "OpenAI Natural Language Processing (NLP) US optional / feature dependent as of March 2026",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "Speech-To-Text / Audio intelligence",
+   "location": "US",
+   "from": "list",
+   "quote": "Deepgram Speech-To-Text / Audio intelligence US optional / feature dependent as of March 2026",
+   "source": 1
+  },
+  {
+   "name": "RevAI",
+   "purpose": "Speech-To-Text",
+   "location": "US",
+   "from": "list",
+   "quote": "RevAI Speech-To-Text US optional / feature dependent as of March 2026",
+   "source": 1
+  },
+  {
+   "name": "Heygen",
+   "catalog": "heygen",
+   "purpose": "AI video",
+   "location": "US",
+   "from": "list",
+   "quote": "Heygen AI video US optional / feature dependent as of March 2026",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.showpad.com/subprocessors"
+ }
+}

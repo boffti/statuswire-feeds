@@ -1,0 +1,47 @@
+{
+ "id": "doxyme",
+ "domain": "doxy.me",
+ "sources": [
+  {
+   "url": "https://doxy.me/site/",
+   "read": "2026-12-21",
+   "sha256": "bafb43c6122a4f8f2a115e396edc01ccefd3ebc65c14c174318808ba80886793",
+   "how": "home"
+  },
+  {
+   "url": "https://doxy.me/site/security",
+   "read": "2026-12-21",
+   "sha256": "060b49320f8d5dafaf6437eb695f24578b865ede7c7ac46ca91fee8112c17f49",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The world’s most loved telehealth solution. Sign up in less than 60 seconds to experience why more than one million providers trust us already.",
+  "quote": "The world’s most loved telehealth solution. Sign up in less than 60 seconds to experience why more than one million providers trust us already.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://doxy.me/",
+   "https://doxy.me/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://doxy.me/",
+   "https://doxy.me/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "We host our systems in secure, U.S.-based AWS data centers covered under a Business Associate Agreement (BAA).",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

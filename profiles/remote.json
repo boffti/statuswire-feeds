@@ -1,0 +1,53 @@
+{
+ "id": "remote",
+ "domain": "remote.com",
+ "sources": [
+  {
+   "url": "https://remote.com/",
+   "read": "2026-12-21",
+   "sha256": "1bc6d1176fdd3df92737a8f03ecfb6a55d047f28de8ac83ec2385d3968904228",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The intelligent infrastructure for global employment. EOR, global payroll, contractor management, and compliant payments — worldwide, on one system of record.",
+  "quote": "The intelligent infrastructure for global employment. EOR, global payroll, contractor management, and compliant payments — worldwide, on one system of record.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://remote.com/",
+   "https://remote.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://remote.com/",
+   "https://remote.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://remote.com/",
+   "https://remote.com/llms.txt",
+   "https://remote.com/policy/privacy-policy",
+   "https://remote.com/about",
+   "https://remote.com/sitemap.xml",
+   "https://remote.com/sitemap-page-1.xml",
+   "https://remote.com/sitemap-page-2.xml",
+   "https://remote.com/sitemap-page-3.xml",
+   "https://remote.com/sitemap-page-4.xml",
+   "https://remote.com/sitemap-page-5.xml",
+   "https://remote.com/sitemap-webinar-1.xml",
+   "https://remote.com/sitemap-event-1.xml",
+   "https://remote.com/sitemap-blog-post-1.xml",
+   "https://remote.com/sitemap-case-study-1.xml",
+   "https://remote.com/sitemap-blog-tag-1.xml",
+   "https://remote.com/sitemap-event-tag-1.xml"
+  ]
+ },
+ "lists": {}
+}

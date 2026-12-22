@@ -1,0 +1,50 @@
+{
+ "id": "coderabbit",
+ "domain": "coderabbit.ai",
+ "sources": [
+  {
+   "url": "https://www.coderabbit.ai/",
+   "read": "2026-12-21",
+   "sha256": "ac3562571485e32ba9de1cfa32ad43e849589f33b1b5e9587621c73a8e20d718",
+   "how": "home"
+  },
+  {
+   "url": "https://www.coderabbit.ai/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "bda7c882e53322e8abd446ea0a1051edafbc8632ed79eec1bf8936340c37c19f",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Ship more software, faster, with code you trust. Independent AI code review, PR triage, change explanations, and continuous security monitoring.",
+  "quote": "Ship more software, faster, with code you trust. Independent AI code review, PR triage, change explanations, and continuous security monitoring.",
+  "source": 0
+ },
+ "audience": {
+  "value": "It provides independent AI code review and helps teams prioritize and understand pull requests.",
+  "quote": "It provides independent AI code review and helps teams prioritize and understand pull requests.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coderabbit.ai/",
+   "https://www.coderabbit.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coderabbit.ai/",
+   "https://www.coderabbit.ai/llms.txt",
+   "https://www.coderabbit.ai/legal",
+   "https://www.coderabbit.ai/privacy-policy",
+   "https://trust.coderabbit.ai/",
+   "https://www.coderabbit.ai/about-us",
+   "https://www.coderabbit.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.coderabbit.ai/"
+ }
+}

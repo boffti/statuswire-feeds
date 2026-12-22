@@ -1,0 +1,48 @@
+{
+ "id": "northflank",
+ "domain": "northflank.com",
+ "sources": [
+  {
+   "url": "https://northflank.com/",
+   "read": "2026-12-21",
+   "sha256": "5c88dfd3d54555b96c483cc5e2a7139350135d8a1660453ca5e9448ddd612c38",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The execution layer for a world where software builds and operates itself. Run AI agents and everything they generate.",
+  "quote": "The execution layer for a world where software builds and operates itself. Run AI agents and everything they generate.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://northflank.com/",
+   "https://northflank.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://northflank.com/",
+   "https://northflank.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://northflank.com/",
+   "https://northflank.com/llms.txt",
+   "https://northflank.com/legal/privacy",
+   "https://trust.northflank.com/",
+   "https://northflank.com/security",
+   "https://northflank.com/about",
+   "https://northflank.com/sitemap_index.xml",
+   "https://northflank.com/sitemap.xml",
+   "https://northflank.com/docs/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.northflank.com/"
+ }
+}

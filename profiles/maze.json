@@ -1,0 +1,47 @@
+{
+ "id": "maze",
+ "domain": "maze.co",
+ "sources": [
+  {
+   "url": "https://maze.co/",
+   "read": "2026-12-21",
+   "sha256": "89cb51bab41d61e07db77b2aa39ed3bbd366c92b460eab6aed90efd5f2739667",
+   "how": "home"
+  },
+  {
+   "url": "https://maze.co/security/",
+   "read": "2026-12-21",
+   "sha256": "75941e0b03dc35a8c2dba82d48fdc041f18c526027d6d3b83f1cae164f0c7791",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Maze is a market and user research platform that brings recruiting, testing, and analysis together—helping teams run better research and make decisions with confidence.",
+  "quote": "Maze is a market and user research platform that brings recruiting, testing, and analysis together—helping teams run better research and make decisions with confidence.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://maze.co/",
+   "https://maze.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://maze.co/",
+   "https://maze.co/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Datacenter security All our platform infrastructure is hosted on Amazon Web services (“AWS”) facilities, within virtual private clouds “VPC” we configure and manage to safeguard against unauthorized network requests.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

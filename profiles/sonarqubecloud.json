@@ -1,0 +1,222 @@
+{
+ "id": "sonarqubecloud",
+ "domain": "sonarcloud.io",
+ "moved": "sonarsource.com",
+ "sources": [
+  {
+   "url": "https://www.sonarsource.com/products/sonarqube/cloud/",
+   "read": "2026-12-21",
+   "sha256": "dbb6966c3c98541e9fbf1576e4177a9d89cf9ce4844626ed01948a4b33871a85",
+   "how": "home"
+  },
+  {
+   "url": "https://www.sonarsource.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "42d1804f18832a78dd03a97174b292de567b0366f817cedb9c03955f7a252809",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.sonarsource.com/legal/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "cfc173e85f6e84012555d405ff0f9b528721480b2799f879161ea67d23f2a7f4",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "AI code verification and governance tools built for SaaS DevOps workflows, with zero infrastructure and automated pull request checks. Request a demo.",
+  "quote": "AI code verification and governance tools built for SaaS DevOps workflows, with zero infrastructure and automated pull request checks. Request a demo.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Sonar provides tools for developers to improve code quality and security through continuous static analysis of both human-written and AI-generated code.",
+  "quote": "Sonar provides tools for developers to improve code quality and security through continuous static analysis of both human-written and AI-generated code.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy, L-1855 Luxembourg",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy, L-1855 Luxembourg",
+   "location": "Australia, Europe, Japan, Singapore, USA",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL 38 Avenue John F. Kennedy, L-1855 Luxembourg Hosting and Cloud Infrastructure Australia, Europe, Japan, Singapore, USA",
+   "source": 2
+  },
+  {
+   "name": "Clerk, Inc. 660 King Street Unit 345 San Francisco, CA 94107 United States",
+   "catalog": "clerk",
+   "purpose": "Clerk, Inc. 660 King Street Unit 345 San Francisco, CA 94107 United States",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clerk, Inc. 660 King Street Unit 345 San Francisco, CA 94107 United States Customer Identity and Access Management USA",
+   "source": 2
+  },
+  {
+   "name": "Okta, Inc. 100 First Street, San Francisco, CA 94105, USA",
+   "purpose": "Okta, Inc. 100 First Street, San Francisco, CA 94105, USA",
+   "location": "Australia Europe USA",
+   "from": "list",
+   "quote": "Okta, Inc. 100 First Street, San Francisco, CA 94105, USA Customer Identity and Access Management Australia Europe USA",
+   "source": 2
+  },
+  {
+   "name": "SendGrid, Inc. 1801 California Street, Suite 500, Denver, CO 80202, USA",
+   "purpose": "SendGrid, Inc. 1801 California Street, Suite 500, Denver, CO 80202, USA",
+   "location": "USA",
+   "from": "list",
+   "quote": "SendGrid, Inc. 1801 California Street, Suite 500, Denver, CO 80202, USA Transactional email delivery USA",
+   "source": 2
+  },
+  {
+   "name": "Atlassian Pty Ltd c/o Atlassian, Inc., 350 Bush Street San Francisco, CA 94104, USA",
+   "catalog": "atlassian",
+   "purpose": "Jira service management commercial support via ticket system",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd c/o Atlassian, Inc., 350 Bush Street San Francisco, CA 94104, USA Jira service management commercial support via ticket system Europe",
+   "source": 2
+  },
+  {
+   "name": "Zendesk, Inc. 181 Fremont St 17 th Floor, San Francisco, CA 94105, United States",
+   "purpose": "Customer commercial support via ticket system",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Zendesk, Inc. 181 Fremont St 17 th Floor, San Francisco, CA 94105, United States Customer commercial support via ticket system Europe",
+   "source": 2
+  },
+  {
+   "name": "Zoom Video Communications, Inc. 55 Almaden Blvd San Jose, CA 95113, USA",
+   "catalog": "zoom",
+   "purpose": "Video and Audio communications",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Zoom Video Communications, Inc. 55 Almaden Blvd San Jose, CA 95113, USA Video and Audio communications Europe",
+   "source": 2
+  },
+  {
+   "name": "For Internal Operations",
+   "purpose": "Description of Processing",
+   "location": "Location",
+   "from": "list",
+   "quote": "For Internal Operations Description of Processing Location",
+   "source": 2
+  },
+  {
+   "name": "Google Ireland Limited Gordon House, Barrow Street, Dublin 4, Ireland",
+   "purpose": "Workspace cloud infrastructure for information assets",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Google Ireland Limited Gordon House, Barrow Street, Dublin 4, Ireland Workspace cloud infrastructure for information assets Europe",
+   "source": 2
+  },
+  {
+   "name": "Kaseya Limited First Floor, One Custom House Plaza, IFSC, Dublin 1, D01 C2C5, Ireland",
+   "catalog": "kaseya",
+   "purpose": "Cloud backup for Google Workspace data",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Kaseya Limited First Floor, One Custom House Plaza, IFSC, Dublin 1, D01 C2C5, Ireland Cloud backup for Google Workspace data Europe",
+   "source": 2
+  },
+  {
+   "name": "Slack Technologies Limited Salesforce Tower, 60 R801, North Dock, Dublin, Ireland",
+   "catalog": "slack",
+   "purpose": "Internal communication and collaboration tool",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Slack Technologies Limited Salesforce Tower, 60 R801, North Dock, Dublin, Ireland Internal communication and collaboration tool Europe",
+   "source": 2
+  },
+  {
+   "name": "Anthropic Ireland Ltd 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland",
+   "catalog": "anthropic",
+   "purpose": "AI models and inference services for software functionality and automated code analysis",
+   "location": "USA*",
+   "from": "list",
+   "quote": "Anthropic Ireland Ltd 6th Floor, South Bank House, Barrow Street, Dublin 4, D04 TR29, Ireland AI models and inference services for software functionality and automated code analysis USA*",
+   "source": 2
+  },
+  {
+   "name": "OpenAI Ireland Ltd 1st Floor, The Liffey Trust Centre, 117-126 Sheriff Street Upper, Dublin 1, D01 YC43, Ireland",
+   "catalog": "openai",
+   "purpose": "AI models and inference services for software functionality and automated code analysis",
+   "location": "USA, Europe*",
+   "from": "list",
+   "quote": "OpenAI Ireland Ltd 1st Floor, The Liffey Trust Centre, 117-126 Sheriff Street Upper, Dublin 1, D01 YC43, Ireland AI models and inference services for software functionality and automated code analysis USA, Europe*",
+   "source": 2
+  },
+  {
+   "name": "TypeSafe AI, Inc. 255 California St, Suite 1300, San Francisco, CA 94117, USA",
+   "purpose": "AI models and inference services for software functionality and automated code analysis",
+   "location": "USA",
+   "from": "list",
+   "quote": "TypeSafe AI, Inc. 255 California St, Suite 1300, San Francisco, CA 94117, USA AI models and inference services for software functionality and automated code analysis USA",
+   "source": 2
+  },
+  {
+   "name": "SonarSource France Sárl 80 route des Vernes, Building “Le Paon” - 2nd Floor, Pringy, FR - 74370, France",
+   "purpose": "Customer Service & Support; Configuration; Security of Services & Performance Monitoring",
+   "location": "France",
+   "from": "list",
+   "quote": "SonarSource France Sárl 80 route des Vernes, Building “Le Paon” - 2nd Floor, Pringy, FR - 74370, France Customer Service & Support; Configuration; Security of Services & Performance Monitoring France",
+   "source": 2
+  },
+  {
+   "name": "SonarSource Gmbh Suttner-Nobel- Allee 3, 44803 Bochum, Germany",
+   "purpose": "Customer Service & Support; Configuration; Security of Services & Performance Monitoring",
+   "location": "Germany",
+   "from": "list",
+   "quote": "SonarSource Gmbh Suttner-Nobel- Allee 3, 44803 Bochum, Germany Customer Service & Support; Configuration; Security of Services & Performance Monitoring Germany",
+   "source": 2
+  },
+  {
+   "name": "SonarSource Ireland Limited 9 Clare Street, Dublin 2, D02 HH30, Ireland",
+   "purpose": "Customer Service & Support; Configuration; Security of Services & Performance Monitoring",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "SonarSource Ireland Limited 9 Clare Street, Dublin 2, D02 HH30, Ireland Customer Service & Support; Configuration; Security of Services & Performance Monitoring Ireland",
+   "source": 2
+  },
+  {
+   "name": "SonarSource Japan KK Otemachi Building Spaces 1-6-1 Otemachi, Chiyoda- ku, Tokyo 100-0004, Japan",
+   "purpose": "Customer Service & Support; Configuration; Security of Services & Performance Monitoring",
+   "location": "Japan",
+   "from": "list",
+   "quote": "SonarSource Japan KK Otemachi Building Spaces 1-6-1 Otemachi, Chiyoda- ku, Tokyo 100-0004, Japan Customer Service & Support; Configuration; Security of Services & Performance Monitoring Japan",
+   "source": 2
+  },
+  {
+   "name": "SonarSource PTE, LTD. 7 Straits View #19-05, Marina One East Tower, 018936, Singapore",
+   "purpose": "Customer Service & Support; Configuration; Security of Services & Performance Monitoring",
+   "location": "Singapore",
+   "from": "list",
+   "quote": "SonarSource PTE, LTD. 7 Straits View #19-05, Marina One East Tower, 018936, Singapore Customer Service & Support; Configuration; Security of Services & Performance Monitoring Singapore",
+   "source": 2
+  },
+  {
+   "name": "SonarSource UK LTD 10 Queen Street Place, London EC4R 1AG, United Kingdom",
+   "purpose": "Customer Service & Support; Configuration; Security of Services & Performance Monitoring",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "SonarSource UK LTD 10 Queen Street Place, London EC4R 1AG, United Kingdom Customer Service & Support; Configuration; Security of Services & Performance Monitoring United Kingdom",
+   "source": 2
+  },
+  {
+   "name": "SonarSource US, Inc. 206 E. 9th St., Ste. 1800, Austin, TX 78701, USA",
+   "purpose": "Customer Service & Support; Configuration; Security of Services & Performance Monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "SonarSource US, Inc. 206 E. 9th St., Ste. 1800, Austin, TX 78701, USA Customer Service & Support; Configuration; Security of Services & Performance Monitoring USA",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://www.sonarsource.com/trust-center/",
+  "subprocessors": "https://www.sonarsource.com/legal/sub-processors/"
+ }
+}

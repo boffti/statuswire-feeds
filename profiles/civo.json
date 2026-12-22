@@ -1,0 +1,46 @@
+{
+ "id": "civo",
+ "domain": "civo.com",
+ "sources": [
+  {
+   "url": "https://www.civo.com/",
+   "read": "2026-12-21",
+   "sha256": "fe77625c2954f8d3a9cc3e3326342947b0094033cdfe8788869bc43c26e4af6f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Civo is the Sovereign Cloud and AI platform that frees you to build without limits. Discover our cloud solutions for public, private, and AI workloads.",
+  "quote": "Civo is the Sovereign Cloud and AI platform that frees you to build without limits. Discover our cloud solutions for public, private, and AI workloads.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://civo.com/",
+   "https://www.civo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://civo.com/",
+   "https://www.civo.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://civo.com/",
+   "https://www.civo.com/llms.txt",
+   "https://www.civo.com/legal",
+   "https://www.civo.com/legal/privacy",
+   "https://trust.civo.com/",
+   "https://www.civo.com/about",
+   "https://www.civo.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.civo.com/"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "portkey",
+ "domain": "portkey.ai",
+ "sources": [
+  {
+   "url": "https://portkey.ai/",
+   "read": "2026-12-21",
+   "sha256": "06405971884234d112e5b08bf33fd5852fcad3b9334ae5a14aa3fde62dd7e628",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Democratize and productionize Gen AI across your entire org with Portkey's suite of AI gateway, observability, guardrails, and prompt management modules.",
+  "quote": "Democratize and productionize Gen AI across your entire org with Portkey's suite of AI gateway, observability, guardrails, and prompt management modules.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://portkey.ai/",
+   "https://portkey.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://portkey.ai/",
+   "https://portkey.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://portkey.ai/",
+   "https://portkey.ai/llms.txt",
+   "https://portkey.ai/dpa",
+   "https://portkey.ai/privacy-policy",
+   "https://portkey.ai/sitemap.xml",
+   "https://portkey.ai/sub-processor"
+  ]
+ },
+ "lists": {}
+}

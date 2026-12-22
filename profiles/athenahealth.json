@@ -1,0 +1,40 @@
+{
+ "id": "athenahealth",
+ "domain": "athenahealth.com",
+ "sources": [
+  {
+   "url": "https://www.athenahealth.com/",
+   "read": "2026-12-21",
+   "sha256": "a57ab7a4deaff83774d7e80484123ec1790b598646aa91ee2b5aaa790245a95d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Join 170K+ clinicians on the largest connected network in healthcare. Find out about our mission to cure complexity and connect the healthcare ecosystem.",
+  "quote": "Join 170K+ clinicians on the largest connected network in healthcare. Find out about our mission to cure complexity and connect the healthcare ecosystem.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://athenahealth.com/",
+   "https://www.athenahealth.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://athenahealth.com/",
+   "https://www.athenahealth.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://athenahealth.com/",
+   "https://www.athenahealth.com/llms.txt",
+   "https://www.athenahealth.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

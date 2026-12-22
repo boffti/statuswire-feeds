@@ -1,0 +1,83 @@
+{
+ "id": "ably",
+ "domain": "ably.com",
+ "sources": [
+  {
+   "url": "https://ably.com/",
+   "read": "2026-12-21",
+   "sha256": "5a89ca85a7816497688425883bf26684f1bb5485c3c16051e84b36a044c488d3",
+   "how": "home"
+  },
+  {
+   "url": "https://ably.com/legals/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "f3edd03f36303416b3082c96f8355996c86c6cc7dc4c4e088f809c9821296577",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Ably is the realtime platform for AI streaming, chat, collaboration, and live data. 1B+ devices a month and no global outage since 2019. Start free.",
+  "quote": "Ably is the realtime platform for AI streaming, chat, collaboration, and live data. 1B+ devices a month and no global outage since 2019. Start free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ably.com/",
+   "https://ably.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ably.com/",
+   "https://ably.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. https://aws.amazon.com/",
+   "source": 1
+  },
+  {
+   "name": "Apple, Inc.",
+   "from": "list",
+   "quote": "Apple, Inc. https://www.apple.com/",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Google LLC. https://www.google.com/",
+   "source": 1
+  },
+  {
+   "name": "Firebase",
+   "catalog": "firebase",
+   "from": "list",
+   "quote": "Firebase Cloud Messaging (FCM)",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake, Inc. https://snowflake.com",
+   "source": 1
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "from": "list",
+   "quote": "Metabase, Inc. https://metabase.com",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://security.ably.com/",
+  "subprocessors": "https://ably.com/legals/sub-processors"
+ }
+}

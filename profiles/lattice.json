@@ -1,0 +1,67 @@
+{
+ "id": "lattice",
+ "domain": "lattice.com",
+ "sources": [
+  {
+   "url": "https://lattice.com/",
+   "read": "2026-12-21",
+   "sha256": "35e3377b328d45d4ba0cd99d4867225e69952914b68c418a405e82ba9064ef53",
+   "how": "home"
+  },
+  {
+   "url": "https://lattice.com/trust/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "0d233f1d933b94a3a893a3f4346c818120a3d4f66699aed0cdf1592f989694c8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Join 5,000+ forward-thinking teams using Lattice’s HR and AI tools to manage people and performance — all on one trusted platform.",
+  "quote": "Join 5,000+ forward-thinking teams using Lattice’s HR and AI tools to manage people and performance — all on one trusted platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lattice.com/",
+   "https://lattice.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Hyperdoc, Inc.",
+   "from": "list",
+   "quote": "Hyperdoc, Inc. (Recall.ai)",
+   "source": 1
+  },
+  {
+   "name": "LangSmith",
+   "catalog": "langsmith",
+   "from": "list",
+   "quote": "LangChain, Inc. (LangSmith)",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI Services provided: AI models in support of Lattice’s AI-powered features",
+   "source": 1
+  },
+  {
+   "name": "ORY Corp.",
+   "from": "list",
+   "quote": "ORY Corp. Services provided: Authentication management (specifically for customers using Lattice MCP only)",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trustcenter.lattice.com/",
+  "subprocessors": "https://lattice.com/trust/subprocessors"
+ }
+}
