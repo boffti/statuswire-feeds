@@ -7048,15 +7048,6 @@
   "health": true
  },
  {
-  "id": "continue",
-  "name": "Continue",
-  "category": "Dev tools",
-  "domain": "continue.dev",
-  "url": "https://status.continue.dev/feed",
-  "page": "https://status.continue.dev",
-  "relay": true
- },
- {
   "id": "contrastsecurity",
   "name": "Contrast Security",
   "category": "Security",

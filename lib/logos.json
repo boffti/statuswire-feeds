@@ -1042,12 +1042,6 @@
   "sha": "048fa339434c8f3a498160da3d7803451a5e07925398fcfbd83cdddef0115ef6",
   "tone": "mixed"
  },
- "continue": {
-  "ext": "png",
-  "url": "https://continue.dev/icon-192.png",
-  "sha": "6d00ff2e78008037f53eb49439aae347350e93d93a0732d4ef52acd6bd1f86ed",
-  "tone": "dark"
- },
  "contrastsecurity": {
   "ext": "png",
   "url": "https://contrastsecurity.com/favicon.ico",
