@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { build, type Dependencies, PROVIDERS, problems } from "./dependencies.ts";
 import type { Profile } from "./profile.ts";
-import { read, render } from "../scripts/dependencies.ts";
+import { CATALOG, read, render } from "../scripts/dependencies.ts";
 
 const src = (url: string, read = "2026-12-21") => ({ url, read, sha256: "0".repeat(64), how: "link" as const });
 const acme: Profile = {
@@ -45,11 +45,24 @@ assert.match(problems(one({ says: "Runs everything on AWS" }), known).join("\n")
 assert.match(problems(one({ vendor: "nobody" }), known).join("\n"), /profiles\/nobody\.json/);
 assert.match(problems({ v: 1, providers: { slack: [] } }, known).join("\n"), /slack: not a provider/);
 
+// The vendor graph covers any catalogue vendor and leaves out one nobody lists.
+const graph = build([acme], ["aws", "cloudflare", "slack", "zoom"]);
+assert.deepEqual(Object.keys(graph.providers), ["aws", "cloudflare", "slack"]);
+assert.deepEqual(graph.providers.slack, [{ vendor: "acme", source: "list", url: "https://acme.com/subprocessors", checked: "2026-12-21", says: "Chat" }]);
+assert.deepEqual(problems(graph, known, ["aws", "cloudflare", "slack"]), []);
+assert.match(problems(graph, known, ["aws", "cloudflare"]).join("\n"), /slack: not a provider/);
+
 // The committed map is what profiles/ gives, and every link in it passes.
 const profiles = read();
 const committed = readFileSync("lib/dependencies.json", "utf8");
 assert.equal(committed, render(profiles), "lib/dependencies.json is out of date: run pnpm dependencies");
 const bad = problems(JSON.parse(committed) as Dependencies, new Map(profiles.map((p) => [p.id, p])));
 assert.deepEqual(bad, [], bad.slice(0, 20).join("\n"));
+
+// So is the committed graph, over the whole catalogue.
+const committedGraph = readFileSync("lib/graph.json", "utf8");
+assert.equal(committedGraph, render(profiles, CATALOG), "lib/graph.json is out of date: run pnpm dependencies");
+const badGraph = problems(JSON.parse(committedGraph) as Dependencies, new Map(profiles.map((p) => [p.id, p])), CATALOG);
+assert.deepEqual(badGraph, [], badGraph.slice(0, 20).join("\n"));
 
 console.log("dependencies: all checks passed");

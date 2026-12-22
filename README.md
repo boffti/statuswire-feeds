@@ -33,6 +33,7 @@ statuswire-feeds solves it once, in the open. Each vendor gets a small adapter. 
 | `/v1/vendors/<id>.json` | One vendor in full: its state and about 30 days of incidents, each with its updates |
 | `/v1/health.json` | How well each vendor's status page is being read: working, failing or stale, why the last read failed, when the last failure was, and the share of the last 7 days the page could be read. Built from the reader's own state log on request. Limits below |
 | `/v1/dependencies.json` | The dependency map: for AWS, Azure, Google Cloud, Cloudflare, Fastly and Akamai, each catalogue vendor whose own subprocessor list (or own sentence about hosting) names it, with the address that says so, the day it was read, the kind of source (`list` beats `prose`) and the vendor's own words. Built from `profiles/`, deployed with the code. See [Dependency map](#dependency-map) |
+| `/v1/graph.json` | The vendor graph: the same, for every catalogue vendor that any vendor's profile names, not only six providers. A provider nobody lists is left out. What the dashboard's map draws. See [Dependency map](#dependency-map) |
 | `/v1/badge/<id>.svg` | A small status badge for one vendor, drawn from `/v1/current.json`: a rounded pill with the vendor's logo, its name, a coloured dot and one word, "Operational", "Incident", "Maintenance" or "Unknown". "Unknown" when the vendor has never been read or its last read failed. An id not in the catalogue gets a "statuswire" badge saying "Unknown", with status 404. Options below. |
 | `/v1/logo/<id>` | The vendor's logo: a square PNG (128 pixels, or 64 where the site only had a small icon) or a small SVG. `404` for a vendor without one. |
 | `/v1/alerts` | Webhook alerts: a Slack, Discord or any HTTPS webhook address gets a message when a vendor it picked opens, updates or resolves an incident. No account. Off unless the copy has an `ALERTS_KEY` secret. See [Webhook alerts](#webhook-alerts) |
@@ -348,7 +349,9 @@ The badge carries its logo inside the SVG, so it uses small copies kept in `logo
 { "v": 1, "providers": { "aws": [{ "vendor": "calcom", "source": "list", "url": "https://cal.com/…", "checked": "2026-12-21", "says": "Database, object storage …" }] } }
 ```
 
-A link says the vendor lists the provider; it says nothing about which region or product, or about any incident. Rebuild it after `pnpm profiles` with `pnpm dependencies`; `pnpm check` fails when it is out of date, and for a link with no source address, no date, an unknown kind, or words that are not a row of that vendor's profile.
+`lib/graph.json`, served as `/v1/graph.json`, has the same shape and rules for every catalogue vendor any profile names (Stripe, OpenAI, Slack and so on), leaving out vendors nobody lists.
+
+A link says the vendor lists the provider; it says nothing about which region or product, or about any incident. Rebuild both after `pnpm profiles` with `pnpm dependencies`; `pnpm check` fails when either is out of date, and for a link with no source address, no date, an unknown kind, or words that are not a row of that vendor's profile.
 
 ## Vendor profiles
 

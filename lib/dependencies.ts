@@ -15,9 +15,11 @@ export type Dependencies = { v: 1; providers: Record<string, Link[]> };
 // The vendor's own words for a row: its purpose cell where the list has one, else the row as quoted.
 const says = (r: Provider) => r.purpose ?? r.quote;
 
-/** One link per vendor and provider, the strongest source first and, within one kind, the first row on the page. */
-export function build(profiles: Profile[]): Dependencies {
-  const providers: Record<string, Link[]> = Object.fromEntries(PROVIDERS.map((p) => [p, []]));
+/** One link per vendor and provider, the strongest source first and, within one kind, the first row on the page.
+ * `targets`: the providers covered; the whole catalogue gives the vendor graph (/v1/graph.json), where a provider
+ * no vendor lists is left out. */
+export function build(profiles: Profile[], targets: readonly string[] = PROVIDERS): Dependencies {
+  const providers: Record<string, Link[]> = Object.fromEntries(targets.map((p) => [p, []]));
   for (const p of [...profiles].sort((a, b) => a.id.localeCompare(b.id))) {
     const rows: Provider[] = Array.isArray(p.providers) ? p.providers : [];
     for (const kind of KINDS)
@@ -28,16 +30,17 @@ export function build(profiles: Profile[]): Dependencies {
         providers[to].push({ vendor: p.id, source: kind, url: s.url, checked: s.read, says: says(r) });
       }
   }
+  if (targets !== PROVIDERS) for (const [p, l] of Object.entries(providers)) if (!l.length) delete providers[p];
   return { v: 1, providers };
 }
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 /** What is wrong with the map; empty when nothing. Every link needs a source address, a checked day, a known kind, and
  * words that are a row of that vendor's profile read from that address. */
-export function problems(deps: Dependencies, profiles: Map<string, Profile>): string[] {
+export function problems(deps: Dependencies, profiles: Map<string, Profile>, targets: readonly string[] = PROVIDERS): string[] {
   const bad: string[] = [];
   for (const [provider, links] of Object.entries(deps.providers)) {
-    if (!(PROVIDERS as readonly string[]).includes(provider)) bad.push(`${provider}: not a provider the map covers`);
+    if (!targets.includes(provider)) bad.push(`${provider}: not a provider the map covers`);
     for (const l of links) {
       const at = `${provider} <- ${l.vendor}`;
       if (!(KINDS as readonly string[]).includes(l.source)) bad.push(`${at}: source "${l.source}" is not known`);

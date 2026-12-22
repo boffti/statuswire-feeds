@@ -8,6 +8,7 @@ import NUMBERS from "../lib/numbers.json" with { type: "json" };
 import { badge, badgeState, base64, type Logo, type Look, look, lookQuery, pill } from "../lib/badge.ts";
 import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
 import DEPENDENCIES from "../lib/dependencies.json" with { type: "json" };
+import GRAPH from "../lib/graph.json" with { type: "json" };
 import { createMcpHandler, originValidationResponse } from "@modelcontextprotocol/server";
 import { mcpServer, type Current } from "../lib/mcp.ts";
 import { counter } from "./counts.ts";
@@ -75,6 +76,8 @@ const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, categor
 // The dependency map (lib/dependencies.ts): which vendor lists which cloud or CDN provider, each link with its source.
 // Built from profiles/ by a maintainer and deployed with the code, so it costs no storage read.
 const DEPS = JSON.stringify(DEPENDENCIES);
+// The same for every catalogue vendor any vendor lists: the vendor graph the dashboard's map draws.
+const GRAPH_JSON = JSON.stringify(GRAPH);
 
 // One vendor's state and recent history, built from the database: /v1/vendors/<id>.json and the MCP's vendor_history.
 async function vendorDetail(env: Bindings, id: string) {
@@ -187,6 +190,7 @@ export default {
     if (url.search !== query) return new Response(null, { status: 308, headers: { ...PUBLIC, location: `/${path}${query}` } });
     if (path === "v1/vendors.json") return json(VENDORS);
     if (path === "v1/dependencies.json") return json(DEPS);
+    if (path === "v1/graph.json") return json(GRAPH_JSON);
     // A vendor's logo, from the files deployed with this code: no storage read, so not counted against the limit.
     // A vendor without one (or an id the catalogue does not know) gets a 404 the browser may keep an hour.
     const logo = /^v1\/logo\/([a-z0-9-]+)$/.exec(path)?.[1];
@@ -236,6 +240,6 @@ export default {
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/dependencies.json, /v1/badge/<id>.svg, /v1/logo/<id>, webhook alerts at /v1/alerts, or the MCP server at /mcp", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/dependencies.json, /v1/graph.json, /v1/badge/<id>.svg, /v1/logo/<id>, webhook alerts at /v1/alerts, or the MCP server at /mcp", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;

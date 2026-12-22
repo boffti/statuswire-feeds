@@ -143,6 +143,7 @@ const event = (db: DatabaseSync) =>
   const first = await run({ DATA_DIR: data }, async (port) => {
     assert.equal((await http(port, "/v1/vendors.json")).status, 200);
     assert.equal((await http(port, "/v1/dependencies.json")).status, 200);
+    assert.equal((await http(port, "/v1/graph.json")).status, 200);
     assert.equal((await http(port, "/v1/current.json")).status, 503);
     assert.equal((await http(port, "/v1/logo/github")).headers.get("content-type"), "image/png");
     const head = await http(port, "/v1/vendors.json", { method: "HEAD" });

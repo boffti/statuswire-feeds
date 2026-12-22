@@ -21,6 +21,8 @@ assert.deepEqual([snap.status, await snap.text(), snap.headers.get("content-type
 const deps = (await (await ask("/v1/dependencies.json", bucket())).json()) as { v: number; providers: Record<string, { vendor: string; url: string; checked: string }[]> };
 assert.equal(deps.v, 1);
 assert.ok(deps.providers.aws.length > 0 && Object.values(deps.providers).flat().every((l) => l.url && l.checked));
+const graph = (await (await ask("/v1/graph.json", bucket())).json()) as typeof deps;
+assert.ok(graph.v === 1 && graph.providers.stripe.length > 0 && Object.values(graph.providers).flat().every((l) => l.url && l.checked));
 const list = (await (await ask("/v1/vendors.json", bucket())).json()) as { v: number; vendors: Record<string, unknown>[] };
 assert.ok(list.v === 1 && list.vendors.length > 300);
 assert.deepEqual([...new Set(list.vendors.flatMap(Object.keys))].sort(), ["category", "domain", "id", "logo", "name", "number", "page"]); // where to look, not how we read it
