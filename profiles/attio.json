@@ -1,0 +1,48 @@
+{
+ "id": "attio",
+ "domain": "attio.com",
+ "sources": [
+  {
+   "url": "https://attio.com/",
+   "read": "2026-12-21",
+   "sha256": "21498eb4d8b5acf52047fb393b08278eab8b4820b59bd2ab939b6238c5b27ea4",
+   "how": "home"
+  },
+  {
+   "url": "https://attio.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "fbfce86a5715c7fc29e74b7484a11e0c621a5361b027a7fbabd4e2cd1c3af963",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "The system for revenue teams to build pipeline, accelerate deals, and grow accounts around the clock.",
+  "quote": "The system for revenue teams to build pipeline, accelerate deals, and grow accounts around the clock.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Attio is an AI-native CRM platform built for startups and builders, that lets startup teams unify customer data, automate workflows and build custom solutions to improve their operations.",
+  "quote": "Attio is an AI-native CRM platform built for startups and builders, that lets startup teams unify customer data, automate workflows and build custom solutions to improve their operations.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://attio.com/",
+   "https://attio.com/llms.txt",
+   "https://attio.com/legal/privacy",
+   "https://trust.attio.com/",
+   "https://attio.com/about",
+   "https://attio.com/sitemap.xml",
+   "https://attio.com/f/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.attio.com/"
+ }
+}

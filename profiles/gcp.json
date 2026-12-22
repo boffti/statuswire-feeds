@@ -1,0 +1,953 @@
+{
+ "id": "gcp",
+ "domain": "cloud.google.com",
+ "sources": [
+  {
+   "url": "https://cloud.google.com/",
+   "read": "2026-12-21",
+   "sha256": "c6cc5105965b13a55dcbdbe1cd98bfc63deed23d87f2a456b9beefdb194fc43a",
+   "how": "home"
+  },
+  {
+   "url": "https://cloud.google.com/terms/subprocessors/index-20220505",
+   "read": "2026-12-21",
+   "sha256": "7a5c50e3d615e614f71c548e5653f123c551ef119449e0a5a9e797332d5b0120",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Meet your business challenges head on with AI and cloud computing services from Google, including security, data management, and hybrid & multi-cloud.",
+  "quote": "Meet your business challenges head on with AI and cloud computing services from Google, including security, data management, and hybrid & multi-cloud.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloud.google.com/",
+   "https://cloud.google.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloud.google.com/",
+   "https://cloud.google.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Accenture International Limited",
+   "purpose": "Firebase Services, Firestore",
+   "location": "All",
+   "from": "list",
+   "quote": "Accenture International Limited Firebase Services, Firestore All Technical Support Philippines and United States of America 1 Grand Canal Square, Grand Canal Harbour, Dublin 2, D02 P820 Ireland 620139 Accenture plc",
+   "source": 1
+  },
+  {
+   "name": "Appen Butler Hill Inc.",
+   "purpose": "Speech-to-Text",
+   "location": "All",
+   "from": "list",
+   "quote": "Appen Butler Hill Inc. Speech-to-Text All Voice Transcription Australia and Philippines 12131 113th Ave NE Suite #100 Kirkland, WA 98034-6944 United States of America 35-2238395 (Tax ID) Appen Butler Hill Pty Ltd",
+   "source": 1
+  },
+  {
+   "name": "CallPoint New Europe EAD d/b/a Telus International Europe",
+   "purpose": "All Google Cloud Platform Services Speech-to-Text",
+   "location": "All",
+   "from": "list",
+   "quote": "CallPoint New Europe EAD d/b/a Telus International Europe All Google Cloud Platform Services Speech-to-Text All Technical Support Voice Transcription Bulgaria 1000 Sofia, Triaditsa district, 1 Alabin Str., TELUS Tower Bulgaria Bulgaria 175138361 TELUS International (U.K.) Ltd.",
+   "source": 1
+  },
+  {
+   "name": "Canonical Group Limited",
+   "purpose": "Anthos",
+   "location": "All",
+   "from": "list",
+   "quote": "Canonical Group Limited Anthos All Technical Support Brazil, Canada, Japan, Isle of Man, United Kingdom, United States of America, Taiwan 5 New Street Square, London, EC4A 3TW United Kingdom 06870835 Canonical Limited",
+   "source": 1
+  },
+  {
+   "name": "Cognizant Worldwide Limited",
+   "purpose": "All Google Cloud Platform Services Talent Solution, Retail Search",
+   "location": "All",
+   "from": "list",
+   "quote": "Cognizant Worldwide Limited All Google Cloud Platform Services Talent Solution, Retail Search All Technical Support Data Labeling Argentina, India and Ireland India 1 Kingdom Street, Paddington Central, London, W2 6BD United Kingdom 7195160 Cognizant Technology Solutions Corporation",
+   "source": 1
+  },
+  {
+   "name": "CData Software, Inc.",
+   "purpose": "Apigee",
+   "location": "All",
+   "from": "list",
+   "quote": "CData Software, Inc. Apigee All Technical Support India and United States of America 101 Europa Drive, Suite 110 Chapel Hill, NC 27517 United States of America 47-1860136 (Tax ID) N/A",
+   "source": 1
+  },
+  {
+   "name": "EPAM Systems, Inc.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "EPAM Systems, Inc. All Google Cloud Platform Services All Technical Support Australia, Mexico, Poland, Switzerland and United States of America 41 University Dr #202, Newtown, PA 18940 United States of America 3604150 N/A",
+   "source": 1
+  },
+  {
+   "name": "EPAM Systems Japan G.K.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "EPAM Systems Japan G.K. All Google Cloud Platform Services All Technical Support Japan Roppongi Denki Building 7F, 6-1-20 Roppongi, Minato-Ku, Tokyo 106-0032 Japan Japan 0104-03-018863 EPAM Systems, Inc.",
+   "source": 1
+  },
+  {
+   "name": "GlobalLogic Technologies Private Limited (formerly listed as GlobalLogic Technologies Limited)",
+   "purpose": "AI Platform Data Labeling, Human-in-the-Loop AI",
+   "location": "All",
+   "from": "list",
+   "quote": "GlobalLogic Technologies Private Limited (formerly listed as GlobalLogic Technologies Limited) AI Platform Data Labeling, Human-in-the-Loop AI All Data Labeling India 6th floor, Block 1, DLF Cyber city, Hyderabad, Telangana 500019, India India U72200TG2006PTC067980 GlobalLogic Inc.",
+   "source": 1
+  },
+  {
+   "name": "GlobalLogic Inc.",
+   "purpose": "AI Platform Data Labeling, Human-in-the-Loop AI",
+   "location": "All",
+   "from": "list",
+   "quote": "GlobalLogic Inc. AI Platform Data Labeling, Human-in-the-Loop AI All Data Labeling Poland and United States of America 1741 Technology Drive, Suite 400, San Jose, CA 95110 United States of America 54-1986789 (Tax ID) GlobalLogic Holdings Inc.",
+   "source": 1
+  },
+  {
+   "name": "HCL America Inc.",
+   "purpose": "Transfer Appliance Document AI",
+   "location": "All",
+   "from": "list",
+   "quote": "HCL America Inc. Transfer Appliance Document AI All Technical Support Technical Support, Data Labeling Poland and United States of America United States of America 330 Potrero Avenue Sunnyvale, California, 94085-4113 United States of America 77-0205035 (Tax ID) HCL Technologies Limited",
+   "source": 1
+  },
+  {
+   "name": "HCL Technologies Corporate Services Limited",
+   "purpose": "Document AI",
+   "location": "All",
+   "from": "list",
+   "quote": "HCL Technologies Corporate Services Limited Document AI All Technical Support, Data Labeling India Axon Centre, Church Road, Egham, United Kingdom TW20 9QB United Kingdom 11234311 HCL Technologies Limited",
+   "source": 1
+  },
+  {
+   "name": "Infosys Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Infosys Limited All Google Cloud Platform Services All Technical Support India, Japan, Mexico and United States of America 2400 N Glenville Dr Suite C150 Richardson TX 75082 United States United States of America 58-1760235 (Tax ID) Infosys Limited",
+   "source": 1
+  },
+  {
+   "name": "Linguistix Tank Inc.",
+   "purpose": "Speech-to-Text",
+   "location": "All",
+   "from": "list",
+   "quote": "Linguistix Tank Inc. Speech-to-Text All Voice Transcription Canada 4312 Village Centre Court, Mississauga, Ontario, Canada, L4Z 1S2 Canada 807066576 N/A",
+   "source": 1
+  },
+  {
+   "name": "Productive Playhouse, Inc.",
+   "purpose": "Speech-to-Text",
+   "location": "All",
+   "from": "list",
+   "quote": "Productive Playhouse, Inc. Speech-to-Text All Voice Transcription India, Thailand and United States of America Productive Playhouse, Inc., 25231 Paseo de Alicia, Suite 205, Laguna Hills, CA 92653 United States of America C3185390 N/A",
+   "source": 1
+  },
+  {
+   "name": "PVP Inc",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "PVP Inc All Google Cloud Platform Services All Technical Support Japan Shibadaimon 1F, 2-1-16.Shibadaimon, Minato-ku, Tokyo, 105-0012, Japan Japan 0118-01-025525 N/A",
+   "source": 1
+  },
+  {
+   "name": "Sigma Technologies SLU",
+   "catalog": "sigma",
+   "purpose": "Speech-to-Text",
+   "location": "All",
+   "from": "list",
+   "quote": "Sigma Technologies SLU Speech-to-Text All Voice Transcription Spain Avenida de Burgos, 114; First floor; 28050 - Madrid Spain B85405702 (Tax ID) Sigma.AI LLC (formerly known as Sigma Technologies Global LLC)",
+   "source": 1
+  },
+  {
+   "name": "Simba Technologies Incorporated",
+   "purpose": "BigQuery",
+   "location": "All",
+   "from": "list",
+   "quote": "Simba Technologies Incorporated BigQuery All Technical Support Canada 938 West 8th Ave, Vancouver, BC, V5Z 1E5 Canada BC1085262 Magnitude Software",
+   "source": 1
+  },
+  {
+   "name": "Sutherland Global Services Bulgaria EOOD",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Sutherland Global Services Bulgaria EOOD All Google Cloud Platform Services All Technical Support Bulgaria 82, Patriarch Evtimii Blvd. 82, fl.1, Sofia 164 Bulgaria 200182310 SGS Cayman, L.P.",
+   "source": 1
+  },
+  {
+   "name": "Sutherland Global Services Inc.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Sutherland Global Services Inc. All Google Cloud Platform Services All Technical Support Mexico 1160 Pittsford Victor Rd, Pittsford, New York 14534 United States of America 16-1287080 (Tax ID) Sutherland Global Holdings Inc.",
+   "source": 1
+  },
+  {
+   "name": "Taos Mountain LLC, an IBM Company (formerly listed as Taos Mountain, LLC)",
+   "purpose": "Transfer Appliance",
+   "location": "All",
+   "from": "list",
+   "quote": "Taos Mountain LLC, an IBM Company (formerly listed as Taos Mountain, LLC) Transfer Appliance All Technical Support United States of America 121 Daggett Dr., San Jose, CA, 95134 United States of America 77-0441371 (Tax ID) IBM Corp.",
+   "source": 1
+  },
+  {
+   "name": "Teleperformance Global Services Private Limited",
+   "purpose": "AI Platform Data Labeling",
+   "location": "All",
+   "from": "list",
+   "quote": "Teleperformance Global Services Private Limited AI Platform Data Labeling All Data Labeling India Teleperformance Towers, Plot CST No. 1406 - A / 28, Mindspace, Goregaon (West), Mumbai – 400104, Maharashtra, India. India U72900MH2001PTC232120 Dutch Contact Centers (DCC) B.V.",
+   "source": 1
+  },
+  {
+   "name": "TELUS International AI Inc. (formerly listed as Lionbridge Global Sourcing Solutions, Inc.",
+   "purpose": "Speech-to-Text",
+   "location": "All",
+   "from": "list",
+   "quote": "TELUS International AI Inc. (formerly listed as Lionbridge Global Sourcing Solutions, Inc. Speech-to-Text All Voice Transcription Finland and India 2251 South Decatur Boulevard, Las Vegas, NV 89102 United States of America 26-3123158(Tax ID) TELUS International AI Acquisition Inc.",
+   "source": 1
+  },
+  {
+   "name": "Telus International (CDA) Inc.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Telus International (CDA) Inc. All Google Cloud Platform Services All Technical Support Canada 7th Floor, 510 West Georgia Street, Vancouver, BC V6B 0M3 Canada BC1059858 TELUS Communications Inc.",
+   "source": 1
+  },
+  {
+   "name": "TELUS International Ireland (formerly listed as VoxPro Limited)",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "TELUS International Ireland (formerly listed as VoxPro Limited) All Google Cloud Platform Services All Technical Support Ireland Voxpro House, Unit 6, Riverview Business Park, Blackrock, Cork Ireland 390162 TELUS International Ireland Outsourcing Services Limited",
+   "source": 1
+  },
+  {
+   "name": "Transactel International Services Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Transactel International Services Limited All Google Cloud Platform Services All Technical Support El Salvador, Guatemala and the Philippines 171, Old Bakery Street, Valletta, Malta Malta C 96117 TELUS International Ireland Outsourcing Services Limited",
+   "source": 1
+  },
+  {
+   "name": "Webhelp Holding Germany GmbH",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Webhelp Holding Germany GmbH All Google Cloud Platform Services All Technical Support Israel, Japan, Romania, Spain, Peru and United States of America Tullnaustrasse 20, 90402, Nuremberg Germany HRB 37006 Webhelp SAS",
+   "source": 1
+  },
+  {
+   "name": "Webhelp Malaysia Sdn. Bhd (formerly listed as Sellbytel Services Malaysia Sdn. Bhd.)",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Webhelp Malaysia Sdn. Bhd (formerly listed as Sellbytel Services Malaysia Sdn. Bhd.) All Google Cloud Platform Services All Technical Support Malaysia Menara Exchange 106, Level 6, Lingkaran TRX, Jalan Tun Razak Exchange 55188, Kuala Lumpur, Malaysia. Malaysia 976878-T Webhelp Holding Germany GmbH",
+   "source": 1
+  },
+  {
+   "name": "Firebase Services, Firestore",
+   "catalog": "firebase",
+   "from": "list",
+   "quote": "Accenture, Inc. Firebase Services, Firestore All Technical Support Philippines 7th Floor, Robinsons Cybergate 1, Pioneer St., Mandaluyong City Philippines ASO91-199207 Accenture plc",
+   "source": 1
+  },
+  {
+   "name": "Firebase Services, Firestore",
+   "catalog": "firebase",
+   "from": "list",
+   "quote": "Accenture LLP Firebase Services, Firestore All Technical Support United States of America 350 S. Northwest Highway, #300, Park Ridge, Cook, IL, 60068 United States of America 000-622 Accenture plc",
+   "source": 1
+  },
+  {
+   "name": "Appen Limited",
+   "from": "list",
+   "quote": "Appen Butler Hill Pty Ltd Speech-to-Text All Voice Transcription Australia 9 Help St, Chatswood NSW 2067 Australia Australia 088 829 556 Appen Limited",
+   "source": 1
+  },
+  {
+   "name": "Appen Butler Hill Pty Ltd",
+   "from": "list",
+   "quote": "Appen Services Philippines Speech-to-Text All Voice Transcription Philippines BPO Tower One Suntech iPark Advincula Ave., Lancaster New City Alapan II-B Imus City, Cavite 4103, Philippines Philippines FS201729470 Appen Butler Hill Pty Ltd",
+   "source": 1
+  },
+  {
+   "name": "Canonical Group Limited",
+   "from": "list",
+   "quote": "Canonical Holdings Limited Anthos All Technical Support Isle of Man 12-14 Finch Road, Douglas, IM1 2PT, Isle of Man Isle of Man 014840V Canonical Group Limited",
+   "source": 1
+  },
+  {
+   "name": "Canonical Holdings Limited",
+   "from": "list",
+   "quote": "Canonical Limited Anthos All Technical Support Isle of Man 12-14 Finch Road, Douglas, IM1 2PT, Isle of Man Isle of Man 014839V Canonical Holdings Limited",
+   "source": 1
+  },
+  {
+   "name": "Canonical Holdings Limited",
+   "from": "list",
+   "quote": "Canonical Services Limited Anthos All Technical Support Isle of Man 12-14 Finch Road, Douglas, IM1 2PT, Isle of Man Isle of Man 003719V Canonical Holdings Limited",
+   "source": 1
+  },
+  {
+   "name": "Canonical Group Limited",
+   "from": "list",
+   "quote": "Canonical UK Limited Anthos All Technical Support United Kingdom 5th Floor, Blue Fin Building 110 Southwark Street London SE1 0SU United Kingdom United Kingdom 05055134 Canonical Group Limited",
+   "source": 1
+  },
+  {
+   "name": "Canonical Group Limited",
+   "from": "list",
+   "quote": "Canonical USA Inc. Anthos All Technical Support United States of America 9 E. Loockerman Street, Suite 311, Dover, DE 19901 United States of America 26-1194348 (Tax ID) Canonical Group Limited",
+   "source": 1
+  },
+  {
+   "name": "Canonical Group Limited",
+   "from": "list",
+   "quote": "Canonical Group Limited Taiwan Anthos All Technical Support Taiwan Room D, 46F, No. 7, Xin Yi Rd., Sec.5, Taipei 101, 11049 Taiwan Taiwan 24798961 Canonical Group Limited",
+   "source": 1
+  },
+  {
+   "name": "Canonical Group Limited",
+   "from": "list",
+   "quote": "Canonical Japan KK Anthos All Technical Support Japan c/o Mazars Japan K.K., ATT New Tower 11F, 2-11-7, Akasaka, Minato-ku, Tokyo, Japan Japan 2010401125558 Canonical Group Limited",
+   "source": 1
+  },
+  {
+   "name": "Canonical Group Limited",
+   "from": "list",
+   "quote": "Canonical Canada Ltd Anthos All Technical Support Canada 1000 De la Gauchetière Street West, Suite 2500, Montreal, Quebec H3B 0A2 Canada 1166351081 Canonical Group Limited",
+   "source": 1
+  },
+  {
+   "name": "Canonical Group Limited",
+   "from": "list",
+   "quote": "Canonical Brasil Serviços de Software Ltda. Anthos All Technical Support Brazil Avenida Marquês de São Vicente, 230, Conjunto 1218, sala 05, Barra Funda, Zip Code 01139-000 São Paulo Brazil CNPJ: 39.993.703/0001-01 Canonical Group Limited",
+   "source": 1
+  },
+  {
+   "name": "CData Software India Private Limited",
+   "from": "list",
+   "quote": "CData Software India Private Limited Apigee All Technical Support India A09, Pride Crosswinds, Pride Vatika Layout, Bukkasagara Village, Bannerghatta Post, Bangalore, Karnataka, India, 560083 India U72900KA2020PTC142412 CData Software, Inc.",
+   "source": 1
+  },
+  {
+   "name": "Cognizant Technology Solutions Corporation",
+   "from": "list",
+   "quote": "Cognizant Technology Solutions Argentina S.R.L. All Google Cloud Platform Services All Technical Support Argentina Tucumán 3720, C1189 AAV, Buenos Aires, Argentina Argentina 1780740 Cognizant Technology Solutions Corporation",
+   "source": 1
+  },
+  {
+   "name": "Cognizant Technology Solutions Corporation",
+   "from": "list",
+   "quote": "Cognizant Technology Solutions India Private Limited All Google Cloud Platform Services Talent Solution, Retail Search All Technical Support Data Labeling India No. 5/535, Old Mahabalipuram Road, Okkiyam Thoraipakkam Chennai - 600 097, Tamil Nadu India U72300TN1994PTC026590 Cognizant Technology Solutions Corporation",
+   "source": 1
+  },
+  {
+   "name": "Cognizant Technology Solutions Corporation",
+   "from": "list",
+   "quote": "Cognizant Technology Solutions Ireland Limited All Google Cloud Platform Services All Technical Support Ireland 39/40 Upper Mount Street, Dublin 2, Ireland Ireland 358105 Cognizant Technology Solutions Corporation",
+   "source": 1
+  },
+  {
+   "name": "EPAM Systems, Inc.",
+   "from": "list",
+   "quote": "EPAM Systems (Australia) Pty Ltd All Google Cloud Platform Services All Technical Support Australia Level 19, 68 Pitt Street, Sydney, NSW, 2000, Australia Australia 166668293 EPAM Systems, Inc.",
+   "source": 1
+  },
+  {
+   "name": "EPAM Systems, Inc.",
+   "from": "list",
+   "quote": "EPAM Systems Mexico S. de R.L. de C.V. All Google Cloud Platform Services All Technical Support Mexico Av. Americas 1254, 20th and 21st floors, Country Club, Guadalajara, Jalisco, Mexico 44610 Mexico ESM1503137K9 (Tax ID) EPAM Systems, Inc.",
+   "source": 1
+  },
+  {
+   "name": "EPAM Systems, Inc.",
+   "from": "list",
+   "quote": "EPAM Systems (Poland) sp. z o.o. All Google Cloud Platform Services All Technical Support Poland ul. Opolska 114, Kraków, MAL 31-323, Poland Poland KRS 0000390124 EPAM Systems, Inc.",
+   "source": 1
+  },
+  {
+   "name": "EPAM Systems, Inc.",
+   "from": "list",
+   "quote": "EPAM Systems (Switzerland) GmbH All Google Cloud Platform Services All Technical Support Switzerland Boulevard Lilienthal 2, Glattpark (Opfikon) 8152, Switzerland Switzerland CHE-114.898.319 EPAM Systems, Inc.",
+   "source": 1
+  },
+  {
+   "name": "GlobalLogic Inc.",
+   "from": "list",
+   "quote": "GlobalLogic Poland Sp z o.o. AI Platform Data Labeling, Human-in-the-Loop AI All Data Labeling Poland Strzegomska 48A, 53-611,Wroclaw,Poland Poland PL894-29-24-978 (Tax ID) GlobalLogic Inc.",
+   "source": 1
+  },
+  {
+   "name": "HCL Technologies Austria GmbH",
+   "from": "list",
+   "quote": "HCL Poland SP. Z.o.o. Transfer Appliance All Technical Support Poland Opolska Street no. 112, Krakow, Poland Poland 6762347188 (Tax ID) HCL Technologies Austria GmbH",
+   "source": 1
+  },
+  {
+   "name": "HCL Technologies Limited",
+   "purpose": "HCL Technologies Limited",
+   "from": "list",
+   "quote": "HCL Technologies Limited Document AI All Technical Support, Data Labeling India 806, Siddharth, 96, Nehru Place, New Delhi 110 019 India L74140DL1991PLC046369 HCL Technologies Limited",
+   "source": 1
+  },
+  {
+   "name": "Infosys Limited",
+   "from": "list",
+   "quote": "Infosys Limited All Google Cloud Platform Services All Technical Support Japan 1-6-3 Roppongi, Minato-ku, Tokyo 106-0032 Izumi Garden Wing Japan 470015006268 Infosys Limited",
+   "source": 1
+  },
+  {
+   "name": "Infosys Limited",
+   "from": "list",
+   "quote": "Infosys Limited All Google Cloud Platform Services All Technical Support India 44, Infosys Avenue Electronics City, Hosur Road, Bengaluru 560 100, India India AAACI4798L Infosys Limited",
+   "source": 1
+  },
+  {
+   "name": "Infosys Limited",
+   "from": "list",
+   "quote": "Infosys Technologies S. de R. L. de C. V All Google Cloud Platform Services All Technical Support Mexico Boulevard Díaz Ordaz # 130, Corporativo Santa María Piso 18 Monterrey, Nuevo León,C.P. 64650, México Mexico ITE0706203X7 (Tax ID) Infosys Limited",
+   "source": 1
+  },
+  {
+   "name": "Productive Playhouse India Private Limited",
+   "from": "list",
+   "quote": "Productive Playhouse India Private Limited Speech-to-Text All Voice Transcription India 274/4, Anna Private Industrial Estate, Vilankurichi Road, Coimbatore, Tamil Nadu 641035 India U80902TZ2021FTC037635 Productive Playhouse Inc.",
+   "source": 1
+  },
+  {
+   "name": "Productive Playhouse (Thailand) Ltd.",
+   "from": "list",
+   "quote": "Productive Playhouse (Thailand) Ltd. Speech-to-Text All Voice Transcription Thailand 281/19-23 NST One Building, Silom Rd. Bang Rak, Bangkok 10500 Thailand 0105564141856 Productive Playhouse Inc.",
+   "source": 1
+  },
+  {
+   "name": "Sutherland Global Services Inc.",
+   "purpose": "SGS Holding de Mexico, S. de R.L. de C.V.",
+   "from": "list",
+   "quote": "SGS Holding de Mexico, S. de R.L. de C.V. All Google Cloud Platform Services All Technical Support Mexico Av. Prolongacion Dr. Cantu 2777, Pisos 4, 6 y 7, Col. Los Doctores, Monterrey, Nuevo Leon, Mexico. 64710 Mexico SHM060316I52 (Tax ID) Sutherland Global Services Inc.",
+   "source": 1
+  },
+  {
+   "name": "SGS Holding de Mexico, S. de R.L. de C.V.",
+   "purpose": "SGS Labor de Mexico, S. de R.L. de C.V.",
+   "from": "list",
+   "quote": "SGS Labor de Mexico, S. de R.L. de C.V. All Google Cloud Platform Services All Technical Support Mexico Av. Prolongacion Dr. Cantu 2777, Pisos 4, 6 y 7, Col. Los Doctores, Monterrey, Nuevo Leon, Mexico. 64710 Mexico SLM060317LU3 (Tax ID) SGS Holding de Mexico, S. de R.L. de C.V.",
+   "source": 1
+  },
+  {
+   "name": "Lb Ai Finland Oy",
+   "from": "list",
+   "quote": "Lb Ai Finland Oy Speech-to-Text All Voice Transcription Finland Visiokatu 1 33720 Tampere, Finland Finland 3170555-6 TELUS International AI Inc.",
+   "source": 1
+  },
+  {
+   "name": "Xavient Infotech Private Limited",
+   "from": "list",
+   "quote": "Xavient Infotech Private Limited Speech-to-Text All Voice Transcription India 514 DLF Towers B Jasola New Delhi South Delhi – Delhi 110025, India India U72300DL2010PTC197821 TELUS International AI Inc.",
+   "source": 1
+  },
+  {
+   "name": "Ambergris Solutions, Inc.",
+   "purpose": "TELUS International Philippines, Inc.",
+   "from": "list",
+   "quote": "TELUS International Philippines, Inc. All Google Cloud Platform Services All Technical Support Philippines 31. Floor Discovery Centre, 25 ADB Ave. Ortigas Center, Pasig City, Philippines Philippines A200105382 Ambergris Solutions, Inc.",
+   "source": 1
+  },
+  {
+   "name": "Transactel International Services Limited",
+   "purpose": "Transactel El Salvador, S.A. de C.V.",
+   "from": "list",
+   "quote": "Transactel El Salvador, S.A. de C.V. All Google Cloud Platform Services All Technical Support El Salvador Calle Chiltiupan y 17 Avenida Norte; Torre Transactel; Plaza Merliot; La Libertad; Santa Tecla; El Salvador El Salvador 0614-310506-103-7 (Tax ID) Transactel International Services Limited",
+   "source": 1
+  },
+  {
+   "name": "Transactel International Services Limited",
+   "purpose": "Transactel, Sociedad Anonima",
+   "from": "list",
+   "quote": "Transactel, Sociedad Anonima All Google Cloud Platform Services All Technical Support Guatemala 18 calle 25-86 zona 10 Edificio Torre Pradera nivel 2. Guatemala, Guatemala Guatemala 4017225-2 (Tax ID) Transactel International Services Limited",
+   "source": 1
+  },
+  {
+   "name": "Webhelp SAS",
+   "from": "list",
+   "quote": "Webhelp Israel LTD All Google Cloud Platform Services All Technical Support Israel Herzog Tower, 6 Yitzhak Sadeh St., Tel Aviv 6777506, Israel Israel 516485745 Webhelp SAS",
+   "source": 1
+  },
+  {
+   "name": "Webhelp SAS",
+   "from": "list",
+   "quote": "Webhelp Japan KK All Google Cloud Platform Services All Technical Support Japan Tokyo Building Club, 11F, 3-2-6 Kasumigaseki, Chiyudo-ku, Tokyo Japan 0100-01-207779 Webhelp SAS",
+   "source": 1
+  },
+  {
+   "name": "Webhelp Spain Holding S.l",
+   "from": "list",
+   "quote": "Webhelp SAC Peru All Google Cloud Platform Services All Technical Support Peru Calle Santa Inés 115, Urbanización Industrial Santa Rosa, distrito Ate, 15023, Perú Peru 20606433329 Webhelp Spain Holding S.l",
+   "source": 1
+  },
+  {
+   "name": "Webhelp SAS",
+   "from": "list",
+   "quote": "WEBHELP ROMANIA SRL All Google Cloud Platform Services All Technical Support Romania Str. Dr. Iacob Felix, nr.63-69, et.2, sector 1, București Romania J40/14080/04.09.2006 Webhelp SAS",
+   "source": 1
+  },
+  {
+   "name": "Webhelp Spain Holding S.l.",
+   "from": "list",
+   "quote": "Webhelp Spain Business Process Outsourcing, S.L.U. (formerly known as SELLBYTEL GROUP S.L.) All Google Cloud Platform Services All Technical Support Spain Avenida Diagonal 197, 08018 Barcelona Spain B59829382 Webhelp Spain Holding S.l.",
+   "source": 1
+  },
+  {
+   "name": "Webhelp Holding Germany GmbH",
+   "from": "list",
+   "quote": "Webhelp Americas LLC All Google Cloud Platform Services All Technical Support United States of America 80 SW 8th Street, Suite 2900, Miami, FL 33130 United States of America 83-1454340 (Tax ID) Webhelp Holding Germany GmbH",
+   "source": 1
+  },
+  {
+   "name": "Google Argentina S.R.L.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Argentina S.R.L. All Google Cloud Platform Services All Service Maintenance Technical Support Argentina Alicia M. De Justo 350, 2º Floor Dique IV, Puerto Madero Buenos Aires, Argentina, C1107AAH Argentina IGJ 1766627",
+   "source": 1
+  },
+  {
+   "name": "Google Australia Pty Ltd.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Australia Pty Ltd. All Google Cloud Platform Services All Service Maintenance Technical Support Australia Tower One - International Towers Sydney Level 46, 100 Barangaroo Avenue Barangaroo, Australia, NSW 2000 Australia 102 417 032",
+   "source": 1
+  },
+  {
+   "name": "Google Austria GmbH",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Austria GmbH All Google Cloud Platform Services All Service Maintenance Technical Support Austria Graben 19/9 Vienna, Austria, 1010 Austria FN 265694b",
+   "source": 1
+  },
+  {
+   "name": "Crystal Computing SRL",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Belgium All",
+   "from": "list",
+   "quote": "Crystal Computing SRL All Google Cloud Platform Services Belgium All Data Center Operations Service Maintenance Technical Support Belgium Zone Industrielle de Ghlin Baudour Sud Rue de Ghlin 100 Baudour, Belgium, 7331 Belgium 0883.073.944",
+   "source": 1
+  },
+  {
+   "name": "Google Belgium NV",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Belgium NV All Google Cloud Platform Services All Service Maintenance Technical Support Belgium Etterbeekstesteenweg 180 Brussels, Belgium, 1040 Belgium 878 065 378",
+   "source": 1
+  },
+  {
+   "name": "Google Brasil Internet LTDA.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Brasil Internet LTDA. All Google Cloud Platform Services All Service Maintenance Technical Support Brazil Avenida Brigadeiro Faria Lima nº 3.477 17º, 18º, 19º e 20º andares Torre Sul Itaim Bibi, São Paulo, Estado de São Paulo, Brazil, Cep 04538-133 Brazil 35.219.399.204",
+   "source": 1
+  },
+  {
+   "name": "Google Canada Corporation",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Canada Corporation All Google Cloud Platform Services All Service Maintenance Technical Support Canada 1741 Lower Street, Suite 600 Halifax, CAN_NS, Canada, B3J 0J2 Canada 33336763323461",
+   "source": 1
+  },
+  {
+   "name": "Google Chile Limitada",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Chile Limitada All Google Cloud Platform Services All Service Maintenance Technical Support Chile Avda. Andres Bello 2711 Suite 1701 Las Condes, Santiago, Chile Chile 76.714.140-8 (Tax ID)",
+   "source": 1
+  },
+  {
+   "name": "Inversiones y Servicios Dataluna Limitada",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Chile",
+   "from": "list",
+   "quote": "Inversiones y Servicios Dataluna Limitada All Google Cloud Platform Services Chile Data Center Operations Chile Avda. Andres Bello 2711 Suite 1701 Las Condes, Santiago, Chile Chile 76.117.026-0 (Tax ID)",
+   "source": 1
+  },
+  {
+   "name": "Google Denmark ApS",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Denmark ApS All Google Cloud Platform Services All Service Maintenance Technical Support Denmark Sankt Petri Passage 5, 2 København K, Denmark, 1165 Denmark 28866984",
+   "source": 1
+  },
+  {
+   "name": "Google Finland Oy",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Finland Oy All Google Cloud Platform Services All Service Maintenance Technical Support Finland Mannerheimintie 12 B Helsinki, Finland, 00100 Finland 0907346-8",
+   "source": 1
+  },
+  {
+   "name": "Tuike Finland Oy",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Finland",
+   "from": "list",
+   "quote": "Tuike Finland Oy All Google Cloud Platform Services Finland Data Center Operations Finland Ensontie 1 Hamina, Finland, 49420 Finland 2206071-7",
+   "source": 1
+  },
+  {
+   "name": "Google France SARL",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google France SARL All Google Cloud Platform Services All Service Maintenance Technical Support France 8 Rue de Londres Paris, France, 75009 France 443 061 841",
+   "source": 1
+  },
+  {
+   "name": "Tricolore Computing SARL",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "France",
+   "from": "list",
+   "quote": "Tricolore Computing SARL All Google Cloud Platform Services France Data Center Operations France 8 Rue de Londres Paris, France, 75009 France 881 735 245",
+   "source": 1
+  },
+  {
+   "name": "Google Germany GmbH",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Germany GmbH All Google Cloud Platform Services All Service Maintenance Technical Support Germany ABC-Strasse 19 Hamburg, Germany, 20354 Germany HRB 86891",
+   "source": 1
+  },
+  {
+   "name": "Redtec Computing GmbH",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Redtec Computing GmbH All Google Cloud Platform Services Germany Data Center Operations Germany ABC-Strasse 19 Hamburg, Germany, 20354 Germany HRB 141935",
+   "source": 1
+  },
+  {
+   "name": "Allied Trade Holdings Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Hong Kong",
+   "from": "list",
+   "quote": "Allied Trade Holdings Limited All Google Cloud Platform Services Hong Kong Data Center Operations Hong Kong 14th Floor, One Taikoo Place 979 King's Road Quarry Bay Hong Kong, Hong Kong Hong Kong 1432445",
+   "source": 1
+  },
+  {
+   "name": "GOC Services India Private Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "GOC Services India Private Limited All Google Cloud Platform Services All Service Maintenance Technical Support India Meenakshi Technova Survey No.116,117,119,128/AA, 129, Road No.2, Financial District, Nanakramguda Serilingampally Mandal Hyderabad (TG), India, 500032 India U72900TG2019FTC129995",
+   "source": 1
+  },
+  {
+   "name": "Google India Pvt. Ltd.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google India Pvt. Ltd. All Google Cloud Platform Services All Service Maintenance Technical Support India No. 3, RMZ Infinity – Tower E Old Madras Road 4th & 5th Floors Bangalore, India, 560 016 India U72900KA2003PTC033028",
+   "source": 1
+  },
+  {
+   "name": "Raiden Infotech India Private Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "India All",
+   "from": "list",
+   "quote": "Raiden Infotech India Private Limited All Google Cloud Platform Services India All Data Center Operations Service Maintenance Technical Support India Unit No. 9, Corporate Park II, 9th Floor VN Purav Marg Regus Chembur, Maharashtra Mumbai, India, 400071 India U72502MH2020FTC346777",
+   "source": 1
+  },
+  {
+   "name": "PT Google Cloud Indonesia",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Indonesia All",
+   "from": "list",
+   "quote": "PT Google Cloud Indonesia All Google Cloud Platform Services Indonesia All Data Center Operations Service Maintenance Technical Support Indonesia 45th Floor, Pacific Century Place SCBD, Lot 10, Jl. Jenderal Sudirman Kavling 52-53 Jakarta, Indonesia Indonesia 8120216211091",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland Ltd.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Ireland Ltd. All Google Cloud Platform Services All Service Maintenance Technical Support Ireland Gordon House, Barrow Street Dublin, Ireland, 4 Ireland 368047",
+   "source": 1
+  },
+  {
+   "name": "Google Israel Ltd.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Israel Ltd. All Google Cloud Platform Services All Service Maintenance Technical Support Israel Electra Tower 98 Yigal Alon Street Tel Aviv, Israel, 6789141 Israel 513695478",
+   "source": 1
+  },
+  {
+   "name": "Google Italy S.r.l.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Italy S.r.l. All Google Cloud Platform Services All Service Maintenance Technical Support Italy Via Federico Confalonieri 4, 20124, Milan, Italy Italy 3660670963",
+   "source": 1
+  },
+  {
+   "name": "Turquoise Computing S.r.l.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Italy",
+   "from": "list",
+   "quote": "Turquoise Computing S.r.l. All Google Cloud Platform Services Italy Data Center Operations Italy Via Federico Confalonieri 4, 20124, Milan, Italy Italy MI- 2590068",
+   "source": 1
+  },
+  {
+   "name": "Google Japan G.K.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Japan G.K. All Google Cloud Platform Services All Service Maintenance Technical Support Japan Shibuya Stream, 21-3, Shibuya 3-chome, Shibuya-ku Tokyo, Japan, 150-0002 Japan 0104-01-089234",
+   "source": 1
+  },
+  {
+   "name": "Google Korea, LLC.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Korea, LLC. All Google Cloud Platform Services All Service Maintenance Technical Support South Korea 22nd Floor Gangnam Finance Center 152 Teheran-ro, Gangnam-gu Seoul, Korea, 06236 South Korea 110114-0047545",
+   "source": 1
+  },
+  {
+   "name": "Google Malaysia Sdn. Bhd.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Malaysia Sdn. Bhd. All Google Cloud Platform Services All Service Maintenance Technical Support Malaysia Level 21, Suite 21.01, The Gardens South Tower Mid Valley City, Lingkaran Syed Putra Kuala Lumpur, Malaysia, 59200 Malaysia 822412-M",
+   "source": 1
+  },
+  {
+   "name": "Google Netherlands B.V.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Netherlands B.V. All Google Cloud Platform Services All Service Maintenance Technical Support Netherlands Claude Debussylaan 34, 15th Floor Amsterdam, Netherlands, 1082 MD Netherlands 34198589",
+   "source": 1
+  },
+  {
+   "name": "Green Box Computing B.V.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "Green Box Computing B.V. All Google Cloud Platform Services Netherlands Data Center Operations Netherlands Oostpolder 4 Eemshaven, Netherlands, 9979 XT Netherlands 58465197",
+   "source": 1
+  },
+  {
+   "name": "Google New Zealand Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google New Zealand Limited All Google Cloud Platform Services All Service Maintenance Technical Support New Zealand Level 27, Lumley Centre 88 Shortland Street Auckland, New Zealand New Zealand 1786635",
+   "source": 1
+  },
+  {
+   "name": "GOC Philippines, Inc.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "GOC Philippines, Inc. All Google Cloud Platform Services All Service Maintenance Technical Support Philippines Unit 25-B Net Lima, 5th Avenue Corner 26th Street, Fort Bonifacio, Taguig City, NCR, Fourth District Taguig, Philippines Philippines CS201901344",
+   "source": 1
+  },
+  {
+   "name": "Google Poland SP. z.o.o.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Poland SP. z.o.o. All Google Cloud Platform Services All Service Maintenance Technical Support Poland ul. Emilii Plater no. 53 Warsaw, Poland, 00-113 Poland 0000240611",
+   "source": 1
+  },
+  {
+   "name": "Topaz Computing Sp. z o.o.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Poland",
+   "from": "list",
+   "quote": "Topaz Computing Sp. z o.o. All Google Cloud Platform Services Poland Data Center Operations Poland ul. Emilii Plater no. 53 Warsaw, Poland, 00-113 Poland 384963399",
+   "source": 1
+  },
+  {
+   "name": "GGLE Portugal Lda",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "GGLE Portugal Lda All Google Cloud Platform Services All Service Maintenance Technical Support Portugal Rua Duque de Palmela 37 Level 4 Lisbon , Portugal, 1250-097 Portugal 508099978",
+   "source": 1
+  },
+  {
+   "name": "Google Asia Pacific Pte Ltd.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Singapore All",
+   "from": "list",
+   "quote": "Google Asia Pacific Pte Ltd. All Google Cloud Platform Services Singapore All Data Center Operations Service Maintenance Technical Support Singapore 8 Marina Boulevard #05-02 Marina Bay Financial Centre Singapore, Singapore, 018981 Singapore 200817984R",
+   "source": 1
+  },
+  {
+   "name": "Google Slovakia, s.r.o.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Slovakia, s.r.o. All Google Cloud Platform Services All Service Maintenance Technical Support Slovakia Karadzicova 8/A 821 08 Bratislava, Slovakia Slovakia 45 947 597",
+   "source": 1
+  },
+  {
+   "name": "Google Spain S.L.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Spain S.L. All Google Cloud Platform Services All Service Maintenance Technical Support Spain Plaza Pablo Ruiz Picasso 1 Torre Picasso, Planta 26 Madrid, Spain, 28020 Spain B-63272603",
+   "source": 1
+  },
+  {
+   "name": "Yeso Computing, S.L.U.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Spain",
+   "from": "list",
+   "quote": "Yeso Computing, S.L.U. All Google Cloud Platform Services Spain Data Center Operations Spain Plaza Pablo Ruiz Picasso 1 Torre Picasso, Planta 26 Madrid, Spain, 28020 Spain B01917020",
+   "source": 1
+  },
+  {
+   "name": "Google Sweden AB",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Sweden AB All Google Cloud Platform Services All Service Maintenance Technical Support Sweden Kungsbron 2 Stockholm, Sweden, 111 22 Sweden 556656 – 6880",
+   "source": 1
+  },
+  {
+   "name": "Citrine Computing GmbH",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Switzerland",
+   "from": "list",
+   "quote": "Citrine Computing GmbH All Google Cloud Platform Services Switzerland Data Center Operations Switzerland Brandschenkestrasse 110 Zurich, Switzerland, 8002 Switzerland CHE-238.548.365",
+   "source": 1
+  },
+  {
+   "name": "Google Switzerland GmbH.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Switzerland GmbH. All Google Cloud Platform Services All Service Maintenance Technical Support Switzerland Brandschenkestrasse 110 Zurich, Switzerland, 8002 Switzerland CHE-110.474.423",
+   "source": 1
+  },
+  {
+   "name": "Charter Investments Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "Taiwan",
+   "from": "list",
+   "quote": "Charter Investments Limited All Google Cloud Platform Services Taiwan Data Center Operations Taiwan 15/F, 168 Dunhua North Road, Songshan District Taipei, Taiwan, 105 Taiwan 53104757",
+   "source": 1
+  },
+  {
+   "name": "Google Taiwan Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google Taiwan Limited All Google Cloud Platform Services All Service Maintenance Technical Support Taiwan 15F., No. 168, Dunhua N. Rd. Songshan Dist. Taipei City, Taiwan R.O.C., 105 Taiwan 54670929",
+   "source": 1
+  },
+  {
+   "name": "Global Infrastructure UK Limited",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Global Infrastructure UK Limited All Google Cloud Platform Services United Kingdom Data Center Operations United Kingdom 5 New Street Square London, United Kingdom, EC4A 3TW United Kingdom 10031299",
+   "source": 1
+  },
+  {
+   "name": "Google UK Ltd.",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Google UK Ltd. All Google Cloud Platform Services All Service Maintenance Technical Support United Kingdom Belgrave House, 76 Buckingham Palace Road London, United Kingdom, SW1W 9TQ United Kingdom 3977902",
+   "source": 1
+  },
+  {
+   "name": "Apigee Corporation",
+   "purpose": "Apigee",
+   "location": "All",
+   "from": "list",
+   "quote": "Apigee Corporation Apigee All Service Maintenance Technical Support United States of America Corporation Service Company 251 Little Falls Drive Wilmington, DE, United States, 19808 United States of America 3810517",
+   "source": 1
+  },
+  {
+   "name": "Design, LLC",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Design, LLC All Google Cloud Platform Services United States of America Data Center Operations United States of America Corporation Service Company 251 Little Falls Drive Wilmington DE, 19808 United States United States of America 3888193",
+   "source": 1
+  },
+  {
+   "name": "Firebase, Inc.",
+   "catalog": "firebase",
+   "purpose": "Firebase Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Firebase, Inc. Firebase Services All Service Maintenance Technical Support United States of America Corporation Service Company 251 Little Falls Drive Wilmington, DE, United States, 19808 United States of America 4871239",
+   "source": 1
+  },
+  {
+   "name": "GOC International LLC",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "All",
+   "from": "list",
+   "quote": "GOC International LLC All Google Cloud Platform Services All Service Maintenance Technical Support United States of America 251 Little Falls Drive Wilmington DE, 19808 United States United States of America 7119843",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "All Google Cloud Platform Services",
+   "location": "United States of America All",
+   "from": "list",
+   "quote": "Google LLC All Google Cloud Platform Services United States of America All Data Center Operations Service Maintenance Technical Support United States of America Corporation Service Company 251 Little Falls Drive Wilmington, DE, United States, 19808 United States of America 3582691",
+   "source": 1
+  },
+  {
+   "name": "Looker Data Sciences, Inc.",
+   "purpose": "Looker Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Looker Data Sciences, Inc. Looker Services All Service Maintenance Technical Support United States of America Corporation Service Company 251 Little Falls Drive Wilmington, DE, United States, 19808 United States of America 5092908",
+   "source": 1
+  },
+  {
+   "name": "Orbitera Inc.",
+   "purpose": "Orbitera Services",
+   "location": "All",
+   "from": "list",
+   "quote": "Orbitera Inc. Orbitera Services All Service Maintenance Technical Support United States of America Corporation Service Company 251 Little Falls Drive Wilmington, DE, United States, 19808 United States of America 5198177",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://cloud.google.com/trust-center",
+  "subprocessors": "https://cloud.google.com/terms/subprocessors/index-20220505"
+ }
+}

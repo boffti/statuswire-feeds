@@ -1,0 +1,174 @@
+{
+ "id": "panther",
+ "domain": "panther.com",
+ "sources": [
+  {
+   "url": "https://panther.com/",
+   "read": "2026-12-21",
+   "sha256": "39d794b215612dc0fe21c5ddacd16d8dc430f44e4e3e79f71531da831506b036",
+   "how": "home"
+  },
+  {
+   "url": "https://panther.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "45c1eff097e192c19986f70588ef0f77da21f63e9dede2f16927429a99f74e1f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Panther closes the loop across the SOC with AI that investigates alerts, improves detections, and reduces noise over time.",
+  "quote": "Panther closes the loop across the SOC with AI that investigates alerts, improves detections, and reduces noise over time.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://panther.com/",
+   "https://panther.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://panther.com/",
+   "https://panther.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Infrastructure-as-a-Service",
+   "source": 1
+  },
+  {
+   "name": "Astronomer",
+   "catalog": "astronomer",
+   "from": "list",
+   "quote": "Astronomer, Inc. Product Analytics",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "from": "list",
+   "quote": "Atlassian Incident Response and Project Management",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare Web Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "from": "list",
+   "quote": "Databricks Data Platform",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog Observability",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran Data Transformation",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "Hubspot Customer Relationship Management",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "from": "list",
+   "quote": "Pendo Analytics",
+   "source": 1
+  },
+  {
+   "name": "Pulumi",
+   "catalog": "pulumi",
+   "from": "list",
+   "quote": "Pulumi Infrastructure-as-Code",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "from": "list",
+   "quote": "Pylon Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Quebec Inc",
+   "from": "list",
+   "quote": "Quebec Inc Software publishing / onboarding & implementation services",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce Customer Relationship Management",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "from": "list",
+   "quote": "Segment Product Analytics",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry Application Error Tracking",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Chat and Customer Support",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Inc. Data Warehouse Services",
+   "source": 1
+  },
+  {
+   "name": "Bolt",
+   "catalog": "bolt",
+   "from": "list",
+   "quote": "Bolt-on AI closes alerts. Panther closes the loop.",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn",
+   "catalog": "linkedin",
+   "from": "list",
+   "quote": "linkedin x-twitter",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://panther.com/subprocessors"
+ }
+}

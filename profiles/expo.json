@@ -1,0 +1,238 @@
+{
+ "id": "expo",
+ "domain": "expo.dev",
+ "sources": [
+  {
+   "url": "https://expo.dev/",
+   "read": "2026-12-21",
+   "sha256": "6dc0143991ab4c62eb65100854351b8dec06b5096dff2a2a95e8cd8cf1c50721",
+   "how": "home"
+  },
+  {
+   "url": "https://expo.dev/privacy/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "11a02210095fba6110cb1353b5f5e90a41c099993037f85ee912c92cc256b897",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Develop, validate, deploy and monitor iOS, Android, and web apps from one codebase. Expo gives your team and its agents the infrastructure to ship apps to production.",
+  "quote": "Develop, validate, deploy and monitor iOS, Android, and web apps from one codebase. Expo gives your team and its agents the infrastructure to ship apps to production.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://expo.dev/",
+   "https://expo.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://expo.dev/",
+   "https://expo.dev/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic (Claude) , USA , AI-powered sales operations, customer research, and content generation",
+   "source": 1
+  },
+  {
+   "name": "Clay",
+   "catalog": "clay",
+   "from": "list",
+   "quote": "Clay , USA , Sales prospect enrichment and data aggregation",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "ClickHouse , USA , analytics services",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare , USA , CDN for serving content for website and services",
+   "source": 1
+  },
+  {
+   "name": "Convex",
+   "catalog": "convex",
+   "from": "list",
+   "quote": "Convex , USA , Backend platform for support automation",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog , USA , Server metrics (typically no personal data)",
+   "source": 1
+  },
+  {
+   "name": "Discord",
+   "catalog": "discord",
+   "from": "list",
+   "quote": "Discord , USA , Customer support",
+   "source": 1
+  },
+  {
+   "name": "Fathom",
+   "catalog": "fathom",
+   "from": "list",
+   "quote": "Fathom , USA , Sales call recording, transcription, and note-taking",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "GitHub , USA , Code, bug reports, contributions",
+   "source": 1
+  },
+  {
+   "name": "Gong",
+   "catalog": "gong",
+   "from": "list",
+   "quote": "Gong , USA , Sales call recording, transcription, and revenue analytics",
+   "source": 1
+  },
+  {
+   "name": "Granola",
+   "catalog": "granola",
+   "from": "list",
+   "quote": "Granola , USA , Meeting transcription and note-taking",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "Hubspot , USA , Customer relationships management, communication, and marketing automation. HubSpot processes data on our behalf, including information submitted through forms, email interactions, and website usage analytics.",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "from": "list",
+   "quote": "Linear , USA , Issue tracking and project management",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn",
+   "catalog": "linkedin",
+   "from": "list",
+   "quote": "LinkedIn , USA , Customer relationships management and communication",
+   "source": 1
+  },
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "from": "list",
+   "quote": "Notion , USA , Team workspace and documentation",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI , USA , AI model provider for chat assistant",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "from": "list",
+   "quote": "Pylon Labs , USA , Customer interactions and customer support",
+   "source": 1
+  },
+  {
+   "name": "RudderStack",
+   "catalog": "rudderstack",
+   "from": "list",
+   "quote": "RudderStack , USA , usage analytics (self-hosted solution)",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry , USA , Error logging",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Technologies , USA , Customer support",
+   "source": 1
+  },
+  {
+   "name": "Sprout Social",
+   "catalog": "sproutsocial",
+   "from": "list",
+   "quote": "Sprout Social , USA , Social media management and engagement",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe , USA , Payment processing",
+   "source": 1
+  },
+  {
+   "name": "Superhuman",
+   "catalog": "superhuman",
+   "from": "list",
+   "quote": "Superhuman , USA , Email communication",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel , USA , Hosting and AI model gateway for internal AI agents",
+   "source": 1
+  },
+  {
+   "name": "xAI",
+   "catalog": "xai",
+   "from": "list",
+   "quote": "xAI (Grok) , USA , AI-powered sales operations (Grok Bot)",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "from": "list",
+   "quote": "Zoom , USA , Customer interactions",
+   "source": 1
+  },
+  {
+   "name": "Civilized Discourse Construction Kit, Inc.",
+   "from": "list",
+   "quote": "Civilized Discourse Construction Kit, Inc. (Discourse) , USA , Customer support (read-only / data connection suspended since November 2023)",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio , USA , Sending SMS messages to customers",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://expo.dev/trust",
+  "subprocessors": "https://expo.dev/privacy/subprocessors"
+ }
+}

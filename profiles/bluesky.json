@@ -1,0 +1,51 @@
+{
+ "id": "bluesky",
+ "domain": "bsky.app",
+ "sources": [
+  {
+   "url": "https://bsky.app/",
+   "read": "2026-12-21",
+   "sha256": "378f7c2bbaae261835ee4fc3c02d541810e88c2c3ef7fc0405a735ac4f62a33e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Social media as it should be. Find your community among millions of users, unleash your creativity, and have some fun again.",
+  "quote": "Social media as it should be. Find your community among millions of users, unleash your creativity, and have some fun again.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bsky.app/",
+   "https://bsky.app/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bsky.app/",
+   "https://bsky.app/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bsky.app/",
+   "https://bsky.app/llms.txt",
+   "https://bsky.app/sitemap/users.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-13/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-12/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-11/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-10/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-09/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-08/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-07/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-06/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-05/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-04/1.xml.gz",
+   "https://bsky.app/sitemap/users/2026-12-03/1.xml.gz"
+  ]
+ },
+ "lists": {}
+}

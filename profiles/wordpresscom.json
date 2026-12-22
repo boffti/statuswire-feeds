@@ -1,0 +1,53 @@
+{
+ "id": "wordpresscom",
+ "domain": "wordpress.com",
+ "sources": [
+  {
+   "url": "https://wordpress.com/",
+   "read": "2026-12-21",
+   "sha256": "72fab1670d6ebc8b4413f7ee684568a650c7c8d7dc8dcc2303c6dde4b4564e13",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Create your WordPress website with built-in hosting, premium themes, and powerful tools. No technical setup required. Start building today—free plan available.",
+  "quote": "Create your WordPress website with built-in hosting, premium themes, and powerful tools. No technical setup required. Start building today—free plan available.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wordpress.com/",
+   "https://wordpress.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wordpress.com/",
+   "https://wordpress.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wordpress.com/",
+   "https://wordpress.com/llms.txt",
+   "https://wordpress.com/support/security/",
+   "https://wordpress.com/about/",
+   "https://wordpress.com/sitemap.xml",
+   "https://wordpress.com/news-sitemap.xml",
+   "https://wordpress.com/go/sitemap.xml",
+   "https://wordpress.com/blog/sitemap.xml",
+   "https://wordpress.com/support/sitemap.xml",
+   "https://wordpress.com/plugins_sitemap_index.xml",
+   "https://wordpress.com/themes-sitemap.xml",
+   "https://wordpress.com/sitemap-1.xml",
+   "https://wordpress.com/go/sitemap-1.xml",
+   "https://wordpress.com/blog/sitemap-index-1.xml",
+   "https://wordpress.com/support/sitemap-1.xml",
+   "https://wordpress.com/plugins-sitemap-1.xml"
+  ]
+ },
+ "lists": {}
+}

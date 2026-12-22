@@ -1,0 +1,43 @@
+{
+ "id": "unit",
+ "domain": "unit.co",
+ "sources": [
+  {
+   "url": "https://www.unit.co/",
+   "read": "2026-12-21",
+   "sha256": "5518cd6d18def0c30c98a90b17ed7e65c537e81db2ecdaa1a1cdd60c3d7e704f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build serious financial products on real infrastructure. Store, move, spend, and lend money inside your product. Powered by the platform behind category-defining companies.",
+  "quote": "Build serious financial products on real infrastructure. Store, move, spend, and lend money inside your product. Powered by the platform behind category-defining companies.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unit.co/",
+   "https://www.unit.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unit.co/",
+   "https://www.unit.co/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://unit.co/",
+   "https://www.unit.co/llms.txt",
+   "https://www.unit.co/privacy-policy",
+   "https://www.unit.co/security",
+   "https://www.unit.co/about",
+   "https://www.unit.co/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,53 @@
+{
+ "id": "framer",
+ "domain": "framer.com",
+ "sources": [
+  {
+   "url": "https://www.framer.com/",
+   "read": "2026-12-21",
+   "sha256": "f38641e8f725f7c1b48717feb2aa60352f14a28975d702fc360ec42224d28c17",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The free website builder with a design agent that takes you from idea to launch. Changes stay editable, with hosting, CMS, analytics, SEO, and AEO built in.",
+  "quote": "The free website builder with a design agent that takes you from idea to launch. Changes stay editable, with hosting, CMS, analytics, SEO, and AEO built in.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://framer.com/",
+   "https://www.framer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://framer.com/",
+   "https://www.framer.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://framer.com/",
+   "https://www.framer.com/llms.txt",
+   "https://www.framer.com/legal/security",
+   "https://www.framer.com/about",
+   "https://www.framer.com/sitemap.xml",
+   "https://www.framer.com/marketplace/sitemap.xml",
+   "https://www.framer.com/marketplace/sitemap/pages.xml",
+   "https://www.framer.com/marketplace/sitemap/experts.xml",
+   "https://www.framer.com/marketplace/sitemap/categories.xml",
+   "https://www.framer.com/marketplace/sitemap/tags.xml",
+   "https://www.framer.com/marketplace/sitemap/resources-templates.xml",
+   "https://www.framer.com/marketplace/sitemap/resources-plugins.xml",
+   "https://www.framer.com/marketplace/sitemap/resources-components.xml",
+   "https://www.framer.com/marketplace/sitemap/resources-vectors.xml",
+   "https://www.framer.com/marketplace/sitemap/resources-gallery.xml",
+   "https://www.framer.com/marketplace/sitemap/creators.xml"
+  ]
+ },
+ "lists": {}
+}

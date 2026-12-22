@@ -1,0 +1,53 @@
+{
+ "id": "sift",
+ "domain": "sift.com",
+ "sources": [
+  {
+   "url": "https://sift.com/",
+   "read": "2026-12-21",
+   "sha256": "6efb7ebd62270423ff346e8e7c56eec8a40eb51cbe5b49f0de24a3ddba32a78e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Stop payment fraud, account takeover and fake accounts in real time. Sift’s AI agents and global data help 700+ brands approve more trusted customers.",
+  "quote": "Stop payment fraud, account takeover and fake accounts in real time. Sift’s AI agents and global data help 700+ brands approve more trusted customers.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sift.com/",
+   "https://sift.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sift.com/",
+   "https://sift.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sift.com/",
+   "https://sift.com/llms.txt",
+   "https://sift.com/legal-and-compliance/website-privacy-notice/",
+   "https://sift.com/company/",
+   "https://sift.com/sitemap_index.xml",
+   "https://sift.com/page-sitemap.xml",
+   "https://sift.com/onepagers-sitemap.xml",
+   "https://sift.com/post-sitemap.xml",
+   "https://sift.com/case-studies-sitemap.xml",
+   "https://sift.com/compare-sitemap.xml",
+   "https://sift.com/ebooks-sitemap.xml",
+   "https://sift.com/engineering-sitemap.xml",
+   "https://sift.com/index-reports-sitemap.xml",
+   "https://sift.com/videos-sitemap.xml",
+   "https://sift.com/webinars-sitemap.xml",
+   "https://sift.com/category-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

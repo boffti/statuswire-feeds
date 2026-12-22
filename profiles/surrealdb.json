@@ -1,0 +1,186 @@
+{
+ "id": "surrealdb",
+ "domain": "surrealdb.com",
+ "sources": [
+  {
+   "url": "https://surrealdb.com/",
+   "read": "2026-12-21",
+   "sha256": "15fbda43429f81dd627058d8ba541a4b9025cf8f3136cddd18836fa84312865b",
+   "how": "home"
+  },
+  {
+   "url": "https://surrealdb.com/legal/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "75694f88ea9abd9f0ee131077f8917665273889988224b74a51c1330de5d2f87",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "SurrealDB is the database and memory for every agent: it starts on its first query, scales to zero, speaks PostgreSQL and MySQL, and remembers in one query.",
+  "quote": "SurrealDB is the database and memory for every agent: it starts on its first query, scales to zero, speaks PostgreSQL and MySQL, and remembers in one query.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://surrealdb.com/",
+   "https://surrealdb.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "United States: USEast 1, USEast 2, USWest 2, Ireland: EUWest1, India: APSouth 1",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider United States: USEast 1, USEast 2, USWest 2, Ireland: EUWest1, India: APSouth 1 SurrealDB Cloud is hosted on AWS, Customers can deploy their instances in any of the available regions. The control plane for the cloud platform is hosted in the United States.",
+   "source": 1
+  },
+  {
+   "name": "OpenAI PBC",
+   "catalog": "openai",
+   "purpose": "AI provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI PBC AI provider United States May process Customer document content, conversational turn content, and query text for any of the Agent Memory AI operations described above.",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "AI provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic PBC AI provider United States May process Customer document content, conversational turn content, and query text for any of the Agent Memory AI operations described above.",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "AI provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC AI provider United States May process Customer document content, conversational turn content, and query text for any of the Agent Memory AI operations described above.",
+   "source": 1
+  },
+  {
+   "name": "Get Lago Corp.",
+   "purpose": "Metering and Usage-Based Billing Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Get Lago Corp. Metering and Usage-Based Billing Provider United States This tracks metrics around a Customers’’ usage, storage, and compute costs that accrue during any billing period",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Customer Support Ticketing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Customer Support Ticketing United States Personal information such as first name, last name, email when engaging with support.",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc",
+   "catalog": "intercom",
+   "purpose": "Ticketing, Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom, Inc Ticketing, Customer Support United States Personal information such as first name, last name and email for support ticketing.",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Customer Information Storage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hubspot Customer Information Storage United States Stores customer SurrealDB account information like billing address, sign up email.",
+   "source": 1
+  },
+  {
+   "name": "Scout OS",
+   "purpose": "Surreal Sidekick AI tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Scout OS Surreal Sidekick AI tool United States Answers customer questions by searching our Documentation for answers. PII will only be processed to the extent Customer inputs questions including PII",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Workspace Productivity Services including email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Workspace Productivity Services including email United States Processes customer SurrealDB account holder information (e.g name, email address, company). No SurrealDB instance content is processed",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment Provider United States Stripe receives billing information, such as your name, credit card details, and address, if you pay for SurrealDB services by credit card.",
+   "source": 1
+  },
+  {
+   "name": "Grafana Labs",
+   "purpose": "Product telemetry and stack visualisation tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Grafana Labs Product telemetry and stack visualisation tool United States Usage Data on query performance, speed of query \\- not the query itself.",
+   "source": 1
+  },
+  {
+   "name": "Auth0 (Okta, Inc.)",
+   "catalog": "auth0",
+   "purpose": "Authentication (for SurrealDB Studio)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Auth0 (Okta, Inc.) Authentication (for SurrealDB Studio) United States Auth0 processes information in the course of authenticating Users into the service via federated single sign in (e.g., first and last name, business contact info, email).",
+   "source": 1
+  },
+  {
+   "name": "Anrok, Inc.",
+   "purpose": "Sales Tax computation for Customer invoices",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anrok, Inc. Sales Tax computation for Customer invoices United States Personal information such as first name, last name, title, contact information and localisation data",
+   "source": 1
+  },
+  {
+   "name": "MailGun Technologies, Inc.",
+   "purpose": "Auth0 email confirmation / authentication",
+   "location": "United States",
+   "from": "list",
+   "quote": "MailGun Technologies, Inc. Auth0 email confirmation / authentication United States Personal information; name and email",
+   "source": 1
+  },
+  {
+   "name": "n8n GmbH",
+   "purpose": "Customer data workflow automation",
+   "location": "Germany",
+   "from": "list",
+   "quote": "n8n GmbH Customer data workflow automation Germany Processes customer SurrealDB Cloud account information such as first and last name, billing address, sign up email",
+   "source": 1
+  },
+  {
+   "name": "Datadog Inc",
+   "catalog": "datadog",
+   "purpose": "Logging and Protective Monitoring",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Datadog Inc Logging and Protective Monitoring Germany Data relating to SurrealDB Cloud user actions and authentication events including user data such as email address and ip. No SurrealDB queries are captured.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.surrealdb.com/",
+  "subprocessors": "https://surrealdb.com/legal/subprocessors"
+ }
+}

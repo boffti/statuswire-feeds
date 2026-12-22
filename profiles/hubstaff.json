@@ -1,0 +1,43 @@
+{
+ "id": "hubstaff",
+ "domain": "hubstaff.com",
+ "sources": [
+  {
+   "url": "https://hubstaff.com/",
+   "read": "2026-12-21",
+   "sha256": "dd2fd67709004d4074270c9409259b20b88b7e66d76ef07daf4c552ac41d01fe",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Track employee time, monitor productivity, and turn approved hours into payments and insights. Hubstaff helps teams manage work, costs, and performance.",
+  "quote": "Track employee time, monitor productivity, and turn approved hours into payments and insights. Hubstaff helps teams manage work, costs, and performance.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Hubstaff helps teams manage work, costs, and performance.",
+  "quote": "Hubstaff helps teams manage work, costs, and performance.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hubstaff.com/",
+   "https://hubstaff.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://hubstaff.com/",
+   "https://hubstaff.com/llms.txt",
+   "https://hubstaff.com/privacy",
+   "https://trust.hubstaff.com/subprocessors",
+   "https://trust.hubstaff.com/",
+   "https://hubstaff.com/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.hubstaff.com/"
+ }
+}

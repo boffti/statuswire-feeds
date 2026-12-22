@@ -1,0 +1,44 @@
+{
+ "id": "composio",
+ "domain": "composio.dev",
+ "sources": [
+  {
+   "url": "https://composio.dev/",
+   "read": "2026-12-21",
+   "sha256": "3299709cf1a31a4d32432a739c8b0e3a10f379be7dc451bbcad321ce31783b9c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Put the AI you already use to work across 2,000+ apps. Composio gives it the tools to find information, update your apps and finish the job, with you in control.",
+  "quote": "Put the AI you already use to work across 2,000+ apps. Composio gives it the tools to find information, update your apps and finish the job, with you in control.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://composio.dev/",
+   "https://composio.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://composio.dev/",
+   "https://composio.dev/llms.txt",
+   "https://composio.dev/privacy",
+   "https://trust.composio.dev/?cta_placement=home-enterprise-trust-center",
+   "https://composio.dev/sitemap.xml",
+   "https://composio.dev/toolkits/sitemap.xml",
+   "https://composio.dev/toolkits/framework-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.composio.dev/?cta_placement=home-enterprise-trust-center"
+ }
+}

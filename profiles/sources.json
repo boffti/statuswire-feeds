@@ -1,0 +1,50 @@
+{
+ "anthropic": {
+  "domain": "anthropic.com"
+ },
+ "aws": {
+  "domain": "aws.amazon.com"
+ },
+ "cloudflare": {
+  "subprocessors": "https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/"
+ },
+ "datadog": {
+  "subprocessors": "https://www.datadoghq.com/legal/subprocessors/"
+ },
+ "digitalocean": {
+  "subprocessors": "https://www.digitalocean.com/trust/subprocessors"
+ },
+ "fly": {
+  "domain": "fly.io"
+ },
+ "gcp": {
+  "domain": "cloud.google.com"
+ },
+ "gitlab": {
+  "domain": "gitlab.com"
+ },
+ "hubspot": {
+  "subprocessors": "https://legal.hubspot.com/sub-processors-page"
+ },
+ "linear": {
+  "subprocessors": "https://trust.linear.app/"
+ },
+ "mongodb": {
+  "subprocessors": "https://www.mongodb.com/products/platform/trust/subprocessors"
+ },
+ "notion": {
+  "subprocessors": "https://trust.notion.com/subprocessors"
+ },
+ "openai": {
+  "subprocessors": "https://openai.com/policies/sub-processor-list/"
+ },
+ "posthog": {
+  "subprocessors": "https://posthog.com/subprocessors"
+ },
+ "sentry": {
+  "subprocessors": "https://sentry.io/legal/subprocessors/"
+ },
+ "zoom": {
+  "subprocessors": "https://explore.zoom.us/en/subprocessors/"
+ }
+}

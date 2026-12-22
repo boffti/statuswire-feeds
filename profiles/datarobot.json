@@ -1,0 +1,119 @@
+{
+ "id": "datarobot",
+ "domain": "datarobot.com",
+ "sources": [
+  {
+   "url": "https://www.datarobot.com/",
+   "read": "2026-12-21",
+   "sha256": "b17d34fb799c0834dd5280a8bd6a0bee7dbb9ae743e61fe258153d6adb1cfb35",
+   "how": "home"
+  },
+  {
+   "url": "https://www.datarobot.com/privacy/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "edfe9f8b3ced49088f104b8de0933210a3c4cd21317c32ffa0a57de7d1986dfa",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "DataRobot delivers the industry-leading AI applications and platform that maximize impact and minimize risk for your business",
+  "quote": "DataRobot delivers the industry-leading AI applications and platform that maximize impact and minimize risk for your business",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datarobot.com/",
+   "https://www.datarobot.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://datarobot.com/",
+   "https://www.datarobot.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider for multi-tenant SaaS offering (MTS)",
+   "location": "United States – for customers located in Americas and APAC Ireland – for customers located elsewhere, or in countries with adequacy decisions granted by the European Commission",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud service provider for multi-tenant SaaS offering (MTS) United States – for customers located in Americas and APAC Ireland – for customers located elsewhere, or in countries with adequacy decisions granted by the European Commission More info",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider for single-tenant SaaS offering (STS) (if chosen by Customer)",
+   "location": "Location determined by Customer (based on the options made available by subprocessor)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud service provider for single-tenant SaaS offering (STS) (if chosen by Customer) Location determined by Customer (based on the options made available by subprocessor) More info",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud service provider for single-tenant SaaS offering (STS) (if chosen by Customer)",
+   "location": "Location determined by Customer (based on the options made available by subprocessor)",
+   "from": "list",
+   "quote": "Google LLC Cloud service provider for single-tenant SaaS offering (STS) (if chosen by Customer) Location determined by Customer (based on the options made available by subprocessor) More info",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Cloud service provider for single-tenant SaaS offering (STS) (if chosen by Customer)",
+   "location": "Location determined by Customer (based on the options made available by subprocessor)",
+   "from": "list",
+   "quote": "Microsoft Corporation Cloud service provider for single-tenant SaaS offering (STS) (if chosen by Customer) Location determined by Customer (based on the options made available by subprocessor) More info",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer support United States More info",
+   "source": 1
+  },
+  {
+   "name": "SupportLogic, Inc.",
+   "purpose": "Customer support",
+   "location": "United States",
+   "from": "list",
+   "quote": "SupportLogic, Inc. Customer support United States More info",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Document sharing services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Box, Inc. Document sharing services United States More info",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Document sharing services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Document sharing services United States More info",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc.",
+   "purpose": "Product improvement",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amplitude, Inc. Product improvement United States More info",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.datarobot.com/trustcenter/",
+  "subprocessors": "https://www.datarobot.com/privacy/subprocessors/"
+ }
+}

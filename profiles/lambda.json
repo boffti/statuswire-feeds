@@ -1,0 +1,46 @@
+{
+ "id": "lambda",
+ "domain": "lambdalabs.com",
+ "moved": "lambda.com",
+ "sources": [
+  {
+   "url": "https://lambda.com/",
+   "read": "2026-12-21",
+   "sha256": "350b6e2fefd3dc97259ca376fcddeb10d3f38bb02111115047712c87cf84a253",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Train and scale AI on NVIDIA VR200 NVL 72, GB300 NVL 72, B300, B200, H200, H100, and more GPUs. Launch on-demand instances or reserve a cluster. Get started.",
+  "quote": "Train and scale AI on NVIDIA VR200 NVL 72, GB300 NVL 72, B300, B200, H200, H100, and more GPUs. Launch on-demand instances or reserve a cluster. Get started.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lambdalabs.com/",
+   "https://lambda.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lambdalabs.com/",
+   "https://lambda.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lambdalabs.com/",
+   "https://lambda.com/llms.txt",
+   "https://lambda.com/legal/privacy-policy",
+   "https://lambda.com/trust",
+   "https://lambda.com/about",
+   "https://lambda.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.lambda.com/"
+ }
+}

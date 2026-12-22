@@ -1,0 +1,205 @@
+{
+ "id": "asana",
+ "domain": "asana.com",
+ "sources": [
+  {
+   "url": "https://asana.com/",
+   "read": "2026-12-21",
+   "sha256": "ab8049cd7a0f7109800c3cb11b72fa8095f4ec819ad10fbc44e5ab559b75c83f",
+   "how": "home"
+  },
+  {
+   "url": "https://asana.com/terms/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "061e5724374140289beda50a967bbb9b6275e3c962649e2074c3f120668bb39f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Asana is a work and project management platform where humans + agents work together. Plan projects, complete tasks, automate workflows, and govern AI actions.",
+  "quote": "Asana is a work and project management platform where humans + agents work together. Plan projects, complete tasks, automate workflows, and govern AI actions.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://asana.com/",
+   "https://asana.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://asana.com/",
+   "https://asana.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud service provider",
+   "location": "United States, Germany, Ireland, Australia, and Japan",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud service provider United States, Germany, Ireland, Australia, and Japan",
+   "source": 1
+  },
+  {
+   "name": "Fireworks AI, Inc.",
+   "catalog": "fireworksai",
+   "purpose": "Cloud service provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fireworks AI, Inc. Cloud service provider United States",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC (Google Cloud)",
+   "catalog": "gcp",
+   "purpose": "Cloud service provider",
+   "location": "United States, Belgium, Frankfurt, London, Madrid, Milan, and Zurich",
+   "from": "list",
+   "quote": "Google, LLC (Google Cloud) Cloud service provider United States, Belgium, Frankfurt, London, Madrid, Milan, and Zurich",
+   "source": 1
+  },
+  {
+   "name": "Amplitude, Inc.",
+   "from": "list",
+   "quote": "Amplitude, Inc. Analytics and Data Visualization United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, PBC LLM Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "from": "list",
+   "quote": "Databricks, Inc. Data Warehouse United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC LLM Provider United States and Norway",
+   "source": 1
+  },
+  {
+   "name": "Segment (Twilio, Inc.)",
+   "catalog": "segment",
+   "from": "list",
+   "quote": "Segment (Twilio, Inc.) Customer Data Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Tableau Software, LLC (Salesforce, Inc.)",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Tableau Software, LLC (Salesforce, Inc.) Analytics and Data Visualization United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, PBC Artificial intelligence functionality for customer support United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom, Inc Artificial intelligence chatbot for customer support United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC Artificial intelligence functionality for customer support United States and Norway",
+   "source": 1
+  },
+  {
+   "name": "Service Cloud (Salesforce, Inc.)",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Service Cloud (Salesforce, Inc.) Customer and sales support United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services Inc (AWS Bedrock)",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services Inc (AWS Bedrock) Artificial intelligence enabled functionality United States, European Union",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, PBC Artificial intelligence enabled functionality United States",
+   "source": 1
+  },
+  {
+   "name": "Apple, Inc.",
+   "from": "list",
+   "quote": "Apple, Inc. Mobile push notifications United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Model Context Protocol (MCP) server United States",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "from": "list",
+   "quote": "Google, LLC Mobile push notifications United States",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC (Gemini Enterprise Agent Platform)",
+   "catalog": "gemini",
+   "from": "list",
+   "quote": "Google, LLC (Gemini Enterprise Agent Platform) Artificial intelligence enabled functionality for Google Gemini United States, Belgium, Frankfurt, London, Madrid, Milan and Zurich",
+   "source": 1
+  },
+  {
+   "name": "Hyperdoc Inc. (Recall.ai)",
+   "from": "list",
+   "quote": "Hyperdoc Inc. (Recall.ai) Transcription service provider United States, Germany, Japan",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC Artificial intelligence enabled functionality United States and Norway",
+   "source": 1
+  },
+  {
+   "name": "Tray.io",
+   "catalog": "trayio",
+   "from": "list",
+   "quote": "Tray.io Integration infrastructure provider United States",
+   "source": 1
+  },
+  {
+   "name": "Vimeo, LLC",
+   "catalog": "vimeo",
+   "from": "list",
+   "quote": "Vimeo, LLC Video messaging United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://asana.com/terms/subprocessors"
+ }
+}

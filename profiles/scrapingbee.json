@@ -1,0 +1,40 @@
+{
+ "id": "scrapingbee",
+ "domain": "scrapingbee.com",
+ "sources": [
+  {
+   "url": "https://www.scrapingbee.com/",
+   "read": "2026-12-21",
+   "sha256": "951fb0956dfab5f7de1c3e2def8507297d399d245389470abefd12959738940e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "ScrapingBee is the best web scraping API that handles proxies and headless browsers for you — so you can focus on extracting the data you need.",
+  "quote": "ScrapingBee is the best web scraping API that handles proxies and headless browsers for you — so you can focus on extracting the data you need.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scrapingbee.com/",
+   "https://www.scrapingbee.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scrapingbee.com/",
+   "https://www.scrapingbee.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scrapingbee.com/",
+   "https://www.scrapingbee.com/llms.txt",
+   "https://www.scrapingbee.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

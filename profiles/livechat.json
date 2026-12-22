@@ -1,0 +1,43 @@
+{
+ "id": "livechat",
+ "domain": "livechat.com",
+ "sources": [
+  {
+   "url": "https://www.livechat.com/",
+   "read": "2026-12-21",
+   "sha256": "5adfef90056168afd0d3b8d44644f832a8a93728968401b921f9d20f72eb9ac5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Text is live chat software for your website with an AI Agent that answers 24/7. Qualify leads and track sales from chats. Start your free 14-day trial.",
+  "quote": "Text is live chat software for your website with an AI Agent that answers 24/7. Qualify leads and track sales from chats. Start your free 14-day trial.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://livechat.com/",
+   "https://www.livechat.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://livechat.com/",
+   "https://www.livechat.com/llms.txt",
+   "https://www.livechat.com/legal/",
+   "https://www.livechat.com/privacy-policy-generator/",
+   "https://www.livechat.com/features/security/",
+   "https://www.livechat.com/sitemap.xml",
+   "https://www.livechat.com/en/sitemap.xml",
+   "https://www.livechat.com/help/livechat-list-of-subprocessors/"
+  ]
+ },
+ "lists": {}
+}

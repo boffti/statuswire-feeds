@@ -1,0 +1,42 @@
+{
+ "id": "storj",
+ "domain": "storj.io",
+ "sources": [
+  {
+   "url": "https://www.storj.io/",
+   "read": "2026-12-21",
+   "sha256": "0fa4de5c39edc6030217a011ec839f47fbc2e1988b77fd580139c6e46c09c934",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "No syncing. No downloading. Just better cloud storage with local performance at 80% lower cost.",
+  "quote": "No syncing. No downloading. Just better cloud storage with local performance at 80% lower cost.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://storj.io/",
+   "https://www.storj.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://storj.io/",
+   "https://www.storj.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://storj.io/",
+   "https://www.storj.io/llms.txt",
+   "https://www.storj.io/legal/privacy-policy/",
+   "https://www.storj.io/company/about/",
+   "https://www.storj.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

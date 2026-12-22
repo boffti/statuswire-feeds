@@ -1,0 +1,42 @@
+{
+ "id": "olark",
+ "domain": "olark.com",
+ "sources": [
+  {
+   "url": "https://www.olark.com/",
+   "read": "2026-12-21",
+   "sha256": "fecd3326aac6e69bd551aead50909d0d1954860dd57c36037f46199fc78cc1c1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Built for the marketer doing five jobs at once — Olark's AI agent answers questions, qualifies visitors, and knows exactly when to bring in a human. Trained on your own site in under a minute.",
+  "quote": "Built for the marketer doing five jobs at once — Olark's AI agent answers questions, qualifies visitors, and knows exactly when to bring in a human. Trained on your own site in under a minute.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://olark.com/",
+   "https://www.olark.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://olark.com/",
+   "https://www.olark.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://olark.com/",
+   "https://www.olark.com/llms.txt",
+   "https://www.olark.com/privacy-policy/",
+   "https://www.olark.com/about/",
+   "https://www.olark.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

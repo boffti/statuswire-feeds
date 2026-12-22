@@ -1,0 +1,52 @@
+{
+ "id": "ghost",
+ "domain": "ghost.org",
+ "sources": [
+  {
+   "url": "https://ghost.org/",
+   "read": "2026-12-21",
+   "sha256": "e47ca2c428c749567e47dfb00d113b6f30caf9c3ecae2a994fa8e633b99ea36a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Beautiful, modern publishing with email newsletters and paid subscriptions built-in. Used by Platformer, 404Media, Lever News, Tangle, The Browser, and thousands more.",
+  "quote": "Beautiful, modern publishing with email newsletters and paid subscriptions built-in. Used by Platformer, 404Media, Lever News, Tangle, The Browser, and thousands more.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Used by Platformer, 404Media, Lever News, Tangle, The Browser, and thousands more.",
+  "quote": "Used by Platformer, 404Media, Lever News, Tangle, The Browser, and thousands more.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ghost.org/",
+   "https://ghost.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ghost.org/",
+   "https://ghost.org/llms.txt",
+   "https://ghost.org/privacy/",
+   "https://docs.ghost.org/security/",
+   "https://ghost.org/about/",
+   "https://ghost.org/sitemap.xml",
+   "https://ghost.org/sitemap-pages.xml",
+   "https://ghost.org/resources/sitemap-pages.xml",
+   "https://ghost.org/help/sitemap-pages.xml",
+   "https://ghost.org/changelog/sitemap-pages.xml",
+   "https://ghost.org/tutorials/sitemap-pages.xml",
+   "https://ghost.org/sitemap-experts.xml",
+   "https://ghost.org/sitemap-integrations.xml",
+   "https://ghost.org/sitemap-themes.xml",
+   "https://ghost.org/resources/sitemap-posts.xml",
+   "https://ghost.org/resources/sitemap-authors.xml",
+   "https://ghost.org/resources/sitemap-tags.xml"
+  ]
+ },
+ "lists": {}
+}

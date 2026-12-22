@@ -1,0 +1,41 @@
+{
+ "id": "gitbook",
+ "domain": "gitbook.com",
+ "sources": [
+  {
+   "url": "https://www.gitbook.com/",
+   "read": "2026-12-21",
+   "sha256": "9986e681ee5f966d87a305ad1420b4f06f8efa54dceb7f94dcaf83cfc07b0cca",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "GitBook is the documentation platform built for humans and AI. Built-in MCP connects your docs to AI agents, while GitBook Agent keeps them accurate.",
+  "quote": "GitBook is the documentation platform built for humans and AI. Built-in MCP connects your docs to AI agents, while GitBook Agent keeps them accurate.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gitbook.com/",
+   "https://www.gitbook.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://gitbook.com/",
+   "https://www.gitbook.com/llms.txt",
+   "https://gitbook.com/docs/policies/privacy-and-security/statement",
+   "https://gitbook.com/docs/policies",
+   "https://www.gitbook.com/industries/security",
+   "https://www.gitbook.com/about"
+  ]
+ },
+ "lists": {}
+}

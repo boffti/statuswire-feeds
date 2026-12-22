@@ -1,0 +1,34 @@
+{
+ "id": "reddit",
+ "domain": "reddit.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://reddit.com/",
+   "https://www.reddit.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://reddit.com/",
+   "https://www.reddit.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://reddit.com/",
+   "https://www.reddit.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://reddit.com/",
+   "https://www.reddit.com/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,137 @@
+{
+ "id": "navattic",
+ "domain": "navattic.com",
+ "sources": [
+  {
+   "url": "https://www.navattic.com/",
+   "read": "2026-12-21",
+   "sha256": "65ce84998b9bc9d28b301d4e80dc99dbfaff770d9a6f78668d0acf413abb1347",
+   "how": "home"
+  },
+  {
+   "url": "https://www.navattic.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "35808c9eceebb7a622c5d6a2eba18fd98b5c2134179aaf52bbdfecaabcbb92bd",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Speed up your buyer journey with no-code demo automation. Sales demo software to create interactive demos for B2B SaaS teams. Try Navattic free.",
+  "quote": "Speed up your buyer journey with no-code demo automation. Sales demo software to create interactive demos for B2B SaaS teams. Try Navattic free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://navattic.com/",
+   "https://www.navattic.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "To support delivery of our Services, Navattic, Inc.",
+   "from": "list",
+   "quote": "To support delivery of our Services, Navattic, Inc. may engage and use data processors with access to certain Customer Data (each a “Subprocessor”). This page provides important information about the identity, location and role of each Subprocessor. Terms used on this page but not defined will have the meaning set forth in the Navattic Terms of Service or superseding written agreement between",
+   "source": 1
+  },
+  {
+   "name": "Front",
+   "catalog": "front",
+   "from": "list",
+   "quote": "Front Processing Activity: Customer Ticketing",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "from": "list",
+   "quote": "Google Workspace Processing Activity: General Business Services",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "Hubspot Processing Activity: Lead Contact Management",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI Processing Activity: AI features",
+   "source": 1
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "PlanetScale Processing Activity: Database Services",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "from": "list",
+   "quote": "PostHog Processing Activity: Product Analytics",
+   "source": 1
+  },
+  {
+   "name": "Resend",
+   "catalog": "resend",
+   "from": "list",
+   "quote": "Resend Processing Activity: Transactional email",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce Processing Activity: CRM Database",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Processing Activity: Internal Communication Tool",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Processing Activity: Payment Infrastructure Provider",
+   "source": 1
+  },
+  {
+   "name": "Tinybird",
+   "catalog": "tinybird",
+   "from": "list",
+   "quote": "Tinybird Processing Activity: Data Hosting Provider",
+   "source": 1
+  },
+  {
+   "name": "Upstash",
+   "catalog": "upstash",
+   "from": "list",
+   "quote": "Upstash Processing Activity: Data Hosting Provider",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "from": "list",
+   "quote": "WorkOS Processing Activity: Enterprise SSO",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.navattic.com/legal/subprocessors"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "split",
+ "domain": "split.io",
+ "sources": [
+  {
+   "url": "https://www.split.io/",
+   "read": "2026-12-21",
+   "sha256": "9b4a057f7b97a22f1f3228c8c5ceaf3b44f69e1bfe221251cdfab7411cab662e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Split.io feature flags connects critical impact data and alerts you whether your software changes are making things better or worse. Feature Management & Experimentation is a shift to safer, faster, more impactful software delivery.",
+  "quote": "Split.io feature flags connects critical impact data and alerts you whether your software changes are making things better or worse. Feature Management & Experimentation is a shift to safer, faster, more impactful software delivery.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://split.io/",
+   "https://www.split.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://split.io/",
+   "https://www.split.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://split.io/",
+   "https://www.split.io/llms.txt",
+   "https://www.split.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

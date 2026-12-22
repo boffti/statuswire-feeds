@@ -1,0 +1,60 @@
+{
+ "id": "wati",
+ "domain": "wati.io",
+ "sources": [
+  {
+   "url": "https://www.wati.io/",
+   "read": "2026-12-21",
+   "sha256": "5439b3fc53090c5d3ff040a77b0042a34af783ab576776c86cd254d485f92c49",
+   "how": "home"
+  },
+  {
+   "url": "https://www.wati.io/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "c42ffbdc6bc4894b700aa05c4842894872a54edbb0f5b9062b71baa5a2f72f10",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Join 16,000+ businesses that sell, support, and market on WhatsApp, Instagram and TikTok with Wati. Send broadcasts, build chatbots, and let AI agents run conversations by your rules.",
+  "quote": "Join 16,000+ businesses that sell, support, and market on WhatsApp, Instagram and TikTok with Wati. Send broadcasts, build chatbots, and let AI agents run conversations by your rules.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 16,000+ businesses in 190+ countries.",
+  "quote": "Trusted by 16,000+ businesses in 190+ countries.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wati.io/",
+   "https://www.wati.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wati.io/",
+   "https://www.wati.io/llms.txt",
+   "https://www.wati.io/privacy-policy/",
+   "https://trust.wati.io/",
+   "https://www.wati.io/about-us/",
+   "https://www.wati.io/sitemap-index.xml",
+   "https://www.wati.io/geo/sitemap.xml",
+   "https://www.wati.io/geo-argentina-es/sitemap.xml",
+   "https://www.wati.io/geo-brazil-pt/sitemap.xml",
+   "https://www.wati.io/geo-chile-es/sitemap.xml",
+   "https://www.wati.io/geo-colombia-es/sitemap.xml",
+   "https://www.wati.io/geo-costarica-es/sitemap.xml",
+   "https://www.wati.io/geo-mexico-es/sitemap.xml",
+   "https://www.wati.io/geo-peru-es/sitemap.xml",
+   "https://www.wati.io/geo-portugal-pt/sitemap.xml",
+   "https://www.wati.io/geo-spain-es/sitemap.xml",
+   "https://www.wati.io/sitemap-static.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.wati.io/"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "overleaf",
+ "domain": "overleaf.com",
+ "sources": [
+  {
+   "url": "https://www.overleaf.com/",
+   "read": "2026-12-21",
+   "sha256": "e48a5f3da805bf1b1a8e0e41e638086b5bbf8ca03ea8b5a6890609669f20f5e3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "An online LaTeX editor that’s easy to use. No installation, real-time collaboration, version control, hundreds of LaTeX templates, and more.",
+  "quote": "An online LaTeX editor that’s easy to use. No installation, real-time collaboration, version control, hundreds of LaTeX templates, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://overleaf.com/",
+   "https://www.overleaf.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://overleaf.com/",
+   "https://www.overleaf.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://overleaf.com/",
+   "https://www.overleaf.com/llms.txt",
+   "https://www.overleaf.com/legal",
+   "https://www.overleaf.com/legal#Privacy",
+   "https://www.overleaf.com/about",
+   "https://www.overleaf.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,34 @@
+{
+ "id": "tink",
+ "domain": "tink.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://tink.com/",
+   "https://www.tink.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://tink.com/",
+   "https://www.tink.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://tink.com/",
+   "https://www.tink.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://tink.com/",
+   "https://www.tink.com/"
+  ]
+ },
+ "lists": {}
+}

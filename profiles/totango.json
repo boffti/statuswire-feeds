@@ -1,0 +1,173 @@
+{
+ "id": "totango",
+ "domain": "totango.com",
+ "sources": [
+  {
+   "url": "https://www.totango.com/",
+   "read": "2026-12-21",
+   "sha256": "6ca277837eaed164ac70d8ce769109e755f550f4bfded0d946c96148687684f6",
+   "how": "home"
+  },
+  {
+   "url": "https://www.totango.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "4538d7195fa781170888d3f647afc127c10246c91d0b8592662d8ca24cb41cf8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Totango is now Odie: a Customer Knowledge Engine designed to provide post-sales teams with customer-grade AI that is smarter, more human, and token efficient.",
+  "quote": "Totango is now Odie: a Customer Knowledge Engine designed to provide post-sales teams with customer-grade AI that is smarter, more human, and token efficient.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://totango.com/",
+   "https://www.totango.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://totango.com/",
+   "https://www.totango.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Entity Name: Amazon Web Services, Inc. Subprocessing Activities: Cloud Service Provider",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Entity Name: Google Cloud Subprocessing Activities: Cloud Service Provider",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "from": "list",
+   "quote": "Entity Name: Zendesk, Inc. Subprocessing Activities: Cloud-based Customer Support Services",
+   "source": 1
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "from": "list",
+   "quote": "Entity Name: FullStory Subprocessing Activities: Digital User Experience Cloud-based platform",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Entity Name: Intercom, Inc. Subprocessing Activities: In-app services including product promotional banners, product walk-throughs, and support chat",
+   "source": 1
+  },
+  {
+   "name": "Jasper",
+   "catalog": "jasper",
+   "from": "list",
+   "quote": "Entity Name: Jasper AI, Inc. Subprocessing Activities: AI writing tool",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "Entity Name: OpenAI, L.L.C. Subprocessing Activities: Large language model processing via APIs for customers using Totango's Account Summary features",
+   "source": 1
+  },
+  {
+   "name": "Axiom",
+   "catalog": "axiom",
+   "from": "list",
+   "quote": "Entity Name: Axiom Subprocessing Activities: Logging management",
+   "source": 1
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "from": "list",
+   "quote": "Entity Name: Auth0 Subprocessing Activities: Authorization and authentication",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel",
+   "catalog": "mixpanel",
+   "from": "list",
+   "quote": "Entity Name: Mixpanel Subprocessing Activities: Product usage reporting",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "from": "list",
+   "quote": "Entity Name: Segment Subprocessing Activities: Product usage reporting",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Entity Name: Snowflake Inc. Subprocessing Activities: Cloud computing-based data warehouse",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Entity Name: Fivetran Inc. Subprocessing Activities: ELT as a service platform",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "from": "list",
+   "quote": "Entity Name: Databricks Inc. Subprocessing Activities: Data analytics platform",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Entity Name: Salesforce Inc. Subprocessing Activities: CRM Platform",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Entity Name: Vercel Subprocessing Activities: Application Platform",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Entity Name: Cloudflare Subprocessing Activities: Web application firewall",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Entity Name: Stripe Subprocessing Activities: Billing & subscription management",
+   "source": 1
+  },
+  {
+   "name": "Catalyst Software Corporation",
+   "from": "list",
+   "quote": "Entity Name: Catalyst Software Corporation Entity Country: United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.totango.com/legal/subprocessors"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "goto",
+ "domain": "goto.com",
+ "sources": [
+  {
+   "url": "https://www.goto.com/",
+   "read": "2026-12-21",
+   "sha256": "14ee6ebde96c76cf0db3deb6517cb1e74c89b6735051c1d3cef72d1cb47886cd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Businesses of all sizes trust GoTo to power business growth and support customers. Explore our business phone system, contact center, and IT support products.",
+  "quote": "Businesses of all sizes trust GoTo to power business growth and support customers. Explore our business phone system, contact center, and IT support products.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goto.com/",
+   "https://www.goto.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goto.com/",
+   "https://www.goto.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://goto.com/",
+   "https://www.goto.com/llms.txt",
+   "https://www.goto.com/company/legal",
+   "https://www.goto.com/en/company/legal/privacy",
+   "https://www.goto.com/company/trust",
+   "https://www.goto.com/company/about-us",
+   "https://www.goto.com/sitemap.xml",
+   "https://www.goto.com/es/sitemap.xml",
+   "https://www.goto.com/it/sitemap.xml",
+   "https://www.goto.com/fr/sitemap.xml",
+   "https://www.goto.com/pt/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

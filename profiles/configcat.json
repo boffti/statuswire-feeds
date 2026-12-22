@@ -1,0 +1,128 @@
+{
+ "id": "configcat",
+ "domain": "configcat.com",
+ "sources": [
+  {
+   "url": "https://configcat.com/",
+   "read": "2026-12-21",
+   "sha256": "c8d19fd586f51059dde6b38a704fb89c71c51cf1754b4c76f46cd7d1b3bcfc3e",
+   "how": "home"
+  },
+  {
+   "url": "https://configcat.com/policies/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "8dc1e1c9dffa7682fa5c2f846b2fa8858ea8dc2ceeb58e03869f593e849825ed",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "ConfigCat is a feature flag service with unlimited seats, awesome support, and a reasonable price tag.",
+  "quote": "ConfigCat is a feature flag service with unlimited seats, awesome support, and a reasonable price tag.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://configcat.com/",
+   "https://configcat.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://configcat.com/",
+   "https://configcat.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Akamai Technologies International AG",
+   "catalog": "akamai",
+   "purpose": "Cloud infrastructure services",
+   "from": "list",
+   "quote": "Akamai Technologies International AG Grafenauweg 8, Zug CH-6300, Switzerland Cloud infrastructure services Customer contact data, Employee contact data After 6 months of the Organization's inactivity in ConfigCat linode.com",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure services",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. 410 Terry Avenue North, Seattle, WA 98109-5210, United States Cloud infrastructure services Employee contact data, Customer contact data As long as needed to provide the service, longer if required by law aws.com",
+   "source": 1
+  },
+  {
+   "name": "Amplitude Inc.",
+   "purpose": "Product analytics services",
+   "from": "list",
+   "quote": "Amplitude Inc. 201 3rd Street, Suite 200, San Francisco, CA 94103, United States Product analytics services Employee contact data, Customer contact data 30 days amplitude.com",
+   "source": 1
+  },
+  {
+   "name": "Chargebee Inc.",
+   "catalog": "chargebee",
+   "purpose": "Subscription management services",
+   "from": "list",
+   "quote": "Chargebee Inc. 909 Rose Avenue, Suite 610, North Bethesda, Maryland 20852-8764, United States Subscription management services Employee contact data As long as needed to provide the service chargebee.com",
+   "source": 1
+  },
+  {
+   "name": "Cisco Systems, Inc.",
+   "purpose": "Product analytics services",
+   "from": "list",
+   "quote": "Cisco Systems, Inc. 300 East Tasman Drive San Jose, CA 95134, United States Product analytics services Employee contact data, Customer contact data 30 days smartlook.com",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Cloud infrastructure services",
+   "from": "list",
+   "quote": "Cloudflare, Inc. 101 Townsend Street, San Francisco CA 94107, United States Cloud infrastructure services Employee contact data, Customer contact data 365 days cloudflare.com",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean LLC",
+   "catalog": "digitalocean",
+   "purpose": "Cloud infrastructure services",
+   "from": "list",
+   "quote": "DigitalOcean LLC 101 Avenue of the Americas, 2nd Floor, New York, NY 10013, United States Cloud infrastructure services Employee contact data, Customer contact data After 6 months of the Organization's inactivity in ConfigCat digitalocean.com",
+   "source": 1
+  },
+  {
+   "name": "Functional Software Inc. (Sentry.io)",
+   "catalog": "sentry",
+   "purpose": "Error monitoring services",
+   "from": "list",
+   "quote": "Functional Software Inc. (Sentry.io) 45 Fremont Street, 8th Floor, San Francisco, CA 94105, United States Error monitoring services Employee contact data, Customer contact data 90 days sentry.io",
+   "source": 1
+  },
+  {
+   "name": "KBOSS.hu Kft.",
+   "purpose": "Invoicing services",
+   "from": "list",
+   "quote": "KBOSS.hu Kft. 7 Záhony utca, Budapest, 1031, Hungary Invoicing services Employee contact data As long as needed to provide the service, longer if required by law szamlazz.hu",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc",
+   "catalog": "mailgun",
+   "purpose": "Email delivery services",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc 112 E. Pecan St. #1135, San Antonio,TX 78205, United States Email delivery services Employee contact data, Customer contact data 15 days mailgun.com",
+   "source": 1
+  },
+  {
+   "name": "Stripe Payments Europe, Limited",
+   "catalog": "stripe",
+   "purpose": "Subscription management services",
+   "from": "list",
+   "quote": "Stripe Payments Europe, Limited The One Building, 1 Grand Canal Street Lower, Dublin 2, Co. Dublin, Ireland Subscription management services Employee contact data, Customer contact data As long as needed to provide the service, longer if required by law stripe.com",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://configcat.com/trust-center/",
+  "subprocessors": "https://configcat.com/policies/subprocessors/"
+ }
+}

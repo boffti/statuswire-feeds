@@ -1,0 +1,53 @@
+{
+ "id": "square",
+ "domain": "squareup.com",
+ "sources": [
+  {
+   "url": "https://squareup.com/us/en",
+   "read": "2026-12-21",
+   "sha256": "547b0065f6e48c6b2f63e8f8cb1ae0ebbb3a231389714276af5c807a55fc9e33",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Sell anywhere. Diversify revenue streams. Streamline operations. Manage your staff. Get paid faster. Sign up for Square today.",
+  "quote": "Sell anywhere. Diversify revenue streams. Streamline operations. Manage your staff. Get paid faster. Sign up for Square today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://squareup.com/",
+   "https://squareup.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://squareup.com/",
+   "https://squareup.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://squareup.com/",
+   "https://squareup.com/llms.txt",
+   "https://squareup.com/us/en/legal/general/privacy",
+   "https://squareup.com/us/en/about",
+   "https://squareup.com/us/en/sitemap.xml",
+   "https://squareup.com/us/es/sitemap.xml",
+   "https://squareup.com/ca/en/sitemap.xml",
+   "https://squareup.com/ca/fr/sitemap.xml",
+   "https://squareup.com/au/en/sitemap.xml",
+   "https://squareup.com/gb/en/sitemap.xml",
+   "https://squareup.com/jp/ja/sitemap.xml",
+   "https://squareup.com/ie/en/sitemap.xml",
+   "https://squareup.com/fr/fr/sitemap.xml",
+   "https://squareup.com/es/es/sitemap.xml",
+   "https://squareup.com/es/ca/sitemap.xml",
+   "https://squareup.com/us/en/the-bottom-line/sitemap_index.xml"
+  ]
+ },
+ "lists": {}
+}

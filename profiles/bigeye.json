@@ -1,0 +1,59 @@
+{
+ "id": "bigeye",
+ "domain": "bigeye.com",
+ "sources": [
+  {
+   "url": "https://www.bigeye.com/",
+   "read": "2026-12-21",
+   "sha256": "b40c62a06e5bb9b51be355caf260bb8f82fc09ca5a929f493238e2e9210fc1dd",
+   "how": "home"
+  },
+  {
+   "url": "https://www.bigeye.com/subprocessors",
+   "read": "2026-12-22",
+   "sha256": "214245797ab65269676212560af0220ef3770fc5832ea776b61f960689292314",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Bigeye is the data and AI trust platform for large enterprises. Only Bigeye combines comprehensive data observability, end-to-end lineage, and agentic AI governance.",
+  "quote": "Bigeye is the data and AI trust platform for large enterprises. Only Bigeye combines comprehensive data observability, end-to-end lineage, and agentic AI governance.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bigeye.com/",
+   "https://www.bigeye.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bigeye.com/",
+   "https://www.bigeye.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehousing & analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake United States Data warehousing & analytics",
+   "source": 1
+  },
+  {
+   "name": "Amazon AWS",
+   "purpose": "Cloud infrastructure & storage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon AWS United States Cloud infrastructure & storage",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.bigeye.com/subprocessors"
+ }
+}

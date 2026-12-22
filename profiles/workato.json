@@ -1,0 +1,50 @@
+{
+ "id": "workato",
+ "domain": "workato.com",
+ "sources": [
+  {
+   "url": "https://www.workato.com/",
+   "read": "2026-12-21",
+   "sha256": "68ad13ab0d67751d747aeadc3e27363d9c03841c9c8db4e57d49953a2f719040",
+   "how": "home"
+  },
+  {
+   "url": "https://www.workato.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "8abb0d7f0c6cd68d5e517f6478839b7ab135c10fce9092fe113114b7c438a49e",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Workato connects apps, data, workflows, and AI agents on one enterprise platform to securely orchestrate, automate, and govern work.",
+  "quote": "Workato connects apps, data, workflows, and AI agents on one enterprise platform to securely orchestrate, automate, and govern work.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Workato is the enterprise automation and integration platform powering the agentic enterprise.",
+  "quote": "Workato is the enterprise automation and integration platform powering the agentic enterprise.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://workato.com/",
+   "https://www.workato.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://workato.com/",
+   "https://www.workato.com/llms.txt",
+   "https://www.workato.com/legal",
+   "https://www.workato.com/legal/sub-processors",
+   "https://www.workato.com/legal/privacy-policy",
+   "https://trust.workato.com/",
+   "https://www.workato.com/platform/security"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.workato.com/"
+ }
+}

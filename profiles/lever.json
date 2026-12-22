@@ -1,0 +1,41 @@
+{
+ "id": "lever",
+ "domain": "lever.co",
+ "sources": [
+  {
+   "url": "https://www.lever.co/",
+   "read": "2026-12-21",
+   "sha256": "6ef0d6d4793a9607a3ecb9bb4a9bcbd075a756d1f84a9488d8ac1dccb90007d9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Lever is modern recruiting software that combines ATS and CRM capabilities to help scaling teams nurture talent relationships and hire efficiently.",
+  "quote": "Lever is modern recruiting software that combines ATS and CRM capabilities to help scaling teams nurture talent relationships and hire efficiently.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lever.co/",
+   "https://www.lever.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lever.co/",
+   "https://www.lever.co/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lever.co/",
+   "https://www.lever.co/llms.txt",
+   "https://www.lever.co/legal",
+   "https://www.lever.co/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

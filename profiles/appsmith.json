@@ -1,0 +1,42 @@
+{
+ "id": "appsmith",
+ "domain": "appsmith.com",
+ "sources": [
+  {
+   "url": "https://www.appsmith.com/",
+   "read": "2026-12-21",
+   "sha256": "c8465d8cf6ef08b520171499f3f30a585f4d91094206197eaf012b3443cb90b5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Stop grappling with data, scouring for the perfect React library, and coding everything from scratch. Build custom software 10X faster with Appsmith.",
+  "quote": "Stop grappling with data, scouring for the perfect React library, and coding everything from scratch. Build custom software 10X faster with Appsmith.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appsmith.com/",
+   "https://www.appsmith.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appsmith.com/",
+   "https://www.appsmith.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appsmith.com/",
+   "https://www.appsmith.com/llms.txt",
+   "https://www.appsmith.com/privacy-policy",
+   "https://www.appsmith.com/about-us",
+   "https://www.appsmith.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

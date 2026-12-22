@@ -1,0 +1,40 @@
+{
+ "id": "mux",
+ "domain": "mux.com",
+ "sources": [
+  {
+   "url": "https://www.mux.com/",
+   "read": "2026-12-21",
+   "sha256": "b00797d41884ed40888a5f9892c1d9d5607ff78fc20f0299315400daae7abbb8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Mux helps teams ship high-performance and cost-effective video in minutes, not months. Build better video into anything from websites to platforms to AI workflows.",
+  "quote": "Mux helps teams ship high-performance and cost-effective video in minutes, not months. Build better video into anything from websites to platforms to AI workflows.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Mux helps teams ship high-performance and cost-effective video in minutes, not months.",
+  "quote": "Mux helps teams ship high-performance and cost-effective video in minutes, not months.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mux.com/",
+   "https://www.mux.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mux.com/",
+   "https://www.mux.com/llms.txt",
+   "https://www.mux.com/privacy",
+   "https://www.mux.com/security",
+   "https://www.mux.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

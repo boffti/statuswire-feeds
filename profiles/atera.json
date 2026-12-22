@@ -1,0 +1,34 @@
+{
+ "id": "atera",
+ "domain": "atera.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://atera.com/",
+   "https://www.atera.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://atera.com/",
+   "https://www.atera.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://atera.com/",
+   "https://www.atera.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://atera.com/",
+   "https://www.atera.com/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,346 @@
+{
+ "id": "lumaai",
+ "domain": "lumalabs.ai",
+ "sources": [
+  {
+   "url": "https://lumalabs.ai/",
+   "read": "2026-12-21",
+   "sha256": "287d5f111627a783c9e0f36ab5df1ea736e15e1267c1f32e2946ca5761c8f2bf",
+   "how": "home"
+  },
+  {
+   "url": "https://lumalabs.ai/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "4557b53992e1a6ccc0ec99b81105f13ac33ff57c60e05eca52044cf14f389769",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Luma AI is the creative AI platform for video generation and image creation. Powered by the world's leading video generation models, Ray and Uni, and creative agents handling end-to-end workflows. Trusted by leading agencies and brands. Try it free.",
+  "quote": "Luma AI is the creative AI platform for video generation and image creation. Powered by the world's leading video generation models, Ray and Uni, and creative agents handling end-to-end workflows. Trusted by leading agencies and brands. Try it free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by leading agencies and brands.",
+  "quote": "Trusted by leading agencies and brands.",
+  "source": 0
+ },
+ "kind": {
+  "value": "MultimediaApplication",
+  "quote": "MultimediaApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Address: Anthropic, PBC, 548 Market Street, PMB 90375, San Francisco, CA 94104",
+   "source": 1
+  },
+  {
+   "name": "ZenLeads Inc.",
+   "from": "list",
+   "quote": "Address: ZenLeads Inc. d/b/a Apollo.io, 440 N Barranca Ave #4750, Covina, CA 91723-1722",
+   "source": 1
+  },
+  {
+   "name": "Apple Inc.",
+   "from": "list",
+   "quote": "Address: Apple Inc., One Apple Park Way, Cupertino, CA 95014",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Address: Amazon Web Services, Inc., 410 Terry Avenue North, Seattle, WA 98109-5210",
+   "source": 1
+  },
+  {
+   "name": "Axiom",
+   "catalog": "axiom",
+   "from": "list",
+   "quote": "Address: Axiom, Inc., 1390 Market Street, Suite 200, San Francisco, CA 94102",
+   "source": 1
+  },
+  {
+   "name": "Black Forest Labs Inc.",
+   "from": "list",
+   "quote": "Address: Black Forest Labs Inc., 2261 Market Street STE 22997, San Francisco, CA 94114",
+   "source": 1
+  },
+  {
+   "name": "Braze",
+   "catalog": "braze",
+   "from": "list",
+   "quote": "Address: Braze, Inc., 63 Madison Building, 28 East 28th Street, Floor 12, New York, NY 10016",
+   "source": 1
+  },
+  {
+   "name": "BytePlus Pte. Ltd.",
+   "from": "list",
+   "quote": "Address: BytePlus Pte. Ltd., 1 Raffles Quay, #26-10, Singapore 048583",
+   "source": 1
+  },
+  {
+   "name": "Clay",
+   "catalog": "clay",
+   "from": "list",
+   "quote": "Address: Clay Labs Inc, 119 N 11th Street, 3C, Brooklyn, NY 11249",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Address: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "from": "list",
+   "quote": "Address: Databricks, Inc., 160 Spear Street, 15th Floor, San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "Eleven Labs Inc.",
+   "from": "list",
+   "quote": "Address: Eleven Labs Inc., 169 Madison Ave #2484, New York, NY 10016",
+   "source": 1
+  },
+  {
+   "name": "Features & Labels, Inc.",
+   "from": "list",
+   "quote": "Address: Features & Labels, Inc. (fal), 2261 Market St. Suite 10467, San Francisco, CA 94114",
+   "source": 1
+  },
+  {
+   "name": "Freshworks Inc.",
+   "from": "list",
+   "quote": "Address: Freshworks Inc., 2950 S. Delaware Street, Suite 201, San Mateo, CA 94403",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "Address: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "from": "list",
+   "quote": "Address: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043",
+   "source": 1
+  },
+  {
+   "name": "Raintank Inc.",
+   "from": "list",
+   "quote": "Address: Raintank Inc., d/b/a Grafana Labs, 165 Broadway, 23rd Floor, New York, NY 10006",
+   "source": 1
+  },
+  {
+   "name": "Groq",
+   "catalog": "groq",
+   "from": "list",
+   "quote": "Address: Groq LLC, P.O. Box 1778, Mountain View, CA 94042",
+   "source": 1
+  },
+  {
+   "name": "Castle Global, Inc.",
+   "from": "list",
+   "quote": "Address: Castle Global, Inc. (Hive), 100 1st Street, 11th Floor, San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "Address: HubSpot, Inc., Two Canal Park, Cambridge, MA 02141",
+   "source": 1
+  },
+  {
+   "name": "Ideogram",
+   "catalog": "ideogram",
+   "from": "list",
+   "quote": "Address: Ideogram AI, Inc., 320 Bay St, Suite 700, Toronto, ON M5H 4A6, Canada",
+   "source": 1
+  },
+  {
+   "name": "Kling AI Pte. Ltd.",
+   "from": "list",
+   "quote": "Address: Kling AI Pte. Ltd., 1 Raffles Place, #36-01, One Raffles Place, Singapore 048616",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn",
+   "catalog": "linkedin",
+   "from": "list",
+   "quote": "Address: LinkedIn Corporation, 1000 West Maude Avenue, Sunnyvale, CA 94085",
+   "source": 1
+  },
+  {
+   "name": "Loops",
+   "catalog": "loops",
+   "from": "list",
+   "quote": "Address: Astrodon Corporation (Loops), 9450 SW Gemini Drive, PMB 22902, Beaverton, OR 97008-7105",
+   "source": 1
+  },
+  {
+   "name": "Meta Platforms, Inc.",
+   "from": "list",
+   "quote": "Address: Meta Platforms, Inc., 1 Meta Way, Menlo Park, CA 94025",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Address: Stripe, LLC (Metronome), 354 Oyster Point Boulevard, South San Francisco, CA 94080",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation",
+   "from": "list",
+   "quote": "Address: Microsoft Corporation, One Microsoft Way, Redmond, WA 98052",
+   "source": 1
+  },
+  {
+   "name": "Nanonoble Pte. Ltd.",
+   "from": "list",
+   "quote": "Address: Nanonoble Pte. Ltd. (MiniMax), 152 Beach Road, #14-02 Gateway East, Singapore 189721",
+   "source": 1
+  },
+  {
+   "name": "Omniva LLC",
+   "from": "list",
+   "quote": "Address: Omniva LLC, 929 108th Ave NE, Ste 1400, Bellevue, WA 98004",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "Address: OpenAI OpCo, LLC, 1455 3rd Street, San Francisco, CA 94158",
+   "source": 1
+  },
+  {
+   "name": "PagerDuty, Inc.",
+   "from": "list",
+   "quote": "Address: PagerDuty, Inc., 600 Townsend Street #200, San Francisco, CA 94103",
+   "source": 1
+  },
+  {
+   "name": "PartnerStack LLC",
+   "from": "list",
+   "quote": "Address: PartnerStack LLC, 447 Sutter St., Ste 405, PMB 1116, San Francisco, CA 94108",
+   "source": 1
+  },
+  {
+   "name": "Plain",
+   "catalog": "plain",
+   "from": "list",
+   "quote": "Address: Not Just Tickets Ltd (Plain), 3rd Floor, 1 Ashley Road, Altrincham, Cheshire, WA14 2DT, United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "Address: PlanetScale, Inc., 535 Mission Street, San Francisco, CA",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "from": "list",
+   "quote": "Address: PostHog, Inc., 2261 Market Street #4008, San Francisco, CA 94114",
+   "source": 1
+  },
+  {
+   "name": "Redis Inc.",
+   "from": "list",
+   "quote": "Address: Redis Inc., 303 2nd St., North Tower, Suite 525, San Francisco, CA 94107",
+   "source": 1
+  },
+  {
+   "name": "Replicate, LLC",
+   "from": "list",
+   "quote": "Address: Replicate, LLC, 101 Townsend Street, San Francisco, CA 94107",
+   "source": 1
+  },
+  {
+   "name": "Resend",
+   "catalog": "resend",
+   "from": "list",
+   "quote": "Address: Plus Five Five, Inc. (Resend), 2261 Market Street #5039, San Francisco, CA 94114",
+   "source": 1
+  },
+  {
+   "name": "Sanity",
+   "catalog": "sanity",
+   "from": "list",
+   "quote": "Address: Sanity US Inc., 351 California St, Suite 650, San Francisco, CA 94104",
+   "source": 1
+  },
+  {
+   "name": "Statsig",
+   "catalog": "statsig",
+   "from": "list",
+   "quote": "Address: Amplitude, Inc. (Statsig), 201 3rd Street, Suite 200, San Francisco, CA 94103",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Address: Stripe, LLC, 354 Oyster Point Boulevard, South San Francisco, CA 94080",
+   "source": 1
+  },
+  {
+   "name": "TensorWave TUS1, LLC",
+   "from": "list",
+   "quote": "Address: TensorWave TUS1, LLC, 6543 South Las Vegas Boulevard, Las Vegas, NV 89119",
+   "source": 1
+  },
+  {
+   "name": "Together AI",
+   "catalog": "togetherai",
+   "from": "list",
+   "quote": "Address: Together Computer, Inc. (Together AI), 251 Rhode Island Street, Suite 200, San Francisco, CA 94103",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Address: Twilio Inc., 101 Spear Street, 5th Floor, San Francisco, CA 94105",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Address: Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "from": "list",
+   "quote": "Address: WorkOS, Inc., 548 Market St, PMB 86125, San Francisco, CA 94104",
+   "source": 1
+  },
+  {
+   "name": "Evolve Bits Inc.",
+   "from": "list",
+   "quote": "Address: Evolve Bits Inc. (Zenskar), 169 Madison Avenue #2201, New York, NY 10016",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://lumalabs.ai/legal/subprocessors"
+ }
+}

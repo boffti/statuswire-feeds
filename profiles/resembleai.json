@@ -1,0 +1,85 @@
+{
+ "id": "resembleai",
+ "domain": "resemble.ai",
+ "sources": [
+  {
+   "url": "https://www.resemble.ai/",
+   "read": "2026-12-21",
+   "sha256": "993f16b3c558456314137edad0979b46baf55c0d0327d02e945cfb826607bf6b",
+   "how": "home"
+  },
+  {
+   "url": "https://trust.resemble.ai/?format=html",
+   "read": "2026-12-21",
+   "sha256": "4460f85dd758d337710d80cca21380f0708f04d3bb05a7abbdc55827552b0889",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Resemble AI powers real-time deepfake detection for enterprise. Verify media and satisfy AI content compliance standards. On-prem or cloud, built to scale.",
+  "quote": "Resemble AI powers real-time deepfake detection for enterprise. Verify media and satisfy AI content compliance standards. On-prem or cloud, built to scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://resemble.ai/",
+   "https://www.resemble.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://resemble.ai/",
+   "https://www.resemble.ai/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic is an AI safety company and developer of the Claude family of large language models. Resemble AI uses Anthropic's Claude as an operational tool to assist with writing code, producing documents, and supporting day-to-day business operations.",
+   "source": 1
+  },
+  {
+   "name": "Apollo",
+   "catalog": "apollo",
+   "from": "list",
+   "quote": "Apollo.io is a sales intelligence and engagement platform that provides prospecting, contact data, and outreach automation tools. Resemble AI uses Apollo.io to support its sales team with lead generation and outbound prospecting efforts.",
+   "source": 1
+  },
+  {
+   "name": "Calendly",
+   "catalog": "calendly",
+   "from": "list",
+   "quote": "Calendly is an online scheduling platform that automates meeting and appointment booking. Resemble AI uses Calendly to coordinate and schedule meetings with customers and external stakeholders.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare is a cloud network platform providing content delivery, DDoS protection, and DNS services. Resemble AI uses Cloudflare to secure and optimize the performance of its web infrastructure.",
+   "source": 1
+  },
+  {
+   "name": "Figma",
+   "catalog": "figma",
+   "from": "list",
+   "quote": "Figma is a cloud-based collaborative design platform that enables teams to create, prototype, and iterate on UI/UX designs in real time. Resemble AI uses it for product and interface design work.",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "GitHub is a web-based platform for version control and collaborative software development, owned by Microsoft. Resemble AI uses GitHub to host and manage its source code repositories, track issues, and facilitate engineering collaboration across its development teams.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.resemble.ai/",
+  "subprocessors": "https://trust.resemble.ai/?format=html"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "apollographql",
+ "domain": "apollographql.com",
+ "sources": [
+  {
+   "url": "https://www.apollographql.com/",
+   "read": "2026-12-21",
+   "sha256": "a016d9bc6e20a677686fa4cee1f667ab255b4750ea8856ed7903933efeb794fb",
+   "how": "home"
+  },
+  {
+   "url": "https://www.apollographql.com/trust/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "f62f95c88617d9392f5be8b6eaeb41ba4c3b9300d6728cb88b106b0ffb563ac3",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Every company needs a domain model for AI. Apollo helps you build yours over the systems you already run",
+  "quote": "Every company needs a domain model for AI. Apollo helps you build yours over the systems you already run",
+  "source": 0
+ },
+ "audience": {
+  "value": "Apollo helps you build yours over the systems you already run",
+  "quote": "Apollo helps you build yours over the systems you already run",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apollographql.com/",
+   "https://www.apollographql.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Apollo",
+   "catalog": "apollo",
+   "from": "list",
+   "quote": "Apollo may engage the third-party organizations below (each, a “Sub-processor) to process personal data on behalf of our customers and in accordance with Apollo’s commitments set forth in our data processing addendum or other written agreement(s) between you and Apollo.",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services United States",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "GitHub United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack United States",
+   "source": 1
+  },
+  {
+   "name": "ZoomInfo",
+   "catalog": "zoominfo",
+   "from": "list",
+   "quote": "ZoomInfo United States",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn",
+   "catalog": "linkedin",
+   "from": "list",
+   "quote": "LinkedIn United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce United States",
+   "source": 1
+  },
+  {
+   "name": "Unthread",
+   "catalog": "unthread",
+   "from": "list",
+   "quote": "Unthread United States",
+   "source": 1
+  },
+  {
+   "name": "Recurly",
+   "catalog": "recurly",
+   "from": "list",
+   "quote": "Recurly United States",
+   "source": 1
+  },
+  {
+   "name": "Apollo",
+   "catalog": "apollo",
+   "from": "list",
+   "quote": "Apollo Graph UK LTD",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.apollographql.com/trust",
+  "subprocessors": "https://www.apollographql.com/trust/subprocessors"
+ }
+}

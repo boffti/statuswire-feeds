@@ -1,0 +1,276 @@
+{
+ "id": "github",
+ "domain": "github.com",
+ "sources": [
+  {
+   "url": "https://github.com/",
+   "read": "2026-12-21",
+   "sha256": "120be9dd9993aed281b847eb86539a5e49d8b01650ae45b371fe8063bacb5a1e",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "e5e2c095be410efa22f34aaa79ff67ea54fc175fdf4147811a229b3147bba225",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+  "quote": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://github.com/",
+   "https://github.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://github.com/",
+   "https://github.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services Inc (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud Hosted Infrastructure, Data Hosting, AI Inference and AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Inc (AWS) Cloud Hosted Infrastructure, Data Hosting, AI Inference and AI Services United States United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Inference and AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic PBC AI Inference and AI Services United States United States",
+   "source": 1
+  },
+  {
+   "name": "Cerebras Systems Inc.",
+   "catalog": "cerebras",
+   "purpose": "AI Inference and AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cerebras Systems Inc. AI Inference and AI Services United States United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Content delivery service United States United States",
+   "source": 1
+  },
+  {
+   "name": "DataDome Solutions, Inc.",
+   "purpose": "Security management",
+   "location": "United States, France",
+   "from": "list",
+   "quote": "DataDome Solutions, Inc. Security management United States, France United States",
+   "source": 1
+  },
+  {
+   "name": "Elasticsearch, Inc.",
+   "purpose": "Cloud Hosted Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Elasticsearch, Inc. Cloud Hosted Infrastructure United States United States",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "Content delivery service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fastly Content delivery service United States United States",
+   "source": 1
+  },
+  {
+   "name": "Fireworks AI",
+   "catalog": "fireworksai",
+   "purpose": "AI Inference and AI Services",
+   "location": "United States, Germany, Iceland",
+   "from": "list",
+   "quote": "Fireworks AI AI Inference and AI Services United States, Germany, Iceland United States",
+   "source": 1
+  },
+  {
+   "name": "FullStory, Inc.",
+   "catalog": "fullstory",
+   "purpose": "Customer support ticketing analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "FullStory, Inc. Customer support ticketing analysis United States United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform (GCP)",
+   "catalog": "gcp",
+   "purpose": "Cloud Hosted Infrastructure, AI Inference and AI Services",
+   "location": "United States, Belgium, Singapore",
+   "from": "list",
+   "quote": "Google Cloud Platform (GCP) Cloud Hosted Infrastructure, AI Inference and AI Services United States, Belgium, Singapore United States",
+   "source": 1
+  },
+  {
+   "name": "Hewlett-Packard Limited",
+   "purpose": "Cloud Hosted Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hewlett-Packard Limited Cloud Hosted Infrastructure United States United States",
+   "source": 1
+  },
+  {
+   "name": "LambdaTest",
+   "catalog": "lambdatest",
+   "purpose": "Cloud Hosted Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "LambdaTest Cloud Hosted Infrastructure United States United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Cloud Hosted Infrastructure, Data Hosting, AI Inference and AI Services",
+   "location": "United States, Canada, Chile, Mexico",
+   "from": "list",
+   "quote": "Microsoft (Azure) Cloud Hosted Infrastructure, Data Hosting, AI Inference and AI Services United States, Canada, Chile, Mexico United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Cognitive Services and customer support ticketing analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) Cognitive Services and customer support ticketing analysis United States United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Technical Services",
+   "location": "United States, Australia, Brazil, Canada, France, Japan, Norway, Spain, Sweden, Switzerland, United Kingdom",
+   "from": "list",
+   "quote": "Microsoft Technical Services United States, Australia, Brazil, Canada, France, Japan, Norway, Spain, Sweden, Switzerland, United Kingdom United States",
+   "source": 1
+  },
+  {
+   "name": "Moveworks",
+   "purpose": "Customer support ticketing analysis",
+   "location": "United States",
+   "from": "list",
+   "quote": "Moveworks Customer support ticketing analysis United States United States",
+   "source": 1
+  },
+  {
+   "name": "NexMo Inc (aka Vonage)",
+   "purpose": "SMS notification provider for 2 Factor Authentication",
+   "location": "United States",
+   "from": "list",
+   "quote": "NexMo Inc (aka Vonage) SMS notification provider for 2 Factor Authentication United States United States",
+   "source": 1
+  },
+  {
+   "name": "Obsidian Security",
+   "purpose": "Security management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Obsidian Security Security management United States United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Inference and AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI Inference and AI Services United States United States",
+   "source": 1
+  },
+  {
+   "name": "Oracle America, Inc.",
+   "purpose": "Cloud Hosted Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Oracle America, Inc. Cloud Hosted Infrastructure United States United States",
+   "source": 1
+  },
+  {
+   "name": "Pusher",
+   "catalog": "pusher",
+   "purpose": "Building and managing real-time infrastructure for web and mobile applications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pusher Building and managing real-time infrastructure for web and mobile applications United States United States",
+   "source": 1
+  },
+  {
+   "name": "Tines Automation Inc.",
+   "catalog": "tines",
+   "purpose": "Security management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tines Automation Inc. Security management United States United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio (SendGrid)",
+   "catalog": "twilio",
+   "purpose": "SMS notification provider for 2 Factor Authentication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio (SendGrid) SMS notification provider for 2 Factor Authentication United States United States",
+   "source": 1
+  },
+  {
+   "name": "xAI",
+   "catalog": "xai",
+   "purpose": "AI Inference and AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "xAI AI Inference and AI Services United States United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support ticketing system",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Customer support ticketing system United States United States",
+   "source": 1
+  },
+  {
+   "name": "npm Inc",
+   "catalog": "npm",
+   "purpose": "GitHub Subsidiary",
+   "location": "United States",
+   "from": "list",
+   "quote": "npm Inc GitHub Subsidiary United States United States",
+   "source": 1
+  },
+  {
+   "name": "Semmle Inc",
+   "purpose": "GitHub Subsidiary",
+   "location": "United States",
+   "from": "list",
+   "quote": "Semmle Inc GitHub Subsidiary United States United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://github.com/trust-center",
+  "subprocessors": "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "trayio",
+ "domain": "tray.io",
+ "moved": "tray.ai",
+ "sources": [
+  {
+   "url": "https://tray.ai/",
+   "read": "2026-12-21",
+   "sha256": "30effc7f623a9de3ad263b7392ea2c7bbb47107d5718b0b82263d4044a171972",
+   "how": "home"
+  },
+  {
+   "url": "https://tray.ai/legal/sub-processors/",
+   "read": "2026-12-22",
+   "sha256": "98ddb6c57544712dd5a17cfbe5b036abf5bc119633e6599c32e36eb772fbe509",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Tray is the AI orchestration platform. Tray Helix runs the code your teams build with AI. Tray iPaaS runs workflows: integrations, automations, APIs and MCP.",
+  "quote": "Tray is the AI orchestration platform. Tray Helix runs the code your teams build with AI. Tray iPaaS runs workflows: integrations, automations, APIs and MCP.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tray.io/",
+   "https://tray.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tray.io/",
+   "https://tray.ai/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Infrastructure provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Infrastructure provider United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Internal system and error logs",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc. Internal system and error logs United States",
+   "source": 1
+  },
+  {
+   "name": "Plan.nr Ltd",
+   "purpose": "A wholly owned UK subsidiary of Tray.ai, Inc. - Tray has engineering and support staff based in the UK and may therefore need to access data of our customers for support and maintenance purposes",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Plan.nr Ltd A wholly owned UK subsidiary of Tray.ai, Inc. - Tray has engineering and support staff based in the UK and may therefore need to access data of our customers for support and maintenance purposes United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Twilio Sendgrid processes emails used by customers in the v3 and below Send Email connector in workflows. Previously named Sendgrid, Inc. This has been superseded in the v4 and above Send Email connector which uses AWS SES",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. Twilio Sendgrid processes emails used by customers in the v3 and below Send Email connector in workflows. Previously named Sendgrid, Inc. This has been superseded in the v4 and above Send Email connector which uses AWS SES United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Infrastructure provider",
+   "location": "Ireland for EU, Australia for APAC",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Infrastructure provider Ireland for EU, Australia for APAC",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Internal system and error logs",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Datadog, Inc. Internal system and error logs Germany",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, Inc.",
+   "catalog": "openai",
+   "purpose": "Customers must opt-in to this sub-processor where details of OpenAI’s processing will be described. OpenAI will not be allowed to use customer data for its own training purposes. More info on AI processinghere.",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, Inc. Customers must opt-in to this sub-processor where details of OpenAI’s processing will be described. OpenAI will not be allowed to use customer data for its own training purposes. More info on AI processinghere. United States",
+   "source": 1
+  },
+  {
+   "name": "Atlassian, Inc. & Atlassian Pty Ltd.",
+   "catalog": "atlassian",
+   "purpose": "Project management - Jira is used for bug tracking. Data from customer workflows may be processed whilst workflows are debugged with or on behalf of the customer",
+   "location": "United States, Australia",
+   "from": "list",
+   "quote": "Atlassian, Inc. & Atlassian Pty Ltd. Project management - Jira is used for bug tracking. Data from customer workflows may be processed whilst workflows are debugged with or on behalf of the customer United States, Australia",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Company communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Company communication United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom, Inc.",
+   "catalog": "intercom",
+   "purpose": "Customer support - Only used if customers submit data via Intercom live chat",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom, Inc. Customer support - Only used if customers submit data via Intercom live chat United States",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Company communication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Company communication United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Customer support - Data from customer workflows may be processed whilst workflows are debugged with or on behalf of the customer",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer support - Data from customer workflows may be processed whilst workflows are debugged with or on behalf of the customer United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://tray.ai/trust/",
+  "subprocessors": "https://tray.ai/legal/sub-processors/"
+ }
+}

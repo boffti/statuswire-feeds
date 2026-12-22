@@ -1,0 +1,225 @@
+{
+ "id": "polar",
+ "domain": "polar.sh",
+ "sources": [
+  {
+   "url": "https://polar.sh/",
+   "read": "2026-12-21",
+   "sha256": "bda2f69785bff6dbbe1167828dfe5744d7f4ade258177c4b4bd1045c3dff3812",
+   "how": "home"
+  },
+  {
+   "url": "https://polar.sh/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "0279739c8b820aa229d742a79ffc1edada9cb2d86efba9b653f87face1278f31",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Polar is the Merchant of Record for developers building AI-era software: payments, subscriptions, and usage-based billing, with global tax handled for you.",
+  "quote": "Polar is the Merchant of Record for developers building AI-era software: payments, subscriptions, and usage-based billing, with global tax handled for you.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Polar is the Merchant of Record for developers building AI-era software: payments, subscriptions, and usage-based billing, with global tax handled for you.",
+  "quote": "Polar is the Merchant of Record for developers building AI-era software: payments, subscriptions, and usage-based billing, with global tax handled for you.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://polar.sh/",
+   "https://polar.sh/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "purpose": "Serving core billing platform features",
+   "location": "USA",
+   "from": "list",
+   "quote": "PlanetScale Products, Customers, Subscriptions, Orders, Financial Transactions Serving core billing platform features USA",
+   "source": 1
+  },
+  {
+   "name": "Tinybird, Inc.",
+   "catalog": "tinybird",
+   "purpose": "Serving core billing platforms features and usage-based analysis",
+   "location": "USA",
+   "from": "list",
+   "quote": "Tinybird, Inc. Customer events Serving core billing platforms features and usage-based analysis USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Serving core billing platform features and storing historical platform usage for security audits",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Product images, Customer invoices, Audit Logs, Async tasks Serving core billing platform features and storing historical platform usage for security audits USA",
+   "source": 1
+  },
+  {
+   "name": "Vercel, Inc.",
+   "catalog": "vercel",
+   "purpose": "Service core billing platform features",
+   "location": "Distributed",
+   "from": "list",
+   "quote": "Vercel, Inc. User and customer interactions on Polar platform Service core billing platform features Distributed",
+   "source": 1
+  },
+  {
+   "name": "Plus Five Five, Inc. (Resend)",
+   "catalog": "resend",
+   "purpose": "Sending notifications emails to users and customers",
+   "location": "USA",
+   "from": "list",
+   "quote": "Plus Five Five, Inc. (Resend) User email addresses, Customer email addresses Sending notifications emails to users and customers USA",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Processing payments and tax/VAT",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe, Inc. Customer contact, billing and tax information, and payment transaction records Processing payments and tax/VAT USA",
+   "source": 1
+  },
+  {
+   "name": "Numeral Two, Inc.",
+   "purpose": "Processing tax/VAT",
+   "location": "USA",
+   "from": "list",
+   "quote": "Numeral Two, Inc. Customer billing addresses and business tax ID Processing tax/VAT USA",
+   "source": 1
+  },
+  {
+   "name": "Jade Technologies Ltd (ChargebackStop)",
+   "purpose": "Monitoring credit card chargebacks",
+   "location": "UK",
+   "from": "list",
+   "quote": "Jade Technologies Ltd (ChargebackStop) Customer payment transactions Monitoring credit card chargebacks UK",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc.",
+   "catalog": "posthog",
+   "purpose": "Analyzing user and customer flows to optimize the platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "PostHog, Inc. User and customer email addresses and interactions on Polar platform Analyzing user and customer flows to optimize the platform USA",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Technical errors reporting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) User and customer email addresses and interactions on Polar platform Technical errors reporting USA",
+   "source": 1
+  },
+  {
+   "name": "Pydantic Services, Inc. (Logfire)",
+   "purpose": "Technical performance and errors reporting. Powering AI features on Polar platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Pydantic Services, Inc. (Logfire) User and customer email addresses and interactions on Polar platform Technical performance and errors reporting. Powering AI features on Polar platform USA",
+   "source": 1
+  },
+  {
+   "name": "Not Just Tickets Ltd (Plain)",
+   "catalog": "plain",
+   "purpose": "Customer support service",
+   "location": "UK",
+   "from": "list",
+   "quote": "Not Just Tickets Ltd (Plain) User and customer email addresses, support request messages Customer support service UK",
+   "source": 1
+  },
+  {
+   "name": "Tally BV",
+   "catalog": "tally",
+   "purpose": "Collecting form and survey responses",
+   "location": "Belgium",
+   "from": "list",
+   "quote": "Tally BV User and customer email addresses, form responses Collecting form and survey responses Belgium",
+   "source": 1
+  },
+  {
+   "name": "Intuit Inc. (QuickBooks)",
+   "catalog": "quickbooks",
+   "purpose": "Bookkeeping and financial reporting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Intuit Inc. (QuickBooks) Financial and transactional records, including customer and end customer billing information Bookkeeping and financial reporting USA",
+   "source": 1
+  },
+  {
+   "name": "Campfire Software, Inc.",
+   "purpose": "Accounting and financial reporting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Campfire Software, Inc. Financial and transactional records, including customer and end customer billing information Accounting and financial reporting USA",
+   "source": 1
+  },
+  {
+   "name": "Attio Limited",
+   "catalog": "attio",
+   "purpose": "Managing customer and sales relationships",
+   "location": "USA",
+   "from": "list",
+   "quote": "Attio Limited Customer and prospect contact information and interactions Managing customer and sales relationships USA",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Google Workspace)",
+   "catalog": "googleworkspace",
+   "purpose": "Communication and collaboration",
+   "location": "Distributed",
+   "from": "list",
+   "quote": "Google LLC (Google Workspace) Customer email addresses and correspondence Communication and collaboration Distributed",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Internal communication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Customer and partner contact information and communications Internal communication USA",
+   "source": 1
+  },
+  {
+   "name": "Linear Orbit, Inc.",
+   "catalog": "linear",
+   "purpose": "Product and engineering issue tracking",
+   "location": "USA",
+   "from": "list",
+   "quote": "Linear Orbit, Inc. Customer information in support and feature requests Product and engineering issue tracking USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Product and engineering triage",
+   "location": "Distributed",
+   "from": "list",
+   "quote": "Anthropic, PBC Triage and troubleshooting of issues Product and engineering triage Distributed",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "Product and engineering triage",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC Triage and troubleshooting of issues Product and engineering triage USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://polar.sh/legal/sub-processors"
+ }
+}

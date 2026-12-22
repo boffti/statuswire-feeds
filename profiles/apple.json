@@ -1,0 +1,53 @@
+{
+ "id": "apple",
+ "domain": "apple.com",
+ "sources": [
+  {
+   "url": "https://www.apple.com/",
+   "read": "2026-12-21",
+   "sha256": "6be1e3abc5b4e8b7fa1714887a81a1716ed50126c01ef1809d6f316cdad5c85e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.",
+  "quote": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apple.com/",
+   "https://www.apple.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apple.com/",
+   "https://www.apple.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://apple.com/",
+   "https://www.apple.com/llms.txt",
+   "https://www.apple.com/legal/",
+   "https://www.apple.com/privacy/",
+   "https://www.apple.com/shop/sitemap.xml",
+   "https://www.apple.com/autopush/sitemap/sitemap-index.xml",
+   "https://www.apple.com/newsroom/sitemap.xml",
+   "https://www.apple.com/retail/sitemap/sitemap.xml",
+   "https://www.apple.com/today/sitemap-index.xml",
+   "https://www.apple.com/sa-en/shop/sitemap-index.xml",
+   "https://www.apple.com/th-en/shop/sitemap-index.xml",
+   "https://www.apple.com.cn/shop/sitemap-index.xml",
+   "https://www.apple.com/ae/shop/sitemap-index.xml",
+   "https://www.apple.com/at/shop/sitemap-index.xml",
+   "https://www.apple.com/au/shop/sitemap-index.xml",
+   "https://www.apple.com/be-fr/shop/sitemap-index.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,44 @@
+{
+ "id": "temporal",
+ "domain": "temporal.io",
+ "sources": [
+  {
+   "url": "https://temporal.io/",
+   "read": "2026-12-21",
+   "sha256": "86b67aad1359e6d5c4d59167b81b992572124aef2cd2d206a870e9f4a487f080",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
+  "quote": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://temporal.io/",
+   "https://temporal.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://temporal.io/",
+   "https://temporal.io/llms.txt",
+   "https://temporal.io/global-privacy-policy",
+   "https://trust.temporal.io/",
+   "https://temporal.io/security",
+   "https://temporal.io/about",
+   "https://temporal.io/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.temporal.io/"
+ }
+}

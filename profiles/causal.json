@@ -1,0 +1,58 @@
+{
+ "id": "causal",
+ "domain": "causal.app",
+ "moved": "lucanet.com",
+ "sources": [
+  {
+   "url": "https://www.lucanet.com/en/solutions/extended-planning-and-analysis/",
+   "read": "2026-12-21",
+   "sha256": "0c10b31ddf6f07932cdeca17a7ddcad341b52dcc14d4303ffc2001d3a22c7cf3",
+   "how": "home"
+  },
+  {
+   "url": "https://www.lucanet.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "6959118439e25702037e4150e7c876367a5d2f3cc7e75faf2f6a6c5a5777abf1",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Transform your financial strategy with our xP&A software. Make smarter decisions using real-time insights that unlock business potential. Book a demo today!",
+  "quote": "Transform your financial strategy with our xP&A software. Make smarter decisions using real-time insights that unlock business potential. Book a demo today!",
+  "source": 0
+ },
+ "audience": {
+  "value": "Lucanet is the CFO Solution Platform built for modern finance and tax leaders to automate processes including consolidation and financial planning, extended planning and analysis, disclosure management, ESG reporting, lease accounting, tax compliance and reporting, and banking and cash management.",
+  "quote": "Lucanet is the CFO Solution Platform built for modern finance and tax leaders to automate processes including consolidation and financial planning, extended planning and analysis, disclosure management, ESG reporting, lease accounting, tax compliance and reporting, and banking and cash management.",
+  "source": 1
+ },
+ "kind": {
+  "value": "FinanceApplication",
+  "quote": "FinanceApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://causal.app/",
+   "https://www.lucanet.com/llms.txt",
+   "https://trust.lucanet.com/",
+   "https://www.lucanet.com/en/about-us/",
+   "https://www.lucanet.com/en.sitemap.xml",
+   "https://www.lucanet.com/en.sitemap-cf.xml",
+   "https://www.lucanet.com/de.sitemap.xml",
+   "https://www.lucanet.com/de.sitemap-cf.xml",
+   "https://www.lucanet.com/fr.sitemap.xml",
+   "https://www.lucanet.com/fr.sitemap-cf.xml",
+   "https://www.lucanet.com/it.sitemap.xml",
+   "https://www.lucanet.com/it.sitemap-cf.xml",
+   "https://www.lucanet.com/nl.sitemap.xml",
+   "https://www.lucanet.com/nl.sitemap-cf.xml",
+   "https://www.lucanet.com/es.sitemap.xml",
+   "https://www.lucanet.com/es.sitemap-cf.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.lucanet.com/"
+ }
+}

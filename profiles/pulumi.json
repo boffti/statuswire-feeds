@@ -1,0 +1,49 @@
+{
+ "id": "pulumi",
+ "domain": "pulumi.com",
+ "sources": [
+  {
+   "url": "https://www.pulumi.com/",
+   "read": "2026-12-21",
+   "sha256": "69487d176d8c2964fd2daac9cf0f356bd48beb8f13244ddc893ab9a5585e0b99",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Pulumi is an open-source infrastructure as code platform that helps humans and agents build and manage cloud infrastructure with real programming languages.",
+  "quote": "Pulumi is an open-source infrastructure as code platform that helps humans and agents build and manage cloud infrastructure with real programming languages.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Pulumi is an open-source infrastructure as code platform that helps humans and agents build and manage cloud infrastructure with real programming languages.",
+  "quote": "Pulumi is an open-source infrastructure as code platform that helps humans and agents build and manage cloud infrastructure with real programming languages.",
+  "source": 0
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pulumi.com/",
+   "https://www.pulumi.com/llms.txt",
+   "https://www.pulumi.com/privacy/",
+   "https://www.pulumi.com/security/",
+   "https://www.pulumi.com/about/",
+   "https://www.pulumi.com/sitemap-index.xml",
+   "https://www.pulumi.com/sitemap-www-index.xml",
+   "https://www.pulumi.com/registry/sitemap.xml",
+   "https://www.pulumi.com/sitemap.xml",
+   "https://www.pulumi.com/sitemap-www-pages-0.xml",
+   "https://www.pulumi.com/sitemap-www-dev-0.xml",
+   "https://www.pulumi.com/sitemap-www-topics-0.xml",
+   "https://www.pulumi.com/sitemap-www-customers-0.xml",
+   "https://www.pulumi.com/sitemap-www-events-0.xml",
+   "https://www.pulumi.com/registry/sitemap-0.xml",
+   "https://www.pulumi.com/registry/sitemap-1.xml"
+  ]
+ },
+ "lists": {}
+}

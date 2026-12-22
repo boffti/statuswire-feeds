@@ -1,0 +1,46 @@
+{
+ "id": "v0",
+ "domain": "v0.dev",
+ "moved": "v0.app",
+ "sources": [
+  {
+   "url": "https://v0.app/",
+   "read": "2026-12-21",
+   "sha256": "7e7cdaeb1538157cd3b3a83f1d9e3b569a301b7c17c2fbde9be8d34d2a418098",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.",
+  "quote": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://v0.dev/",
+   "https://v0.app/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://v0.dev/",
+   "https://v0.app/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://v0.dev/",
+   "https://v0.app/llms.txt",
+   "https://v0.app/sitemap.xml",
+   "https://v0.app/sitemap-marketing.xml",
+   "https://v0.app/sitemap-solutions.xml",
+   "https://v0.app/sitemap-templates.xml",
+   "https://v0.app/sitemap-chats.xml",
+   "https://v0.app/sitemap-docs.xml"
+  ]
+ },
+ "lists": {}
+}

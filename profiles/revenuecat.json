@@ -1,0 +1,171 @@
+{
+ "id": "revenuecat",
+ "domain": "revenuecat.com",
+ "sources": [
+  {
+   "url": "https://www.revenuecat.com/",
+   "read": "2026-12-21",
+   "sha256": "60345ca90d880f21ce54cd3df54eb89cbff93c6771ccbc41e8ed558693286105",
+   "how": "home"
+  },
+  {
+   "url": "https://www.revenuecat.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "941b3bd9f731653ad106cea1685bc61fc900675ccba5794978862eaffeb50276",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "The world’s best apps use RevenueCat to power in-app purchases, manage customer data, and grow revenue across iOS, Android, and the web.",
+  "quote": "The world’s best apps use RevenueCat to power in-app purchases, manage customer data, and grow revenue across iOS, Android, and the web.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://revenuecat.com/",
+   "https://www.revenuecat.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://revenuecat.com/",
+   "https://www.revenuecat.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure provider used to host systems, run production systems, and store and process data required to operate our services.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud infrastructure provider used to host systems, run production systems, and store and process data required to operate our services. USA",
+   "source": 1
+  },
+  {
+   "name": "Anysphere, Inc. d/b/a Cursor",
+   "purpose": "AI service provider used to support internal operational use cases, such as investigating and resolving support requests.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anysphere, Inc. d/b/a Cursor AI service provider used to support internal operational use cases, such as investigating and resolving support requests. USA",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI service provider used to power product features that require automated analysis or content generation, and to support internal operational use cases, such as investigating and resolving support requests.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic, PBC AI service provider used to power product features that require automated analysis or content generation, and to support internal operational use cases, such as investigating and resolving support requests. USA",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Cloud data warehouse used to store and analyze product and operational data to support reporting and analytics.",
+   "location": "USA",
+   "from": "list",
+   "quote": "ClickHouse, Inc. Cloud data warehouse used to store and analyze product and operational data to support reporting and analytics. USA",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery and security service used to serve user requests, cache content, and protect our services from network attacks.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Content delivery and security service used to serve user requests, cache content, and protect our services from network attacks. USA",
+   "source": 1
+  },
+  {
+   "name": "elasticsearch B.V.",
+   "purpose": "Logging and search service used to store server logs and enable searching and analysis to support monitoring and troubleshooting of our systems.",
+   "location": "USA",
+   "from": "list",
+   "quote": "elasticsearch B.V. Logging and search service used to store server logs and enable searching and analysis to support monitoring and troubleshooting of our systems. USA",
+   "source": 1
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "purpose": "Content delivery and security service used to serve user requests, cache content, and protect against network attacks.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Fastly, Inc. Content delivery and security service used to serve user requests, cache content, and protect against network attacks. USA",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. d/b/a Sentry",
+   "catalog": "sentry",
+   "purpose": "Error monitoring service used to track, alert, and diagnose application errors to support system reliability and issue resolution.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Functional Software, Inc. d/b/a Sentry Error monitoring service used to track, alert, and diagnose application errors to support system reliability and issue resolution. USA",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Cloud infrastructure and analytics platform used to host production systems and provide internal dashboards for monitoring performance and business metrics.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Cloud infrastructure and analytics platform used to host production systems and provide internal dashboards for monitoring performance and business metrics. USA",
+   "source": 1
+  },
+  {
+   "name": "Hex Technologies, Inc.",
+   "catalog": "hex",
+   "purpose": "Data analytics and business intelligence platform used for internal reporting, analytics, and dashboard generation to support business operations.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hex Technologies, Inc. Data analytics and business intelligence platform used for internal reporting, analytics, and dashboard generation to support business operations. USA",
+   "source": 1
+  },
+  {
+   "name": "Hound Technology, Inc. d/b/a Honeycomb",
+   "purpose": "Observability platform used to monitor and analyze system performance and behavior to support troubleshooting and performance optimization.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hound Technology, Inc. d/b/a Honeycomb Observability platform used to monitor and analyze system performance and behavior to support troubleshooting and performance optimization. USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "AI service provider used to power product features that require automated analysis or content generation, and to support internal operational use cases, such as investigating and resolving support requests.",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI OpCo, LLC AI service provider used to power product features that require automated analysis or content generation, and to support internal operational use cases, such as investigating and resolving support requests. USA",
+   "source": 1
+  },
+  {
+   "name": "ScyllaDB, Inc.",
+   "purpose": "Managed database service used to store and retrieve application data required for operating our services.",
+   "location": "USA",
+   "from": "list",
+   "quote": "ScyllaDB, Inc. Managed database service used to store and retrieve application data required for operating our services. USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "purpose": "Cloud data warehouse used to store and analyze data to support reporting, analytics, and business insights.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Inc. Cloud data warehouse used to store and analyze data to support reporting, analytics, and business insights. USA",
+   "source": 1
+  },
+  {
+   "name": "AB180 Co., Ltd.",
+   "purpose": "Local marketing technology company that provides onboarding, implementation and general support to our Korean Customers.",
+   "location": "Republic of Korea",
+   "from": "list",
+   "quote": "AB180 Co., Ltd. Local marketing technology company that provides onboarding, implementation and general support to our Korean Customers. Republic of Korea",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.revenuecat.com/subprocessors"
+ }
+}

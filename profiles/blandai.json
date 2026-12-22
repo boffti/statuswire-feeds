@@ -1,0 +1,146 @@
+{
+ "id": "blandai",
+ "domain": "bland.ai",
+ "sources": [
+  {
+   "url": "https://www.bland.ai/",
+   "read": "2026-12-21",
+   "sha256": "23de7712efbdd1dc894c20707801d7472cee7036b81ce8ca92d05a7b10387471",
+   "how": "home"
+  },
+  {
+   "url": "https://www.bland.ai/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "68a05f8f742de0c2e637eab2837308dd3760839d96e4cd5a32c05af4f1a50dd6",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Build, deploy, and monitor AI voice agents that sound human. Self-hosted models, sub-second latency, and enterprise compliance.",
+  "quote": "Build, deploy, and monitor AI voice agents that sound human. Self-hosted models, sub-second latency, and enterprise compliance.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bland.ai/",
+   "https://www.bland.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS - Cloud infrastructure and storage (United States, Europe, Asia)",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare - Content delivery network provider (Processing is performed at the data center closest to the End User)",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "Datadog - Application performance monitoring and analytics (United States)",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran - ETL provider for data integration (United States)",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "Github - Code repository and version control (United States)",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "from": "list",
+   "quote": "Google Workspace - Business productivity and collaboration tools (United States)",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "from": "list",
+   "quote": "Linear - Project management and issue tracking (United States)",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "from": "list",
+   "quote": "Retool - IT (United States)",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack - Collaboration (United States)",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe - Payment processing and subscription management (United States, Europe)",
+   "source": 1
+  },
+  {
+   "name": "Supabase",
+   "catalog": "supabase",
+   "from": "list",
+   "quote": "Supabase - Database management and storage (United States)",
+   "source": 1
+  },
+  {
+   "name": "Temporal",
+   "catalog": "temporal",
+   "from": "list",
+   "quote": "Temporal - Workflow automation platform (United States)",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio - Customer communication services (United States)",
+   "source": 1
+  },
+  {
+   "name": "Vanta",
+   "catalog": "vanta",
+   "from": "list",
+   "quote": "Vanta - Security GRC (United States)",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "from": "list",
+   "quote": "Vercel - Web application hosting and deployment (United States, Europe)",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.bland.ai/?utm_source=bland_marketing&utm_medium=referral&utm_content=homepage_security",
+  "subprocessors": "https://www.bland.ai/legal/subprocessors"
+ }
+}

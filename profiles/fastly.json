@@ -1,0 +1,85 @@
+{
+ "id": "fastly",
+ "domain": "fastly.com",
+ "sources": [
+  {
+   "url": "https://www.fastly.com/",
+   "read": "2026-12-21",
+   "sha256": "678cf8af3793cd8a69564c69189d42b08fe23912243319a2fdf43465fd46f52a",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.fastly.com/products/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "dbb41115902cfb2190fa989fd776c43a9d5f372b0f2047d26e0f36ecf51753a8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Fastly's edge cloud platform delivers faster, safer, and more scalable sites and apps to customers. Elevate your edge CDN, video delivery, security, and more.",
+  "quote": "Fastly's edge cloud platform delivers faster, safer, and more scalable sites and apps to customers. Elevate your edge CDN, video delivery, security, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fastly.com/",
+   "https://www.fastly.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fastly.com/",
+   "https://www.fastly.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Resources",
+   "purpose": "Australia, Belgium, Canada, Germany, Japan, Netherlands, United Kingdom, United States",
+   "location": "Google LLC 1600 Amphitheatre Parkway, Mountain View CA 94043",
+   "from": "list",
+   "quote": "Google LLC 1600 Amphitheatre Parkway, Mountain View CA 94043 Australia, Belgium, Canada, Germany, Japan, Netherlands, United Kingdom, United States Fastly uses Google’s services for backend data hosting, data insights, logging, and observability. Products that use Google’s services include Image Optimizer, AI Accelerator, AI Assistant, KV Store, Secret Store, Observability features, and event",
+   "source": 1
+  },
+  {
+   "name": "AWS Resources",
+   "catalog": "aws",
+   "purpose": "Australia, Brazil, Canada, France, Germany, India, Ireland, Japan, Singapore, South Africa, South Korea, Sweden, United Kingdom, United States",
+   "location": "Amazon Web Services, Inc. 410 Terry Avenue North, Seattle, WA 98109-5210",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. 410 Terry Avenue North, Seattle, WA 98109-5210 Australia, Brazil, Canada, France, Germany, India, Ireland, Japan, Singapore, South Africa, South Korea, Sweden, United Kingdom, United States Fastly uses AWS’s services for backend data hosting, logging, and observability. Products that use AWS’s services are the Next-Gen WAF, Bot Management and the Glitch Platform. AWS is",
+   "source": 1
+  },
+  {
+   "name": "MongoDB Atlas Resources",
+   "catalog": "mongodb",
+   "purpose": "United States",
+   "location": "MongoDB Atlas 1633 Broadway, 38th Floor New York NY 10019",
+   "from": "list",
+   "quote": "MongoDB Atlas 1633 Broadway, 38th Floor New York NY 10019 United States Fastly uses MongoDB Atlas’ services for backend data hosting. Products that use MongoDB Atlas’ services include Next-Gen WAF and its associated services. MongoDB Atlas Resources",
+   "source": 1
+  },
+  {
+   "name": "Backblaze Resources",
+   "purpose": "Netherlands, United States",
+   "location": "Backblaze, Inc. 201 Baldwin Ave, San Mateo, California, 94401",
+   "from": "list",
+   "quote": "Backblaze, Inc. 201 Baldwin Ave, San Mateo, California, 94401 Netherlands, United States Fastly uses Backblaze’s services for data hosting. The product that uses Backblaze’s services is Fastly Object Storage. Backblaze Resources",
+   "source": 1
+  },
+  {
+   "name": "Wasabi Resources",
+   "catalog": "wasabi",
+   "purpose": "Australia, France, Germany, Italy, Japan, United Kingdom, United States",
+   "location": "Wasabi Technologies, LLC 75 Arlington Street, Suite 810, Boston, MA 02116",
+   "from": "list",
+   "quote": "Wasabi Technologies, LLC 75 Arlington Street, Suite 810, Boston, MA 02116 Australia, France, Germany, Italy, Japan, United Kingdom, United States Fastly uses Wasabi Technologies services for data hosting. The product that uses Wasabi Technologies' services is Fastly Object Storage. Wasabi Resources",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://docs.fastly.com/products/sub-processors"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "paloaltonetworks",
+ "domain": "paloaltonetworks.com",
+ "sources": [
+  {
+   "url": "https://www.paloaltonetworks.com/",
+   "read": "2026-12-21",
+   "sha256": "20ac28d8ecbb4858520947325e47279c32aef1e238ce66b9b2c3d3d05628287d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Implement Zero Trust, Secure your Network, Cloud workloads, Hybrid Workforce, Leverage Threat Intelligence & Security Consulting. Cybersecurity Services & Education for CISO’s, Head of Infrastructure, Network Security Engineers, Cloud Architects & SOC Managers",
+  "quote": "Implement Zero Trust, Secure your Network, Cloud workloads, Hybrid Workforce, Leverage Threat Intelligence & Security Consulting. Cybersecurity Services & Education for CISO’s, Head of Infrastructure, Network Security Engineers, Cloud Architects & SOC Managers",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://paloaltonetworks.com/",
+   "https://www.paloaltonetworks.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://paloaltonetworks.com/",
+   "https://www.paloaltonetworks.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://paloaltonetworks.com/",
+   "https://www.paloaltonetworks.com/llms.txt",
+   "https://www.paloaltonetworks.com/legal",
+   "https://www.paloaltonetworks.com/legal-notices/privacy",
+   "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/services/list-of-sub-processors-sheet.pdf",
+   "https://www.paloaltonetworks.com/legal-notices/trust-center",
+   "https://www.paloaltonetworks.com/about-us"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.paloaltonetworks.com/legal-notices/trust-center"
+ }
+}

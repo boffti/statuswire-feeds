@@ -1,0 +1,36 @@
+{
+ "id": "percy",
+ "domain": "percy.io",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://percy.io/",
+   "https://percy.io/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://percy.io/",
+   "https://percy.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://percy.io/",
+   "https://percy.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://percy.io/",
+   "https://percy.io/llms.txt",
+   "https://percy.io/sitemap.xml",
+   "https://percy.io/blog/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

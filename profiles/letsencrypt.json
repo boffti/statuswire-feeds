@@ -1,0 +1,53 @@
+{
+ "id": "letsencrypt",
+ "domain": "letsencrypt.org",
+ "sources": [
+  {
+   "url": "https://letsencrypt.org/",
+   "read": "2026-12-21",
+   "sha256": "0fd54980e4841433f5f801abff0a7d4969f2538bc96ef5a8905c66ec73df4fbd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Let's Encrypt is a free, automated, and open Certificate Authority brought to you by the nonprofit Internet Security Research Group (ISRG). Read all about our work in our Annual Report.",
+  "quote": "Let's Encrypt is a free, automated, and open Certificate Authority brought to you by the nonprofit Internet Security Research Group (ISRG). Read all about our work in our Annual Report.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://letsencrypt.org/",
+   "https://letsencrypt.org/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://letsencrypt.org/",
+   "https://letsencrypt.org/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://letsencrypt.org/",
+   "https://letsencrypt.org/llms.txt",
+   "https://letsencrypt.org/privacy/",
+   "https://letsencrypt.org/about/",
+   "https://letsencrypt.org/sitemap.xml",
+   "https://letsencrypt.org/en/sitemap.xml",
+   "https://letsencrypt.org/ca/sitemap.xml",
+   "https://letsencrypt.org/cs/sitemap.xml",
+   "https://letsencrypt.org/da/sitemap.xml",
+   "https://letsencrypt.org/de/sitemap.xml",
+   "https://letsencrypt.org/el/sitemap.xml",
+   "https://letsencrypt.org/es/sitemap.xml",
+   "https://letsencrypt.org/fi/sitemap.xml",
+   "https://letsencrypt.org/fr/sitemap.xml",
+   "https://letsencrypt.org/he/sitemap.xml",
+   "https://letsencrypt.org/hu/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

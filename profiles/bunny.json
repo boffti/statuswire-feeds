@@ -1,0 +1,46 @@
+{
+ "id": "bunny",
+ "domain": "bunny.net",
+ "sources": [
+  {
+   "url": "https://bunny.net/",
+   "read": "2026-12-21",
+   "sha256": "7769438adeb79cc06ea9ea1f1e06dbd36b0ff1b4c35e7c9c4dfe08fe93e5f4cb",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Hop on bunny.net and speed up your web presence with the next-generation Content Delivery Service (CDN), Edge Storage, and Optimization Services at any scale.",
+  "quote": "Hop on bunny.net and speed up your web presence with the next-generation Content Delivery Service (CDN), Edge Storage, and Optimization Services at any scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bunny.net/",
+   "https://bunny.net/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bunny.net/",
+   "https://bunny.net/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://bunny.net/",
+   "https://bunny.net/llms.txt",
+   "https://bunny.net/fonts/",
+   "https://trust.bunny.net/",
+   "https://bunny.net/about/",
+   "https://bunny.net/sitemap.xml",
+   "https://bunny.net/gdpr/sub-processors/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.bunny.net/"
+ }
+}

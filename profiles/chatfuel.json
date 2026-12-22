@@ -1,0 +1,45 @@
+{
+ "id": "chatfuel",
+ "domain": "chatfuel.com",
+ "sources": [
+  {
+   "url": "https://chatfuel.com/",
+   "read": "2026-12-21",
+   "sha256": "98c27c1f27e52a1f4b150690be6f90aa3a2263e4b396d65e73059a0274a3ee5b",
+   "how": "home"
+  },
+  {
+   "url": "https://chatfuel.com/privacy-policy",
+   "read": "2026-12-21",
+   "sha256": "7bc9cc426127cf607f9971914f2366881f246592d73cd910871bce646a24b53b",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Chatfuel's AI agent replies, qualifies, books, and follows up on WhatsApp, Instagram, and Facebook — automatically. Official Meta Business Partner.",
+  "quote": "Chatfuel's AI agent replies, qualifies, books, and follows up on WhatsApp, Instagram, and Facebook — automatically. Official Meta Business Partner.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://chatfuel.com/",
+   "https://chatfuel.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "from": "prose",
+   "quote": "Our Services and the Personal Data we hold are hosted on Google Cloud infrastructure in the United States.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

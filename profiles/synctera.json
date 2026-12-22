@@ -1,0 +1,42 @@
+{
+ "id": "synctera",
+ "domain": "synctera.com",
+ "sources": [
+  {
+   "url": "https://www.synctera.com/",
+   "read": "2026-12-21",
+   "sha256": "e7851e3da1c82c093acc5dbafa80a6c084ccde191b48175222a4d43d5e5d12d5",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Synctera is the banking and payments platform powering financial innovation. Synctera enables companies of all sizes to build, launch, and scale embedded banking and FinTech products",
+  "quote": "Synctera is the banking and payments platform powering financial innovation. Synctera enables companies of all sizes to build, launch, and scale embedded banking and FinTech products",
+  "source": 0
+ },
+ "audience": {
+  "value": "Synctera is the banking and payments platform powering financial innovation.",
+  "quote": "Synctera is the banking and payments platform powering financial innovation.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://synctera.com/",
+   "https://www.synctera.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://synctera.com/",
+   "https://www.synctera.com/llms.txt",
+   "https://trust.synctera.com/",
+   "https://www.synctera.com/about",
+   "https://www.synctera.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.synctera.com/"
+ }
+}

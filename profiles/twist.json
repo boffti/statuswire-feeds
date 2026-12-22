@@ -1,0 +1,47 @@
+{
+ "id": "twist",
+ "domain": "twist.com",
+ "sources": [
+  {
+   "url": "https://twist.com/",
+   "read": "2026-12-21",
+   "sha256": "49c440ae864372afc5f95ce889ae18dc4c8a4d684bb6600a288068735c872298",
+   "how": "home"
+  },
+  {
+   "url": "https://twist.com/security",
+   "read": "2026-12-21",
+   "sha256": "18f22482105abafdbb257e2f7b0d302bb604d4b54dc66bb5c4ee8a2a504100f7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "See how much more efficient your teamwork can be (even across time zones). Named a World Changing Idea by Fast Company.",
+  "quote": "See how much more efficient your teamwork can be (even across time zones). Named a World Changing Idea by Fast Company.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://twist.com/",
+   "https://twist.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://twist.com/",
+   "https://twist.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "At Rest We use Amazon Web Services (AWS) servers to host all user data.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

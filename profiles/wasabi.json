@@ -1,0 +1,47 @@
+{
+ "id": "wasabi",
+ "domain": "wasabi.com",
+ "sources": [
+  {
+   "url": "https://wasabi.com/",
+   "read": "2026-12-21",
+   "sha256": "60b2e743b02f25d0f6865ba638b1cca3410c5ba2b640a26ed8be3c70d7a8519c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "With Wasabi, you pay only for what you store. Enjoy the freedom to access your data whenever you want, without fees for egress or API requests.",
+  "quote": "With Wasabi, you pay only for what you store. Enjoy the freedom to access your data whenever you want, without fees for egress or API requests.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wasabi.com/",
+   "https://wasabi.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://wasabi.com/",
+   "https://wasabi.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://wasabi.com/",
+   "https://wasabi.com/llms.txt",
+   "https://wasabi.com/legal/",
+   "https://wasabi.com/legal/sub-processors",
+   "https://wasabi.com/legal/privacy-policy",
+   "https://wasabi.com/company/trust-center",
+   "https://wasabi.com/cloud-object-storage/security",
+   "https://wasabi.com/company"
+  ]
+ },
+ "lists": {
+  "trust": "https://wasabi.com/company/trust-center"
+ }
+}

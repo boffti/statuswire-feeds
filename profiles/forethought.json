@@ -1,0 +1,218 @@
+{
+ "id": "forethought",
+ "domain": "forethought.ai",
+ "sources": [
+  {
+   "url": "https://forethought.ai/",
+   "read": "2026-12-21",
+   "sha256": "eb23c517cb44581594be72fac718ee8a609323cfa98ef9b5811f3c376d8032ac",
+   "how": "home"
+  },
+  {
+   "url": "https://forethought.ai/data-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "38b17debf79df41fc3fab49f3bea807515af9d5d003cba237fadde4f2d06e984",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Lower support costs and deliver better customer experiences with AI agents that resolve customer issues automatically.",
+  "quote": "Lower support costs and deliver better customer experiences with AI agents that resolve customer issues automatically.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://forethought.ai/",
+   "https://forethought.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "Customer Service & Support Software",
+  "quote": "Customer Service & Support Software",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Web Hosting Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Web Hosting Services United States",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Web Hosting Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB Web Hosting Services United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Hosting Services",
+   "purpose": "Web Hosting Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Hosting Services Web Hosting Services United States",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc",
+   "purpose": "Web Hosting Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, Inc Web Hosting Services United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content Distribution Network",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Content Distribution Network United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI Models",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI Models United States",
+   "source": 1
+  },
+  {
+   "name": "Groq",
+   "catalog": "groq",
+   "purpose": "AI Models",
+   "location": "United States",
+   "from": "list",
+   "quote": "Groq AI Models United States",
+   "source": 1
+  },
+  {
+   "name": "Mistral",
+   "catalog": "mistral",
+   "purpose": "AI Models",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mistral AI Models United States",
+   "source": 1
+  },
+  {
+   "name": "Pusher",
+   "catalog": "pusher",
+   "purpose": "Real Time Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pusher Real Time Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Logging platorm",
+   "location": "United States, Germany",
+   "from": "list",
+   "quote": "Datadog Logging platorm United States, Germany",
+   "source": 1
+  },
+  {
+   "name": "Gladia",
+   "catalog": "gladia",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gladia Automated Speech Recognition (ASR) United States",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "location": "United States",
+   "from": "list",
+   "quote": "Deepgram Automated Speech Recognition (ASR) United States",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs",
+   "catalog": "elevenlabs",
+   "location": "United States",
+   "from": "list",
+   "quote": "ElevenLabs Generated Text-to-speech (TTS) United States",
+   "source": 1
+  },
+  {
+   "name": "Cartesia",
+   "catalog": "cartesia",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cartesia Generated Text-to-speech (TTS) United States",
+   "source": 1
+  },
+  {
+   "name": "Daily.co",
+   "catalog": "daily",
+   "location": "United States",
+   "from": "list",
+   "quote": "Daily.co Voice Channel United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Voice Channel United States",
+   "source": 1
+  },
+  {
+   "name": "SendGrid, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid, Inc. Email campaign delivery services United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Inc.",
+   "catalog": "snowflake",
+   "location": "United States, Germany",
+   "from": "list",
+   "quote": "Snowflake Inc. Data warehouse and analytics United States, Germany",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error Logging and Tracing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Error Logging and Tracing United States",
+   "source": 1
+  },
+  {
+   "name": "Appcues",
+   "catalog": "appcues",
+   "purpose": "Customer Onboarding and Feedback",
+   "location": "United States",
+   "from": "list",
+   "quote": "Appcues Customer Onboarding and Feedback United States",
+   "source": 1
+  },
+  {
+   "name": "Gainsight",
+   "catalog": "gainsight",
+   "purpose": "Customer Onboarding and Feedback",
+   "location": "United States",
+   "from": "list",
+   "quote": "Gainsight Customer Onboarding and Feedback United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://forethought.ai/data-subprocessors"
+ }
+}

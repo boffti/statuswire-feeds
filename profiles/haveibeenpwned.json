@@ -1,0 +1,45 @@
+{
+ "id": "haveibeenpwned",
+ "domain": "haveibeenpwned.com",
+ "sources": [
+  {
+   "url": "https://haveibeenpwned.com/",
+   "read": "2026-12-21",
+   "sha256": "4de17a7df49b11b176c6ab7d9f0021a6453d6a702af75732e4fa290587accc41",
+   "how": "home"
+  },
+  {
+   "url": "https://haveibeenpwned.com/Privacy",
+   "read": "2026-12-21",
+   "sha256": "6b02de24446381bb924623b03c63681f1a9b2d572aaa13adfe689f321c6c1e41",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Have I Been Pwned (HIBP) is a data breach search and notification service used by security teams, developers, and MSPs worldwide. Search tens of billions of breached records, monitor corporate domains via API, and get alerted when new breaches appear.",
+  "quote": "Have I Been Pwned (HIBP) is a data breach search and notification service used by security teams, developers, and MSPs worldwide. Search tens of billions of breached records, monitor corporate domains via API, and get alerted when new breaches appear.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Have I Been Pwned (HIBP) is a data breach search and notification service used by security teams, developers, and MSPs worldwide.",
+  "quote": "Have I Been Pwned (HIBP) is a data breach search and notification service used by security teams, developers, and MSPs worldwide.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://haveibeenpwned.com/",
+   "https://haveibeenpwned.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "Superlative securely stores the personal information we hold in a Western United States of America Microsoft Azure data centre.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

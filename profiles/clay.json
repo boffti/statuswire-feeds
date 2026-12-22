@@ -1,0 +1,41 @@
+{
+ "id": "clay",
+ "domain": "clay.com",
+ "sources": [
+  {
+   "url": "https://www.clay.com/",
+   "read": "2026-12-21",
+   "sha256": "4e0b4e59d0116db93471cddebdec66bf54b93cbb9686b648891e47ecd791330e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+  "quote": "Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clay.com/",
+   "https://www.clay.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clay.com/",
+   "https://www.clay.com/llms.txt",
+   "https://privacy.clay.com/",
+   "https://www.clay.com/about",
+   "https://www.clay.com/guides/sitemap.xml",
+   "https://www.clay.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

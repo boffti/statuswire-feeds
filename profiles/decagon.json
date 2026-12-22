@@ -1,0 +1,46 @@
+{
+ "id": "decagon",
+ "domain": "decagon.ai",
+ "sources": [
+  {
+   "url": "https://decagon.ai/",
+   "read": "2026-12-21",
+   "sha256": "00ca4c09efc6df669ce760085fb130d5b347722b1ecb35116cea5d6e24002315",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build, optimize, and scale AI agents that treat every customer like the only one.",
+  "quote": "Build, optimize, and scale AI agents that treat every customer like the only one.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://decagon.ai/",
+   "https://decagon.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://decagon.ai/",
+   "https://decagon.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://decagon.ai/",
+   "https://decagon.ai/llms.txt",
+   "https://decagon.ai/legal/privacy",
+   "https://trust.decagon.ai/",
+   "https://decagon.ai/security",
+   "https://decagon.ai/about",
+   "https://decagon.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.decagon.ai/"
+ }
+}

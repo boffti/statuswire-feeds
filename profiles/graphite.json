@@ -1,0 +1,46 @@
+{
+ "id": "graphite",
+ "domain": "graphite.dev",
+ "moved": "graphite.com",
+ "sources": [
+  {
+   "url": "https://graphite.com/",
+   "read": "2026-12-21",
+   "sha256": "06887ccdfcb83b744b0a7a89c0a357894d745a247c82985c73421a9b2c53ddc5",
+   "how": "home"
+  },
+  {
+   "url": "https://graphite.com/privacy",
+   "read": "2026-12-21",
+   "sha256": "ffb7fb538ec4662ce5256e0567844cde988ebdff582f6a1b4af43b34f40222c4",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Graphite helps teams on GitHub deliver higher quality software, faster.",
+  "quote": "Graphite helps teams on GitHub deliver higher quality software, faster.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Graphite helps teams on GitHub deliver higher quality software, faster.",
+  "quote": "Graphite helps teams on GitHub deliver higher quality software, faster.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://graphite.dev/",
+   "https://graphite.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Reliable Hosted on AWS and built for scale, our system is resilient to downtime.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

@@ -1,0 +1,230 @@
+{
+ "id": "kaseya",
+ "domain": "kaseya.com",
+ "sources": [
+  {
+   "url": "https://www.kaseya.com/",
+   "read": "2026-12-21",
+   "sha256": "f85b00c05aedfccbd57e83143343c5992789acf78ab19385518b2158bb797533",
+   "how": "home"
+  },
+  {
+   "url": "https://www.kaseya.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "ec4c9c15c5f08a4167cc21de8208678e15f39992e7ea391eec8f345b37bf89c4",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.kaseya.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "8e1c77aa65f9107a7130f96b44e8b48d4f6a6824de8cc8cfb7ffa15f5b730b23",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Kaseya is a leading global provider of IT management solutions, helping MSPs and IT teams grow smarter through streamlined and simplified IT operations.",
+  "quote": "Kaseya is a leading global provider of IT management solutions, helping MSPs and IT teams grow smarter through streamlined and simplified IT operations.",
+  "source": 0
+ },
+ "audience": {
+  "value": "IT & Security Management for IT Professionals",
+  "quote": "IT & Security Management for IT Professionals",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kaseya.com/",
+   "https://www.kaseya.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AB",
+   "from": "list",
+   "quote": "AB Software Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Akamai",
+   "catalog": "akamai",
+   "from": "list",
+   "quote": "Akamai Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Appcues",
+   "catalog": "appcues",
+   "from": "list",
+   "quote": "Appcues Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "from": "list",
+   "quote": "Auth0 Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud - Belgium (europe-west1), US - South Carolina (us-east1)",
+   "source": 2
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS Bedrock Location(s)",
+   "source": 2
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS - US (East and West), Ireland, Australia, Canada",
+   "source": 2
+  },
+  {
+   "name": "CloudAMQP",
+   "catalog": "cloudamqp",
+   "from": "list",
+   "quote": "CloudAMQP Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Elastic",
+   "catalog": "elastic",
+   "from": "list",
+   "quote": "Elastic Cloud Location(s)",
+   "source": 2
+  },
+  {
+   "name": "GoCardless",
+   "catalog": "gocardless",
+   "from": "list",
+   "quote": "GoCardless Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Google, Inc",
+   "from": "list",
+   "quote": "Google, Inc Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Azure Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Azure - East US (eastus)",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Azure AI Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Azure - East US 2 (eastus2)",
+   "source": 2
+  },
+  {
+   "name": "Noris Network, AG",
+   "from": "list",
+   "quote": "Noris Network, AG Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Oracle",
+   "from": "list",
+   "quote": "Oracle, Inc. Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Redpanda",
+   "catalog": "redpanda",
+   "from": "list",
+   "quote": "Redpanda Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry Location(s)",
+   "source": 2
+  },
+  {
+   "name": "Storecove (Datajust B.V.",
+   "from": "list",
+   "quote": "Storecove (Datajust B.V.) Location(s)",
+   "source": 2
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS - Ireland (eu-west-1)",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Location(s)",
+   "source": 2
+  },
+  {
+   "name": "TaxJar",
+   "catalog": "taxjar",
+   "from": "list",
+   "quote": "TaxJar Location(s)",
+   "source": 2
+  },
+  {
+   "name": "WalkMe",
+   "catalog": "walkme",
+   "from": "list",
+   "quote": "WalkMe Location(s)",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.kaseya.com/legal/subprocessors/"
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "id": "jasper",
+ "domain": "jasper.ai",
+ "sources": [
+  {
+   "url": "https://www.jasper.ai/",
+   "read": "2026-12-21",
+   "sha256": "80083cc3e80943ef6c6ba9bced850f09a63d1adf83fdeb0029a171c7703c3779",
+   "how": "home"
+  },
+  {
+   "url": "https://www.jasper.ai/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "fd111556212aaf1cc7fe8fdf474a32789186584b8d955fc6fc98de318d3922a9",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Orchestrate intelligent agents to run end-to-end marketing workflows delivering speed, control, and measurable impact.",
+  "quote": "Orchestrate intelligent agents to run end-to-end marketing workflows delivering speed, control, and measurable impact.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jasper.ai/",
+   "https://www.jasper.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "ADA",
+   "purpose": "Customer support",
+   "location": "US",
+   "from": "list",
+   "quote": "ADA Customer support N/A US",
+   "source": 1
+  },
+  {
+   "name": "Adobe Extract API",
+   "purpose": "Content processing & search",
+   "location": "US",
+   "from": "list",
+   "quote": "Adobe Extract API Content processing & search N/A US",
+   "source": 1
+  },
+  {
+   "name": "Amplitude",
+   "purpose": "Analytics & reporting",
+   "location": "US",
+   "from": "list",
+   "quote": "Amplitude Analytics & reporting N/A US",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "LLM (optional agentic features)",
+   "location": "US",
+   "from": "list",
+   "quote": "Anthropic LLM (optional agentic features) N/A US",
+   "source": 1
+  },
+  {
+   "name": "Apono",
+   "purpose": "Security & access management",
+   "location": "US",
+   "from": "list",
+   "quote": "Apono Security & access management N/A US",
+   "source": 1
+  },
+  {
+   "name": "AssemblyAI",
+   "catalog": "assemblyai",
+   "purpose": "Content processing & search",
+   "location": "US",
+   "from": "list",
+   "quote": "AssemblyAI Content processing & search N/A US",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Cloud infrastructure & hosting",
+   "location": "US",
+   "from": "list",
+   "quote": "Cloudflare Cloud infrastructure & hosting N/A US",
+   "source": 1
+  },
+  {
+   "name": "Copyleaks",
+   "purpose": "Content processing & search",
+   "location": "US",
+   "from": "list",
+   "quote": "Copyleaks Content processing & search N/A US",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Logging & monitoring",
+   "location": "US",
+   "from": "list",
+   "quote": "Datadog Logging & monitoring N/A US",
+   "source": 1
+  },
+  {
+   "name": "Elastic",
+   "catalog": "elastic",
+   "purpose": "Cloud infrastructure & hosting",
+   "location": "US",
+   "from": "list",
+   "quote": "Elastic Cloud infrastructure & hosting N/A US",
+   "source": 1
+  },
+  {
+   "name": "Firecrawl",
+   "catalog": "firecrawl",
+   "purpose": "Content processing & search",
+   "location": "US",
+   "from": "list",
+   "quote": "Firecrawl Content processing & search N/A US",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "purpose": "Data integration & management",
+   "location": "US",
+   "from": "list",
+   "quote": "Fivetran Data integration & management N/A US",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Cloud infrastructure & hosting",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Cloud Cloud infrastructure & hosting N/A US",
+   "source": 1
+  },
+  {
+   "name": "Google Gemini",
+   "purpose": "LLM (optional agentic features)",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Gemini LLM (optional agentic features) N/A US",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Email & communications",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Workspace Email & communications N/A US",
+   "source": 1
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "purpose": "Analytics & reporting",
+   "location": "US",
+   "from": "list",
+   "quote": "Hex Analytics & reporting N/A US",
+   "source": 1
+  },
+  {
+   "name": "Hightouch",
+   "purpose": "Data integration & management",
+   "location": "US",
+   "from": "list",
+   "quote": "Hightouch Data integration & management N/A US",
+   "source": 1
+  },
+  {
+   "name": "LangSmith (LangChain)",
+   "catalog": "langsmith",
+   "purpose": "Cloud infrastructure & hosting",
+   "location": "US",
+   "from": "list",
+   "quote": "LangSmith (LangChain) Cloud infrastructure & hosting N/A US",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "purpose": "Product & feature management",
+   "location": "US",
+   "from": "list",
+   "quote": "LaunchDarkly Product & feature management N/A US",
+   "source": 1
+  },
+  {
+   "name": "Monte Carlo",
+   "purpose": "Data integration & management",
+   "location": "US",
+   "from": "list",
+   "quote": "Monte Carlo Data integration & management N/A US",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "LLM (optional agentic features)",
+   "location": "US",
+   "from": "list",
+   "quote": "OpenAI LLM (optional agentic features) N/A US",
+   "source": 1
+  },
+  {
+   "name": "Paragon",
+   "catalog": "paragon",
+   "purpose": "Third-party integrations (optional agentic features)",
+   "location": "US",
+   "from": "list",
+   "quote": "Paragon Third-party integrations (optional agentic features) N/A US",
+   "source": 1
+  },
+  {
+   "name": "Perplexity",
+   "catalog": "perplexity",
+   "purpose": "LLM (optional agentic features)",
+   "location": "US",
+   "from": "list",
+   "quote": "Perplexity LLM (optional agentic features) N/A US",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "purpose": "Customer support",
+   "location": "US",
+   "from": "list",
+   "quote": "Retool Customer support N/A US",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "Email & communications",
+   "location": "US",
+   "from": "list",
+   "quote": "SendGrid Email & communications N/A US",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Logging & monitoring",
+   "location": "US",
+   "from": "list",
+   "quote": "Sentry Logging & monitoring N/A US",
+   "source": 1
+  },
+  {
+   "name": "SerpApi",
+   "catalog": "serpapi",
+   "purpose": "Web search for agentic features",
+   "location": "US",
+   "from": "list",
+   "quote": "SerpApi Web search for agentic features N/A US",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Customer support",
+   "location": "US",
+   "from": "list",
+   "quote": "Slack Customer support N/A US",
+   "source": 1
+  },
+  {
+   "name": "Splunk",
+   "purpose": "Logging & monitoring",
+   "location": "US",
+   "from": "list",
+   "quote": "Splunk Logging & monitoring N/A US",
+   "source": 1
+  },
+  {
+   "name": "Transcend",
+   "catalog": "transcend",
+   "purpose": "Privacy management",
+   "location": "US",
+   "from": "list",
+   "quote": "Transcend Privacy management N/A US",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Cloud infrastructure & hosting",
+   "location": "US",
+   "from": "list",
+   "quote": "Vercel Cloud infrastructure & hosting N/A US",
+   "source": 1
+  },
+  {
+   "name": "Wiz",
+   "catalog": "wiz",
+   "purpose": "Security & access management",
+   "location": "US",
+   "from": "list",
+   "quote": "Wiz Security & access management N/A US",
+   "source": 1
+  },
+  {
+   "name": "Workato",
+   "catalog": "workato",
+   "purpose": "Third-party integrations",
+   "location": "US",
+   "from": "list",
+   "quote": "Workato Third-party integrations N/A US",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "Security & access management",
+   "location": "US",
+   "from": "list",
+   "quote": "WorkOS Security & access management N/A US",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer support",
+   "location": "US",
+   "from": "list",
+   "quote": "Zendesk Customer support N/A US",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.jasper.ai/legal/sub-processors"
+ }
+}

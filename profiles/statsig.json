@@ -1,0 +1,40 @@
+{
+ "id": "statsig",
+ "domain": "statsig.com",
+ "sources": [
+  {
+   "url": "https://statsig.com/",
+   "read": "2026-12-21",
+   "sha256": "ada318938186c655397a21ddf1c9089151d93ebb581d42d4dbb18eb6752065bf",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Statsig is your modern product development platform, with an integrated toolkit for experimentation, feature management, product analytics, session replays, and much more. Trusted by thousands of companies, from OpenAI to series A startups.",
+  "quote": "Statsig is your modern product development platform, with an integrated toolkit for experimentation, feature management, product analytics, session replays, and much more. Trusted by thousands of companies, from OpenAI to series A startups.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by thousands of companies, from OpenAI to series A startups.",
+  "quote": "Trusted by thousands of companies, from OpenAI to series A startups.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://statsig.com/",
+   "https://statsig.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://statsig.com/",
+   "https://statsig.com/llms.txt",
+   "https://statsig.com/privacy",
+   "https://statsig.com/company",
+   "https://statsig.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

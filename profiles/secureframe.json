@@ -1,0 +1,47 @@
+{
+ "id": "secureframe",
+ "domain": "secureframe.com",
+ "sources": [
+  {
+   "url": "https://secureframe.com/",
+   "read": "2026-12-21",
+   "sha256": "2aa72614a9a6ae246fab7a16b3471d7d70868292a6023f21a42e5379d0fa23db",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Get compliant, mitigate risk, and build trust with customers using automation backed by world-class experts.",
+  "quote": "Get compliant, mitigate risk, and build trust with customers using automation backed by world-class experts.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://secureframe.com/",
+   "https://secureframe.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://secureframe.com/",
+   "https://secureframe.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://secureframe.com/",
+   "https://secureframe.com/llms.txt",
+   "https://secureframe.com/frameworks/soc-2",
+   "https://secureframe.com/products/secureframe-trust",
+   "https://secureframe.com/about",
+   "https://secureframe.com/sitemap.xml",
+   "https://secureframe.com/sitemap-marketplace.xml",
+   "https://secureframe.com/sitemap-main.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://secureframe.com/products/secureframe-trust"
+ }
+}

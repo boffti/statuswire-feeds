@@ -1,0 +1,126 @@
+{
+ "id": "veracode",
+ "domain": "veracode.com",
+ "sources": [
+  {
+   "url": "https://www.veracode.com/",
+   "read": "2026-12-21",
+   "sha256": "008ed6a1f4c53fc950f264da817de6f03805b2e0348f6cbe3a676b163421fcd6",
+   "how": "home"
+  },
+  {
+   "url": "https://www.veracode.com/legal-privacy/subprocessors-notification",
+   "read": "2026-12-21",
+   "sha256": "e7aa1a91336448fec0e70762e1e8c2ef9fe085b8822208f583f91eecc53ef5d4",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Manage application security risks effectively with Veracode's Application Risk Management platform, built for today's AI-driven world.",
+  "quote": "Manage application security risks effectively with Veracode's Application Risk Management platform, built for today's AI-driven world.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://veracode.com/",
+   "https://www.veracode.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://veracode.com/",
+   "https://www.veracode.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "location": "United States, Germany",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider United States, Germany",
+   "source": 1
+  },
+  {
+   "name": "Okta, Inc.",
+   "location": "United States, Germany",
+   "from": "list",
+   "quote": "Okta, Inc. User Authentication United States, Germany",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io, Inc.",
+   "catalog": "pendo",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo.io, Inc. User Experience United States",
+   "source": 1
+  },
+  {
+   "name": "Splunk, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Splunk, Inc. Security United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. Sales & Marketing Services United States",
+   "source": 1
+  },
+  {
+   "name": "Client Success, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Client Success, Inc. Customer Support Services United States",
+   "source": 1
+  },
+  {
+   "name": "Skedulo, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Skedulo, Inc. Customer Support Services United States",
+   "source": 1
+  },
+  {
+   "name": "Accion Labs US, Inc.",
+   "location": "Czech Republic and India",
+   "from": "list",
+   "quote": "Accion Labs US, Inc. Customer Support Services Czech Republic and India",
+   "source": 1
+  },
+  {
+   "name": "Mixpanel, Inc.",
+   "catalog": "mixpanel",
+   "location": "Europe",
+   "from": "list",
+   "quote": "Mixpanel, Inc. Usage analysis, quality assurances Europe",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc. (Segment.io)",
+   "catalog": "twilio",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. (Segment.io) Usage analysis, quality assurances United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake, Inc. Usage analysis, quality assurances United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.veracode.com/",
+  "subprocessors": "https://www.veracode.com/legal-privacy/subprocessors-notification"
+ }
+}

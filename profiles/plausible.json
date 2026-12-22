@@ -1,0 +1,73 @@
+{
+ "id": "plausible",
+ "domain": "plausible.io",
+ "sources": [
+  {
+   "url": "https://plausible.io/",
+   "read": "2026-12-21",
+   "sha256": "f035a930fc14d718a8433d64e7e1ca8114b1444cc90f5024c6d16890782bb18e",
+   "how": "home"
+  },
+  {
+   "url": "https://plausible.io/dpa",
+   "read": "2026-12-21",
+   "sha256": "01ee37af623b3a36bcea7eb52b23a8b73118473d42c40457e8c29ec6dfd83d1d",
+   "how": "link"
+  },
+  {
+   "url": "https://plausible.io/privacy-focused-web-analytics",
+   "read": "2026-12-21",
+   "sha256": "b25c5dd7a4708b2dfb2df9f3f7ee2c1d7ee1942b8efa4c235e755d68af27e20c",
+   "how": "link"
+  },
+  {
+   "url": "https://plausible.io/security",
+   "read": "2026-12-21",
+   "sha256": "89db70d4fe1ab97ea21aa377f46769ec6954403298acaf23c019683f6dc8e2d2",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Plausible is a lightweight and open-source Google Analytics alternative. Your website data is 100% yours and the privacy of your visitors is respected.",
+  "quote": "Plausible is a lightweight and open-source Google Analytics alternative. Your website data is 100% yours and the privacy of your visitors is respected.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://plausible.io/",
+   "https://plausible.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://plausible.io/",
+   "https://plausible.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Hetzner",
+   "catalog": "hetzner",
+   "from": "prose",
+   "quote": "Our main servers are powered by renewable energy in Falkenstein, Germany (Hetzner), and UpCloud in Finland provides database hosting and storage of data exports.",
+   "source": 1
+  },
+  {
+   "name": "UpCloud",
+   "catalog": "upcloud",
+   "from": "prose",
+   "quote": "Our main servers are powered by renewable energy in Falkenstein, Germany (Hetzner), and UpCloud in Finland provides database hosting and storage of data exports.",
+   "source": 1
+  },
+  {
+   "name": "Bunny",
+   "catalog": "bunny",
+   "from": "prose",
+   "quote": "We use UpCloud (a European provider from Finland) for database hosting and storage of data exports and Bunny (a European provider from Slovenia) for our global CDN and DDoS protection.",
+   "source": 2
+  }
+ ],
+ "lists": {}
+}

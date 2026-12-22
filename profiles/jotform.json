@@ -1,0 +1,97 @@
+{
+ "id": "jotform",
+ "domain": "jotform.com",
+ "sources": [
+  {
+   "url": "https://www.jotform.com/",
+   "read": "2026-12-21",
+   "sha256": "e308e2a52e59aea125153d83c55311cc5b8ee57fee475301ffa97d288cd7a484",
+   "how": "home"
+  },
+  {
+   "url": "https://www.jotform.com/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "2c67f4cc28bb1dbe1933b874199f90c86ab2a524d7e78c6a20c9d247d52419c9",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Create forms and surveys easily with Jotform's drag-and-drop form builder. Start collecting registrations, applications, orders, and payments for free.",
+  "quote": "Create forms and surveys easily with Jotform's drag-and-drop form builder. Start collecting registrations, applications, orders, and payments for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jotform.com/",
+   "https://www.jotform.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jotform.com/",
+   "https://www.jotform.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Data storage",
+   "from": "list",
+   "quote": "Amazon Web Services Data storage Cloud Service Provider (IaaS/PaaS) Application data, files, databases, logs, user identifiers, metadata View",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "AI voice technology",
+   "from": "list",
+   "quote": "Deepgram AI voice technology AI / Voice Processing Audio recordings, transcripts, metadata View",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs",
+   "catalog": "elevenlabs",
+   "purpose": "AI voice technology",
+   "from": "list",
+   "quote": "ElevenLabs AI voice technology AI / Voice Processing Text inputs, generated audio, voice data (if provided), metadata View",
+   "source": 1
+  },
+  {
+   "name": "Google LLC / Google Cloud EMEA Limited / Google Australia Pty Ltd / Google Cloud Canada Corporation",
+   "purpose": "Data storage, AI (artificial intelligence), Google Workspace, Google Analytics",
+   "from": "list",
+   "quote": "Google LLC / Google Cloud EMEA Limited / Google Australia Pty Ltd / Google Cloud Canada Corporation Data storage, AI (artificial intelligence), Google Workspace, Google Analytics Cloud Service Provider (IaaS/PaaS), Productivity Suite, AI Platform, Analytics Tracking Application data, files, emails, documents, user identifiers, metadata, logs, AI inputs/outputs, IP addresses, device/browser",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "CRM",
+   "from": "list",
+   "quote": "Hubspot CRM CRM / Marketing Platform Names, emails, contact details, communication history, usage data View",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI (artificial intelligence)",
+   "from": "list",
+   "quote": "OpenAI AI (artificial intelligence) AI / Data Processing User inputs (text), prompts, metadata, application data (as submitted via API) View",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "AI-based customer engagement",
+   "from": "list",
+   "quote": "Twilio AI-based customer engagement Communications Platform Phone numbers, message content, call metadata, recordings (if enabled) View",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.jotform.com/subprocessors/"
+ }
+}

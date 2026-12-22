@@ -1,0 +1,34 @@
+{
+ "id": "paypal",
+ "domain": "paypal.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://paypal.com/",
+   "https://www.paypal.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://paypal.com/",
+   "https://www.paypal.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://paypal.com/",
+   "https://www.paypal.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://paypal.com/",
+   "https://www.paypal.com/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,42 @@
+{
+ "id": "mercadopago",
+ "domain": "mercadopago.com",
+ "moved": "mercadopago.com.ar",
+ "sources": [
+  {
+   "url": "https://www.mercadopago.com.ar/",
+   "read": "2026-12-21",
+   "sha256": "be47e9b0328b59493144752c7854e5c501abe03bc4f86a4ffb5c1160901ca25e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Con Mercado Pago, generás rendimientos diarios a través de tu cuenta digital, comprás con QR, hacés pagos desde un solo lugar y accedés a una tarjeta prepaga.",
+  "quote": "Con Mercado Pago, generás rendimientos diarios a través de tu cuenta digital, comprás con QR, hacés pagos desde un solo lugar y accedés a una tarjeta prepaga.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mercadopago.com/",
+   "https://www.mercadopago.com.ar/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mercadopago.com/",
+   "https://www.mercadopago.com.ar/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mercadopago.com/",
+   "https://www.mercadopago.com.ar/llms.txt",
+   "https://www.mercadopago.com.ar/seo/sitemaps/files/cm_landing_www/MLA/sitemap_index.xml",
+   "https://www.mercadopago.com.ar/seo/sitemaps/files/cm_landing_www/MLA/cm_www/sitemap_0.xml"
+  ]
+ },
+ "lists": {}
+}

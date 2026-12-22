@@ -1,0 +1,52 @@
+{
+ "id": "substack",
+ "domain": "substack.com",
+ "sources": [
+  {
+   "url": "https://substack.com/",
+   "read": "2026-12-21",
+   "sha256": "641fddc3b72f161929ab225c477e6e9719408c89f68388c99937e8f8a3cc176d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Substack is the app for independent voices: a free newsletter, video, and podcast hosting platform with paid subscriptions built in.",
+  "quote": "Substack is the app for independent voices: a free newsletter, video, and podcast hosting platform with paid subscriptions built in.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://substack.com/",
+   "https://substack.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://substack.com/",
+   "https://substack.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://substack.com/",
+   "https://substack.com/llms.txt",
+   "https://substack.com/privacy",
+   "https://substack.com/sitemap.xml",
+   "https://substack.com/news_sitemap.xml",
+   "https://substack.com/sitemap-disc.xml",
+   "https://substack.com/sitemap-topics.xml",
+   "https://substack.com/sitemap-sitemap.xml",
+   "https://substack.com/sitemap-tt.xml.gz",
+   "https://substack.com/sitemap-tt-index.xml.gz",
+   "https://substack.com/sitemap-tt-1.xml.gz",
+   "https://substack.com/sitemap-tt-index-1.xml.gz",
+   "https://substack.com/sitemap-tt-2.xml.gz",
+   "https://substack.com/sitemap-tt-index-2.xml.gz",
+   "https://substack.com/sitemap-tt-3.xml.gz"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,153 @@
+{
+ "id": "mattermost",
+ "domain": "mattermost.com",
+ "sources": [
+  {
+   "url": "https://mattermost.com/",
+   "read": "2026-12-21",
+   "sha256": "4b423b887ae5f5e9cc85e3e5c131a1c6a59d410a770903d76735b35482d18be0",
+   "how": "home"
+  },
+  {
+   "url": "https://mattermost.com/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "dffba55d130c89762aba672477dcce4b75fbda9ab718db032041e92b62e09a7d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Mattermost is the sovereign collaboration and human-machine teaming platform for national security, cybersecurity and engineering teams, running on infrastructure you control: self-hosted, private cloud or air-gapped.",
+  "quote": "Mattermost is the sovereign collaboration and human-machine teaming platform for national security, cybersecurity and engineering teams, running on infrastructure you control: self-hosted, private cloud or air-gapped.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mattermost.com/",
+   "https://mattermost.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider; Business Operations",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider; Business Operations United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic PBC AI Services United States",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Storage tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Box, Inc. Storage tool United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Security and DNS Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Security and DNS Services United States",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc.",
+   "purpose": "Email, file storage, collaboration tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google, Inc. Email, file storage, collaboration tool United States",
+   "source": 1
+  },
+  {
+   "name": "Marketo, Inc.",
+   "purpose": "Marketing tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Marketo, Inc. Marketing tool United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation, Inc.",
+   "purpose": "Cloud Service Provider; Business Operations",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation, Inc. Cloud Service Provider; Business Operations United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI Inc.",
+   "catalog": "openai",
+   "purpose": "AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Inc. AI Services United States",
+   "source": 1
+  },
+  {
+   "name": "Panther Labs, Inc.",
+   "catalog": "panther",
+   "purpose": "Security information and event management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Panther Labs, Inc. Security information and event management United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "purpose": "CRM Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. CRM Platform United States",
+   "source": 1
+  },
+  {
+   "name": "SendSafely, Inc.",
+   "purpose": "Secure file transfer",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendSafely, Inc. Secure file transfer United States",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Email Notifications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio, Inc. Email Notifications United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Cloud-based Customer Support Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk, Inc. Cloud-based Customer Support Services United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.mattermost.com/",
+  "subprocessors": "https://mattermost.com/subprocessors/"
+ }
+}

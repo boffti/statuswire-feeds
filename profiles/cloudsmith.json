@@ -1,0 +1,40 @@
+{
+ "id": "cloudsmith",
+ "domain": "cloudsmith.io",
+ "sources": [
+  {
+   "url": "https://cloudsmith.io/user/login/",
+   "read": "2026-12-21",
+   "sha256": "ab601b8f0974d7fc409cdbb0603bce3565b032fa56bd6b7e73383f2611d70778",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Get better DevOps with secure software delivery for: AI skills, Alpine, Cargo, CocoaPods, Composer, Conan, Conda, CRAN, Dart, Debian, Docker, Generic, Go, Helm, Hex, HuggingFace, LuaRocks, Maven, MCP, Nix, npm, NuGet, P2, Python, RedHat, Ruby, Swift, Terraform, Vagrant, VSX, Raw & More!",
+  "quote": "Get better DevOps with secure software delivery for: AI skills, Alpine, Cargo, CocoaPods, Composer, Conan, Conda, CRAN, Dart, Debian, Docker, Generic, Go, Helm, Hex, HuggingFace, LuaRocks, Maven, MCP, Nix, npm, NuGet, P2, Python, RedHat, Ruby, Swift, Terraform, Vagrant, VSX, Raw & More!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudsmith.io/",
+   "https://cloudsmith.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudsmith.io/",
+   "https://cloudsmith.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudsmith.io/",
+   "https://cloudsmith.io/llms.txt",
+   "https://cloudsmith.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fastmail",
+ "domain": "fastmail.com",
+ "sources": [
+  {
+   "url": "https://www.fastmail.com/",
+   "read": "2026-12-21",
+   "sha256": "179d5f9e57bfb1a4ecb64156384ee7e52531e4084ff9f4bbe17e5e5b9f728395",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Fast, private email hosting for you or your business. More productive, lightning fast, simple and built to save you time.",
+  "quote": "Fast, private email hosting for you or your business. More productive, lightning fast, simple and built to save you time.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fastmail.com/",
+   "https://www.fastmail.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fastmail.com/",
+   "https://www.fastmail.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fastmail.com/",
+   "https://www.fastmail.com/llms.txt",
+   "https://www.fastmail.com/pricing/",
+   "https://www.fastmail.com/features/security/",
+   "https://www.fastmail.com/company/about/",
+   "https://www.fastmail.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

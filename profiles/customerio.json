@@ -1,0 +1,124 @@
+{
+ "id": "customerio",
+ "domain": "customer.io",
+ "sources": [
+  {
+   "url": "https://customer.io/",
+   "read": "2026-12-21",
+   "sha256": "d12f22caf5df0d97aa2bb051c1ee983b3cac43fc5db46bd5d4b8340d95cedd73",
+   "how": "home"
+  },
+  {
+   "url": "https://customer.io/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "c82bbc9d2fb5f37bb246fc3ab98d701917680f128045e7f5d6e75c657a9c642d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Customer.io is a customer engagement platform for creating personalized journeys and better business outcomes across email, push, SMS, WhatsApp, in-app, and more.",
+  "quote": "Customer.io is a customer engagement platform for creating personalized journeys and better business outcomes across email, push, SMS, WhatsApp, in-app, and more.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://customer.io/",
+   "https://customer.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://customer.io/",
+   "https://customer.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud Hosting",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud Hosting USA, EU https://aws.amazon.com",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Cloud Hosting, Analytics, AI",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Google Cloud Platform Cloud Hosting, Analytics, AI USA, EU https://cloud.google.com",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehousing, Analytics",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Snowflake Data Warehousing, Analytics USA, EU https://www.snowflake.com",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, LLC",
+   "catalog": "openai",
+   "purpose": "AI model inference for optional AI-powered features",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "OpenAI, LLC AI model inference for optional AI-powered features USA, EU https://openai.com/policies/services-agreement",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud (Vertex AI)",
+   "catalog": "gcp",
+   "purpose": "AI model hosting and inference for optional AI-powered features",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Google Cloud (Vertex AI) AI model hosting and inference for optional AI-powered features USA, EU https://cloud.google.com/terms/service-terms",
+   "source": 1
+  },
+  {
+   "name": "Anthropic (Claude)",
+   "catalog": "anthropic",
+   "purpose": "AI model hosting and inference for optional AI-powered features",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic (Claude) AI model hosting and inference for optional AI-powered features USA https://www.anthropic.com/legal/commercial-terms",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Customer Communications",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Mailgun Customer Communications USA, EU https://www.mailgun.com",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Customer Communications*",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Customer Communications* USA https://www.twilio.com/en-us/legal/tos",
+   "source": 1
+  },
+  {
+   "name": "Infobip",
+   "catalog": "infobip",
+   "purpose": "Customer Communications*",
+   "location": "USA, EU",
+   "from": "list",
+   "quote": "Infobip Customer Communications* USA, EU https://www.infobip.com/policies/service-terms-conditions",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://app.conveyor.com/profile/customer-io",
+  "subprocessors": "https://customer.io/legal/sub-processors"
+ }
+}

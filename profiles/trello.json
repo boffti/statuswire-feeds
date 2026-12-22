@@ -1,0 +1,45 @@
+{
+ "id": "trello",
+ "domain": "trello.com",
+ "sources": [
+  {
+   "url": "https://trello.com/",
+   "read": "2026-12-21",
+   "sha256": "c65a29685b24eaafa52eeb614d3fd9d99581003eb2d4bcfe2be4c8fa84a8a0ab",
+   "how": "home"
+  },
+  {
+   "url": "https://trello.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "5948ebb1e40d7b32e46130e50290ed0f8c8a6de64d78b4a9d28e15df1228037b",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Make the impossible, possible with Trello. The ultimate tool to boost your productivity. Escape the clutter and chaos—stay efficient with Inbox, Boards, and Planner from anywhere, even on mobile.",
+  "quote": "Make the impossible, possible with Trello. The ultimate tool to boost your productivity. Escape the clutter and chaos—stay efficient with Inbox, Boards, and Planner from anywhere, even on mobile.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trello is a visual work management tool from Atlassian that helps individuals and teams capture, organize, and get things done.",
+  "quote": "Trello is a visual work management tool from Atlassian that helps individuals and teams capture, organize, and get things done.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trello.com/",
+   "https://trello.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://trello.com/",
+   "https://trello.com/llms.txt",
+   "https://trello.com/about",
+   "https://a594014.sitemaphosting7.com/4704043/sitemap_4704043.xml"
+  ]
+ },
+ "lists": {}
+}

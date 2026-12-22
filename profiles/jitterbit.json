@@ -1,0 +1,53 @@
+{
+ "id": "jitterbit",
+ "domain": "jitterbit.com",
+ "sources": [
+  {
+   "url": "https://www.jitterbit.com/",
+   "read": "2026-12-21",
+   "sha256": "3339bddcd1fe10f582cec1d207b2e593755972c4243b77501bee2b0d4fc4a01b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Ignite business productivity with data orchestration, iPaaS, workflow automation, and low-code app development solutions—all on one unified platform.",
+  "quote": "Ignite business productivity with data orchestration, iPaaS, workflow automation, and low-code app development solutions—all on one unified platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jitterbit.com/",
+   "https://www.jitterbit.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jitterbit.com/",
+   "https://www.jitterbit.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://jitterbit.com/",
+   "https://www.jitterbit.com/llms.txt",
+   "https://www.jitterbit.com/privacy-policy/",
+   "https://www.jitterbit.com/category/security/",
+   "https://www.jitterbit.com/sitemap_index.xml",
+   "https://www.jitterbit.com/page-sitemap.xml",
+   "https://www.jitterbit.com/post-sitemap.xml",
+   "https://www.jitterbit.com/post-sitemap2.xml",
+   "https://www.jitterbit.com/jbt_application-sitemap.xml",
+   "https://www.jitterbit.com/jbt_industry-sitemap.xml",
+   "https://www.jitterbit.com/jbt_partner-sitemap.xml",
+   "https://www.jitterbit.com/jbt_product-sitemap.xml",
+   "https://www.jitterbit.com/jbt_role-sitemap.xml",
+   "https://www.jitterbit.com/jbt_service-sitemap.xml",
+   "https://www.jitterbit.com/jbt_solution-sitemap.xml",
+   "https://www.jitterbit.com/jbt_team_member-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

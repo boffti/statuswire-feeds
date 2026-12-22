@@ -1,0 +1,232 @@
+{
+ "id": "crowdin",
+ "domain": "crowdin.com",
+ "sources": [
+  {
+   "url": "https://crowdin.com/",
+   "read": "2026-12-21",
+   "sha256": "481c53a8648e26230e2b6d3f72e610369c1be5bae0844a4d26e7216a096689ee",
+   "how": "home"
+  },
+  {
+   "url": "https://support.crowdin.com/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "80ab00ab1b323c92f1ae65fc407d435b39e6befe7d5a1794bf4a30fc44bf311a",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Crowdin is a localization platform that holds all your company context. Use Crowdin Enterprise or build your own on our infrastructure and components.",
+  "quote": "Crowdin is a localization platform that holds all your company context. Use Crowdin Enterprise or build your own on our infrastructure and components.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://crowdin.com/",
+   "https://crowdin.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Hosting services, file storage and backup services",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Amazon Web Services Hosting services, file storage and backup services United States of America",
+   "source": 1
+  },
+  {
+   "name": "FastSpring",
+   "catalog": "fastspring",
+   "purpose": "Subscription credit card payment processor",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "FastSpring Subscription credit card payment processor United States of America",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Internal company infrastructure",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Google Workspace Internal company infrastructure United States of America",
+   "source": 1
+  },
+  {
+   "name": "Google Analytics",
+   "purpose": "Website analytics and performance",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Google Analytics Website analytics and performance United States of America",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Screenshots Processing",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Google Cloud Screenshots Processing United States of America",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "purpose": "Customer relations management",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "HubSpot Customer relations management United States of America",
+   "source": 1
+  },
+  {
+   "name": "Apollo",
+   "catalog": "apollo",
+   "purpose": "Sales intelligence software",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Apollo Sales intelligence software United States of America",
+   "source": 1
+  },
+  {
+   "name": "Help Scout",
+   "catalog": "helpscout",
+   "purpose": "Customer support ticketing system",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Help Scout Customer support ticketing system United States of America",
+   "source": 1
+  },
+  {
+   "name": "Amazon QuickSight",
+   "purpose": "Business intelligence software",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Amazon QuickSight Business intelligence software United States of America",
+   "source": 1
+  },
+  {
+   "name": "Xero",
+   "catalog": "xero",
+   "purpose": "Corporate billing system",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Xero Corporate billing system United States of America",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Inc. - Jira",
+   "catalog": "atlassian",
+   "purpose": "Proprietary issue tracking product developed by Atlassian",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Atlassian Inc. - Jira Proprietary issue tracking product developed by Atlassian United States of America",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Communication software",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. Communication software United States of America",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Application monitoring and error management",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Sentry Application monitoring and error management United States of America",
+   "source": 1
+  },
+  {
+   "name": "Docusign",
+   "purpose": "Service for storing signed documents",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Docusign Service for storing signed documents United States of America",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Cloud infrastructure services for application hosting and secure user authentication",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Cloud infrastructure services for application hosting and secure user authentication United States of America",
+   "source": 1
+  },
+  {
+   "name": "Google Gemini",
+   "purpose": "Provides AI models in support of Crowdin’s AI/ML-powered features",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Google Gemini Provides AI models in support of Crowdin’s AI/ML-powered features United States of America",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Provides AI models in support of Crowdin’s AI/ML-powered features",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Microsoft Azure Provides AI models in support of Crowdin’s AI/ML-powered features United States of America",
+   "source": 1
+  },
+  {
+   "name": "Mistral AI",
+   "catalog": "mistral",
+   "purpose": "Provides AI models in support of Crowdin’s AI/ML-powered features",
+   "location": "France",
+   "from": "list",
+   "quote": "Mistral AI Provides AI models in support of Crowdin’s AI/ML-powered features France",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "Provides AI models in support of Crowdin’s AI/ML-powered features",
+   "location": "United States of America",
+   "from": "list",
+   "quote": "Anthropic Provides AI models in support of Crowdin’s AI/ML-powered features United States of America",
+   "source": 1
+  },
+  {
+   "name": "Open AI",
+   "purpose": "Provides AI models in support of Crowdin’s AI/ML-powered features",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Open AI Provides AI models in support of Crowdin’s AI/ML-powered features Ireland",
+   "source": 1
+  },
+  {
+   "name": "DeepL",
+   "catalog": "deepl",
+   "purpose": "Machine translation services",
+   "location": "Germany",
+   "from": "list",
+   "quote": "DeepL Machine translation services Germany",
+   "source": 1
+  },
+  {
+   "name": "Convertio",
+   "purpose": "Processing of PDF files uploaded by users",
+   "location": "Cyprus",
+   "from": "list",
+   "quote": "Convertio Processing of PDF files uploaded by users Cyprus",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://support.crowdin.com/sub-processors/"
+ }
+}

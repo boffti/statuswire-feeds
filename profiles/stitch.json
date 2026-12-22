@@ -1,0 +1,37 @@
+{
+ "id": "stitch",
+ "domain": "stitchdata.com",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stitchdata.com/",
+   "https://www.stitchdata.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stitchdata.com/",
+   "https://www.stitchdata.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stitchdata.com/",
+   "https://www.stitchdata.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stitchdata.com/",
+   "https://www.stitchdata.com/llms.txt",
+   "https://www.stitchdata.com/platform/security/",
+   "https://www.stitchdata.com/company/",
+   "https://www.stitchdata.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

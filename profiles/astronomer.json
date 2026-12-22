@@ -1,0 +1,46 @@
+{
+ "id": "astronomer",
+ "domain": "astronomer.io",
+ "sources": [
+  {
+   "url": "https://www.astronomer.io/",
+   "read": "2026-12-21",
+   "sha256": "2f7d5de59cb1999b1261b0a3baf3d0b2f83fa9ae61532778bc20d4cab3daedd0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Apache Airflow® orchestrates the world’s data, ML, and AI pipelines. Astro is the best way to build, run, and observe them at scale.",
+  "quote": "Apache Airflow® orchestrates the world’s data, ML, and AI pipelines. Astro is the best way to build, run, and observe them at scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://astronomer.io/",
+   "https://www.astronomer.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://astronomer.io/",
+   "https://www.astronomer.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://astronomer.io/",
+   "https://www.astronomer.io/llms.txt",
+   "https://www.astronomer.io/legal/",
+   "https://www.astronomer.io/privacy/",
+   "https://www.astronomer.io/airflow/security/",
+   "https://www.astronomer.io/about-us/",
+   "https://www.astronomer.io/sitemap-index.xml",
+   "https://www.astronomer.io/docs/sitemap.xml",
+   "https://www.astronomer.io/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

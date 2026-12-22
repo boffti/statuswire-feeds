@@ -1,0 +1,47 @@
+{
+ "id": "healthchecksio",
+ "domain": "healthchecks.io",
+ "sources": [
+  {
+   "url": "https://healthchecks.io/",
+   "read": "2026-12-21",
+   "sha256": "1fae9eee8f5f55fb2147ed20f5d273749f5e42c886ef11f6c13c3ce1823acbb0",
+   "how": "home"
+  },
+  {
+   "url": "https://healthchecks.io/privacy/",
+   "read": "2026-12-21",
+   "sha256": "6f263a68351316b0a554afd7e77cc5ab2a637338def7db83a6a5dbe9904f7bbb",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Get instant alerts when your cron jobs, background workers, scheduled tasks don't run on time. Monitor up to 20 cron jobs for free.",
+  "quote": "Get instant alerts when your cron jobs, background workers, scheduled tasks don't run on time. Monitor up to 20 cron jobs for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://healthchecks.io/",
+   "https://healthchecks.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://healthchecks.io/",
+   "https://healthchecks.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Hetzner",
+   "catalog": "hetzner",
+   "from": "prose",
+   "quote": "List of Data Sub-processors Healthchecks.io uses these products/services (which are all GDPR compliant): Hetzner: for hosting our monitoring service and storing data.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

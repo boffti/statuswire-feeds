@@ -1,0 +1,48 @@
+{
+ "id": "clerk",
+ "domain": "clerk.com",
+ "sources": [
+  {
+   "url": "https://clerk.com/",
+   "read": "2026-12-21",
+   "sha256": "1f19dd1f52b99052b3fb209e977f1a71c50bbb76d0cd2a10b52e61e4011fcad3",
+   "how": "home"
+  },
+  {
+   "url": "https://clerk.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "4c93cf9fb7abe899c4806dbec0f943472cf0e984443ecd76b4a7e281579922c7",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "The complete identity layer for web, mobile, and agent-native apps. Sign-in, user management, organizations, and agent authentication, with prebuilt UI.",
+  "quote": "The complete identity layer for web, mobile, and agent-native apps. Sign-in, user management, organizations, and agent authentication, with prebuilt UI.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Clerk is user management for developers: sign-up, sign-in, and prebuilt UI components, multi-tenant organizations, enterprise SSO, fraud and abuse protection, subscription billing, and machine-to-machine auth, with SDKs for Next.js, React, and most web and mobile frameworks.",
+  "quote": "Clerk is user management for developers: sign-up, sign-in, and prebuilt UI components, multi-tenant organizations, enterprise SSO, fraud and abuse protection, subscription billing, and machine-to-machine auth, with SDKs for Next.js, React, and most web and mobile frameworks.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clerk.com/",
+   "https://clerk.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://clerk.com/",
+   "https://clerk.com/llms.txt",
+   "https://clerk.com/legal",
+   "https://clerk.com/legal/subprocessors",
+   "https://clerk.com/legal/privacy",
+   "https://clerk.com/security",
+   "https://clerk.com/company"
+  ]
+ },
+ "lists": {}
+}

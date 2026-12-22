@@ -1,0 +1,52 @@
+{
+ "id": "kraken",
+ "domain": "kraken.com",
+ "sources": [
+  {
+   "url": "https://www.kraken.com/",
+   "read": "2026-12-21",
+   "sha256": "0863b4dd10f1afbbff83f9a2bc9d87466e27628b40cc0c237b16459cf45b44ad",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Own the power of your money with Kraken. Trade crypto, stocks, futures, staking and more. Trusted by millions worldwide since 2011. Get started today.",
+  "quote": "Own the power of your money with Kraken. Trade crypto, stocks, futures, staking and more. Trusted by millions worldwide since 2011. Get started today.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by millions worldwide since 2011.",
+  "quote": "Trusted by millions worldwide since 2011.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kraken.com/",
+   "https://www.kraken.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kraken.com/",
+   "https://www.kraken.com/llms.txt",
+   "https://www.kraken.com/legal",
+   "https://www.kraken.com/privacy-hub",
+   "https://www.kraken.com/features/security",
+   "https://www.kraken.com/sitemaps/sitemap.xml",
+   "https://www.kraken.com/sitemaps/stocks.xml",
+   "https://www.kraken.com/sitemaps/auto-earn.xml",
+   "https://www.kraken.com/sitemaps/staking.xml",
+   "https://www.kraken.com/sitemaps/futures-pairs.xml",
+   "https://www.kraken.com/sitemaps/futures-assets.xml",
+   "https://www.kraken.com/sitemaps/convert.xml",
+   "https://www.kraken.com/sitemaps/convert-.xml",
+   "https://www.kraken.com/sitemaps/buy-asset.xml",
+   "https://www.kraken.com/sitemaps/margin-trading.xml",
+   "https://www.kraken.com/sitemaps/trading-api.xml",
+   "https://www.kraken.com/sitemaps/sell-asset.xml"
+  ]
+ },
+ "lists": {}
+}

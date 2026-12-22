@@ -1,0 +1,46 @@
+{
+ "id": "monzo",
+ "domain": "monzo.com",
+ "sources": [
+  {
+   "url": "https://monzo.com/",
+   "read": "2026-12-21",
+   "sha256": "920efb9f243dd45d6916e2f2c49ded6d958dd8f84abb47a31b68ee417a13f7f7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Your salary sorted into Pots. Your spare change turned into savings. Your money, doing what it should with Monzo.",
+  "quote": "Your salary sorted into Pots. Your spare change turned into savings. Your money, doing what it should with Monzo.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://monzo.com/",
+   "https://monzo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://monzo.com/",
+   "https://monzo.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://monzo.com/",
+   "https://monzo.com/llms.txt",
+   "https://monzo.com/legal/privacy-notice",
+   "https://monzo.com/security",
+   "https://monzo.com/sitemap-index.xml",
+   "https://monzo.com/en-es/sitemap.xml",
+   "https://monzo.com/gb-sitemap.xml",
+   "https://monzo.com/es/sitemap.xml",
+   "https://monzo.com/ie/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

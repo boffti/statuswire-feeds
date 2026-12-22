@@ -1,0 +1,321 @@
+{
+ "id": "brightcove",
+ "domain": "brightcove.com",
+ "sources": [
+  {
+   "url": "https://www.brightcove.com/",
+   "read": "2026-12-21",
+   "sha256": "8fbe09de7bf1866a5cceb91170afb5b4beefe5400b7fa1f2304df92229e06b2c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.brightcove.com/legal/services-subprocessors",
+   "read": "2026-12-21",
+   "sha256": "3cd724e27c32dfbf77bbfa4c4d3722abde6c2b73a8e22fc9ac24b4e8cce72c06",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Brightcove’s secure and scalable streaming platform empowers organizations to host, share, and monetize video content with reliability and ease. Elevate your video strategy—get a demo today.",
+  "quote": "Brightcove’s secure and scalable streaming platform empowers organizations to host, share, and monetize video content with reliability and ease. Elevate your video strategy—get a demo today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brightcove.com/",
+   "https://www.brightcove.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://brightcove.com/",
+   "https://www.brightcove.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Akamai",
+   "catalog": "akamai",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Akamai All United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services All United States Analytics, Communications, Infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "AI Suite",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services AI Suite United States AI-powered processing",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic All United States AI-powered processing, Customer support",
+   "source": 1
+  },
+  {
+   "name": "Bending Spoons and its affiliates",
+   "purpose": "All",
+   "location": "Italy, United States",
+   "from": "list",
+   "quote": "Bending Spoons and its affiliates All Italy, United States Support services, including customer support and technical support; service delivery and service improvement",
+   "source": 1
+  },
+  {
+   "name": "CastLabs",
+   "purpose": "All",
+   "location": "Germany",
+   "from": "list",
+   "quote": "CastLabs All Germany Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Cloudfront",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudfront All United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog All United States Analytics",
+   "source": 1
+  },
+  {
+   "name": "Elastic Search",
+   "catalog": "elastic",
+   "purpose": "Ad Monetization",
+   "location": "Netherlands, United States",
+   "from": "list",
+   "quote": "Elastic Search Ad Monetization Netherlands, United States Analytics",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs Inc.",
+   "catalog": "elevenlabs",
+   "purpose": "AI Suite",
+   "location": "United States",
+   "from": "list",
+   "quote": "ElevenLabs Inc. AI Suite United States AI-powered processing",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fastly All United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Frequency Networks, Inc.",
+   "purpose": "FAST",
+   "location": "United States",
+   "from": "list",
+   "quote": "Frequency Networks, Inc. FAST United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Fullstory",
+   "catalog": "fullstory",
+   "purpose": "Studio",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fullstory Studio United States Analytics",
+   "source": 1
+  },
+  {
+   "name": "Google Ad Manager",
+   "purpose": "Ad Monetization",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Ad Manager Ad Monetization United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Google Analytics",
+   "purpose": "Studio",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Analytics Studio United States Analytics",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Platform All United States Infrastructure and AI Services",
+   "source": 1
+  },
+  {
+   "name": "Keen.io, LLC",
+   "purpose": "Gallery",
+   "location": "United States",
+   "from": "list",
+   "quote": "Keen.io, LLC Gallery United States Analytics",
+   "source": 1
+  },
+  {
+   "name": "Last9 Inc.",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Last9 Inc. All United States Analytics",
+   "source": 1
+  },
+  {
+   "name": "Magnite, Inc.",
+   "purpose": "Ad Monetization",
+   "location": "United States",
+   "from": "list",
+   "quote": "Magnite, Inc. Ad Monetization United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "MessageBird (Pusher)",
+   "catalog": "messagebird",
+   "purpose": "Audience Insights",
+   "location": "Netherlands",
+   "from": "list",
+   "quote": "MessageBird (Pusher) Audience Insights Netherlands Communications",
+   "source": 1
+  },
+  {
+   "name": "MongoDB / Atlas",
+   "catalog": "mongodb",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB / Atlas All United States Infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "Okta",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Okta All United States Authentication",
+   "source": 1
+  },
+  {
+   "name": "OpenAI Ireland Ltd",
+   "catalog": "openai",
+   "purpose": "AI Suite",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "OpenAI Ireland Ltd AI Suite Ireland AI-powered processing",
+   "source": 1
+  },
+  {
+   "name": "Oracle",
+   "purpose": "All",
+   "location": "Germany, United States",
+   "from": "list",
+   "quote": "Oracle All Germany, United States Analytics, Communications",
+   "source": 1
+  },
+  {
+   "name": "PigeonLab",
+   "purpose": "Virtual Events",
+   "location": "Singapore",
+   "from": "list",
+   "quote": "PigeonLab Virtual Events Singapore Communications",
+   "source": 1
+  },
+  {
+   "name": "PubMatic, Inc.",
+   "purpose": "Ad Monetization",
+   "location": "United States",
+   "from": "list",
+   "quote": "PubMatic, Inc. Ad Monetization United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Rollbar",
+   "catalog": "rollbar",
+   "purpose": "Gallery",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rollbar Gallery United States Analytics",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce All United States Customer support",
+   "source": 1
+  },
+  {
+   "name": "SpringServe, Inc.",
+   "purpose": "Ad Monetization",
+   "location": "United States",
+   "from": "list",
+   "quote": "SpringServe, Inc. Ad Monetization United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Status.io",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Status.io All United States Service maintenance",
+   "source": 1
+  },
+  {
+   "name": "SyncWords, Inc.",
+   "purpose": "AI Suite",
+   "location": "United States, European Union, Australia",
+   "from": "list",
+   "quote": "SyncWords, Inc. AI Suite United States, European Union, Australia AI-powered processing",
+   "source": 1
+  },
+  {
+   "name": "Wochit, Inc.",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Wochit, Inc. All United States Content delivery",
+   "source": 1
+  },
+  {
+   "name": "Wowza",
+   "purpose": "All",
+   "location": "United States",
+   "from": "list",
+   "quote": "Wowza All United States Content delivery",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.brightcove.com/legal/services-subprocessors"
+ }
+}

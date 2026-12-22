@@ -1,0 +1,34 @@
+{
+ "id": "anydesk",
+ "domain": "anydesk.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://anydesk.com/",
+   "https://www.anydesk.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://anydesk.com/",
+   "https://www.anydesk.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://anydesk.com/",
+   "https://www.anydesk.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://anydesk.com/",
+   "https://www.anydesk.com/"
+  ]
+ },
+ "lists": {}
+}

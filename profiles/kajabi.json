@@ -1,0 +1,42 @@
+{
+ "id": "kajabi",
+ "domain": "kajabi.com",
+ "sources": [
+  {
+   "url": "https://www.kajabi.com/",
+   "read": "2026-12-21",
+   "sha256": "e9ee88908ddecf224ec0766ea587a9dc0adc6093b64a4f57a7ce9100eddf0f19",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Kajabi is the operating system for human expertise—helping real experts build, sell, and grow trusted businesses with clarity, momentum, and AI-powered support.",
+  "quote": "Kajabi is the operating system for human expertise—helping real experts build, sell, and grow trusted businesses with clarity, momentum, and AI-powered support.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kajabi.com/",
+   "https://www.kajabi.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://kajabi.com/",
+   "https://www.kajabi.com/llms.txt",
+   "https://www.kajabi.com/policies/privacy",
+   "https://www.kajabi.com/about",
+   "https://www.kajabi.com/sitemap.xml",
+   "https://www.kajabi.com/webflow-sitemap.xml",
+   "https://www.kajabi.com/policies/subprocessor-list"
+  ]
+ },
+ "lists": {}
+}

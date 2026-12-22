@@ -1,0 +1,42 @@
+{
+ "id": "lemonsqueezy",
+ "domain": "lemonsqueezy.com",
+ "sources": [
+  {
+   "url": "https://www.lemonsqueezy.com/",
+   "read": "2026-12-21",
+   "sha256": "bf21387d2c545b4a3cd65380bf20a0acb8325cb02e03a2d83931b8c06da24beb",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Sell digital products and SaaS software the easy peasy way with Lemon Squeezy. As your merchant of record, we handle the tax compliance burden so you can focus on more revenue and less headache.",
+  "quote": "Sell digital products and SaaS software the easy peasy way with Lemon Squeezy. As your merchant of record, we handle the tax compliance burden so you can focus on more revenue and less headache.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lemonsqueezy.com/",
+   "https://www.lemonsqueezy.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lemonsqueezy.com/",
+   "https://www.lemonsqueezy.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://lemonsqueezy.com/",
+   "https://www.lemonsqueezy.com/llms.txt",
+   "https://www.lemonsqueezy.com/dpa",
+   "https://www.lemonsqueezy.com/privacy",
+   "https://www.lemonsqueezy.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

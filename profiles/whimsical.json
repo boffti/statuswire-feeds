@@ -1,0 +1,213 @@
+{
+ "id": "whimsical",
+ "domain": "whimsical.com",
+ "sources": [
+  {
+   "url": "https://whimsical.com/",
+   "read": "2026-12-21",
+   "sha256": "de3b7917afc7ccc7c97d8b53f12ee19393e009e0b4540526e3c98368eb751e1d",
+   "how": "home"
+  },
+  {
+   "url": "https://whimsical.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "a05c38a80f8ec023a76cf012c859709bc529b45be39c9b62a8417436bd73d72a",
+   "how": "llms"
+  },
+  {
+   "url": "https://whimsical.com/terms/privacy/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "30d42697a13cd093dfb11f12fce51ded5fc54c6bf732c7c244c420e33d99feb4",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Shape ideas into plans with your team and the AI agents you already use.",
+  "quote": "Shape ideas into plans with your team and the AI agents you already use.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Whimsical is a visual workspace for product teams: boards (flowcharts, mind maps, wireframes, sequence diagrams, sticky notes, tables) and docs in one place.",
+  "quote": "Whimsical is a visual workspace for product teams: boards (flowcharts, mind maps, wireframes, sequence diagrams, sticky notes, tables) and docs in one place.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure host",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services Infrastructure host USA",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI-enabled functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic AI-enabled functionality USA",
+   "source": 2
+  },
+  {
+   "name": "Churn Buster",
+   "purpose": "Customer billing notifications",
+   "location": "USA",
+   "from": "list",
+   "quote": "Churn Buster Customer billing notifications USA",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Security and performance systems",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare Security and performance systems USA",
+   "source": 2
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Email service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Customer.io Email service provider USA",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Parsing logs and monitoring systems",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog Parsing logs and monitoring systems USA",
+   "source": 2
+  },
+  {
+   "name": "Front",
+   "catalog": "front",
+   "purpose": "Customer success, Cloud service that provides customer communication assignments",
+   "location": "USA",
+   "from": "list",
+   "quote": "Front Customer success, Cloud service that provides customer communication assignments USA",
+   "source": 2
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Facilitate Google single sign-on for customers",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Cloud Facilitate Google single sign-on for customers USA",
+   "source": 2
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Cloud computing, productivity, and collaboration",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Workspace Cloud computing, productivity, and collaboration USA",
+   "source": 2
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "purpose": "Task and Project Tracking",
+   "location": "USA",
+   "from": "list",
+   "quote": "Linear Task and Project Tracking USA",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI-enabled functionality",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI AI-enabled functionality USA",
+   "source": 2
+  },
+  {
+   "name": "Plausible",
+   "catalog": "plausible",
+   "purpose": "Digital analytics",
+   "location": "Estonia",
+   "from": "list",
+   "quote": "Plausible Digital analytics Estonia",
+   "source": 2
+  },
+  {
+   "name": "Rollbar",
+   "catalog": "rollbar",
+   "purpose": "Error reporting and debugging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Rollbar Error reporting and debugging USA",
+   "source": 2
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Email service provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sendgrid Email service provider USA",
+   "source": 2
+  },
+  {
+   "name": "Sentry.io",
+   "catalog": "sentry",
+   "purpose": "Error reporting and debugging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sentry.io Error reporting and debugging USA",
+   "source": 2
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Communication platform for company-wide and private messaging",
+   "location": "USA",
+   "from": "list",
+   "quote": "Slack Communication platform for company-wide and private messaging USA",
+   "source": 2
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment gateway",
+   "location": "USA",
+   "from": "list",
+   "quote": "Stripe Payment gateway USA",
+   "source": 2
+  },
+  {
+   "name": "Turbopuffer",
+   "purpose": "Database for searching user content and storing embeddings",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Turbopuffer Database for searching user content and storing embeddings Canada",
+   "source": 2
+  },
+  {
+   "name": "Typeform",
+   "catalog": "typeform",
+   "purpose": "Sending and analyzing customer surveys",
+   "location": "Spain",
+   "from": "list",
+   "quote": "Typeform Sending and analyzing customer surveys Spain",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.whimsical.com/",
+  "subprocessors": "https://whimsical.com/terms/privacy/sub-processors"
+ }
+}

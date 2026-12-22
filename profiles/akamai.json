@@ -1,0 +1,48 @@
+{
+ "id": "akamai",
+ "domain": "akamai.com",
+ "sources": [
+  {
+   "url": "https://www.akamai.com/",
+   "read": "2026-12-21",
+   "sha256": "c3b501a92fae5b71c65a7848a8e09ccde2dafc8bbdfe6eff1af8cb69a4c105b3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Akamai is the cybersecurity and cloud computing company that powers and protects business online.",
+  "quote": "Akamai is the cybersecurity and cloud computing company that powers and protects business online.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://akamai.com/",
+   "https://www.akamai.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://akamai.com/",
+   "https://www.akamai.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://akamai.com/",
+   "https://www.akamai.com/llms.txt",
+   "https://www.akamai.com/legal",
+   "https://trust.akamai.com/",
+   "https://www.akamai.com/security",
+   "https://www.akamai.com/company",
+   "https://www.akamai.com/sitemap-index.xml",
+   "https://www.akamai.com/sitemap.xml",
+   "https://www.akamai.com/legal/compliance/privacy-trust-center/list-of-sub-processors"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.akamai.com/"
+ }
+}

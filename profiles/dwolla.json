@@ -1,0 +1,40 @@
+{
+ "id": "dwolla",
+ "domain": "dwolla.com",
+ "sources": [
+  {
+   "url": "https://www.dwolla.com/",
+   "read": "2026-12-21",
+   "sha256": "ff6bcb36ed419337d32ec4f4952bdd3abcd98db3e43a08dc314b7e142e4286b2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Run high-volume ACH and real-time bank payments through a single API integration. Trusted by platforms and enterprises handling 126M+ annual transactions.",
+  "quote": "Run high-volume ACH and real-time bank payments through a single API integration. Trusted by platforms and enterprises handling 126M+ annual transactions.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by platforms and enterprises handling 126M+ annual transactions.",
+  "quote": "Trusted by platforms and enterprises handling 126M+ annual transactions.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dwolla.com/",
+   "https://www.dwolla.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dwolla.com/",
+   "https://www.dwolla.com/llms.txt",
+   "https://www.dwolla.com/legal/privacy",
+   "https://www.dwolla.com/about",
+   "https://www.dwolla.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

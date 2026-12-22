@@ -1,0 +1,43 @@
+{
+ "id": "rebrandly",
+ "domain": "rebrandly.com",
+ "sources": [
+  {
+   "url": "https://www.rebrandly.com/",
+   "read": "2026-12-21",
+   "sha256": "4bcee1963bfe794724c4211adc3b9d79727de0b31abe88bf009e722df84f8b74",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Best URL shortener for marketing teams. Create branded short links, generate QR codes, track campaigns, and boost clicks with custom domains. Start for free.",
+  "quote": "Best URL shortener for marketing teams. Create branded short links, generate QR codes, track campaigns, and boost clicks with custom domains. Start for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rebrandly.com/",
+   "https://www.rebrandly.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rebrandly.com/",
+   "https://www.rebrandly.com/llms.txt",
+   "https://www.rebrandly.com/privacy-policy",
+   "https://trust.rebrandly.com/",
+   "https://www.rebrandly.com/about",
+   "https://www.rebrandly.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.rebrandly.com/"
+ }
+}

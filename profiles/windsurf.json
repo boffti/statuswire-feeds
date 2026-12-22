@@ -1,0 +1,41 @@
+{
+ "id": "windsurf",
+ "domain": "windsurf.com",
+ "moved": "devin.ai",
+ "sources": [
+  {
+   "url": "https://devin.ai/desktop",
+   "read": "2026-12-21",
+   "sha256": "d9e32fd675d7879ff837e6d56c413db7b72507e58cb7c726bb46c77403fa20f7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Manage any agent, locally or in the cloud, from one command center. Plan, review, and ship with a team of agents.",
+  "quote": "Manage any agent, locally or in the cloud, from one command center. Plan, review, and ship with a team of agents.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://windsurf.com/",
+   "https://devin.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://windsurf.com/",
+   "https://devin.ai/llms.txt",
+   "https://devin.ai/privacy-choices",
+   "https://devin.ai/security",
+   "https://devin.ai/sitemap-index.xml"
+  ]
+ },
+ "lists": {}
+}

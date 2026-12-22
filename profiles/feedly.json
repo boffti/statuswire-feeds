@@ -1,0 +1,43 @@
+{
+ "id": "feedly",
+ "domain": "feedly.com",
+ "sources": [
+  {
+   "url": "https://feedly.com/",
+   "read": "2026-12-21",
+   "sha256": "91a074ab7224707b0c21815f0df9e4c528a9b4c68f64c8f00836cd8fabc2796a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Feedly Threat Intelligence is the leading solution to collect, analyze, and share actionable cyber threat intel like vulnerabilities, cyberattacks, threat actors, and IoCs.",
+  "quote": "Feedly Threat Intelligence is the leading solution to collect, analyze, and share actionable cyber threat intel like vulnerabilities, cyberattacks, threat actors, and IoCs.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://feedly.com/",
+   "https://feedly.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "SecurityApplication",
+  "quote": "SecurityApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://feedly.com/",
+   "https://feedly.com/llms.txt",
+   "https://feedly.com/legal/privacy",
+   "https://feedly.com/legal/security",
+   "https://feedly.com/sitemap.xml",
+   "https://feedly.com/marketing-sitemap.xml",
+   "https://feedly.com/ai/sitemap.xml",
+   "https://feedly.com/cve/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

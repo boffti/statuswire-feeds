@@ -1,0 +1,49 @@
+{
+ "id": "pingidentity",
+ "domain": "pingidentity.com",
+ "sources": [
+  {
+   "url": "https://www.pingidentity.com/en.html",
+   "read": "2026-12-21",
+   "sha256": "daebb45fe3bd9d06a6bb2447f2c44fcb3d9a81c305ca35a0f75df6bd50d02c54",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Ping Identity helps you protect your users and every digital interaction they have while making experiences frictionless.",
+  "quote": "Ping Identity helps you protect your users and every digital interaction they have while making experiences frictionless.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Ping Identity helps you protect your users and every digital interaction they have while making experiences frictionless.",
+  "quote": "Ping Identity helps you protect your users and every digital interaction they have while making experiences frictionless.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pingidentity.com/",
+   "https://www.pingidentity.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pingidentity.com/",
+   "https://www.pingidentity.com/llms.txt",
+   "https://www.pingidentity.com/sitemap.xml",
+   "https://www.pingidentity.com/fr/sitemap.xml",
+   "https://www.pingidentity.com/de/sitemap.xml",
+   "https://www.pingidentity.com/es/sitemap.xml",
+   "https://www.pingidentity.com/pt/sitemap.xml",
+   "https://www.pingidentity.com/ja/sitemap.xml",
+   "https://www.pingidentity.com/en/sitemap-main.xml",
+   "https://www.pingidentity.com/de/sitemap-main.xml",
+   "https://www.pingidentity.com/fr/sitemap-main.xml",
+   "https://www.pingidentity.com/ja/sitemap-main.xml",
+   "https://www.pingidentity.com/es/sitemap-main.xml",
+   "https://www.pingidentity.com/it/sitemap-main.xml"
+  ]
+ },
+ "lists": {}
+}

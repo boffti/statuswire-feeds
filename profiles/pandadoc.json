@@ -1,0 +1,34 @@
+{
+ "id": "pandadoc",
+ "domain": "pandadoc.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://pandadoc.com/",
+   "https://www.pandadoc.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://pandadoc.com/",
+   "https://www.pandadoc.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://pandadoc.com/",
+   "https://www.pandadoc.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://pandadoc.com/",
+   "https://www.pandadoc.com/"
+  ]
+ },
+ "lists": {}
+}

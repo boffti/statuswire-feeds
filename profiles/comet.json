@@ -1,0 +1,54 @@
+{
+ "id": "comet",
+ "domain": "comet.com",
+ "sources": [
+  {
+   "url": "https://www.comet.com/site/",
+   "read": "2026-12-21",
+   "sha256": "7cbd58d499dc4a03c67c1fd4427e250f8b780aab00d2147e0960d8e78a56abef",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Comet is the creator of Opik, an end-to-end AI observability platform for developers with best-in-class agent testing, optimization, and monitoring.",
+  "quote": "Comet is the creator of Opik, an end-to-end AI observability platform for developers with best-in-class agent testing, optimization, and monitoring.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Comet is the creator of Opik, an end-to-end AI observability platform for developers with best-in-class agent testing, optimization, and monitoring.",
+  "quote": "Comet is the creator of Opik, an end-to-end AI observability platform for developers with best-in-class agent testing, optimization, and monitoring.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://comet.com/",
+   "https://www.comet.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://comet.com/",
+   "https://www.comet.com/llms.txt",
+   "https://www.comet.com/site/privacy-policy/",
+   "https://trust.comet.com/",
+   "https://www.comet.com/site/about-us/",
+   "https://www.comet.com/site/sitemap_index.xml",
+   "https://www.comet.com/docs/v2/sitemap.xml",
+   "https://www.comet.com/docs/opik/sitemap.xml",
+   "https://www.comet.com/site/page-sitemap.xml",
+   "https://www.comet.com/site/post-sitemap.xml",
+   "https://www.comet.com/site/article-sitemap.xml",
+   "https://www.comet.com/site/event-sitemap.xml",
+   "https://www.comet.com/site/press_release-sitemap.xml",
+   "https://www.comet.com/site/category-sitemap.xml",
+   "https://www.comet.com/site/post_tag-sitemap.xml",
+   "https://www.comet.com/site/customer_tag-sitemap.xml",
+   "https://www.comet.com/site/author-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.comet.com/"
+ }
+}

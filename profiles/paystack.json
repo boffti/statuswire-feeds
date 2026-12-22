@@ -1,0 +1,34 @@
+{
+ "id": "paystack",
+ "domain": "paystack.com",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://paystack.com/",
+   "https://www.paystack.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://paystack.com/",
+   "https://www.paystack.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://paystack.com/",
+   "https://www.paystack.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://paystack.com/",
+   "https://www.paystack.com/"
+  ]
+ },
+ "lists": {}
+}

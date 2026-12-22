@@ -1,0 +1,45 @@
+{
+ "id": "assemblyai",
+ "domain": "assemblyai.com",
+ "sources": [
+  {
+   "url": "https://www.assemblyai.com/",
+   "read": "2026-12-21",
+   "sha256": "7c47acbb1b523fb45890a0a247342d54dda5dbc505be175dbef6c989df90664e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "With AssemblyAI's industry-leading Speech AI models, transcribe speech to text and extract insights from your voice data.",
+  "quote": "With AssemblyAI's industry-leading Speech AI models, transcribe speech to text and extract insights from your voice data.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://assemblyai.com/",
+   "https://www.assemblyai.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://assemblyai.com/",
+   "https://www.assemblyai.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://assemblyai.com/",
+   "https://www.assemblyai.com/llms.txt",
+   "https://www.assemblyai.com/legal/subprocessors",
+   "https://www.assemblyai.com/legal/privacy-policy",
+   "https://www.assemblyai.com/security",
+   "https://www.assemblyai.com/about"
+  ]
+ },
+ "lists": {
+  "trust": "https://app.vanta.com/assemblyai/trust/7n80syl8zln1bn1qm3x8eg"
+ }
+}

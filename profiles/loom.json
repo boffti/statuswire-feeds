@@ -1,0 +1,40 @@
+{
+ "id": "loom",
+ "domain": "loom.com",
+ "sources": [
+  {
+   "url": "https://www.loom.com/",
+   "read": "2026-12-21",
+   "sha256": "e22dded1bd384ca0b257132ff221a2301a3fe3e175b29e1145d3a706cee6fd49",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Best free online screen recording tool with advanced video editing and video storage trusted by over 22 million people and easy sharing from Loom.com.",
+  "quote": "Best free online screen recording tool with advanced video editing and video storage trusted by over 22 million people and easy sharing from Loom.com.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Best free online screen recording tool with advanced video editing and video storage trusted by over 22 million people and easy sharing from Loom.com.",
+  "quote": "Best free online screen recording tool with advanced video editing and video storage trusted by over 22 million people and easy sharing from Loom.com.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://loom.com/",
+   "https://www.loom.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://loom.com/",
+   "https://www.loom.com/llms.txt",
+   "https://www.loom.com/security",
+   "https://www.loom.com/sitemap.xml",
+   "https://www.loom.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

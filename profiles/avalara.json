@@ -1,0 +1,42 @@
+{
+ "id": "avalara",
+ "domain": "avalara.com",
+ "sources": [
+  {
+   "url": "https://www.avalara.com/us/en/index.html",
+   "read": "2026-12-21",
+   "sha256": "3dbe867bdccadb7a3155da13c378b1c893a5fb01651cf6e4e312ad83fa774181",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Automate your sales tax compliance with Avalara. Our automated tax compliance software helps your business streamline sales tax reporting and filing.",
+  "quote": "Automate your sales tax compliance with Avalara. Our automated tax compliance software helps your business streamline sales tax reporting and filing.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Our automated tax compliance software helps your business streamline sales tax reporting and filing.",
+  "quote": "Our automated tax compliance software helps your business streamline sales tax reporting and filing.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://avalara.com/",
+   "https://www.avalara.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://avalara.com/",
+   "https://www.avalara.com/llms.txt",
+   "https://legal.avalara.com/dpa#template-usprivacy",
+   "https://www.avalara.com/us/en/legal/subprocessors.html",
+   "https://www.avalara.com/us/en/about/trust-center.html"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.avalara.com/us/en/about/trust-center.html"
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "id": "harvest",
+ "domain": "getharvest.com",
+ "sources": [
+  {
+   "url": "https://www.getharvest.com/",
+   "read": "2026-12-21",
+   "sha256": "ceaf1cf410871cec11bcd0ddf50c4e2f369a6551a14a69fd9a1e6a86050d3796",
+   "how": "home"
+  },
+  {
+   "url": "https://www.getharvest.com/privacy-policy/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "884b3fff06378bc4a40669dba59e460ba2a4bb801a02f5759c231c69c1873b34",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.",
+  "quote": "Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Loved by 73,000 businesses.",
+  "quote": "Loved by 73,000 businesses.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://getharvest.com/",
+   "https://www.getharvest.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Bending Spoons",
+   "purpose": "Services & Support",
+   "from": "list",
+   "quote": "Bending Spoons Services & Support",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer Communications",
+   "from": "list",
+   "quote": "Zendesk Customer Communications",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure Partner",
+   "from": "list",
+   "quote": "Amazon Web Services Infrastructure Partner",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Infrastructure Partner",
+   "from": "list",
+   "quote": "Google Cloud Infrastructure Partner",
+   "source": 1
+  },
+  {
+   "name": "Elastic Cloud",
+   "catalog": "elastic",
+   "purpose": "Infrastructure Partner",
+   "from": "list",
+   "quote": "Elastic Cloud Infrastructure Partner",
+   "source": 1
+  },
+  {
+   "name": "StitchData",
+   "purpose": "Infrastructure Partner",
+   "from": "list",
+   "quote": "StitchData Infrastructure Partner",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Infrastructure Partner",
+   "from": "list",
+   "quote": "Mailgun Infrastructure Partner",
+   "source": 1
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Marketing processor",
+   "from": "list",
+   "quote": "Customer.io Marketing processor",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Marketing processor",
+   "from": "list",
+   "quote": "Hubspot Marketing processor",
+   "source": 1
+  },
+  {
+   "name": "Braintree / PayPal",
+   "purpose": "Payments processor",
+   "from": "list",
+   "quote": "Braintree / PayPal Payments processor",
+   "source": 1
+  },
+  {
+   "name": "Hiveway Inc.",
+   "purpose": "Payments processor",
+   "from": "list",
+   "quote": "Hiveway Inc. Payments processor",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payments processor",
+   "from": "list",
+   "quote": "Stripe Payments processor",
+   "source": 1
+  },
+  {
+   "name": "Plaid",
+   "catalog": "plaid",
+   "purpose": "Payments processor",
+   "from": "list",
+   "quote": "Plaid Payments processor",
+   "source": 1
+  },
+  {
+   "name": "Google Marketing Platform",
+   "purpose": "Product Analytics",
+   "from": "list",
+   "quote": "Google Marketing Platform Product Analytics",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "purpose": "Product Analytics",
+   "from": "list",
+   "quote": "Pendo Product Analytics",
+   "source": 1
+  },
+  {
+   "name": "Maxmind",
+   "purpose": "Security Partner",
+   "from": "list",
+   "quote": "Maxmind Security Partner",
+   "source": 1
+  },
+  {
+   "name": "UserVoice",
+   "purpose": "Customer Communications",
+   "from": "list",
+   "quote": "UserVoice Customer Communications",
+   "source": 1
+  },
+  {
+   "name": "Heap",
+   "catalog": "heap",
+   "purpose": "Product Analytics",
+   "from": "list",
+   "quote": "Heap Product Analytics",
+   "source": 1
+  },
+  {
+   "name": "Ada",
+   "purpose": "Customer Communications",
+   "from": "list",
+   "quote": "Ada Customer Communications",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI processor",
+   "from": "list",
+   "quote": "Anthropic AI processor",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.getharvest.com/privacy-policy/subprocessors"
+ }
+}

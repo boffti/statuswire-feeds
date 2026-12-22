@@ -1,0 +1,53 @@
+{
+ "id": "bamboohr",
+ "domain": "bamboohr.com",
+ "sources": [
+  {
+   "url": "https://www.bamboohr.com/",
+   "read": "2026-12-21",
+   "sha256": "1fd79d09601255e161c23535f1dd15ed82f84daa1956b2d09a7e48b1963de279",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "BambooHR makes it easy to simplify HR, with award-winning solutions for everything from hire to retire. Learn more with a free demo today.",
+  "quote": "BambooHR makes it easy to simplify HR, with award-winning solutions for everything from hire to retire. Learn more with a free demo today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bamboohr.com/",
+   "https://www.bamboohr.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bamboohr.com/",
+   "https://www.bamboohr.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bamboohr.com/",
+   "https://www.bamboohr.com/llms.txt",
+   "https://www.bamboohr.com/legal",
+   "https://www.bamboohr.com/legal/security",
+   "https://www.bamboohr.com/sitemap-index.xml",
+   "https://www.bamboohr.com/pages-sitemap.xml",
+   "https://www.bamboohr.com/legal/sitemap.xml",
+   "https://www.bamboohr.com/ca/sitemap.xml",
+   "https://www.bamboohr.com/uk/sitemap.xml",
+   "https://www.bamboohr.com/about-bamboohr/sitemap.xml",
+   "https://www.bamboohr.com/blog/sitemap.xml",
+   "https://www.bamboohr.com/resources/sitemap.xml",
+   "https://www.bamboohr.com/webinars-and-virtuals/sitemap.xml",
+   "https://www.bamboohr.com/solutions/sitemap.xml",
+   "https://www.bamboohr.com/product-updates/sitemap.xml",
+   "https://www.bamboohr.com/platform/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

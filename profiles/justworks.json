@@ -1,0 +1,45 @@
+{
+ "id": "justworks",
+ "domain": "justworks.com",
+ "sources": [
+  {
+   "url": "https://www.justworks.com/",
+   "read": "2026-12-21",
+   "sha256": "71862bc4e830f4fe5ef9476d566a779a1599d406f33c4324ef5421f7a9a0f710",
+   "how": "home"
+  },
+  {
+   "url": "https://www.justworks.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "552acfb05119b3247b9dc908af093b52542e04b0e8207623ff00ceade0282a75",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Justworks combines easy-to-use HR software with real human support to handle your company's payroll, benefits, and compliance, giving you everything you need to manage your team in one platform.",
+  "quote": "Justworks combines easy-to-use HR software with real human support to handle your company's payroll, benefits, and compliance, giving you everything you need to manage your team in one platform.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Justworks simplifies payroll, HR, benefits, and compliance for small businesses—including",
+  "quote": "Justworks simplifies payroll, HR, benefits, and compliance for small businesses—including",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://justworks.com/",
+   "https://www.justworks.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://justworks.com/",
+   "https://www.justworks.com/llms.txt",
+   "https://www.justworks.com/legal",
+   "https://www.justworks.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

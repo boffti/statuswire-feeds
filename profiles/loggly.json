@@ -1,0 +1,50 @@
+{
+ "id": "loggly",
+ "domain": "loggly.com",
+ "sources": [
+  {
+   "url": "https://www.loggly.com/",
+   "read": "2026-12-21",
+   "sha256": "68ecf873db08377c337c219253c26fa4e44d4e80be59b60fcbdcac67c6db4c50",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Log Analysis / Log Management by Loggly: the world's most popular log analysis & monitoring in the cloud. Free trial. See why ⅓ of the Fortune 500 use us!",
+  "quote": "Log Analysis / Log Management by Loggly: the world's most popular log analysis & monitoring in the cloud. Free trial. See why ⅓ of the Fortune 500 use us!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://loggly.com/",
+   "https://www.loggly.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://loggly.com/",
+   "https://www.loggly.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://loggly.com/",
+   "https://www.loggly.com/llms.txt",
+   "https://www.loggly.com/product/security/",
+   "https://www.loggly.com/sitemap_index.xml",
+   "https://www.loggly.com/ultimate-guide/sitemap_index.xml",
+   "https://www.loggly.com/page-sitemap.xml",
+   "https://www.loggly.com/post-sitemap.xml",
+   "https://www.loggly.com/use_cases-sitemap.xml",
+   "https://www.loggly.com/resource-sitemap.xml",
+   "https://www.loggly.com/ugpost-sitemap.xml",
+   "https://www.loggly.com/category-sitemap.xml",
+   "https://www.loggly.com/resource_type-sitemap.xml",
+   "https://www.loggly.com/Technology-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

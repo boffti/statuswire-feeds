@@ -1,0 +1,121 @@
+{
+ "id": "contentstack",
+ "domain": "contentstack.com",
+ "sources": [
+  {
+   "url": "https://www.contentstack.com/",
+   "read": "2026-12-21",
+   "sha256": "d608ff7b86901a574e78c32e14fb88282f2ec48fcd093f519f6e6c3736a00e20",
+   "how": "home"
+  },
+  {
+   "url": "https://www.contentstack.com/legal/subprocessors?personalize_variants=o_0%2Ct_1",
+   "read": "2026-12-21",
+   "sha256": "d7f45832d3fd13f7f6efc5255d0524d34464faa818da70cd345054fc82bb7d15",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Contentstack's AXP unites Content Cloud, Data Cloud, and Agent OS to cut operational debt and power hyper-personalized digital experiences.",
+  "quote": "Contentstack's AXP unites Content Cloud, Data Cloud, and Agent OS to cut operational debt and power hyper-personalized digital experiences.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://contentstack.com/",
+   "https://www.contentstack.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://contentstack.com/",
+   "https://www.contentstack.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "Cloud Hosting",
+   "location": "United States, Germany, Ireland",
+   "from": "list",
+   "quote": "AWS Cloud Hosting https://aws.amazon.com/contact-us/ United States, Germany, Ireland",
+   "source": 1
+  },
+  {
+   "name": "Azure (Microsoft)",
+   "catalog": "azure",
+   "purpose": "Cloud Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Azure (Microsoft) Cloud Hosting https://aka.ms/privacyresponse United States",
+   "source": 1
+  },
+  {
+   "name": "Fastly",
+   "catalog": "fastly",
+   "purpose": "CDN",
+   "location": "Fastly routes traffic to worldwide data centers closest to the user's location",
+   "from": "list",
+   "quote": "Fastly CDN [email protected] Fastly routes traffic to worldwide data centers closest to the user's location",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Vector storage; Offline storage of production database backups.",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB Vector storage; Offline storage of production database backups. [email protected] United States",
+   "source": 1
+  },
+  {
+   "name": "Open AI",
+   "purpose": "ChatGPT Integration. Applicable only to customers using Brand Kit and/or AgentOS.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Open AI ChatGPT Integration. Applicable only to customers using Brand Kit and/or AgentOS. [email protected] United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "CDN and security services",
+   "location": "Cloudflare routes traffic to worldwide data centers closest to the user's location",
+   "from": "list",
+   "quote": "Cloudflare CDN and security services [email protected] Cloudflare routes traffic to worldwide data centers closest to the user's location",
+   "source": 1
+  },
+  {
+   "name": "GCP",
+   "purpose": "Cloud Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "GCP Cloud Hosting https://cloud.google.com/contact/ United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Credit card payment processor. Applicable only to self-service accounts.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Credit card payment processor. Applicable only to self-service accounts. [email protected] United States",
+   "source": 1
+  },
+  {
+   "name": "Makeforms",
+   "purpose": "Email verification. Applicable only to free-trial accounts.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Makeforms Email verification. Applicable only to free-trial accounts. [email protected] United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.contentstack.com/",
+  "subprocessors": "https://www.contentstack.com/legal/subprocessors?personalize_variants=o_0%2Ct_1"
+ }
+}

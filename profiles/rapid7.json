@@ -1,0 +1,268 @@
+{
+ "id": "rapid7",
+ "domain": "rapid7.com",
+ "sources": [
+  {
+   "url": "https://www.rapid7.com/",
+   "read": "2026-12-21",
+   "sha256": "56d7fc8bab4b992c1c21fef782c2a39a82eb954fa22774cfac54aab2e96de27c",
+   "how": "home"
+  },
+  {
+   "url": "https://www.rapid7.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "52814bd4d3940ff3411221275407fa400597473b3744794aea1de36c60a2fb67",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Outpace attackers with the only endpoint to cloud, unified cybersecurity platform. Build business resilience with expert-led 24/7 MDR.",
+  "quote": "Outpace attackers with the only endpoint to cloud, unified cybersecurity platform. Build business resilience with expert-led 24/7 MDR.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rapid7.com/",
+   "https://www.rapid7.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rapid7.com/",
+   "https://www.rapid7.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "location": "Australia, Canada, Germany, Ireland, Japan, United States",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud Hosting Personal data captured in scan data, admin, and user data, and product and offering data Australia, Canada, Germany, Ireland, Japan, United States Data processor for customer security data",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic AI Language Model Services Prompts which may include personal data or customer information for customer support, content creation, and data analysis United States Enhances Rapid7 services by providing advanced natural language processing capabilities to improve efficiency and customer experience",
+   "source": 1
+  },
+  {
+   "name": "ARMO Security",
+   "location": "EU",
+   "from": "list",
+   "quote": "ARMO Security Container and Cloud Security Customer security data EU Container security platform that scans customer containers for weaknesses",
+   "source": 1
+  },
+  {
+   "name": "Ask-AI",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ask-AI Customer Support Customer ticket information which includes customer names and email addresses United States AI tool that permits support engineers to leverage generative AI capabilities to deliver faster response times and resolutions for customers",
+   "source": 1
+  },
+  {
+   "name": "Box",
+   "catalog": "box",
+   "location": "United States",
+   "from": "list",
+   "quote": "Box Cloud-based content management and collaboration Employee and customer PII such as names, email addresses, phone numbers, and PII that may be part of customer security data such as domain names and IP addresses United States Cloud-based tool and service for files and other data types that permits secure collaboration, content management, and workflow",
+   "source": 1
+  },
+  {
+   "name": "Cisco",
+   "location": "United Kingdom, United States",
+   "from": "list",
+   "quote": "Cisco Network Security and Identity Management Logs, tags, and markers associated with users in Rapid7's environment United Kingdom, United States Network security and identity management that permits network posturing",
+   "source": 1
+  },
+  {
+   "name": "Concentrix",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Concentrix Customer Support Customer PII, Customer Security data United States, EU Handles but does not store customer data. Concentrix support reps operate fully on Rapid7 devices in the Rapid7 environment. No Customer data egresses the Rapid7 Infrastructure",
+   "source": 1
+  },
+  {
+   "name": "Compyl",
+   "location": "United States",
+   "from": "list",
+   "quote": "Compyl Governance, Risk, and Compliance (GRC) Employee and customer names and email addresses United States GRC software platform for Third-Party Risk Management (TPRM), framework support, workflow automation, and risk register and monitoring",
+   "source": 1
+  },
+  {
+   "name": "Confluent",
+   "catalog": "confluent",
+   "location": "United States",
+   "from": "list",
+   "quote": "Confluent Cloud-based streaming platform Metadata associated with Rapid7 customer devices such as IP addresses, host names, operating systems United States AWS-based data streaming platform for ingesting customer data from the Insight Platform for further processing",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog Monitoring Analytics IP addresses, browser information, and user profile information United States Tool to improve, monitor, and understand usage of the Rapid7 Insight Platform",
+   "source": 1
+  },
+  {
+   "name": "Dialpad",
+   "catalog": "dialpad",
+   "location": "United States",
+   "from": "list",
+   "quote": "Dialpad VoIP Employee and customer PII such as names, email addresses, and phone numbers United States VoIP system for phone calls",
+   "source": 1
+  },
+  {
+   "name": "Freshworks",
+   "location": "United States",
+   "from": "list",
+   "quote": "Freshworks Customer Communications and Ticketing System Personal data from Okta including employee data, titles, and email addresses United States Freshworks, which includes Freshservice and Freshdesk helps streamline customer communications and ticketing as well as the use of various applications",
+   "source": 1
+  },
+  {
+   "name": "Gong",
+   "catalog": "gong",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Gong CRM Employee and customer PII such as names, email addresses, and phone numbers captured from channels like calls, emails, and web conferencing United States, EU Revenue intelligence platform that helps Rapid7 analyze customer interactions to improve sales performance, coaching, and deal management by providing insights that can help Rapid7 understand customer behavior and improve team",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Google Cloud Cloud Hosting Employee PII and Customer PII such as names, email addresses, and IP addresses United States, EU Google Cloud Platform (IaaS)",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "location": "United States, EU",
+   "from": "list",
+   "quote": "Google Workspace Workspace Productivity Suite (Gmail, Calendar, Gemini, Drive, Others) Employee PII and Customer PII such as names, email addresses, and IP addresses United States, EU Enterprise platform which provides a variety of workspace productivity tools and services to Rapid7 through Google Workspace (SaaS).",
+   "source": 1
+  },
+  {
+   "name": "Grafana Labs",
+   "location": "United States",
+   "from": "list",
+   "quote": "Grafana Labs Data Visualization and Monitoring Analytics IP addresses, browser information, user profile information, and customer IDs United States Open-source platform for monitoring, visualizing, and analyzing metrics, logs, and traces for better decision making",
+   "source": 1
+  },
+  {
+   "name": "IronScales",
+   "location": "United States",
+   "from": "list",
+   "quote": "IronScales Email Security Email data which can include names, email addresses, titles and addresses United States Provides visibility into inbound email and enhances Rapid7's ability to detect, prevent, and respond to phishing threats more effectively",
+   "source": 1
+  },
+  {
+   "name": "Klarity",
+   "location": "United States",
+   "from": "list",
+   "quote": "Klarity Contract Management Customer names, signatory names, titles, and customer addresses United States Tracks contractual obligations with customers and vendors",
+   "source": 1
+  },
+  {
+   "name": "Marketo",
+   "location": "United States",
+   "from": "list",
+   "quote": "Marketo Program/campaign management Customer PII such as names, titles, and email addresses United States Tool for program and campaign management and as a lead database to coordinate email sends to prospects and customers",
+   "source": 1
+  },
+  {
+   "name": "Okta",
+   "location": "United States",
+   "from": "list",
+   "quote": "Okta Identity and Access Management Employee data and customer data United States Permits single-sign-on to Rapid7 systems and applications by our employees and customers (who have a separated Okta instance that is integrated with iPIMS)",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI Language Model Services Text inputs provided by users and customers, which may include personal data or customer information for customer support, content creation, and data analysis United States Enhances Rapid7 services by providing advanced natural language processing capabilities to improve efficiency and customer experience",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo Product Analytics User names and account information United States Used to communicate downtimes, new features, and releases with customers",
+   "source": 1
+  },
+  {
+   "name": "Plextrac",
+   "location": "United States",
+   "from": "list",
+   "quote": "Plextrac Central Authentication Service Customer names and email addresses United States Reporting and dashboarding of CAS results and data for vulnerability management and penetration testing",
+   "source": 1
+  },
+  {
+   "name": "Productboard",
+   "catalog": "productboard",
+   "location": "United States",
+   "from": "list",
+   "quote": "Productboard Product Management Customer call transcripts that may include names and email addresses United States Product management software that helps product managers understand customer needs and prioritize product roadmaps and feature tracking",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce CRM Customer and user names, titles, phone numbers, email addresses, and physical addresses United States CRM for account and contracts management, opportunity management and forecasting, customer support, managed services, and order management",
+   "source": 1
+  },
+  {
+   "name": "6sense",
+   "location": "United States",
+   "from": "list",
+   "quote": "6sense Account-Based Marketing (ABM) Names, titles, email addresses, phone numbers, geolocations, cookies, device data, and IP addresses of customers, prospects, and visitors to Rapid7's web properties United States Platform that provides Rapid7 insights into potential buyers to enable targeted marketing and sales efforts",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Internal Communication and Messaging Workspace and account information, usage information, cookie information, third-party services information, contact data, audio and video metadata United States Messaging tool for departmental messaging and cross collaboration across the company",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Data Store Customer and user names, email addresses, phone numbers, and product usage United States Data lakehouse and data store to ingest and transform data from various source applications to build analytics and support core business processes",
+   "source": 1
+  },
+  {
+   "name": "Tableau",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tableau Cloud Security Customer and user names, email addresses, phone numbers, and product usage United States Business intelligence tool for internal usage reporting",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zoom Video conferencing Names, titles, email addresses, phone numbers, IP addresses, and device information of employees, customers, prospects, and any individual who interacts with Rapid7 agents or employees via Zoom United States Cloud-based video conferencing platform that enables Rapid7 to hold meetings, webinars, and other online interactions. It offers features like video and audio",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.rapid7.com/legal/subprocessors/"
+ }
+}

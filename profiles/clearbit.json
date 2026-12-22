@@ -1,0 +1,121 @@
+{
+ "id": "clearbit",
+ "domain": "clearbit.com",
+ "sources": [
+  {
+   "url": "https://clearbit.com/",
+   "read": "2026-12-21",
+   "sha256": "376e5f9893979fa9f8da92316ec22362e9cbe00477a79a06c88818dd8dde5bcf",
+   "how": "home"
+  },
+  {
+   "url": "https://clearbit.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "b17825298566ad2244c2b3c70a82ad77bb0be27f1c77abf3ebb675b22e85a8b8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Now reinvented with Artificial Intelligence—Clearbit is the first HubSpot Native Data Provider. Enrich your records, score, route, and reveal buying intent from your visitors.",
+  "quote": "Now reinvented with Artificial Intelligence—Clearbit is the first HubSpot Native Data Provider. Enrich your records, score, route, and reveal buying intent from your visitors.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clearbit.com/",
+   "https://clearbit.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://clearbit.com/",
+   "https://clearbit.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Public Cloud Data Center",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Public Cloud Data Center United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Public Cloud Data Center",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Cloud Platform Public Cloud Data Center United States",
+   "source": 1
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "purpose": "FullStory is an application analytics platform that provides insight into how users interact with Clearbit Site and Services.",
+   "location": "United States",
+   "from": "list",
+   "quote": "FullStory FullStory is an application analytics platform that provides insight into how users interact with Clearbit Site and Services. Clearbit Services United States",
+   "source": 1
+  },
+  {
+   "name": "Hotjar",
+   "catalog": "hotjar",
+   "purpose": "Hotjar is an application analytics platform that provide insight into how users interacts with Clearbit Site and Services.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hotjar Hotjar is an application analytics platform that provide insight into how users interacts with Clearbit Site and Services. Clearbit Services United States",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Mailgun is a transactional email service to send, receive and track email communications.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Mailgun is a transactional email service to send, receive and track email communications. Clearbit Services United States",
+   "source": 1
+  },
+  {
+   "name": "Mode Analytics",
+   "purpose": "Mode Analytics is a visual analytics engine designed for large datasets.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mode Analytics Mode Analytics is a visual analytics engine designed for large datasets. Support Services United States",
+   "source": 1
+  },
+  {
+   "name": "SquadCast",
+   "purpose": "SquadCast is used for real time application alert monitoring and incident escalation.",
+   "location": "United States",
+   "from": "list",
+   "quote": "SquadCast SquadCast is used for real time application alert monitoring and incident escalation. Support Services United States",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Sentry is a tool used to monitor application performance through error tracing.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Sentry is a tool used to monitor application performance through error tracing. Support Services United States",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Zendesk is a customer support ticketing solution to manage and automate routing of inbound support requests.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk Zendesk is a customer support ticketing solution to manage and automate routing of inbound support requests. Support Services United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://clearbit.com/trust",
+  "subprocessors": "https://clearbit.com/subprocessors"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ibmcloud",
+ "domain": "ibm.com",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ibm.com/",
+   "https://www.ibm.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ibm.com/",
+   "https://www.ibm.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ibm.com/",
+   "https://www.ibm.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ibm.com/",
+   "https://www.ibm.com/"
+  ]
+ },
+ "lists": {}
+}

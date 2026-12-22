@@ -1,0 +1,41 @@
+{
+ "id": "imgix",
+ "domain": "imgix.com",
+ "sources": [
+  {
+   "url": "https://www.imgix.com/",
+   "read": "2026-12-21",
+   "sha256": "d4356db335e7dc64918e300489affd3032a5643171e23a38b1064b7f03833ea2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Transform, optimize and deliver images and video from the storage you already use. Resize, crop, AI edits and video, rendered on request and served from a global CDN.",
+  "quote": "Transform, optimize and deliver images and video from the storage you already use. Resize, crop, AI edits and video, rendered on request and served from a global CDN.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imgix.com/",
+   "https://www.imgix.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imgix.com/",
+   "https://www.imgix.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://imgix.com/",
+   "https://www.imgix.com/llms.txt",
+   "https://www.imgix.com/about",
+   "https://www.imgix.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

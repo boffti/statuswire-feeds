@@ -1,0 +1,51 @@
+{
+ "id": "mailerlite",
+ "domain": "mailerlite.com",
+ "sources": [
+  {
+   "url": "https://www.mailerlite.com/",
+   "read": "2026-12-21",
+   "sha256": "12f54b5654305f3c507b69ccaf77c39af3b5cd77076f484e63e3b1a7c0419f5a",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mailerlite.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "a3b5df15b732bbf92b0051f2fce03cd73cdf5c3aca524ca5ddb3beed1657fe74",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Digital marketing tools to grow your audience faster and drive revenue smarter. Backed by 24/7 award-winning support. Check it out now!",
+  "quote": "Digital marketing tools to grow your audience faster and drive revenue smarter. Backed by 24/7 award-winning support. Check it out now!",
+  "source": 0
+ },
+ "audience": {
+  "value": "MailerLite is an email marketing and website building platform for creators, small businesses, authors, nonprofits and agencies.",
+  "quote": "MailerLite is an email marketing and website building platform for creators, small businesses, authors, nonprofits and agencies.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mailerlite.com/",
+   "https://www.mailerlite.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mailerlite.com/",
+   "https://www.mailerlite.com/llms.txt",
+   "https://www.mailerlite.com/legal",
+   "https://www.mailerlite.com/legal/privacy-policy",
+   "https://www.mailerlite.com/about",
+   "https://www.mailerlite.com/sitemap.xml",
+   "https://www.mailerlite.com/sitemap-image.xml",
+   "https://www.mailerlite.com/sitemap-video.xml",
+   "https://www.mailerlite.com/es/sitemap.xml",
+   "https://www.mailerlite.com/pl/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

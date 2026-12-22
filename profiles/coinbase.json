@@ -1,0 +1,54 @@
+{
+ "id": "coinbase",
+ "domain": "coinbase.com",
+ "sources": [
+  {
+   "url": "https://www.coinbase.com/",
+   "read": "2026-12-21",
+   "sha256": "cdb41360fd65926ff0e8acbc7a05d6e1034ce255c7d96dfd956b957083ac0583",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Trade crypto, stocks and more, grow your money, and connect your AI agent with limits you set.",
+  "quote": "Trade crypto, stocks and more, grow your money, and connect your AI agent with limits you set.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coinbase.com/",
+   "https://www.coinbase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coinbase.com/",
+   "https://www.coinbase.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://coinbase.com/",
+   "https://www.coinbase.com/llms.txt",
+   "https://www.coinbase.com/legal",
+   "https://www.coinbase.com/security",
+   "https://www.coinbase.com/about",
+   "https://www.coinbase.com/sitemap-converter-index.xml",
+   "https://www.coinbase.com/sitemap-derivatives-index.xml",
+   "https://www.coinbase.com/sitemap-prediction-markets-index.xml",
+   "https://www.coinbase.com/sitemap-equities-index.xml",
+   "https://www.coinbase.com/sitemap-how-to-buy-index.xml",
+   "https://www.coinbase.com/sitemap-prices-index.xml",
+   "https://www.coinbase.com/sitemap-price-prediction-index.xml",
+   "https://www.coinbase.com/sitemap-staking-index.xml",
+   "https://www.coinbase.com/sitemap-careers.xml",
+   "https://www.coinbase.com/sitemap-learn.xml",
+   "https://www.coinbase.com/sitemap-bytes.xml",
+   "https://www.coinbase.com/sitemap-institutional.xml"
+  ]
+ },
+ "lists": {}
+}

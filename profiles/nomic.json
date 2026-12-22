@@ -1,0 +1,47 @@
+{
+ "id": "nomic",
+ "domain": "nomic.ai",
+ "sources": [
+  {
+   "url": "https://www.nomic.ai/",
+   "read": "2026-12-21",
+   "sha256": "094f7ee4a733fceb0763eed097460b683650beb058f12788747529ae87a05b87",
+   "how": "home"
+  },
+  {
+   "url": "https://www.nomic.ai/security",
+   "read": "2026-12-21",
+   "sha256": "e2375f99a100c499f4e7ff4d396ab399f9e0febd2fb4e98302d7e3a8e6a2db37",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Nomic does the design and engineering work, and checks it. Drawings, DWG and CAD files, schedules, reports, and reviews, produced from your project files.",
+  "quote": "Nomic does the design and engineering work, and checks it. Drawings, DWG and CAD files, schedules, reports, and reviews, produced from your project files.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nomic.ai/",
+   "https://www.nomic.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nomic.ai/",
+   "https://www.nomic.ai/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Data residency in your selected AWS region (Frankfurt, Sydney, Oregon, or London) Nomic-managed infrastructure and operations Processing involves our sub-processors as listed above No on-prem or customer-managed VPC required Need a Specific Region?",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

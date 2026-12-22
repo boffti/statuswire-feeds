@@ -1,0 +1,89 @@
+{
+ "id": "sanity",
+ "domain": "sanity.io",
+ "sources": [
+  {
+   "url": "https://www.sanity.io/",
+   "read": "2026-12-21",
+   "sha256": "701bab5ec6b6a81c62587e136cbf1a999c1be82d621cd532761ae0d1e3aaecfe",
+   "how": "home"
+  },
+  {
+   "url": "https://www.sanity.io/legal/third-party-sub-processors",
+   "read": "2026-12-21",
+   "sha256": "439822d49fc58a59a6ff4b04277a8fbc2f75a95cea248a6f622d2e5dd17f9110",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Sanity powers agents, sites, and content applications, all from one platform.",
+  "quote": "Sanity powers agents, sites, and content applications, all from one platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sanity.io/",
+   "https://www.sanity.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sanity.io/",
+   "https://www.sanity.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "ClickHouse, Inc. We rely on Clickhouse to host our infrastructure and some analytics logs.",
+   "source": 1
+  },
+  {
+   "name": "Physical address of headquarters : Temporal Technologies Inc.",
+   "from": "list",
+   "quote": "Physical address of headquarters : Temporal Technologies Inc., 2337 148th Ave NE #1335, Bellevue, WA 98007, USA",
+   "source": 1
+  },
+  {
+   "name": "Physical address of headquarters : Not Just Tickets Ltd",
+   "from": "list",
+   "quote": "Physical address of headquarters : Not Just Tickets Ltd, Company Number 1273651384, 3rd Floor, 1 Ashley Road, Altrincham, Cheshire, WA14 2DT, United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "from": "list",
+   "quote": "Orb is used to compute arrears and invoicing for Sanity accounts. It processes usage, and generates invoices and sends them to customers.",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. Used in combination with OpenAI and Gemini to power the Sanity Content Agent, editorial products and embeddings.",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic PBC Used in combination with OpenAI and Gemini in the Sanity Content Agent and editorial products.",
+   "source": 1
+  },
+  {
+   "name": "Braintrust",
+   "catalog": "braintrust",
+   "from": "list",
+   "quote": "Braintrust Data, Inc. We rely on Braintrust to help evaluate and improve the quality of our AI integrations through the anonymized analysis of logs.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.sanity.io/legal/third-party-sub-processors"
+ }
+}

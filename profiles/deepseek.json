@@ -1,0 +1,40 @@
+{
+ "id": "deepseek",
+ "domain": "deepseek.com",
+ "sources": [
+  {
+   "url": "https://deepseek.com/",
+   "read": "2026-12-21",
+   "sha256": "20933c933e315bb871591a8fb9e591b67cced64e30b7727aabf8ed8fd9a6b349",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "深度求索（DeepSeek），探索未至之境。专注于研究世界领先的通用人工智能底层模型与技术，开源 DeepSeek-V4、DeepSeek-R1 等前沿大模型。和 DeepSeek AI 对话，轻松接入 API。",
+  "quote": "深度求索（DeepSeek），探索未至之境。专注于研究世界领先的通用人工智能底层模型与技术，开源 DeepSeek-V4、DeepSeek-R1 等前沿大模型。和 DeepSeek AI 对话，轻松接入 API。",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepseek.com/",
+   "https://deepseek.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepseek.com/",
+   "https://deepseek.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepseek.com/",
+   "https://deepseek.com/llms.txt",
+   "https://www.deepseek.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

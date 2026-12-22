@@ -1,0 +1,233 @@
+{
+ "id": "elastic",
+ "domain": "elastic.co",
+ "sources": [
+  {
+   "url": "https://www.elastic.co/",
+   "read": "2026-12-21",
+   "sha256": "bb6c45cceec844c483ce4cbbe95198ed5793cf182144c7fa9bc9b1ed342d8511",
+   "how": "home"
+  },
+  {
+   "url": "https://www.elastic.co/agreements/external_subprocessors",
+   "read": "2026-12-21",
+   "sha256": "a5da7137bca2bf100f642425dc501badc67c2bd5523e097bbb1509868c5a28fd",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Powered by Elasticsearch. Ready to deploy your data? Start free.",
+  "quote": "Powered by Elasticsearch. Ready to deploy your data? Start free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://elastic.co/",
+   "https://www.elastic.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://elastic.co/",
+   "https://www.elastic.co/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting (other than in Europe, the Middle East, and Africa)",
+   "location": "Location selected by customer based on available regions supported by Elastic Cloud",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting (other than in Europe, the Middle East, and Africa) Location selected by customer based on available regions supported by Elastic Cloud",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Hosting (in Europe, the Middle East, and Africa)",
+   "location": "Location selected by customer based on available regions supported by Elastic Cloud",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Hosting (in Europe, the Middle East, and Africa) Location selected by customer based on available regions supported by Elastic Cloud",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland Limited (GCP)",
+   "purpose": "Hosting",
+   "location": "Location selected by customer based on available regions supported by Elastic Cloud",
+   "from": "list",
+   "quote": "Google Ireland Limited (GCP) Hosting Location selected by customer based on available regions supported by Elastic Cloud",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure)",
+   "catalog": "azure",
+   "purpose": "Hosting",
+   "location": "Location selected by customer based on available regions supported by Elastic Cloud",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure) Hosting Location selected by customer based on available regions supported by Elastic Cloud",
+   "source": 1
+  },
+  {
+   "name": "Okta, Inc.",
+   "purpose": "Access authentication",
+   "location": "United States",
+   "from": "list",
+   "quote": "Okta, Inc. Access authentication United States",
+   "source": 1
+  },
+  {
+   "name": "Tines Automation, Inc.",
+   "catalog": "tines",
+   "purpose": "Enterprise workflow automation based on alerts from the customer's Elastic Products (servicing customers in the US, Canada, and Mexico)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tines Automation, Inc. Enterprise workflow automation based on alerts from the customer's Elastic Products (servicing customers in the US, Canada, and Mexico) United States",
+   "source": 1
+  },
+  {
+   "name": "Tines Security Services Limited",
+   "catalog": "tines",
+   "purpose": "Enterprise workflow automation based on alerts from the customer's Elastic Products (servicing customers in all locations except the US, Canada, and Mexico)",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Tines Security Services Limited Enterprise workflow automation based on alerts from the customer's Elastic Products (servicing customers in all locations except the US, Canada, and Mexico) Ireland",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting for https://support.elastic.co and the Elastic Uploader Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Hosting for https://support.elastic.co and the Elastic Uploader Service United States",
+   "source": 1
+  },
+  {
+   "name": "Google Ireland Limited (GCP)",
+   "purpose": "Email correspondence with support via Gmail",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "Google Ireland Limited (GCP) Email correspondence with support via Gmail Ireland",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Customer support ticketing via Service Cloud",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Customer support ticketing via Service Cloud United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (GCP)",
+   "purpose": "Hosting and inference for embeddings, rerank, and related public API services(api.jina.ai)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC (GCP) Hosting and inference for embeddings, rerank, and related public API services(api.jina.ai) United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (GCP)",
+   "purpose": "Hosting for EIS(Elastic Inference Service) executors on Jina GCP",
+   "location": "United States, Belgium, and Singapore",
+   "from": "list",
+   "quote": "Google LLC (GCP) Hosting for EIS(Elastic Inference Service) executors on Jina GCP United States, Belgium, and Singapore",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (GCP)",
+   "purpose": "Hosting for Jina AI Reader and Search (r.jina.ai, s.jina.ai)",
+   "location": "United States and Belgium",
+   "from": "list",
+   "quote": "Google LLC (GCP) Hosting for Jina AI Reader and Search (r.jina.ai, s.jina.ai) United States and Belgium",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "CDN / edge proxy for Jina AI APIs and dashboard",
+   "location": "Global",
+   "from": "list",
+   "quote": "Cloudflare, Inc. CDN / edge proxy for Jina AI APIs and dashboard Global",
+   "source": 1
+  },
+  {
+   "name": "Supabase, Inc.",
+   "catalog": "supabase",
+   "purpose": "Account, API key, and prepaid-wallet database",
+   "location": "United States",
+   "from": "list",
+   "quote": "Supabase, Inc. Account, API key, and prepaid-wallet database United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment processing for prepaid tokens",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment processing for prepaid tokens United States",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Caching layer and database for Jina Reader",
+   "location": "United States and Belgium",
+   "from": "list",
+   "quote": "MongoDB, Inc. Caching layer and database for Jina Reader United States and Belgium",
+   "source": 1
+  },
+  {
+   "name": "Serper",
+   "purpose": "SERP API (Google Search) for Jina Search",
+   "location": "United States and Singapore",
+   "from": "list",
+   "quote": "Serper SERP API (Google Search) for Jina Search United States and Singapore",
+   "source": 1
+  },
+  {
+   "name": "ThorData",
+   "purpose": "Residential proxy when Reader cannot fetch a URL directly",
+   "location": "To be confirmed",
+   "from": "list",
+   "quote": "ThorData Residential proxy when Reader cannot fetch a URL directly To be confirmed",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Statuspage",
+   "catalog": "atlassian",
+   "purpose": "Public status-page monitoring: https://status.jina.ai/",
+   "location": "To be confirmed",
+   "from": "list",
+   "quote": "Atlassian Statuspage Public status-page monitoring: https://status.jina.ai/ To be confirmed",
+   "source": 1
+  },
+  {
+   "name": "International Business Machines Corporation (IBM Cloud (Softlayer))",
+   "catalog": "ibmcloud",
+   "purpose": "Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "International Business Machines Corporation (IBM Cloud (Softlayer)) Hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Backup",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Backup United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.elastic.co/trust",
+  "subprocessors": "https://www.elastic.co/agreements/external_subprocessors"
+ }
+}

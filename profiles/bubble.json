@@ -1,0 +1,51 @@
+{
+ "id": "bubble",
+ "domain": "bubble.io",
+ "sources": [
+  {
+   "url": "https://bubble.io/",
+   "read": "2026-12-21",
+   "sha256": "e488dc1fd70753373e87015f3b408f5a988fc107561c711d2cf4b9293edb0f86",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build with AI when you want speed, edit visually when you want precision — design, database, logic, and privacy rules. Go from idea to launched app fast.",
+  "quote": "Build with AI when you want speed, edit visually when you want precision — design, database, logic, and privacy rules. Go from idea to launched app fast.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bubble.io/",
+   "https://bubble.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bubble.io/",
+   "https://bubble.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bubble.io/",
+   "https://bubble.io/llms.txt",
+   "https://bubble.io/sitemap.xml",
+   "https://bubble.io/blog/sitemap.xml",
+   "https://forum.bubble.io/sitemap.xml",
+   "https://manual.bubble.io/sitemap.xml",
+   "https://bubble.io/sitemap-index.xml",
+   "https://bubble.io/sitemap-faq.xml",
+   "https://bubble.io/sitemap-plugins.xml",
+   "https://bubble.io/sitemap-pricing.xml",
+   "https://bubble.io/sitemap-security_acknowledgements.xml",
+   "https://bubble.io/sitemap-terms.xml",
+   "https://bubble.io/sitemap-plugin.xml",
+   "https://bubble.io/sitemap-contributor.xml"
+  ]
+ },
+ "lists": {}
+}

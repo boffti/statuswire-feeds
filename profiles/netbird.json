@@ -1,0 +1,47 @@
+{
+ "id": "netbird",
+ "domain": "netbird.io",
+ "sources": [
+  {
+   "url": "https://netbird.io/",
+   "read": "2026-12-21",
+   "sha256": "449b031e82cca5aae1e18431229b88fe47030862b5b138bbe453150537300fc1",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "WireGuard®-based overlay network and Zero Trust Network Access in one platform for reliable and secure connectivity",
+  "quote": "WireGuard®-based overlay network and Zero Trust Network Access in one platform for reliable and secure connectivity",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://netbird.io/",
+   "https://netbird.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://netbird.io/",
+   "https://netbird.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://netbird.io/",
+   "https://netbird.io/llms.txt",
+   "https://netbird.io/privacy",
+   "https://trust.netbird.io/",
+   "https://netbird.io/about",
+   "https://netbird.io/sitemap.xml",
+   "https://netbird.io/sitemap-0.xml",
+   "https://blog.netbird.io/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.netbird.io/"
+ }
+}

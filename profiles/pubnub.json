@@ -1,0 +1,56 @@
+{
+ "id": "pubnub",
+ "domain": "pubnub.com",
+ "sources": [
+  {
+   "url": "https://www.pubnub.com/",
+   "read": "2026-12-21",
+   "sha256": "1c0c08563cff3b6b4ee45ba13be6d25cebed42467fe0064d4171914e36603273",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Power your real-time app with PubNub - the world's largest pub/sub network. Scale to 3 trillion API calls/month, with <30ms global delivery. Start building now!",
+  "quote": "Power your real-time app with PubNub - the world's largest pub/sub network. Scale to 3 trillion API calls/month, with <30ms global delivery. Start building now!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pubnub.com/",
+   "https://www.pubnub.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pubnub.com/",
+   "https://www.pubnub.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pubnub.com/",
+   "https://www.pubnub.com/llms.txt",
+   "https://www.pubnub.com/trust/legal/privacy-policy/",
+   "https://www.pubnub.com/trust/",
+   "https://www.pubnub.com/company/",
+   "https://www.pubnub.com/sitemap.xml",
+   "https://www.pubnub.com/docs/sitemap.xml",
+   "https://www.pubnub.com/sitemap/builder.xml",
+   "https://www.pubnub.com/sitemap/blog.xml",
+   "https://www.pubnub.com/sitemap/customer.xml",
+   "https://www.pubnub.com/sitemap/glossary.xml",
+   "https://www.pubnub.com/sitemap/integration.xml",
+   "https://www.pubnub.com/sitemap/resource.xml",
+   "https://www.pubnub.com/sitemap/partners.xml",
+   "https://www.pubnub.com/sitemap/demo.xml",
+   "https://www.pubnub.com/sitemap/comparison.xml",
+   "https://www.pubnub.com/sitemap/tutorial.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.pubnub.com/trust/"
+ }
+}

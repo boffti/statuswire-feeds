@@ -1,0 +1,50 @@
+{
+ "id": "fusionauth",
+ "domain": "fusionauth.io",
+ "sources": [
+  {
+   "url": "https://fusionauth.io/",
+   "read": "2026-12-21",
+   "sha256": "514a6d5bce508966d7fd39a0dd4bc6df1beb68c5dbd566a8fe04c6d72748723e",
+   "how": "home"
+  },
+  {
+   "url": "https://fusionauth.io/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "06f9092a4bfb4d44c59f3a5e18d2671452329393d9f7bd5178dbba4069dac7bf",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "FusionAuth provides complete auth software and user management solutions, with customizable tools like SSO, MFA, and integrations for OAuth2 and OpenID Connect.",
+  "quote": "FusionAuth provides complete auth software and user management solutions, with customizable tools like SSO, MFA, and integrations for OAuth2 and OpenID Connect.",
+  "source": 0
+ },
+ "audience": {
+  "value": "FusionAuth is a customer identity and access management (CIAM) server for developers.",
+  "quote": "FusionAuth is a customer identity and access management (CIAM) server for developers.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fusionauth.io/",
+   "https://fusionauth.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fusionauth.io/",
+   "https://fusionauth.io/llms.txt",
+   "https://fusionauth.io/privacy-policy",
+   "https://trust.fusionauth.io/",
+   "https://fusionauth.io/platform/security",
+   "https://fusionauth.io/about-us",
+   "https://fusionauth.io/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.fusionauth.io/"
+ }
+}

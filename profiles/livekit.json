@@ -1,0 +1,318 @@
+{
+ "id": "livekit",
+ "domain": "livekit.io",
+ "moved": "livekit.com",
+ "sources": [
+  {
+   "url": "https://livekit.com/",
+   "read": "2026-12-21",
+   "sha256": "0ac281eae78a9ebc9878443f6a0a07aea3aff62053403c414eb9f77d48897a5d",
+   "how": "home"
+  },
+  {
+   "url": "https://livekit.com/legal/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "474d9ef84a31af94b5e58dfb0474730888e6859a0a193534a16563fd726e547d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "An open source framework and developer platform for building, testing, deploying, scaling, and observing agents in production.",
+  "quote": "An open source framework and developer platform for building, testing, deploying, scaling, and observing agents in production.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://livekit.io/",
+   "https://livekit.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "DigitalOcean",
+   "catalog": "digitalocean",
+   "purpose": "Data center provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "DigitalOcean Data center provider United States",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Data center provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Data center provider United States",
+   "source": 1
+  },
+  {
+   "name": "Oracle",
+   "purpose": "Data center provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Oracle Data center provider United States",
+   "source": 1
+  },
+  {
+   "name": "Cockroach Labs",
+   "purpose": "Database for customer accounts",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cockroach Labs Database for customer accounts United States",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Events logging",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog Events logging United States",
+   "source": 1
+  },
+  {
+   "name": "AssemblyAI",
+   "catalog": "assemblyai",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "AssemblyAI Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Baseten Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Cartesia",
+   "catalog": "cartesia",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cartesia Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Cerebras",
+   "catalog": "cerebras",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cerebras Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Deepgram Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Groq",
+   "catalog": "groq",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Groq Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Inworld",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Inworld Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Modal Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Rime",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rime Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vercel Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "SpaceXAI",
+   "purpose": "Model inference",
+   "location": "United States",
+   "from": "list",
+   "quote": "SpaceXAI Model inference United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Customer communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Customer communications United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payments processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payments processing United States",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Email and Workspace tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Email and Workspace tools United States",
+   "source": 1
+  },
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "purpose": "Knowledge base",
+   "location": "United States",
+   "from": "list",
+   "quote": "Notion Knowledge base United States",
+   "source": 1
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "purpose": "Product analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Metabase Product analytics United States",
+   "source": 1
+  },
+  {
+   "name": "PostHog",
+   "catalog": "posthog",
+   "purpose": "Web analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog Web analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Web analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Web analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Ashby",
+   "catalog": "ashby",
+   "purpose": "Recruitment",
+   "location": "United States",
+   "from": "list",
+   "quote": "Ashby Recruitment United States",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Customer communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon Customer communications United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce Customer communications United States",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Customer communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hubspot Customer communications United States",
+   "source": 1
+  },
+  {
+   "name": "Lightdash",
+   "purpose": "Customer communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Lightdash Customer communications United States",
+   "source": 1
+  },
+  {
+   "name": "Loops",
+   "catalog": "loops",
+   "purpose": "Customer communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Loops Customer communications United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://livekit.com/legal/sub-processors"
+ }
+}

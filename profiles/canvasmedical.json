@@ -1,0 +1,42 @@
+{
+ "id": "canvasmedical",
+ "domain": "canvasmedical.com",
+ "sources": [
+  {
+   "url": "https://www.canvasmedical.com/",
+   "read": "2026-12-21",
+   "sha256": "44dff1d6f1d68da16b03f0cea3164e25a1eac8c92b5fe18ba8ad5c64e63a35c2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AI-powered healthcare platform for clinics. Streamline scheduling, charting, billing, telehealth, and automation with SDK and FHIR integration.",
+  "quote": "AI-powered healthcare platform for clinics. Streamline scheduling, charting, billing, telehealth, and automation with SDK and FHIR integration.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://canvasmedical.com/",
+   "https://www.canvasmedical.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://canvasmedical.com/",
+   "https://www.canvasmedical.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://canvasmedical.com/",
+   "https://www.canvasmedical.com/llms.txt",
+   "https://www.canvasmedical.com/privacy-policy",
+   "https://www.canvasmedical.com/about",
+   "https://www.canvasmedical.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

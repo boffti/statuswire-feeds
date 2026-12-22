@@ -1,0 +1,46 @@
+{
+ "id": "acuity",
+ "domain": "acuityscheduling.com",
+ "sources": [
+  {
+   "url": "https://acuityscheduling.com/",
+   "read": "2026-12-21",
+   "sha256": "7856a1e7fa7e457e524392335cf41364b59e53bb7b3419ac8fc144225538c6d0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Acuity Scheduling is an appointment booking software and a scheduling app, offering scheduling automation and full customization. Start a free trial today!",
+  "quote": "Acuity Scheduling is an appointment booking software and a scheduling app, offering scheduling automation and full customization. Start a free trial today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://acuityscheduling.com/",
+   "https://acuityscheduling.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://acuityscheduling.com/",
+   "https://acuityscheduling.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://acuityscheduling.com/",
+   "https://acuityscheduling.com/llms.txt",
+   "https://acuityscheduling.com/about",
+   "https://acuityscheduling.com/sitemap.xml",
+   "https://de.acuityscheduling.com/sitemap.xml",
+   "https://it.acuityscheduling.com/sitemap.xml",
+   "https://fr-fr.acuityscheduling.com/sitemap.xml",
+   "https://pt-br.acuityscheduling.com/sitemap.xml",
+   "https://es.acuityscheduling.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

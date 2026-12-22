@@ -1,0 +1,279 @@
+{
+ "id": "mondaycom",
+ "domain": "monday.com",
+ "sources": [
+  {
+   "url": "https://monday.com/",
+   "read": "2026-12-21",
+   "sha256": "35344300f405bf90933bd9952bf774a6444e02916c9758dab1003159132293ae",
+   "how": "home"
+  },
+  {
+   "url": "https://monday.com/l/privacy/sub-processors-subsidiaries-support/",
+   "read": "2026-12-21",
+   "sha256": "c599d0acf34285c60cc83f32b498de42b580d242c2b79ecd0a9d9e1096f734a8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Get more work done with AI agents that work side by side with your people. Execute, manage, and operate together on one AI Workspace to drive business results.",
+  "quote": "Get more work done with AI agents that work side by side with your people. Execute, manage, and operate together on one AI Workspace to drive business results.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://monday.com/",
+   "https://monday.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Platform services, Storage.API",
+   "location": "U S",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Platform services, Storage.API Cloud computing provider Full account data (data uploaded to the account and associated with it) U S",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Platform services, WorkCanvas, monday code, WorkAssests",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited Platform services, WorkCanvas, monday code, WorkAssests Cloud computing provider Boards data (data uploaded to the account) US Also applicable to accounts in monday.com APAC data region",
+   "source": 1
+  },
+  {
+   "name": "Redis Labs, Ltd.",
+   "purpose": "Platform services",
+   "location": "U S",
+   "from": "list",
+   "quote": "Redis Labs, Ltd. Platform services Managed d atabase platform Full account data U S",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Platform services",
+   "location": "Global*",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Platform services CDN, security services Full account data Global*",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc. (SendGrid)",
+   "catalog": "twilio",
+   "purpose": "Platform services, WorkCanvas",
+   "location": "U S",
+   "from": "list",
+   "quote": "Twilio Inc. (SendGrid) Platform services, WorkCanvas Email notification service Data in email invites and notifications ( further information ) U S Also applicable to accounts in monday.com APAC & EU (non-Enterprise plans only) data regions",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies, Inc.",
+   "catalog": "mailgun",
+   "purpose": "Platform services",
+   "location": "U S",
+   "from": "list",
+   "quote": "Mailgun Technologies, Inc. Platform services Email notification service Data in email invites and notifications ( further information ) U S Also applicable to accounts in monday.com APAC data region",
+   "source": 1
+  },
+  {
+   "name": "Coralogix, Inc.",
+   "purpose": "Platform services, WorkCanvas",
+   "location": "E U",
+   "from": "list",
+   "quote": "Coralogix, Inc. Platform services, WorkCanvas Log aggregation and correlation service Applicative logs which may contain full account data E U Also applicable to accounts in monday.com US & APAC data regions",
+   "source": 1
+  },
+  {
+   "name": "Cloudinary Ltd.",
+   "catalog": "cloudinary",
+   "purpose": "Platform services",
+   "location": "U S",
+   "from": "list",
+   "quote": "Cloudinary Ltd. Platform services File preview service Files uploaded to boards U S Also applicable to accounts in monday.com APAC data region; Not applicable to HIPAA accounts",
+   "source": 1
+  },
+  {
+   "name": "Fortinet, Inc.",
+   "purpose": "Platform services",
+   "location": "U S",
+   "from": "list",
+   "quote": "Fortinet, Inc. Platform services Advanced threat protection for uploaded files Files uploaded to boards U S",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. dba Sentry",
+   "catalog": "sentry",
+   "purpose": "Platform services, WorkCanvas",
+   "location": "U S",
+   "from": "list",
+   "quote": "Functional Software, Inc. dba Sentry Platform services, WorkCanvas Error and performance monitoring for applications Error logs and attributes that may contain boards data U S Also applicable to accounts in monday.com APAC & EU (non-Enterprise plans only) data regions",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Platform services, WorkCanvas",
+   "location": "E U",
+   "from": "list",
+   "quote": "Datadog, Inc. Platform services, WorkCanvas application monitoring for servers, databases, tools, and services Diagnostic telemetry data and attributes that may contain boards data E U Also applicable to accounts in monday.com US & APAC data regions",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corp.",
+   "purpose": "Platform services",
+   "location": "Data is processed temporarily and deleted",
+   "from": "list",
+   "quote": "Microsoft Corp. Platform services Azure c loud computing provider Boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "EON.io Ltd.",
+   "purpose": "Platform services",
+   "location": "Data is processed temporarily and deleted",
+   "from": "list",
+   "quote": "EON.io Ltd. Platform services Database backup service Full account data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "Nebius Inc.",
+   "purpose": "Platform services",
+   "location": "Data is processed temporarily and deleted",
+   "from": "list",
+   "quote": "Nebius Inc. Platform services Data embedding service Full account data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc.",
+   "catalog": "posthog",
+   "purpose": "WorkCanvas",
+   "location": "EU",
+   "from": "list",
+   "quote": "PostHog, Inc. WorkCanvas Product analytics service Session recording EU Also applicable to accounts in monday.com US & APAC data regions",
+   "source": 1
+  },
+  {
+   "name": "AI S ub-processors Applicable to accounts that use monday AI Work Platform (see further information )",
+   "from": "list",
+   "quote": "AI S ub-processors Applicable to accounts that use monday AI Work Platform (see further information )",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL AI Work Platform AI functionalities Boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited AI Work Platform AI functionalities Boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corp.",
+   "from": "list",
+   "quote": "Microsoft Corp. AI Work Platform AI functionalities Boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Computing Netherlands B.V.",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Computing Netherlands B.V. AI Work Platform Data warehouse service for AI functionalities Input and output data that may contain boards data EU Also applicable to accounts in monday.com US & APAC data regions",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. AI Work Platform AI functionalities Boards data Data is processed temporarily and deleted Also applicable to accounts in monday.com APAC data region",
+   "source": 1
+  },
+  {
+   "name": "LangChain Inc.",
+   "from": "list",
+   "quote": "LangChain Inc. AI Work Platform AI oversight and agent management service Input and output data that may contain boards data EU Also applicable to accounts in monday.com US & APAC data regions",
+   "source": 1
+  },
+  {
+   "name": "AlphaAI Technologies Inc. dba Tavily",
+   "from": "list",
+   "quote": "AlphaAI Technologies Inc. dba Tavily AI Work Platform Web-search engine for AI Input and output data that may contain boards data Data is processed temporarily and deleted Applicable to all monday.com data regions; Not applicable to HIPAA accounts",
+   "source": 1
+  },
+  {
+   "name": "Hyperdoc Inc. (Recall.ai)",
+   "from": "list",
+   "quote": "Hyperdoc Inc. (Recall.ai) AI Work Platform Call recording and analysis service Call recording and transcripts US Also applicable to accounts in monday.com APAC data region",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic PBC AI Work Platform LLM provider Input and output data that may contain boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "Exa Labs, Inc.",
+   "from": "list",
+   "quote": "Exa Labs, Inc. AI Work Platform Web-search engine for AI Input and output data that may contain boards data Data is processed temporarily and deleted Applicable to all monday.com data regions; Not applicable to HIPAA accounts",
+   "source": 1
+  },
+  {
+   "name": "Superpowered Labs Inc dba Vapi",
+   "from": "list",
+   "quote": "Superpowered Labs Inc dba Vapi AI Work Platform AI voice agent builder Input and output data that may contain boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "Lakera AI AG",
+   "from": "list",
+   "quote": "Lakera AI AG AI Work Platform, WorkAssets Runtime security for AI Input and output data that may contain boards data US Also applicable to accounts in monday.com APAC data region",
+   "source": 1
+  },
+  {
+   "name": "Nebius, Inc.",
+   "from": "list",
+   "quote": "Nebius, Inc. AI Work Platform AI functionalities Boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. AI Work Platform AI functionalities Input and output data that may contain boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs, Inc.",
+   "catalog": "elevenlabs",
+   "from": "list",
+   "quote": "ElevenLabs, Inc. AI Work Platform Voice LLM Provider Input and output data that may contain boards data Data is processed temporarily and deleted Applicable to all monday.com data regions",
+   "source": 1
+  },
+  {
+   "name": "TypeSafe AI, Inc.",
+   "from": "list",
+   "quote": "TypeSafe AI, Inc. AI Work Platform AI functionalities Input and output data that may contain boards data Data is processed temporarily and deleted Applicable to all monday.com data regions; Not applicable to HIPAA accounts",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://monday.com/w/ai-trust-center",
+  "subprocessors": "https://monday.com/l/privacy/sub-processors-subsidiaries-support/"
+ }
+}

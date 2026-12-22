@@ -1,0 +1,390 @@
+{
+ "id": "gainsight",
+ "domain": "gainsight.com",
+ "sources": [
+  {
+   "url": "https://www.gainsight.com/",
+   "read": "2026-12-21",
+   "sha256": "37b37d27fb8c4186d1d3259a18a14d0c1ca69e942768262c6b19b30afd42a454",
+   "how": "home"
+  },
+  {
+   "url": "https://www.gainsight.com/policy/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "09662e0b5c099d1ee00948fd2c72038e7d10b24d1b2847bf491ff87e1eb1144e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Gainsight gives your people and AI the context to act at the right moment, so more customers get value, stay, and grow.",
+  "quote": "Gainsight gives your people and AI the context to act at the right moment, so more customers get value, stay, and grow.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gainsight.com/",
+   "https://www.gainsight.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gainsight.com/",
+   "https://www.gainsight.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Algolia",
+   "purpose": "Data Host for Search Capabilities",
+   "location": "For Non-EU Inquiries: 301 Howard Street, 3rd Floor San Francisco, CA 94105 For EU Inquiries: 55 Rue d’Amsterdam 75008 Paris, France",
+   "from": "list",
+   "quote": "Algolia Data Host for Search Capabilities For Non-EU Inquiries: 301 Howard Street, 3rd Floor San Francisco, CA 94105 For EU Inquiries: 55 Rue d’Amsterdam 75008 Paris, France Germany Adanech Getachew General Counsel privacy@algolia.com CC",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "410 Terry Ave. North Seattle, WA 98109-5210",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider 410 Terry Ave. North Seattle, WA 98109-5210 United States Steve Schmidt Chief Information Security Officer, Compliance Support Form (online AWS.amazon.com) CC, CE, SJ",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "410 Terry Ave. North Seattle, WA 98109-5210",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider 410 Terry Ave. North Seattle, WA 98109-5210 United States and Germany Steve Schmidt Chief Information Security Officer, Compliance Support Form (online AWS.amazon.com) CS, ST",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc. (AWS Bedrock)",
+   "catalog": "aws",
+   "purpose": "AI Model Provider",
+   "location": "2021 7th Ave Seattle, WA 98121",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. (AWS Bedrock) AI Model Provider 2021 7th Ave Seattle, WA 98121 United States Greg Luloff Associate General Counsel, Enterprise Risk dataprivacyframework@amazon.com CS, CC, CE, PX, ST, AT",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "Two Park Place, Hatch Street, Dublin 2 Ireland",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Cloud Service Provider Two Park Place, Hatch Street, Dublin 2 Ireland Ireland Steve Schmidt Chief Information Security Officer, Compliance Support Form (online AWS.amazon.com) CC",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Model Provider and AI Agent hosting Provider for certain Generative Artificial Intelligence features and AI Agentic Services.",
+   "location": "548 Market Street PMB 90375 San Francisco, CA 94104",
+   "from": "list",
+   "quote": "Anthropic, PBC AI Model Provider and AI Agent hosting Provider for certain Generative Artificial Intelligence features and AI Agentic Services. 548 Market Street PMB 90375 San Francisco, CA 94104 United States Data Protection Officer dpo@anthropic.com CS, CC, CE, PX, SJ, ST, AT",
+   "source": 1
+  },
+  {
+   "name": "Auth0, Inc.",
+   "catalog": "auth0",
+   "purpose": "Authentication Platform",
+   "location": "10800 NE 8th Street, Suite 700 Bellevue, WA 98004",
+   "from": "list",
+   "quote": "Auth0, Inc. Authentication Platform 10800 NE 8th Street, Suite 700 Bellevue, WA 98004 United States and Germany Lucy McGrath Vice President, Privacy privacy@auth0.com CS, PX",
+   "source": 1
+  },
+  {
+   "name": "Boomi, LP (formerly Rivery)",
+   "catalog": "boomi",
+   "purpose": "Integrate Gainsight CS with multiple source systems using Boomi as the Extract and Load vehicle",
+   "location": "1 W Elm St., Suite 200 Conshohocken, PA 19428",
+   "from": "list",
+   "quote": "Boomi, LP (formerly Rivery) Integrate Gainsight CS with multiple source systems using Boomi as the Extract and Load vehicle 1 W Elm St., Suite 200 Conshohocken, PA 19428 United States Conor Swaine Global Privacy Lead privacy@boomi.com CS",
+   "source": 1
+  },
+  {
+   "name": "Box, Inc.",
+   "catalog": "box",
+   "purpose": "Content Management and File Sharing",
+   "location": "900 Jefferson Avenue Redwood City, CA 94063",
+   "from": "list",
+   "quote": "Box, Inc. Content Management and File Sharing 900 Jefferson Avenue Redwood City, CA 94063 United States Paul Chapman Chief Information Officer dpo@box.com CS",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Application Monitoring",
+   "location": "620 8th Ave. 45th Floor New York, NY 100128",
+   "from": "list",
+   "quote": "Datadog, Inc. Application Monitoring 620 8th Ave. 45th Floor New York, NY 100128 United States Darlene Cedres Head of Privacy, Associate General Counsel privacy@datadog.com CC, CE, CS, PX, ST",
+   "source": 1
+  },
+  {
+   "name": "Forethought Technologies, Inc.",
+   "catalog": "forethought",
+   "purpose": "AI-powered customer service and support automation platform",
+   "location": "Embarcadero Center, Floor 8 San Francisco, CA 94111",
+   "from": "list",
+   "quote": "Forethought Technologies, Inc. AI-powered customer service and support automation platform Embarcadero Center, Floor 8 San Francisco, CA 94111 United States Amine Hambaba privacy@forethought.ai CC, CE, CS, PX, SJ, ST",
+   "source": 1
+  },
+  {
+   "name": "Fullstory, Inc.",
+   "catalog": "fullstory",
+   "purpose": "User Interface",
+   "location": "1745 Peachtree Road NW, Suite G Atlanta, GA 30309",
+   "from": "list",
+   "quote": "Fullstory, Inc. User Interface 1745 Peachtree Road NW, Suite G Atlanta, GA 30309 United States Germain Gabriel Associate General Counsel, Privacy privacy@fullstory.com CE",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Application Monitoring",
+   "location": "45 Fremont Street, 8th Floor San Francisco, CA 94105",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) Application Monitoring 45 Fremont Street, 8th Floor San Francisco, CA 94105 United States Virginia Badenhop General Counsel security@sentry.io CC, CE, CS, PX, SJ",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Cloud Computing; Back-up Cloud Service Provider; Web service",
+   "location": "1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "from": "list",
+   "quote": "Google, LLC Cloud Computing; Back-up Cloud Service Provider; Web service 1600 Amphitheatre Parkway Mountain View, CA 94043 United States and Germany Kristie Chon Flynn Data Protection Officer support@google.com PX",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Cloud Computing; Back-up Cloud Service Provider; Data Analytics Provider; Web service",
+   "location": "1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "from": "list",
+   "quote": "Google, LLC Cloud Computing; Back-up Cloud Service Provider; Data Analytics Provider; Web service 1600 Amphitheatre Parkway Mountain View, CA 94043 United States Kristie Chon Flynn Data Protection Officer support@google.com CC",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Anonymizes IP addresses and provides application usage analytics",
+   "location": "1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "from": "list",
+   "quote": "Google, LLC Anonymizes IP addresses and provides application usage analytics 1600 Amphitheatre Parkway Mountain View, CA 94043 United States Kristie Chon Flynn Data Protection Officer support@google.com SJ",
+   "source": 1
+  },
+  {
+   "name": "Google, LLC",
+   "purpose": "Cloud Service Provider for Certain Generative Artificial Intelligence features",
+   "location": "1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "from": "list",
+   "quote": "Google, LLC Cloud Service Provider for Certain Generative Artificial Intelligence features 1600 Amphitheatre Parkway Mountain View, CA 94043 United States Kristie Chon Flynn Data Protection Officer support@google.com CC, CE, CS, PX",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud EMEA Limited",
+   "catalog": "gcp",
+   "purpose": "Back-up Cloud Service Provider",
+   "location": "Velasco, Clanwilliam Place Dublin 2, Ireland",
+   "from": "list",
+   "quote": "Google Cloud EMEA Limited Back-up Cloud Service Provider Velasco, Clanwilliam Place Dublin 2, Ireland Netherlands Kristie Chon Flynn Data Protection Officer support@google.com CC",
+   "source": 1
+  },
+  {
+   "name": "International Business Machines Corporation (IBM)",
+   "purpose": "Natural Language Processing and Cloud Service Provider",
+   "location": "1101 Kitchawan Rd. Yorktown Heights, NY 10598",
+   "from": "list",
+   "quote": "International Business Machines Corporation (IBM) Natural Language Processing and Cloud Service Provider 1101 Kitchawan Rd. Yorktown Heights, NY 10598 United States Christina Montgomery Chief Privacy Officer chiefprivacyoffice@ibm.com CS",
+   "source": 1
+  },
+  {
+   "name": "International Business Machines Corporation (IBM)",
+   "purpose": "Cloud Service Provider for Certain Generative Artificial Intelligence features.",
+   "location": "1101 Kitchawan Rd. Yorktown Heights, NY 10598",
+   "from": "list",
+   "quote": "International Business Machines Corporation (IBM) Cloud Service Provider for Certain Generative Artificial Intelligence features. 1101 Kitchawan Rd. Yorktown Heights, NY 10598 United States and Germany IBM Chief Privacy Officer CC, CE, CS, PX",
+   "source": 1
+  },
+  {
+   "name": "LongTail Ad Solutions, Inc. d/b/a JW Platform",
+   "purpose": "Video hosting and streaming services",
+   "location": "2 Park Ave New York, NY 10016",
+   "from": "list",
+   "quote": "LongTail Ad Solutions, Inc. d/b/a JW Platform Video hosting and streaming services 2 Park Ave New York, NY 10016 United States David Pashman General Counsel privacy@jwplayer.com SJ",
+   "source": 1
+  },
+  {
+   "name": "Looker Data Sciences, Inc.",
+   "purpose": "Analytics",
+   "location": "1600 Amphitheatre Parkway Mountain View, CA 94043",
+   "from": "list",
+   "quote": "Looker Data Sciences, Inc. Analytics 1600 Amphitheatre Parkway Mountain View, CA 94043 United States Emil Ochotta Data Privacy Officer support@google.com CE",
+   "source": 1
+  },
+  {
+   "name": "Microsoft, Inc.",
+   "purpose": "Cloud Service Provider for certain Generative Artificial Intelligence features and AI Agentic Services",
+   "location": "One Microsoft Way Redmond, WA 98052",
+   "from": "list",
+   "quote": "Microsoft, Inc. Cloud Service Provider for certain Generative Artificial Intelligence features and AI Agentic Services One Microsoft Way Redmond, WA 98052 United States and multiple EU locations Data Protection Officer https://www.microsoft.com/en-us/concern/privacy CC, CE, CS, PX, ST, AT",
+   "source": 1
+  },
+  {
+   "name": "Movate, Inc.",
+   "purpose": "Renewal Management outsourcing support for Gainsight Atlas clients, including customer outreach, quote negotiation, and escalation management",
+   "location": "5600 Tennyson Parkway Suite 255 Plano, Texas 75024",
+   "from": "list",
+   "quote": "Movate, Inc. Renewal Management outsourcing support for Gainsight Atlas clients, including customer outreach, quote negotiation, and escalation management 5600 Tennyson Parkway Suite 255 Plano, Texas 75024 Philippines Sunil Mittal, CEO dpo.global@movate.com AINS",
+   "source": 1
+  },
+  {
+   "name": "nCloud Integrators, LLC",
+   "purpose": "Integration Services",
+   "location": "3982 Powell Rd., Suite #36 Powell, OH 43065",
+   "from": "list",
+   "quote": "nCloud Integrators, LLC Integration Services 3982 Powell Rd., Suite #36 Powell, OH 43065 United States Chris Darius COO chris.darius@ncloudintegrators.com CC, CE, CS, PX, ST",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "Cloud Service Provider for Certain Generative Artificial Intelligence features",
+   "location": "548 Market Street, PMB 97273 San Francisco, California 94104",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. Cloud Service Provider for Certain Generative Artificial Intelligence features 548 Market Street, PMB 97273 San Francisco, California 94104 United States, Canada, UK, multiple EU locations, Switzerland, UAE, South Africa and Australia James Dyett privacy@openai.com CC, CE, CS, PX, SJ, ST",
+   "source": 1
+  },
+  {
+   "name": "Raintank, Inc. d/b/a Grafana Labs",
+   "purpose": "Application Monitoring",
+   "location": "165 Broadway 23rd Floor New York, NY 10006",
+   "from": "list",
+   "quote": "Raintank, Inc. d/b/a Grafana Labs Application Monitoring 165 Broadway 23rd Floor New York, NY 10006 United States Ann Staggs Head of Privacy ann.staggs@grafana.com CC, CE, CS, PX, SJ, ST",
+   "source": 1
+  },
+  {
+   "name": "Retell AI, Inc.",
+   "catalog": "retellai",
+   "purpose": "Cloud-based AI voice agent development and deployment platform",
+   "location": "12985 Saratoga Avenue Saratoga, California, 95070",
+   "from": "list",
+   "quote": "Retell AI, Inc. Cloud-based AI voice agent development and deployment platform 12985 Saratoga Avenue Saratoga, California, 95070 United States Bing Wu, CEO bing@retellai.com AT",
+   "source": 1
+  },
+  {
+   "name": "Salesforce.com, Inc.",
+   "catalog": "salesforce",
+   "purpose": "Cloud Service Provider",
+   "location": "415 Mission Street, 3rd Floor San Francisco, CA 94105",
+   "from": "list",
+   "quote": "Salesforce.com, Inc. Cloud Service Provider 415 Mission Street, 3rd Floor San Francisco, CA 94105 United States and Germany Lindsey Finch Data Privacy Officer privacy@salesforce.com CS",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "IT Support Chat",
+   "location": "500 Howard Street San Francisco, CA 94105",
+   "from": "list",
+   "quote": "Slack Technologies, Inc. IT Support Chat 500 Howard Street San Francisco, CA 94105 United States Sean Catlett CSO dpo@slack.com CE",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehousing",
+   "location": "106 East Babcock Street Bozeman, MT 59715",
+   "from": "list",
+   "quote": "Snowflake Data Warehousing 106 East Babcock Street Bozeman, MT 59715 United States Evan Uchida Head of Privacy privacy@snowflake.com CE",
+   "source": 1
+  },
+  {
+   "name": "Sumologic, Inc.",
+   "purpose": "Log Management and Analytics",
+   "location": "350 Main Street Redwood City, CA 94063",
+   "from": "list",
+   "quote": "Sumologic, Inc. Log Management and Analytics 350 Main Street Redwood City, CA 94063 United States and Germany Glenn Watt Chief Information Security Officer privacy@sumologic.com CS",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc. (formerly Sendgrid)",
+   "catalog": "twilio",
+   "purpose": "Email Service Provider",
+   "location": "101 Spear Street, 5th Floor San Francisco, CA 94105",
+   "from": "list",
+   "quote": "Twilio, Inc. (formerly Sendgrid) Email Service Provider 101 Spear Street, 5th Floor San Francisco, CA 94105 United States Amy Holcroft Chief Privacy Officer privacy@twilio.com CE, CS, PX, SJ, AT",
+   "source": 1
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "Workflow and Integration Processing",
+   "location": "215 Castro Street, Suite 300 Mountain View, CA 94041",
+   "from": "list",
+   "quote": "Workato, Inc. Workflow and Integration Processing 215 Castro Street, Suite 300 Mountain View, CA 94041 United States Carter Busse CIO privacy@workato.com CE",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Customer Service Software",
+   "location": "989 Market Street San Francisco, CA 94103",
+   "from": "list",
+   "quote": "Zendesk, Inc. Customer Service Software 989 Market Street San Francisco, CA 94103 United States Shanti Ariker General Counsel privacy@zendesk.com CC, CE, CS, PX, ST",
+   "source": 1
+  },
+  {
+   "name": "Zight, Inc.",
+   "purpose": "Provides screen recording, through videos and screenshots, for Zendesk support tickets to improve customer service and enable faster issue resolution.",
+   "location": "2261 Market Street, Ste. 10263 San Francisco, CA 94114",
+   "from": "list",
+   "quote": "Zight, Inc. Provides screen recording, through videos and screenshots, for Zendesk support tickets to improve customer service and enable faster issue resolution. 2261 Market Street, Ste. 10263 San Francisco, CA 94114 United States Sachin Lad CTO privacy@zight.com CC, CE, CS, PX, SJ, ST",
+   "source": 1
+  },
+  {
+   "name": "inSided B.V.",
+   "purpose": "Technical and Customer Support",
+   "location": "Singel 118A, 1015 AE Amsterdam The Netherlands",
+   "from": "list",
+   "quote": "inSided B.V. Technical and Customer Support Singel 118A, 1015 AE Amsterdam The Netherlands The Netherlands Dave Swarthout, DPO privacy@insided.com CC, CE, SJ",
+   "source": 1
+  },
+  {
+   "name": "Northpass, Inc.",
+   "purpose": "Technical and Customer Support",
+   "location": "350 Bay Street, Suite 100 San Francisco, CA 94133",
+   "from": "list",
+   "quote": "Northpass, Inc. Technical and Customer Support 350 Bay Street, Suite 100 San Francisco, CA 94133 United States Dave Swarthout, DPO privacy@gainsight.com CE",
+   "source": 1
+  },
+  {
+   "name": "Skilljar, Inc.",
+   "purpose": "Technical and Customer Support",
+   "location": "350 Bay Street, Suite 100 San Francisco, CA 94133",
+   "from": "list",
+   "quote": "Skilljar, Inc. Technical and Customer Support 350 Bay Street, Suite 100 San Francisco, CA 94133 United States Dave Swarthout, DPO privacy@gainsight.com SJ",
+   "source": 1
+  },
+  {
+   "name": "Staircase Technologies Ltd.",
+   "purpose": "Technical and Customer Support",
+   "location": "Amos Oz 3 St. 4651626 Herzliya, Israel",
+   "from": "list",
+   "quote": "Staircase Technologies Ltd. Technical and Customer Support Amos Oz 3 St. 4651626 Herzliya, Israel Israel Dave Swarthout, DPO privacy@gainsight.com ST",
+   "source": 1
+  },
+  {
+   "name": "Staircase AI, Inc.",
+   "purpose": "Technical and Customer Support",
+   "location": "350 Bay Street, Suite 100 San Francisco, CA 94133",
+   "from": "list",
+   "quote": "Staircase AI, Inc. Technical and Customer Support 350 Bay Street, Suite 100 San Francisco, CA 94133 United States Dave Swarthout, DPO privacy@gainsight.com ST",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.gainsight.com/policy/sub-processors/"
+ }
+}

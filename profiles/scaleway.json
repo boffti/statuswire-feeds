@@ -1,0 +1,45 @@
+{
+ "id": "scaleway",
+ "domain": "scaleway.com",
+ "sources": [
+  {
+   "url": "https://www.scaleway.com/en/",
+   "read": "2026-12-21",
+   "sha256": "86f476919155d18656029da4f2cc5b1e7e62dec04203aa6ccc2db0348bd6f92c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build on a secure, transparent, and fast-moving cloud & AI platform built for what’s next.",
+  "quote": "Build on a secure, transparent, and fast-moving cloud & AI platform built for what’s next.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scaleway.com/",
+   "https://www.scaleway.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scaleway.com/",
+   "https://www.scaleway.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://scaleway.com/",
+   "https://www.scaleway.com/llms.txt",
+   "https://www.scaleway.com/en/privacy-policy/",
+   "https://security.scaleway.com/",
+   "https://security.scaleway.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://www.scaleway.com/en/about-us/"
+  ]
+ },
+ "lists": {
+  "trust": "https://security.scaleway.com/"
+ }
+}

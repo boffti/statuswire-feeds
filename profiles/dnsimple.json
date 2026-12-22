@@ -1,0 +1,42 @@
+{
+ "id": "dnsimple",
+ "domain": "dnsimple.com",
+ "sources": [
+  {
+   "url": "https://dnsimple.com/",
+   "read": "2026-12-21",
+   "sha256": "61aaea3f7bc3cbf703b1af88ad1cf15b7e64f17ecb68f3b9ea6531e5b0b94ff3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "DNS hosting, domain registration and SSL from an independent DNS provider since 2010. Automate everything by API or CLI. Start your free 30-day trial.",
+  "quote": "DNS hosting, domain registration and SSL from an independent DNS provider since 2010. Automate everything by API or CLI. Start your free 30-day trial.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dnsimple.com/",
+   "https://dnsimple.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dnsimple.com/",
+   "https://dnsimple.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dnsimple.com/",
+   "https://dnsimple.com/llms.txt",
+   "https://dnsimple.com/benefits/security",
+   "https://dnsimple.com/about",
+   "https://dnsimple.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,47 @@
+{
+ "id": "staffbase",
+ "domain": "staffbase.com",
+ "sources": [
+  {
+   "url": "https://staffbase.com/",
+   "read": "2026-12-21",
+   "sha256": "af83cad8f5d37ac2291b22f13333bee5b8e37cd4012edb4f1c9abf3718246c22",
+   "how": "home"
+  },
+  {
+   "url": "https://staffbase.com/privacy-data-protection",
+   "read": "2026-12-21",
+   "sha256": "b75fba9e831a77fab5e2573946ad831dc9480c4a9e587c1231bf5b1df05f056c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Staffbase is the AI-native Employee Experience Platform built for the hardest-to-reach employees. Connect every employee with centralized, trusted communication. Book a demo.",
+  "quote": "Staffbase is the AI-native Employee Experience Platform built for the hardest-to-reach employees. Connect every employee with centralized, trusted communication. Book a demo.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://staffbase.com/",
+   "https://staffbase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://staffbase.com/",
+   "https://staffbase.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "Data hosting Staffbase currently offers three hosting locations for our servers hosted by Microsoft Azure: EU, US, and Australia.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

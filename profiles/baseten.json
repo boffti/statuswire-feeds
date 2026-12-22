@@ -1,0 +1,42 @@
+{
+ "id": "baseten",
+ "domain": "baseten.co",
+ "sources": [
+  {
+   "url": "https://www.baseten.co/",
+   "read": "2026-12-21",
+   "sha256": "22f99f0323095bd2c2860401238cb827c48d6fb4c3e332a6ac8d5360199dde0c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Train, serve, and scale open-source and custom AI models on the fastest, most reliable inference platform.",
+  "quote": "Train, serve, and scale open-source and custom AI models on the fastest, most reliable inference platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://baseten.co/",
+   "https://www.baseten.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://baseten.co/",
+   "https://www.baseten.co/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://baseten.co/",
+   "https://www.baseten.co/llms.txt",
+   "https://www.baseten.co/privacy-policy/",
+   "https://www.baseten.co/security/",
+   "https://www.baseten.co/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

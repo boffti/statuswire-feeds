@@ -1,0 +1,47 @@
+{
+ "id": "earthly",
+ "domain": "earthly.dev",
+ "sources": [
+  {
+   "url": "https://earthly.dev/",
+   "read": "2026-12-21",
+   "sha256": "3db104d6aacac231c296512b7633da95f2cace14191802408a637c2dec5e3254",
+   "how": "home"
+  },
+  {
+   "url": "https://earthly.dev/security/",
+   "read": "2026-12-21",
+   "sha256": "250ae1f26523ae0ebb262ea5bd007fad2945889dc2988c423b946c42b1fe9a9d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Centrally-managed SDLC guardrails. Earthly Lunar automatically verifies and enforces engineering standards for human and AI-generated code.",
+  "quote": "Centrally-managed SDLC guardrails. Earthly Lunar automatically verifies and enforces engineering standards for human and AI-generated code.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://earthly.dev/",
+   "https://earthly.dev/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://earthly.dev/",
+   "https://earthly.dev/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Cloud Security Cloud Infrastructure Security All of our services are hosted with Amazon Web Services (AWS).",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

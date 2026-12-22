@@ -1,0 +1,47 @@
+{
+ "id": "kong",
+ "domain": "konghq.com",
+ "sources": [
+  {
+   "url": "https://konghq.com/",
+   "read": "2026-12-21",
+   "sha256": "220cdaed18ba9824d50b33560bbfcda86b2aed07cb60011997b7eda877a379a3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "From APIs to AI, Kong is the fabric of modern connectivity. Centralize LLM access, automate API workflows, and secure your digital ecosystem at scale.",
+  "quote": "From APIs to AI, Kong is the fabric of modern connectivity. Centralize LLM access, automate API workflows, and secure your digital ecosystem at scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://konghq.com/",
+   "https://konghq.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://konghq.com/",
+   "https://konghq.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://konghq.com/",
+   "https://konghq.com/llms.txt",
+   "https://konghq.com/legal/privacy-policy",
+   "https://trust.konghq.com/",
+   "https://konghq.com/company",
+   "https://konghq.com/sitemap.xml",
+   "https://konghq.com/sitemaps/legal.xml",
+   "https://konghq.com/legal/subprocessors"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.konghq.com/"
+ }
+}

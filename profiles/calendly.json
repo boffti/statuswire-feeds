@@ -1,0 +1,215 @@
+{
+ "id": "calendly",
+ "domain": "calendly.com",
+ "sources": [
+  {
+   "url": "https://calendly.com/",
+   "read": "2026-12-21",
+   "sha256": "38b6d04fb7ff18ec24f873cce553f3fd8046ac8ee4f969b8b3dda61dc40dfed1",
+   "how": "home"
+  },
+  {
+   "url": "https://calendly.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "6316b93172faaab98c03c56c8ed4cdae60bf232a0818f7bff3940321f72bbf9b",
+   "how": "llms"
+  },
+  {
+   "url": "https://calendly.com/help/calendly-sub-processors-gdpr-ccpa",
+   "read": "2026-12-21",
+   "sha256": "88b0aa8b7ce764b8c03d6a68699fe609b76ff3598d1ca070c52a8ce27d281f72",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Calendly connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up.",
+  "quote": "Calendly connects and simplifies all of the work around meetings, from scheduling, payments, and meeting prep to notetaking, contact management, and follow-up.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Used by over 4 out of 5 Fortune 500 companies.",
+  "quote": "Used by over 4 out of 5 Fortune 500 companies.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://calendly.com/",
+   "https://calendly.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Aiven",
+   "catalog": "aiven",
+   "purpose": "Infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Aiven Infrastructure privacy@aiven.io USA",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services Infrastructure aws-EU-privacy@amazon.com USA",
+   "source": 2
+  },
+  {
+   "name": "Assembled",
+   "purpose": "User support management",
+   "location": "USA",
+   "from": "list",
+   "quote": "Assembled User support management privacy@assembled.com USA",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Content Delivery Network (CDN) and Distributed Denial of Service (DDoS) mitigation",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cloudflare Content Delivery Network (CDN) and Distributed Denial of Service (DDoS) mitigation legal@cloudflare.com USA",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Infrastructure performance monitoring and business Analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog Infrastructure performance monitoring and business Analytics privacy@datadoghq.com USA",
+   "source": 2
+  },
+  {
+   "name": "E-HAWK",
+   "purpose": "Malicious actor detection and prevention",
+   "location": "USA, Netherlands",
+   "from": "list",
+   "quote": "E-HAWK Malicious actor detection and prevention support@ehawk.net USA, Netherlands",
+   "source": 2
+  },
+  {
+   "name": "Elasticsearch",
+   "purpose": "In-app search services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Elasticsearch In-app search services dpo@elastic.co USA",
+   "source": 2
+  },
+  {
+   "name": "Google",
+   "purpose": "Infrastructure and analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Infrastructure and analytics Web Intake Form: https://support.google.com/cloud/contact/dpo USA",
+   "source": 2
+  },
+  {
+   "name": "Hex",
+   "catalog": "hex",
+   "purpose": "Product related data analysis and visualization",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hex Product related data analysis and visualization legal@hex.tech USA",
+   "source": 2
+  },
+  {
+   "name": "Hyperdoc (a.k.a. Recall.ai)",
+   "purpose": "Processes audio/video recording for Calendly Notetaker",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hyperdoc (a.k.a. Recall.ai) Processes audio/video recording for Calendly Notetaker hello@recall.ai DPO: david@recall.ai USA",
+   "source": 2
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Customer support enablement",
+   "location": "USA",
+   "from": "list",
+   "quote": "Intercom Customer support enablement legal@intercom.io USA",
+   "source": 2
+  },
+  {
+   "name": "Loris.ai",
+   "purpose": "Customer support tool",
+   "location": "USA",
+   "from": "list",
+   "quote": "Loris.ai Customer support tool privacy@loris.ai USA",
+   "source": 2
+  },
+  {
+   "name": "Monte Carlo",
+   "purpose": "Data quality observability",
+   "location": "USA",
+   "from": "list",
+   "quote": "Monte Carlo Data quality observability privacy@montecarlodata.com USA",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI features, Notetaker meeting summaries, SMS compliance",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI AI features, Notetaker meeting summaries, SMS compliance privacy@openai.com USA",
+   "source": 2
+  },
+  {
+   "name": "Redis",
+   "purpose": "Manages in-memory data storage and caching services",
+   "location": "USA, Israel",
+   "from": "list",
+   "quote": "Redis Manages in-memory data storage and caching services privacy@redis.com USA, Israel",
+   "source": 2
+  },
+  {
+   "name": "Sprig",
+   "purpose": "Customer feedback tool",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sprig Customer feedback tool security@sprig.com USA",
+   "source": 2
+  },
+  {
+   "name": "Temporal Technologies",
+   "catalog": "temporal",
+   "purpose": "Supports background workflows to sync Gmail metadata for contact email threads",
+   "location": "USA",
+   "from": "list",
+   "quote": "Temporal Technologies Supports background workflows to sync Gmail metadata for contact email threads privacy@temporal.io USA",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "SMS provider and domain-based message authentication, reporting and conformance",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio SMS provider and domain-based message authentication, reporting and conformance privacy@twilio.com USA",
+   "source": 2
+  },
+  {
+   "name": "Upscope",
+   "purpose": "Interactive screen sharing for customer support assistance",
+   "location": "USA, UK",
+   "from": "list",
+   "quote": "Upscope Interactive screen sharing for customer support assistance legal@upscope.com USA, UK",
+   "source": 2
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Customer service communication tool",
+   "location": "USA",
+   "from": "list",
+   "quote": "Zendesk Customer service communication tool privacy@zendesk.com USA",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://calendly.com/help/calendly-sub-processors-gdpr-ccpa"
+ }
+}

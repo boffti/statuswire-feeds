@@ -1,0 +1,152 @@
+{
+ "id": "hookdeck",
+ "domain": "hookdeck.com",
+ "sources": [
+  {
+   "url": "https://hookdeck.com/",
+   "read": "2026-12-21",
+   "sha256": "1c57ba784b36bc6145b539260082b1598f7967157aa542769676b44591ab7398",
+   "how": "home"
+  },
+  {
+   "url": "https://hookdeck.com/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "9f22e3078e26c2048233eb56594b89f652e77b9a700efdec54e5dd88f4b31b0b",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "From webhooks to external event streams, Hookdeck ensures every event is received, processed, and monitored reliably at scale, giving you complete visibility and control.",
+  "quote": "From webhooks to external event streams, Hookdeck ensures every event is received, processed, and monitored reliably at scale, giving you complete visibility and control.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hookdeck.com/",
+   "https://hookdeck.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hookdeck.com/",
+   "https://hookdeck.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Aiven",
+   "catalog": "aiven",
+   "purpose": "Databases",
+   "from": "list",
+   "quote": "Aiven Databases Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Clickhouse Cloud",
+   "catalog": "clickhouse",
+   "purpose": "Databases",
+   "from": "list",
+   "quote": "Clickhouse Cloud Databases Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Hosting",
+   "from": "list",
+   "quote": "Cloudflare Hosting Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Crisp",
+   "purpose": "Support",
+   "from": "list",
+   "quote": "Crisp Support Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "purpose": "Emails",
+   "from": "list",
+   "quote": "Customer.io Emails Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Dragonfly Cloud",
+   "purpose": "Databases",
+   "from": "list",
+   "quote": "Dragonfly Cloud Databases Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "purpose": "Hosting",
+   "from": "list",
+   "quote": "Google Cloud Hosting Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "purpose": "Billing",
+   "from": "list",
+   "quote": "Orb Billing Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Posthog",
+   "catalog": "posthog",
+   "purpose": "Analytics",
+   "from": "list",
+   "quote": "Posthog Analytics Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error Tracking",
+   "from": "list",
+   "quote": "Sentry Error Tracking Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processing",
+   "from": "list",
+   "quote": "Stripe Payment Processing Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "purpose": "Hosting",
+   "from": "list",
+   "quote": "Vercel Hosting Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "purpose": "SSO, SAML & OIDC",
+   "from": "list",
+   "quote": "WorkOS SSO, SAML & OIDC Privacy Policy",
+   "source": 1
+  },
+  {
+   "name": "Reo.Dev",
+   "purpose": "Sales & Marketing Intelligence",
+   "from": "list",
+   "quote": "Reo.Dev Sales & Marketing Intelligence Privacy Policy",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.hookdeck.com/",
+  "subprocessors": "https://hookdeck.com/sub-processors"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "marqeta",
+ "domain": "marqeta.com",
+ "sources": [
+  {
+   "url": "https://www.marqeta.com/",
+   "read": "2026-12-21",
+   "sha256": "c7a68e0bdd7ee88b9987f9672aca820a07bac52269eb67f343b290746b61c9f8",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Launch and scale card programs with Marqeta’s enterprise-grade issuing and payment processing platform, flexible technology, and expert support.",
+  "quote": "Launch and scale card programs with Marqeta’s enterprise-grade issuing and payment processing platform, flexible technology, and expert support.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://marqeta.com/",
+   "https://www.marqeta.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://marqeta.com/",
+   "https://www.marqeta.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://marqeta.com/",
+   "https://www.marqeta.com/llms.txt",
+   "https://www.marqeta.com/privacy",
+   "https://www.marqeta.com/company/about-us",
+   "https://www.marqeta.com/sitemap.xml",
+   "https://www.marqeta.com/docs/sitemap.xml",
+   "https://www.marqeta.com/sitemap-pages.xml",
+   "https://www.marqeta.com/subprocessor-updates"
+  ]
+ },
+ "lists": {}
+}

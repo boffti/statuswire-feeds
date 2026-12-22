@@ -1,0 +1,42 @@
+{
+ "id": "shopify",
+ "domain": "shopify.com",
+ "sources": [
+  {
+   "url": "https://www.shopify.com/",
+   "read": "2026-12-21",
+   "sha256": "4e6e8d00dc61e80273b75a61c00ab592e2eb4a114d4cf7ed7ca4b3fd6827b040",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Try Shopify free. Build or grow your business fast with AI. Get more than ecommerce software with tools to manage every part of your business.",
+  "quote": "Try Shopify free. Build or grow your business fast with AI. Get more than ecommerce software with tools to manage every part of your business.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://shopify.com/",
+   "https://www.shopify.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://shopify.com/",
+   "https://www.shopify.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://shopify.com/",
+   "https://www.shopify.com/llms.txt",
+   "https://www.shopify.com/legal",
+   "https://www.shopify.com/legal/privacy",
+   "https://help.shopify.com/en//manual/privacy-and-security/privacy/subprocessors#third-party-subprocessors"
+  ]
+ },
+ "lists": {}
+}

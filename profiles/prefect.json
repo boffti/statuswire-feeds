@@ -1,0 +1,101 @@
+{
+ "id": "prefect",
+ "domain": "prefect.io",
+ "sources": [
+  {
+   "url": "https://www.prefect.io/",
+   "read": "2026-12-21",
+   "sha256": "e19cf7cdcc2aff96569265caaa3a93aa6053c398ff5f2a0b3775abe5e0547c6e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.prefect.io/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "5525acb45761b85c0e49716638951e5961d3dc084107bd12a35893953d98bca7",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Workflow orchestration for data pipelines and AI agents. Prefect, Dagster and FastMCP give agents trusted context, governed MCP tools and verified outcomes.",
+  "quote": "Workflow orchestration for data pipelines and AI agents. Prefect, Dagster and FastMCP give agents trusted context, governed MCP tools and verified outcomes.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://prefect.io/",
+   "https://www.prefect.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Console",
+   "catalog": "gcp",
+   "purpose": "Cloud provider hosting our secure servers and services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Cloud Console All Cloud provider hosting our secure servers and services USA",
+   "source": 1
+  },
+  {
+   "name": "Okta",
+   "purpose": "User Authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Okta User Credentials User Authentication USA",
+   "source": 1
+  },
+  {
+   "name": "WorkOS (Cloud 2 Only)",
+   "catalog": "workos",
+   "purpose": "User Authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "WorkOS (Cloud 2 Only) User Credentials User Authentication USA",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Email notifications from the platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sendgrid Email Automations Email notifications from the platform USA",
+   "source": 1
+  },
+  {
+   "name": "OpenAI (Cloud 2 Only; Optional)",
+   "catalog": "openai",
+   "purpose": "Error summaries of logs (optional)",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI (Cloud 2 Only; Optional) Logs Error summaries of logs (optional) USA",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "purpose": "Admin console for creating and managing Prefect Cloud accounts",
+   "location": "USA",
+   "from": "list",
+   "quote": "Retool Account and User Information, Workflow Metadata Admin console for creating and managing Prefect Cloud accounts USA",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud provider hosting our managed execution environments",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Account and User Information, Workflow Metadata Cloud provider hosting our managed execution environments USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.prefect.io/sub-processors"
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "id": "tenable",
+ "domain": "tenable.com",
+ "sources": [
+  {
+   "url": "https://www.tenable.com/",
+   "read": "2026-12-21",
+   "sha256": "f9309c6a4b9d584d040d1b9b7f6b6748a14670beec98b73c3b5e31cb97b08a2e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors",
+   "read": "2026-12-21",
+   "sha256": "bc0fa0797538aae15787572853f5cb4f4ab95db5bcf19820b92310f7e272a07f",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "The leader in exposure management and AI security, Tenable cybersecurity solutions reduce cyber risk across IT, OT, cloud, identity & hybrid attack surfaces.",
+  "quote": "The leader in exposure management and AI security, Tenable cybersecurity solutions reduce cyber risk across IT, OT, cloud, identity & hybrid attack surfaces.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tenable.com/",
+   "https://www.tenable.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tenable.com/",
+   "https://www.tenable.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (AWS) Cloud",
+   "catalog": "aws",
+   "location": "Either United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), and the UAE.",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud Hosting service for Tenable Vulnerability Management and customer data containers Any Personal Data captured in Scan Data and Admin User Information Either United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), and the UAE. AWS directly supports our",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "location": "United States, UK",
+   "from": "list",
+   "quote": "SendGrid Email Notifications Admin User Information United States, UK Used when a customer signs up for trials or requests a password reset. Serves as verification for valid email address.",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio SMS Notifications and Two-factor Authentication Admin User Information United States Phone number and authentication codes are sent to Twilio, but no information is shared to identify who the phone number belongs to.",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc.",
+   "catalog": "salesforce",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. Customer Relationship Management Admin User Information United States Salesforce assists us in managing our relationships and interactions with our customers.",
+   "source": 1
+  },
+  {
+   "name": "Marketo, Inc.",
+   "location": "United States, Ireland",
+   "from": "list",
+   "quote": "Marketo, Inc. Customer Relationship Management Admin User Information United States, Ireland Marketo assists us in managing and automating our customer marketing initiatives.",
+   "source": 1
+  },
+  {
+   "name": "TaskUs, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "TaskUs, Inc. Customer account management Admin user information United States TaskUs assists us in managing our customer database.",
+   "source": 1
+  },
+  {
+   "name": "Arrow ECS SAS",
+   "location": "France",
+   "from": "list",
+   "quote": "Arrow ECS SAS Customer Relationship Management Business contact information France Arrow assists us in managing our relationships and interactions with our customers.",
+   "source": 1
+  },
+  {
+   "name": "G2.com, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "G2.com, Inc. Customer Relationship Management Admin User Information United States G2.com assists us in improving customer experience initiatives.",
+   "source": 1
+  },
+  {
+   "name": "Zift Solutions, Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zift Solutions, Inc. MSSP Relationship Management Admin User Information United States Zift Solutions assists us in managing our relationships and interactions with our MSSP customers.",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Operations Ireland Limited (Azure)",
+   "catalog": "azure",
+   "location": "France, Ireland, Netherlands, Hong Kong, England, Australia, Singapore, United States, UAE, India",
+   "from": "list",
+   "quote": "Microsoft Operations Ireland Limited (Azure) Hosting service for Tenable Identity Exposure and individual customer instances. Any Personal Data captured in indicator/exposure results, raw AD event metadata, and Admin User Information France, Ireland, Netherlands, Hong Kong, England, Australia, Singapore, United States, UAE, India Microsoft Azure is our cloud-service provider for the Tenable",
+   "source": 1
+  },
+  {
+   "name": "Snowflake Computing Netherlands B.V.",
+   "catalog": "snowflake",
+   "location": "Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), and the UAE.",
+   "from": "list",
+   "quote": "Snowflake Computing Netherlands B.V. Hosting and data warehousing services Any Personal Data captured in Scan Data and Admin User Information Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), and the UAE. Snowflake provides data warehousing services for Tenable cloud",
+   "source": 1
+  },
+  {
+   "name": "Malbec Solutions, Inc. (d/b/a Malbek)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Malbec Solutions, Inc. (d/b/a Malbek) Customer relationship management Business contact information United States Malbec assists us in managing customer contracts and related documentation.",
+   "source": 1
+  },
+  {
+   "name": "Demandbase, Inc.",
+   "catalog": "demandbase",
+   "location": "United States",
+   "from": "list",
+   "quote": "Demandbase, Inc. Customer relationship management Business contact information United States Demandbase assists us in improving our customer sales and marketing initiatives.",
+   "source": 1
+  },
+  {
+   "name": "Sutherland Global Services, Inc.",
+   "location": "United States, Philippines",
+   "from": "list",
+   "quote": "Sutherland Global Services, Inc. Customer relationship management, technical support User/administrator information United States, Philippines Sutherland Global Services assists us in managing our relationships/interactions with Nessus Professional trial users and providing them with technical support.",
+   "source": 1
+  },
+  {
+   "name": "Databricks, Inc.",
+   "catalog": "databricks",
+   "location": "United States",
+   "from": "list",
+   "quote": "Databricks, Inc. Data warehousing services User/administrator information United States Databricks serves as the data warehouse for our customer relationship and account management platforms.",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "location": "Either United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), and the UAE.",
+   "from": "list",
+   "quote": "MongoDB, Inc. Hosting and database services Any personal data captured in scan data and admin/user information Either United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), and the UAE. MongoDB provides hosting and database services for Tenable Cloud Security.",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io, Inc.",
+   "catalog": "pendo",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo.io, Inc. In-platform communications, and platform analytics Admin/user information and usage insights United States Pendo assists us in understanding how users interact with the Tenable One Platform and to send them in-platform notifications about their license.",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc",
+   "catalog": "datadog",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc Product Infrastructure Management Admin/user information United States Datadog assists us in managing our Tenable Cloud Security infrastructure and analyzing log data.",
+   "source": 1
+  },
+  {
+   "name": "Coralogix Inc.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Coralogix Inc. Product infrastructure management Admin user information United States Coralogix assists us in managing our product infrastructure and analyzing product log data.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc",
+   "catalog": "clickhouse",
+   "location": "Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), or the UAE.",
+   "from": "list",
+   "quote": "ClickHouse, Inc Hosting and database services Personal data captured in scan data Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), or the UAE. ClickHouse provides hosting and database services for Tenable Cloud Security.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc",
+   "catalog": "cloudflare",
+   "location": "Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), or the UAE.",
+   "from": "list",
+   "quote": "Cloudflare, Inc Web traffic monitoring Any Personal Data captured in Scan Data Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), or the UAE. Cloudflare provides web traffic monitoring services for the Tenable One platform.",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC (Claude)",
+   "catalog": "anthropic",
+   "location": "Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), or the UAE.",
+   "from": "list",
+   "quote": "Anthropic PBC (Claude) AI-powered feature development and deployment Any personal data that customer includes in prompts when using our Products' generative AI features. Either the United States (Virginia, California, Ohio), Germany (Frankfurt), the UK (London), Singapore, Canada, Australia (Sydney), Japan (Tokyo), Brazil (Sao Paolo), India (Mumbai), or the UAE. Claude provides cloud-based",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Google Cloud Vertex AI, Google Gemini Enterprise)",
+   "catalog": "gcp",
+   "purpose": "Vertex AI provides cloud-based services for developing and deploying AI models in support of Tenable's AI/ML-powered product features. Gemini's generative AI features assist us with customer technical support inquiries.",
+   "from": "list",
+   "quote": "Google LLC (Google Cloud Vertex AI, Google Gemini Enterprise) Vertex AI provides cloud-based services for developing and deploying AI models in support of Tenable's AI/ML-powered product features. Gemini's generative AI features assist us with customer technical support inquiries. For Gemini, any Personal Data captured in case data provided by the customer for technical support purposes.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, LLC (Amazon Bedrock)",
+   "catalog": "aws",
+   "purpose": "Amazon Bedrock provides cloud-based services for developing and deploying AI models in support of Tenable's AI/ML-powered product features. Its generative AI features also assist us with customer technical support inquiries.",
+   "from": "list",
+   "quote": "Amazon Web Services, LLC (Amazon Bedrock) Amazon Bedrock provides cloud-based services for developing and deploying AI models in support of Tenable's AI/ML-powered product features. Its generative AI features also assist us with customer technical support inquiries. Any Personal Data that customer includes in prompts when using our Products' generative AI features or that is captured in case data",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc. (Salesforce Einstein)",
+   "catalog": "salesforce",
+   "purpose": "Einstein's generative AI features assist us with customer technical support inquiries.",
+   "from": "list",
+   "quote": "Salesforce, Inc. (Salesforce Einstein) Einstein's generative AI features assist us with customer technical support inquiries. Any Personal Data captured in case data provided by the customer for technical support purposes.",
+   "source": 1
+  },
+  {
+   "name": "SearchUnify",
+   "purpose": "SearchUnify's generative AI features assist us with customer technical support inquiries.",
+   "from": "list",
+   "quote": "SearchUnify SearchUnify's generative AI features assist us with customer technical support inquiries. Any Personal Data captured in case data provided by the customer for technical support purposes.",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC (Slack AI)",
+   "catalog": "slack",
+   "purpose": "Slack AI's generative AI features assist us with customer technical support inquiries.",
+   "from": "list",
+   "quote": "Slack Technologies, LLC (Slack AI) Slack AI's generative AI features assist us with customer technical support inquiries. Any Personal Data captured in case data provided by the customer for technical support purposes.",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC (Claude)",
+   "catalog": "anthropic",
+   "purpose": "Claude provides cloud-based services for developing and deploying AI models in support of Tenable's AI/ML-powered product features. Its generative AI features also assist us with customer technical support inquiries.",
+   "from": "list",
+   "quote": "Anthropic PBC (Claude) Claude provides cloud-based services for developing and deploying AI models in support of Tenable's AI/ML-powered product features. Its generative AI features also assist us with customer technical support inquiries. Any Personal Data that customer includes in prompts when using our Products' generative AI features or that is captured in case data provided by the customer",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "turso",
+ "domain": "turso.tech",
+ "sources": [
+  {
+   "url": "https://turso.tech/",
+   "read": "2026-12-21",
+   "sha256": "1382b9be4455fd21948a2a45a84d3a8c978c42d47e4d4f606a2440f74ad99d91",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Turso is the SQLite-based database architecture for millions of databases. Spin up a database for every user, agent, and tenant, with embedded replication, per-database encryption, and economics that scale with you.",
+  "quote": "Turso is the SQLite-based database architecture for millions of databases. Spin up a database for every user, agent, and tenant, with embedded replication, per-database encryption, and economics that scale with you.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://turso.tech/",
+   "https://turso.tech/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://turso.tech/",
+   "https://turso.tech/llms.txt",
+   "https://turso.tech/dpa",
+   "https://turso.tech/privacy-policy",
+   "https://trust.turso.tech/",
+   "https://turso.tech/about",
+   "https://turso.tech/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.turso.tech/"
+ }
+}

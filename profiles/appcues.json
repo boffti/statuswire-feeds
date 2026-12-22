@@ -1,0 +1,45 @@
+{
+ "id": "appcues",
+ "domain": "appcues.com",
+ "sources": [
+  {
+   "url": "https://www.appcues.com/",
+   "read": "2026-12-21",
+   "sha256": "ac5fd462c2038baab86532017ea4ca4d4dd768ca6069255f4ace888e35cb2601",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Appcues is an AI-powered customer engagement platform that triggers in-app, email, and push experiences right when users are paying attention.",
+  "quote": "Appcues is an AI-powered customer engagement platform that triggers in-app, email, and push experiences right when users are paying attention.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appcues.com/",
+   "https://www.appcues.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appcues.com/",
+   "https://www.appcues.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://appcues.com/",
+   "https://www.appcues.com/llms.txt",
+   "https://www.appcues.com/privacy",
+   "https://trust.appcues.com/",
+   "https://www.appcues.com/company",
+   "https://www.appcues.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.appcues.com/"
+ }
+}

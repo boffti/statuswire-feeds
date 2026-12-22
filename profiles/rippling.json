@@ -1,0 +1,47 @@
+{
+ "id": "rippling",
+ "domain": "rippling.com",
+ "sources": [
+  {
+   "url": "https://www.rippling.com/",
+   "read": "2026-12-21",
+   "sha256": "ccaa7368eed9bfb76e71c66abed43526d83a02501e81ee8983538887eefe45ca",
+   "how": "home"
+  },
+  {
+   "url": "https://www.rippling.com/trust/security",
+   "read": "2026-12-21",
+   "sha256": "6a57092de5fc8eab0a8a5deda9c5d186113707dc47ccb6c928dd9e8825db22e0",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Rippling eliminates the friction from running a business, combining HR, IT, and Finance apps on a unified data platform.",
+  "quote": "Rippling eliminates the friction from running a business, combining HR, IT, and Finance apps on a unified data platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rippling.com/",
+   "https://www.rippling.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rippling.com/",
+   "https://www.rippling.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Data and infrastructure security We're built to secure your most sensitive data Secure infrastructure provider All data is housed in physically secure, US-based AWS data centers across multiple availability zones.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

@@ -1,0 +1,250 @@
+{
+ "id": "calcom",
+ "domain": "cal.com",
+ "sources": [
+  {
+   "url": "https://cal.com/",
+   "read": "2026-12-21",
+   "sha256": "79578062964ad877610e7588c6e2c9c58b31f2effefe76c0b170429d71a7022d",
+   "how": "home"
+  },
+  {
+   "url": "https://trust.cal.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "93666f08cca535693d513a0d133addcdee2141e37c70776d0d86edb533a21153",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The highest-rated scheduling system that helps you grow your business and better find time.",
+  "quote": "The highest-rated scheduling system that helps you grow your business and better find time.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The highest-rated scheduling system that helps you grow your business and better find time.",
+  "quote": "The highest-rated scheduling system that helps you grow your business and better find time.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Database, object storage for uploads and Cal Video recordings, backups Data: All product data: account, booking, billing and support records; uploaded images and media; Cal Video recordings and transcripts",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services Amazon Web Services, Inc. 410 Terry Avenue North, Seattle, WA 98109-5210, United States https://pages.awscloud.com/DSAR_RTF.html?Languages=English Database, object storage for uploads and Cal Video recordings, backups Data: All product data: account, booking, billing and support records; uploaded images and media; Cal Video recordings and transcripts United States View list",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "DNS, CDN, bot protection (Turnstile), WAF; R2 storage for uploads, avatars and cal.video recordings; email routing metadata; may be used as an alternative email transport; Live Cal Video Data: Uploaded images and media; call recordings and transcripts (configuration-dependent); when used for email: sender/recipient names and addresses, subject and body, calendar invite details, live audio, video, screen share, chat and participant names of Cal Video calls; meeting, session and participant records kept by Cloudflare",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Cloudflare, Inc. 101 Townsend St, San Francisco, CA 94107, United States dpo@cloudflare.com DNS, CDN, bot protection (Turnstile), WAF; R2 storage for uploads, avatars and cal.video recordings; email routing metadata; may be used as an alternative email transport; Live Cal Video Data: Uploaded images and media; call recordings and transcripts (configuration-dependent); when used for",
+   "source": 1
+  },
+  {
+   "name": "Vercel Vercel Inc.",
+   "catalog": "vercel",
+   "purpose": "Hosting and CDN for the app and website; runtime logs (request paths, IPs, hashed identifiers) and BotID bot detection Data: IP addresses, request metadata, and any personal data contained in requests/responses in transit",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vercel Vercel Inc. 440 N Barranca Ave #4133, Covina, CA 91723, United States privacy@vercel.com Hosting and CDN for the app and website; runtime logs (request paths, IPs, hashed identifiers) and BotID bot detection Data: IP addresses, request metadata, and any personal data contained in requests/responses in transit United States View list",
+   "source": 1
+  },
+  {
+   "name": "SendGrid (Twilio) Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Service emails sent by Cal.com staff: changelog, policy and legal notices, subprocessor notices Data: Account-owner name and email; delivery and open logs",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid (Twilio) Twilio Inc. 101 Spear Street, 5th Floor, San Francisco, CA 94105, United States privacy@twilio.com Service emails sent by Cal.com staff: changelog, policy and legal notices, subprocessor notices Data: Account-owner name and email; delivery and open logs United States View list",
+   "source": 1
+  },
+  {
+   "name": "Twilio Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "SMS and WhatsApp reminders, phone verification, phone number lookup Data: Phone numbers, message contents, verification codes",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Twilio Inc. 101 Spear Street, 5th Floor, San Francisco, CA 94105, United States privacy@twilio.com SMS and WhatsApp reminders, phone verification, phone number lookup Data: Phone numbers, message contents, verification codes United States View list",
+   "source": 1
+  },
+  {
+   "name": "Intercom Intercom, Inc.",
+   "catalog": "intercom",
+   "purpose": "Support chat and support tickets Data: Name, email, account ID, plan, signup date, org and usage counts, contents of support conversations",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom Intercom, Inc. 55 2nd Street, 4th Floor, San Francisco, CA 94105, United States https://preferences.intercom.com/privacy Support chat and support tickets Data: Name, email, account ID, plan, signup date, org and usage counts, contents of support conversations United States View list",
+   "source": 1
+  },
+  {
+   "name": "Daily.co Daily, Co.",
+   "catalog": "daily",
+   "purpose": "Cal Video: video calls, recordings, transcripts Data: Meeting and participant data, audio and video of recorded calls, transcripts",
+   "location": "United States",
+   "from": "list",
+   "quote": "Daily.co Daily, Co. 548 Market St., Suite 39113, San Francisco, CA 94104-5401, United States help@daily.co Cal Video: video calls, recordings, transcripts Data: Meeting and participant data, audio and video of recorded calls, transcripts United States View list",
+   "source": 1
+  },
+  {
+   "name": "Slack Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Internal support and incident communication; booking notifications to users who connect the Cal.com Slack bot Data: Customer details pasted into support/alert channels",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Slack Technologies, LLC 50 Fremont Street, San Francisco, CA 94105, United States privacy@slack.com Internal support and incident communication; booking notifications to users who connect the Cal.com Slack bot Data: Customer details pasted into support/alert channels United States View list",
+   "source": 1
+  },
+  {
+   "name": "Stripe Stripe, LLC",
+   "catalog": "stripe",
+   "purpose": "Subscriptions, checkout, invoices, and customer-collected booking payments Data: Email, billing name and address, card details entered on Stripe's own checkout (PCI-DSS certified; card numbers never reach Cal.com servers), subscription metadata",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Stripe, LLC 354 Oyster Point Boulevard, South San Francisco, CA 94080, United States privacy@stripe.com Subscriptions, checkout, invoices, and customer-collected booking payments Data: Email, billing name and address, card details entered on Stripe's own checkout (PCI-DSS certified; card numbers never reach Cal.com servers), subscription metadata United States View list",
+   "source": 1
+  },
+  {
+   "name": "OpenAI OpenAI OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "AI meeting notes (transcript summaries), calendar AI agent (fallback model), event cover-image generation Data: Transcript text (may include names and meeting content); no meeting titles, dates, attendee records, or links. Zero Data Retention agreed with OpenAI; no model training on customer data.",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI OpenAI OpCo, LLC 1455 Third Street, San Francisco, CA 94158, United States privacy@openai.com AI meeting notes (transcript summaries), calendar AI agent (fallback model), event cover-image generation Data: Transcript text (may include names and meeting content); no meeting titles, dates, attendee records, or links. Zero Data Retention agreed with OpenAI; no model training on customer data.",
+   "source": 1
+  },
+  {
+   "name": "Anthropic Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Calendar AI agent and in-product assistants (opt-in) Data: Event titles, times, attendee names/emails and your instructions; API logs kept up to 30 days; no model training on customer data",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic Anthropic, PBC 548 Market Street, PMB 90375, San Francisco, CA 94104, United States legal@anthropic.com Calendar AI agent and in-product assistants (opt-in) Data: Event titles, times, attendee names/emails and your instructions; API logs kept up to 30 days; no model training on customer data United States View list",
+   "source": 1
+  },
+  {
+   "name": "Retell AI Retell AI, Inc.",
+   "catalog": "retellai",
+   "purpose": "Cal.ai phone agents that place or take calls (opt-in AI feature) Data: Phone numbers; guest name, email and company where configured; call audio and conversation content. No model training on customer data.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Retell AI Retell AI, Inc. 540 Price Ave, Redwood City, CA 94063, United States support@retellai.com Cal.ai phone agents that place or take calls (opt-in AI feature) Data: Phone numbers; guest name, email and company where configured; call audio and conversation content. No model training on customer data. United States View list",
+   "source": 1
+  },
+  {
+   "name": "ElevenLabs Eleven Labs Inc.",
+   "catalog": "elevenlabs",
+   "purpose": "Speech-to-text for Cal Video live captions, transcripts of recorded Cal Video calls and Cal Notes; spoken Cal Notes briefings. Only after the account approves ElevenLabs. Data: Meeting audio of call participants, live or recorded; for Cal Notes, attendee names, meeting-title words and custom vocabulary (dictionary entries) used as recognition hints; resulting caption and transcript text; briefing text",
+   "location": "United States",
+   "from": "list",
+   "quote": "ElevenLabs Eleven Labs Inc. 169 Madison Ave #2484, New York, NY 10016, United States privacy@elevenlabs.io Speech-to-text for Cal Video live captions, transcripts of recorded Cal Video calls and Cal Notes; spoken Cal Notes briefings. Only after the account approves ElevenLabs. Data: Meeting audio of call participants, live or recorded; for Cal Notes, attendee names, meeting-title words and custom",
+   "source": 1
+  },
+  {
+   "name": "PostHog PostHog Inc.",
+   "catalog": "posthog",
+   "purpose": "Product analytics Data: IP and request metadata; events keyed to an opaque ID (no raw database IDs, emails, slugs, names or booking answers); GeoIP disabled, proxy strips forwarded IPs; outside allowlisted regions events attributed to organization, not person",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog PostHog Inc. 2261 Market Street #4008, San Francisco, CA 94114, United States privacy@posthog.com Product analytics Data: IP and request metadata; events keyed to an opaque ID (no raw database IDs, emails, slugs, names or booking answers); GeoIP disabled, proxy strips forwarded IPs; outside allowlisted regions events attributed to organization, not person United States View list",
+   "source": 1
+  },
+  {
+   "name": "Sentry Functional Software, Inc. d/b/a Sentry",
+   "catalog": "sentry",
+   "purpose": "Error monitoring and performance metrics Data: Internal user and organization IDs, error messages and stack traces, request URL, browser and OS type (no names, email addresses or IP addresses)",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sentry Functional Software, Inc. d/b/a Sentry 45 Fremont Street, 8th Floor, San Francisco, CA 94105, United States compliance@sentry.io Error monitoring and performance metrics Data: Internal user and organization IDs, error messages and stack traces, request URL, browser and OS type (no names, email addresses or IP addresses) United States View list",
+   "source": 1
+  },
+  {
+   "name": "Whop Whop, Inc.",
+   "purpose": "Cal Payments checkout for paid bookings and host payouts Data: Booker name, email, billing address, card details entered on Whop's checkout; host payout/KYC data",
+   "location": "United States",
+   "from": "list",
+   "quote": "Whop Whop, Inc. 300 Kent Ave #401, Brooklyn, NY 11249, United States support@whop.com Cal Payments checkout for paid bookings and host payouts Data: Booker name, email, billing address, card details entered on Whop's checkout; host payout/KYC data United States —",
+   "source": 1
+  },
+  {
+   "name": "Postmark (ActiveCampaign) AC PM, LLC",
+   "catalog": "activecampaign",
+   "purpose": "Automated transactional email: confirmations, reminders, calendar invites, inbound replies Data: Sender/recipient names and addresses, subject and body, invite details; content kept ~45 days",
+   "location": "United States",
+   "from": "list",
+   "quote": "Postmark (ActiveCampaign) AC PM, LLC 1 N Dearborn Street, Suite 500, Chicago, IL 60602, United States privacy@activecampaign.com Automated transactional email: confirmations, reminders, calendar invites, inbound replies Data: Sender/recipient names and addresses, subject and body, invite details; content kept ~45 days United States View list",
+   "source": 1
+  },
+  {
+   "name": "Trigger.dev API Hero Ltd trading as Trigger.dev",
+   "catalog": "triggerdev",
+   "purpose": "Background jobs (booking emails, webhooks, AI jobs) Data: Booking/user IDs; for some jobs attendee names, emails and booking details; run logs ~30 days",
+   "location": "United Kingdom / United States",
+   "from": "list",
+   "quote": "Trigger.dev API Hero Ltd trading as Trigger.dev 3rd Floor, 1 Ashley Road, Altrincham, Cheshire, WA14 2DT, United Kingdom privacy@trigger.dev Background jobs (booking emails, webhooks, AI jobs) Data: Booking/user IDs; for some jobs attendee names, emails and booking details; run logs ~30 days United Kingdom / United States View list",
+   "source": 1
+  },
+  {
+   "name": "Upstash Upstash, Inc.",
+   "catalog": "upstash",
+   "purpose": "Caching and rate limiting Data: Cached calendar free/busy slots, rate-limit counters keyed by IP or user ID; no names or emails; short TTL",
+   "location": "United States",
+   "from": "list",
+   "quote": "Upstash Upstash, Inc. 6202 Via De Adrianna, San Jose, CA 95120, United States privacy@upstash.com Caching and rate limiting Data: Cached calendar free/busy slots, rate-limit counters keyed by IP or user ID; no names or emails; short TTL United States View list",
+   "source": 1
+  },
+  {
+   "name": "Google Places Google LLC",
+   "purpose": "Address autocomplete Data: Partial address strings typed into location fields; no requester identity sent",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Places Google LLC 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States https://support.google.com/cloud/contact/dpo Address autocomplete Data: Partial address strings typed into location fields; no requester identity sent United States View list",
+   "source": 1
+  },
+  {
+   "name": "Mapbox Mapbox, Inc.",
+   "catalog": "mapbox",
+   "purpose": "Geocoding and static maps for event venues Data: Venue addresses; no requester identity",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mapbox Mapbox, Inc. 1233 20th St NW, Suite 450, Washington, DC 20036, United States privacy@mapbox.com Geocoding and static maps for event venues Data: Venue addresses; no requester identity United States View list",
+   "source": 1
+  },
+  {
+   "name": "AvatarAPI Infinite Loop Development Ltd",
+   "purpose": "Profile-photo lookup at signup Data: Your email address",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "AvatarAPI Infinite Loop Development Ltd Ballyliffen, Clonmany, Co. Donegal, Ireland, F93 V56N info@infiniteloop.ie Profile-photo lookup at signup Data: Your email address Ireland —",
+   "source": 1
+  },
+  {
+   "name": "Browser Use Browser Use Inc.",
+   "purpose": "Automated phishing checks of links in bookings and public profiles Data: URLs (may contain names/usernames), page screenshots during the scan",
+   "location": "United States",
+   "from": "list",
+   "quote": "Browser Use Browser Use Inc. 655 Marina Boulevard, 11th Floor, San Francisco, CA 94123, United States privacy@browser-use.com Automated phishing checks of links in bookings and public profiles Data: URLs (may contain names/usernames), page screenshots during the scan United States View list",
+   "source": 1
+  },
+  {
+   "name": "Dub (SMS short links) Dub Technologies, Inc.",
+   "catalog": "dub",
+   "purpose": "Short links in SMS reminders Data: Click events incl. IP address",
+   "location": "United States",
+   "from": "list",
+   "quote": "Dub (SMS short links) Dub Technologies, Inc. 2261 Market Street STE 5906, San Francisco, CA 94114, United States support@dub.co Short links in SMS reminders Data: Click events incl. IP address United States View list",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://trust.cal.com/subprocessors"
+ }
+}

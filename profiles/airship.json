@@ -1,0 +1,264 @@
+{
+ "id": "airship",
+ "domain": "airship.com",
+ "sources": [
+  {
+   "url": "https://www.airship.com/",
+   "read": "2026-12-21",
+   "sha256": "0db574150824790d1cf6bf66ac498bc8351f5089f6064df764cdd861ad2ec26f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.airship.com/legal/subprocessors/",
+   "read": "2026-12-21",
+   "sha256": "a1d4e6797acb85ecc56bda6e7326a06b1bda4cfd3eed9a9547b770d41607dfa5",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Airship is the only mobile-first customer experience platform that delivers measurable results through AI-powered, unified cross-channel experiences.",
+  "quote": "Airship is the only mobile-first customer experience platform that delivers measurable results through AI-powered, unified cross-channel experiences.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airship.com/",
+   "https://www.airship.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://airship.com/",
+   "https://www.airship.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Inc.",
+   "purpose": "Google Cloud Platform: Third party cloud hosting and backup for the US instance of the Airship Service; CDN ; Cloud Security; AI models used for Airship Service AI Functions",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Inc. Google Cloud Platform: Third party cloud hosting and backup for the US instance of the Airship Service; CDN ; Cloud Security; AI models used for Airship Service AI Functions USA https://cloud.google.com/terms/data-processing-terms https://cloud.google.com/terms/subprocessors EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services: Integration service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Amazon Web Services: Integration service USA https://aws.amazon.com/compliance/data-privacy/ https://aws.amazon.com/compliance/gdpr-center/ https://aws.amazon.com/compliance/amazon-information-requests/ https://aws.amazon.com/compliance/data-protection/ EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Okta, Inc.",
+   "purpose": "Login; Authentication; Multi-Factor Authentication (if utilized by Customer)",
+   "location": "USA (based on the Cloud instance Customer selects)",
+   "from": "list",
+   "quote": "Okta, Inc. Login; Authentication; Multi-Factor Authentication (if utilized by Customer) USA (based on the Cloud instance Customer selects) https://www.okta.com/sites/default/files/2021-12/okta-security-privacy-documentation.pdf EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Technical Support Platform Provider",
+   "location": "USA with Binding Corporate Rules in place",
+   "from": "list",
+   "quote": "Zendesk, Inc. Technical Support Platform Provider USA with Binding Corporate Rules in place https://support.zendesk.com/hc/en-us/articles/360022185294 https://www.zendesk.com/company/privacy-and-data-protection/ https://www.zendesk.com/product/zendesk-security/#anchor-compliance EU Standard Contractual Clauses and Binding Corporate Rules",
+   "source": 1
+  },
+  {
+   "name": "GPC USA, Inc.",
+   "purpose": "Support Services Provider",
+   "location": "USA and the Philippines",
+   "from": "list",
+   "quote": "GPC USA, Inc. Support Services Provider USA and the Philippines EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Svitla Systems, Inc.",
+   "purpose": "Support and Engineering Services Provider",
+   "location": "USA, and Argentina, Albania, Mexico, Ukraine",
+   "from": "list",
+   "quote": "Svitla Systems, Inc. Support and Engineering Services Provider USA, and Argentina, Albania, Mexico, Ukraine EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Shoreline Labs, Inc. (D/B/A Nightfall AI)",
+   "purpose": "Data Loss Prevention Provider",
+   "location": "USA (with the EU Standard Contractual Clauses in place)",
+   "from": "list",
+   "quote": "Shoreline Labs, Inc. (D/B/A Nightfall AI) Data Loss Prevention Provider USA (with the EU Standard Contractual Clauses in place) EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Message Systems, Inc. d/b/a SparkPost",
+   "purpose": "Email delivery provider",
+   "location": "USA (based the Cloud instance Customer selects)",
+   "from": "list",
+   "quote": "Message Systems, Inc. d/b/a SparkPost Email delivery provider USA (based the Cloud instance Customer selects) https://www.sparkpost.com/policies/security/ https://www.sparkpost.com/policies/subprocessors EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "SendGrid (Twilio, Inc.)",
+   "catalog": "twilio",
+   "purpose": "Email delivery provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "SendGrid (Twilio, Inc.) Email delivery provider USA https://www.twilio.com/en-us/legal/security-overview https://sendgrid.com/en-us/policies/security https://www.twilio.com/en-us/legal/sub-processors EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Sinch, previously CLX Communications, Inc.",
+   "catalog": "sinch",
+   "purpose": "SMS/MMS delivery provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sinch, previously CLX Communications, Inc. SMS/MMS delivery provider USA https://www.sinch.com/data-protection-agreement/ https://www.sinch.com/data-protection-agreement/sub-processors/ EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "SMS/MMS delivery provider",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio, Inc. SMS/MMS delivery provider USA https://www.twilio.com/en-us/legal/security-overview https://www.twilio.com/en-us/legal/sub-processors N/A USA only service",
+   "source": 1
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Google Cloud Platform: Third party cloud hosting and backup for the EU instance of the Airship Service; CDN; Cloud Security; AI models used for Airship Service AI Functions",
+   "location": "Brussels Belgium; Frankfurt DE",
+   "from": "list",
+   "quote": "Google Inc. Google Cloud Platform: Third party cloud hosting and backup for the EU instance of the Airship Service; CDN; Cloud Security; AI models used for Airship Service AI Functions Brussels Belgium; Frankfurt DE https://cloud.google.com/terms/data-processing-terms https://cloud.google.com/terms/subprocessors N/A",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Amazon Web Services: Integration service",
+   "location": "Brussels Belgium; Frankfurt DE",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Amazon Web Services: Integration service Brussels Belgium; Frankfurt DE https://aws.amazon.com/compliance/data-privacy/ https://aws.amazon.com/compliance/gdpr-center/ https://aws.amazon.com/compliance/amazon-information-requests/ https://aws.amazon.com/compliance/data-protection/ N/A",
+   "source": 1
+  },
+  {
+   "name": "Okta, Inc.",
+   "purpose": "Login; Authentication; Multi-Factor Authentication (if utilized by Customer)",
+   "location": "EU (based on the Cloud instance Customer selects)",
+   "from": "list",
+   "quote": "Okta, Inc. Login; Authentication; Multi-Factor Authentication (if utilized by Customer) EU (based on the Cloud instance Customer selects) https://www.okta.com/sites/default/files/2021-12/okta-security-privacy-documentation.pdf EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Message Systems, Inc. d/b/a SparkPost",
+   "purpose": "Email delivery provider",
+   "location": "Ireland (based on the Cloud instance Customer selects)",
+   "from": "list",
+   "quote": "Message Systems, Inc. d/b/a SparkPost Email delivery provider Ireland (based on the Cloud instance Customer selects) https://www.sparkpost.com/policies/security/ https://www.sparkpost.com/policies/subprocessors EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "SendGrid (Twilio, Inc.)",
+   "catalog": "twilio",
+   "purpose": "Email delivery provider",
+   "location": "EU (based on the Cloud instance Customer selects)",
+   "from": "list",
+   "quote": "SendGrid (Twilio, Inc.) Email delivery provider EU (based on the Cloud instance Customer selects) https://www.twilio.com/en-us/legal/security-overview https://sendgrid.com/en-us/policies/security https://www.twilio.com/en-us/legal/sub-processors EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Sinch, previously CLX Communications, Inc.",
+   "catalog": "sinch",
+   "purpose": "SMS/MMS delivery provider",
+   "location": "EU (based depending on the which Cloud instance Customer selects)",
+   "from": "list",
+   "quote": "Sinch, previously CLX Communications, Inc. SMS/MMS delivery provider EU (based depending on the which Cloud instance Customer selects) https://www.sinch.com/data-protection-agreement/ https://www.sinch.com/data-protection-agreement/sub-processors/ EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Google Cloud Platform: Third party cloud hosting and backup for the US instance of the Apptimize Service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Inc. Google Cloud Platform: Third party cloud hosting and backup for the US instance of the Apptimize Service USA https://cloud.google.com/terms/data-processing-terms https://cloud.google.com/terms/subprocessors EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Google Cloud Platform: Third party cloud hosting and backup for the EU instance of the Airship Service",
+   "location": "Brussels Belgium; Frankfurt DE",
+   "from": "list",
+   "quote": "Google Inc. Google Cloud Platform: Third party cloud hosting and backup for the EU instance of the Airship Service Brussels Belgium; Frankfurt DE https://cloud.google.com/terms/data-processing-terms https://cloud.google.com/terms/subprocessors N/A",
+   "source": 1
+  },
+  {
+   "name": "Zendesk, Inc.",
+   "purpose": "Technical Support Platform Provider",
+   "location": "USA with Binding Corporate Rules in place",
+   "from": "list",
+   "quote": "Zendesk, Inc. Technical Support Platform Provider USA with Binding Corporate Rules in place https://support.zendesk.com/hc/en-us/articles/360022185294 https://www.zendesk.com/company/privacy-and-data-protection/ https://www.zendesk.com/product/zendesk-security/#anchor-compliance EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Sentry, registered under Functional Software, Inc.",
+   "catalog": "sentry",
+   "purpose": "Error tracking and logging for Apptimize Service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sentry, registered under Functional Software, Inc. Error tracking and logging for Apptimize Service USA https://sentry.io/security/ EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Platform and system performance for Apptimize Service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog, Inc. Platform and system performance for Apptimize Service USA https://www.datadoghq.com/security/ EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Periscope, Inc.",
+   "purpose": "Business Intelligence",
+   "location": "USA",
+   "from": "list",
+   "quote": "Periscope, Inc. Business Intelligence USA https://www.periscopedata.com/security EU Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Urban Airship UK Ltd",
+   "location": "United Kingdom",
+   "from": "list",
+   "quote": "Urban Airship UK Ltd United Kingdom",
+   "source": 1
+  },
+  {
+   "name": "Urban Airship Germany GmbH",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Urban Airship Germany GmbH Germany",
+   "source": 1
+  },
+  {
+   "name": "Urban Airship India Private, Ltd.",
+   "location": "India",
+   "from": "list",
+   "quote": "Urban Airship India Private, Ltd. India",
+   "source": 1
+  },
+  {
+   "name": "Apptimize LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "Apptimize LLC United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.airship.com/legal/trust-center/",
+  "subprocessors": "https://www.airship.com/legal/subprocessors/"
+ }
+}

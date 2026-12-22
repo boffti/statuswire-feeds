@@ -1,0 +1,43 @@
+{
+ "id": "humeai",
+ "domain": "hume.ai",
+ "sources": [
+  {
+   "url": "https://www.hume.ai/",
+   "read": "2026-12-21",
+   "sha256": "61ac3fac30bad1b689c30cd5b98232f2ab9bd3271d33c1aa84c564f6a67e6f39",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Hume AI helps frontier labs and enterprises build more emotionally intelligent voice AI through voice-native evaluation, human judgment, and evidence that guides improvement.",
+  "quote": "Hume AI helps frontier labs and enterprises build more emotionally intelligent voice AI through voice-native evaluation, human judgment, and evidence that guides improvement.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Hume AI helps frontier labs and enterprises build more emotionally intelligent voice AI through voice-native evaluation, human judgment, and evidence that guides improvement.",
+  "quote": "Hume AI helps frontier labs and enterprises build more emotionally intelligent voice AI through voice-native evaluation, human judgment, and evidence that guides improvement.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hume.ai/",
+   "https://www.hume.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hume.ai/",
+   "https://www.hume.ai/llms.txt",
+   "https://www.hume.ai/privacy-policy",
+   "https://trust.hume.ai/",
+   "https://www.hume.ai/about",
+   "https://www.hume.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.hume.ai/"
+ }
+}

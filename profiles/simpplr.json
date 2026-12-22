@@ -1,0 +1,49 @@
+{
+ "id": "simpplr",
+ "domain": "simpplr.com",
+ "sources": [
+  {
+   "url": "https://www.simpplr.com/",
+   "read": "2026-12-21",
+   "sha256": "b08e2ca1b5e7a72a0ef043cd23edd1c126bfd6042b151543bce36671671f9374",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Discover Simpplr the AI-powered intranet platform with specialized EX agents that helps employees stay informed, find what they need, get support, and move everyday needs forward.",
+  "quote": "Discover Simpplr the AI-powered intranet platform with specialized EX agents that helps employees stay informed, find what they need, get support, and move everyday needs forward.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Discover Simpplr the AI-powered intranet platform with specialized EX agents that helps employees stay informed, find what they need, get support, and move everyday needs forward.",
+  "quote": "Discover Simpplr the AI-powered intranet platform with specialized EX agents that helps employees stay informed, find what they need, get support, and move everyday needs forward.",
+  "source": 0
+ },
+ "kind": {
+  "value": "AI Intranet Platform",
+  "quote": "AI Intranet Platform",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://simpplr.com/",
+   "https://www.simpplr.com/llms.txt",
+   "https://www.simpplr.com/privacy/",
+   "https://www.simpplr.com/about/",
+   "https://www.simpplr.com/sitemap_index.xml",
+   "https://www.simpplr.com/page-sitemap.xml",
+   "https://www.simpplr.com/legal-sitemap.xml",
+   "https://www.simpplr.com/post-sitemap.xml",
+   "https://www.simpplr.com/newsroom-sitemap.xml",
+   "https://www.simpplr.com/podcast-sitemap.xml",
+   "https://www.simpplr.com/glossary-sitemap.xml",
+   "https://www.simpplr.com/event-sitemap.xml",
+   "https://www.simpplr.com/customer_story-sitemap.xml",
+   "https://www.simpplr.com/resource-sitemap.xml",
+   "https://www.simpplr.com/security_compliance-sitemap.xml",
+   "https://www.simpplr.com/industries-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,219 @@
+{
+ "id": "helpscout",
+ "domain": "helpscout.com",
+ "sources": [
+  {
+   "url": "https://www.helpscout.com/",
+   "read": "2026-12-21",
+   "sha256": "0a6a52366bce64b29f9e65a034d342ef9ec19a65aa6cdf07fc4847df9bc248f3",
+   "how": "home"
+  },
+  {
+   "url": "https://www.helpscout.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "b9e9abc06ec1239b10b9ca32602dfba52195bfb75b8f26377c4a9f8d1ffcd0bb",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.helpscout.com/company/legal/sub-processors/",
+   "read": "2026-12-21",
+   "sha256": "36142952e54bbed41e0f2d4645bc8063f9f56acdb33d7402d07968049ea84f15",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Help Scout delivers all the powerful, intuitive features you need to deliver exceptional support at a fraction of the cost of other customer service platforms.",
+  "quote": "Help Scout delivers all the powerful, intuitive features you need to deliver exceptional support at a fraction of the cost of other customer service platforms.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Help Scout is an AI-driven customer support platform for growing businesses.",
+  "quote": "Help Scout is an AI-driven customer support platform for growing businesses.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://helpscout.com/",
+   "https://www.helpscout.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure hosting",
+   "location": "USA",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud infrastructure hosting USA",
+   "source": 2
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "Machine learning",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic PBC Machine learning USA",
+   "source": 2
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "SAML SSO",
+   "location": "USA",
+   "from": "list",
+   "quote": "Auth0 SAML SSO USA",
+   "source": 2
+  },
+  {
+   "name": "Census",
+   "purpose": "Business analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Census Business analytics USA",
+   "source": 2
+  },
+  {
+   "name": "Clearbit",
+   "catalog": "clearbit",
+   "purpose": "Customer intelligence",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clearbit Customer intelligence USA",
+   "source": 2
+  },
+  {
+   "name": "Clickhouse Cloud",
+   "catalog": "clickhouse",
+   "purpose": "Real-time analytical database",
+   "location": "USA",
+   "from": "list",
+   "quote": "Clickhouse Cloud Real-time analytical database USA",
+   "source": 2
+  },
+  {
+   "name": "Confluent",
+   "catalog": "confluent",
+   "purpose": "Message broker",
+   "location": "USA",
+   "from": "list",
+   "quote": "Confluent Message broker USA",
+   "source": 2
+  },
+  {
+   "name": "dbt Cloud",
+   "catalog": "dbtcloud",
+   "purpose": "Business analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "dbt Cloud Business analytics USA",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Log management and observability",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog Log management and observability USA",
+   "source": 2
+  },
+  {
+   "name": "E-hawk",
+   "purpose": "Spam prevention",
+   "location": "USA",
+   "from": "list",
+   "quote": "E-hawk Spam prevention USA",
+   "source": 2
+  },
+  {
+   "name": "Elastic Cloud",
+   "catalog": "elastic",
+   "purpose": "Data processing enhancing",
+   "location": "USA",
+   "from": "list",
+   "quote": "Elastic Cloud Data processing enhancing USA",
+   "source": 2
+  },
+  {
+   "name": "Freeplay",
+   "purpose": "AI quality control",
+   "location": "USA",
+   "from": "list",
+   "quote": "Freeplay AI quality control USA",
+   "source": 2
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Business analytics, Machine Learning, etc.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google LLC Business analytics, Machine Learning, etc. USA",
+   "source": 2
+  },
+  {
+   "name": "Looker",
+   "purpose": "Business analytics",
+   "location": "USA",
+   "from": "list",
+   "quote": "Looker Business analytics USA",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Machine learning",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI Machine learning USA",
+   "source": 2
+  },
+  {
+   "name": "Pinecone",
+   "catalog": "pinecone",
+   "purpose": "Vector data store",
+   "location": "UK",
+   "from": "list",
+   "quote": "Pinecone Vector data store UK",
+   "source": 2
+  },
+  {
+   "name": "Pusher.io",
+   "catalog": "pusher",
+   "purpose": "Real-time services",
+   "location": "UK",
+   "from": "list",
+   "quote": "Pusher.io Real-time services UK",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Two-factor authentication",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Two-factor authentication USA",
+   "source": 2
+  },
+  {
+   "name": "Unify",
+   "purpose": "Sales automated outreach",
+   "location": "USA",
+   "from": "list",
+   "quote": "Unify Sales automated outreach USA",
+   "source": 2
+  },
+  {
+   "name": "Vitally",
+   "purpose": "Customer success",
+   "location": "USA",
+   "from": "list",
+   "quote": "Vitally Customer success USA",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.helpscout.com/company/legal/sub-processors/"
+ }
+}

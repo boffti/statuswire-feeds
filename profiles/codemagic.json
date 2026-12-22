@@ -1,0 +1,42 @@
+{
+ "id": "codemagic",
+ "domain": "codemagic.io",
+ "sources": [
+  {
+   "url": "https://codemagic.io/start/",
+   "read": "2026-12-21",
+   "sha256": "6ec948ae3d9f283a2b5367bc0c511a2bfbbe4c3015885ac4b79ff2ab65f7df7f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Boost your mobile app development with continuous integration and delivery. Replace manual intervention and build, test and deliver mobile apps 20% faster with CI/CD for mobile",
+  "quote": "Boost your mobile app development with continuous integration and delivery. Replace manual intervention and build, test and deliver mobile apps 20% faster with CI/CD for mobile",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codemagic.io/",
+   "https://codemagic.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codemagic.io/",
+   "https://codemagic.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codemagic.io/",
+   "https://codemagic.io/llms.txt",
+   "https://codemagic.io/privacy-policy",
+   "https://codemagic.io/about-us",
+   "https://codemagic.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

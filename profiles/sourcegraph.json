@@ -1,0 +1,43 @@
+{
+ "id": "sourcegraph",
+ "domain": "sourcegraph.com",
+ "sources": [
+  {
+   "url": "https://sourcegraph.com/",
+   "read": "2026-12-21",
+   "sha256": "b479b9d92f9a23c80ad17a078b4ec508c2d4a145f7d6e92553c891b75909270d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Give humans and agents complete context to move faster, ship accurate AI-generated code, and execute change with confidence across the world's largest, most complex codebases.",
+  "quote": "Give humans and agents complete context to move faster, ship accurate AI-generated code, and execute change with confidence across the world's largest, most complex codebases.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sourcegraph.com/",
+   "https://sourcegraph.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sourcegraph.com/",
+   "https://sourcegraph.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://sourcegraph.com/",
+   "https://sourcegraph.com/llms.txt",
+   "https://sourcegraph.com/terms/privacy",
+   "https://sourcegraph.com/terms/subprocessors",
+   "https://sourcegraph.com/solutions/security",
+   "https://sourcegraph.com/about"
+  ]
+ },
+ "lists": {}
+}

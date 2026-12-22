@@ -1,0 +1,230 @@
+{
+ "id": "synthesia",
+ "domain": "synthesia.io",
+ "sources": [
+  {
+   "url": "https://www.synthesia.io/",
+   "read": "2026-12-21",
+   "sha256": "34beca5bae53f6ed9db8d3a937fbf257352948a2b7a9f7207819c94e7af704d1",
+   "how": "home"
+  },
+  {
+   "url": "https://www.synthesia.io/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "42b2e591b4891432f781ab94f35f8d3b44116779006537a395f7215f7eb1bf2a",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Official Synthesia site. The AI video platform trusted by 90%+ of the Fortune 100 to communicate, train, and upskill teams in 140+ languages.",
+  "quote": "Official Synthesia site. The AI video platform trusted by 90%+ of the Fortune 100 to communicate, train, and upskill teams in 140+ languages.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The AI video platform trusted by 90%+ of the Fortune 100 to communicate, train, and upskill teams in 140+ languages.",
+  "quote": "The AI video platform trusted by 90%+ of the Fortune 100 to communicate, train, and upskill teams in 140+ languages.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://synthesia.io/",
+   "https://www.synthesia.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "1. Name: Amazon Web Services EMEA SARL",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "from": "list",
+   "quote": "2. Name: MongoDB Limited",
+   "source": 1
+  },
+  {
+   "name": "Mux",
+   "catalog": "mux",
+   "from": "list",
+   "quote": "3. Name: Mux Inc.",
+   "source": 1
+  },
+  {
+   "name": "StackOne Technologies Ltd",
+   "from": "list",
+   "quote": "4. Name: StackOne Technologies Ltd Address: 2 Communications Road, Newbury, Berkshire, England, RG19 6AB",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "from": "list",
+   "quote": "5. Name: Modal Labs, Inc.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "6. Name : ClickHouse, Inc.",
+   "source": 1
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "from": "list",
+   "quote": "7. Name: Baseten Labs, Inc.",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "1. Name: Google Cloud EMEA Limited",
+   "source": 1
+  },
+  {
+   "name": "IBM",
+   "from": "list",
+   "quote": "2. Name: IBM United Kingdom Limited",
+   "source": 1
+  },
+  {
+   "name": "CoeFont Co.",
+   "from": "list",
+   "quote": "3. Name: CoeFont Co.,Ltd.",
+   "source": 1
+  },
+  {
+   "name": "WellSaid Labs Inc.",
+   "from": "list",
+   "quote": "4. Name: WellSaid Labs Inc. Address: 2157 N Northlake Way, Ste 110, Seattle, WA, 98103-9184, United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Ireland Operations Limited",
+   "from": "list",
+   "quote": "5. Name: Microsoft Ireland Operations Limited Address: South County Business Park Leopardstown, Dublin 18, D18 P521, Ireland",
+   "source": 1
+  },
+  {
+   "name": "Eleven Labs Inc.",
+   "from": "list",
+   "quote": "6. Name: Eleven Labs Inc. Address: 169 Madison Ave #2484 New York, NY 10016, United States",
+   "source": 1
+  },
+  {
+   "name": "DeepL",
+   "catalog": "deepl",
+   "from": "list",
+   "quote": "7. Name: DeepL SE",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "8. Name: OpenAI OpCo, LLC",
+   "source": 1
+  },
+  {
+   "name": "Cinder Technologies, Inc.",
+   "from": "list",
+   "quote": "9. Name: Cinder Technologies, Inc. Address: 169 Madison Ave #2258, New York, NY 10016, United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "10. Name: Anthropic PBC",
+   "source": 1
+  },
+  {
+   "name": "Cartesia",
+   "catalog": "cartesia",
+   "from": "list",
+   "quote": "11. Name: Cartesia AI, inc.",
+   "source": 1
+  },
+  {
+   "name": "Exa Labs, Inc.",
+   "from": "list",
+   "quote": "12. Name: Exa Labs, Inc. Address: 430 Shotwell Street, San Francisco, CA 94110,United States",
+   "source": 1
+  },
+  {
+   "name": "Runway",
+   "catalog": "runway",
+   "from": "list",
+   "quote": "2. Name: Runway AI, Inc.",
+   "source": 1
+  },
+  {
+   "name": "Features & Labels, Inc.",
+   "from": "list",
+   "quote": "3. Name: Features & Labels, Inc. Address: 6020 Adeline St, Oakland, CA 94608, United States",
+   "source": 1
+  },
+  {
+   "name": "AssemblyAI",
+   "catalog": "assemblyai",
+   "from": "list",
+   "quote": "4. Name: AssemblyAI, Inc.",
+   "source": 1
+  },
+  {
+   "name": "LiveKit",
+   "catalog": "livekit",
+   "from": "list",
+   "quote": "5. Name: LiveKit Incorporated.",
+   "source": 1
+  },
+  {
+   "name": "ai-coustics GmbH",
+   "from": "list",
+   "quote": "6. Name: ai-coustics GmbH Address: Rosenthaler Str. 38/4, 10178 Berlin, Germany",
+   "source": 1
+  },
+  {
+   "name": "BFL GmbH",
+   "from": "list",
+   "quote": "7. Name: BFL GmbH Address: Bertoldstrasse 48, 79098 Freiburg im Breisgau, Germany",
+   "source": 1
+  },
+  {
+   "name": "BytePlus Pte. Ltd.",
+   "from": "list",
+   "quote": "8. Name: BytePlus Pte. Ltd. Address: 1 Raffles Quay, #26-10, Singapore 048583 Contact person's name, position and contact details: privacy@byteplus.com",
+   "source": 1
+  },
+  {
+   "name": "MachGen AI, Inc.",
+   "from": "list",
+   "quote": "9. Name: MachGen AI, Inc. Address: 5201 Great America Pkwy #320, Santa Clara, CA 95054, United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "1. Name: Intercom R&D Unlimited Company",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "2. Name: Datadog, Inc.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.synthesia.io/legal/subprocessors"
+ }
+}

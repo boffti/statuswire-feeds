@@ -1,0 +1,299 @@
+{
+ "id": "digitalocean",
+ "domain": "digitalocean.com",
+ "sources": [
+  {
+   "url": "https://www.digitalocean.com/",
+   "read": "2026-12-21",
+   "sha256": "bad6b6d8c7041d8801b4743329477b0ec4cde1bc4cc53d9319ce2e6856bed7a6",
+   "how": "home"
+  },
+  {
+   "url": "https://www.digitalocean.com/trust/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "2e9cf968939984f74388bbc870a53fe5a78c53a9b08cc633674610e6515d20d8",
+   "how": "manual"
+  }
+ ],
+ "does": {
+  "value": "Run AI products in production with a unified stack for agents, inference, and cloud—built for control, performance, and economics at scale.",
+  "quote": "Run AI products in production with a unified stack for agents, inference, and cloud—built for control, performance, and economics at scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://digitalocean.com/",
+   "https://www.digitalocean.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://digitalocean.com/",
+   "https://www.digitalocean.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "All DigitalOcean Services",
+   "location": "USA (WA)",
+   "from": "list",
+   "quote": "All DigitalOcean Services Amazon Web Services Server back-ups and other infrastructure services USA (WA)",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Cloudflare Platform Security Services USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Traversal",
+   "location": "USA (NY)",
+   "from": "list",
+   "quote": "Traversal Customer troubleshooting and support USA (NY)",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "All Cloudways Services",
+   "location": "USA (WA)",
+   "from": "list",
+   "quote": "All Cloudways Services Amazon Web Services Server back-ups and other infrastructure services USA (WA)",
+   "source": 1
+  },
+  {
+   "name": "BlogVault",
+   "location": "India (Bangalore)",
+   "from": "list",
+   "quote": "BlogVault Website Migration, Activity logs India (Bangalore)",
+   "source": 1
+  },
+  {
+   "name": "Immunify360",
+   "location": "USA (FL)",
+   "from": "list",
+   "quote": "Immunify360 Security services USA (FL)",
+   "source": 1
+  },
+  {
+   "name": "Telesign",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Telesign Security services USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Twilio Security services USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "WPRemote",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "WPRemote WordPress related services (QA services) USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Traversal",
+   "location": "USA (NY)",
+   "from": "list",
+   "quote": "Traversal SRE Incident Features USA (NY)",
+   "source": 1
+  },
+  {
+   "name": "Aiven",
+   "catalog": "aiven",
+   "purpose": "All DigitalOcean Services",
+   "location": "Finland",
+   "from": "list",
+   "quote": "All DigitalOcean Services Aiven DBaaS related services Finland",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Cloudflare AppPlatform, Load Balancing, Content Delivery Network (CDN) Services USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Exa Labs, Inc. (Public Preview)",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Exa Labs, Inc. (Public Preview) Web based search USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Google (GCP)",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Google (GCP) DBaaS related services USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "LLM Models (refer to DigitalOcean Cloud Console for optional LLM service add-ons available)",
+   "location": "Various, based on supplier",
+   "from": "list",
+   "quote": "LLM Models (refer to DigitalOcean Cloud Console for optional LLM service add-ons available) AI services Various, based on supplier",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "location": "USA (NY)",
+   "from": "list",
+   "quote": "MongoDB DBaaS related services USA (NY)",
+   "source": 1
+  },
+  {
+   "name": "Oracle",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Oracle Storage services USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Percona",
+   "location": "USA (NC)",
+   "from": "list",
+   "quote": "Percona DBaaS related services USA (NC)",
+   "source": 1
+  },
+  {
+   "name": "Wasabi",
+   "catalog": "wasabi",
+   "location": "USA (MA)",
+   "from": "list",
+   "quote": "Wasabi Storage services (Cold Storage) USA (MA)",
+   "source": 1
+  },
+  {
+   "name": "VAST",
+   "location": "USA (NY)",
+   "from": "list",
+   "quote": "VAST Storage services USA (NY)",
+   "source": 1
+  },
+  {
+   "name": "Brainstormforce Astra",
+   "purpose": "All Cloudways Services",
+   "location": "India (Pune)",
+   "from": "list",
+   "quote": "All Cloudways Services Brainstormforce Astra WordPress related services (Theme builder) India (Pune)",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Cloudflare Security services USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "DNS Made Easy",
+   "location": "USA (VA)",
+   "from": "list",
+   "quote": "DNS Made Easy Security services USA (VA)",
+   "source": 1
+  },
+  {
+   "name": "Elastic Email",
+   "catalog": "elastic",
+   "location": "Poland",
+   "from": "list",
+   "quote": "Elastic Email Email services Poland",
+   "source": 1
+  },
+  {
+   "name": "Elegant Themes",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Elegant Themes WordPress related services (Theme builder) USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud (GCP)",
+   "catalog": "gcp",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Google Cloud (GCP) Infrastructure USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Linode",
+   "catalog": "linode",
+   "location": "USA (PA)",
+   "from": "list",
+   "quote": "Linode Infrastructure USA (PA)",
+   "source": 1
+  },
+  {
+   "name": "Mail Chimp",
+   "location": "USA (GA)",
+   "from": "list",
+   "quote": "Mail Chimp Email services USA (GA)",
+   "source": 1
+  },
+  {
+   "name": "PayPal",
+   "catalog": "paypal",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "PayPal Payment processing USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Rackspace, Inc",
+   "location": "USA (TX)",
+   "from": "list",
+   "quote": "Rackspace, Inc Email services USA (TX)",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "location": "USA (CO)",
+   "from": "list",
+   "quote": "Sendgrid Email services USA (CO)",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "location": "USA (CA)",
+   "from": "list",
+   "quote": "Stripe Payment processing USA (CA)",
+   "source": 1
+  },
+  {
+   "name": "Vultr",
+   "location": "USA (FL)",
+   "from": "list",
+   "quote": "Vultr Infrastructure USA (FL)",
+   "source": 1
+  },
+  {
+   "name": "Data Center Services",
+   "purpose": "DigitalOcean Services",
+   "location": "For more information, see here",
+   "from": "list",
+   "quote": "DigitalOcean Services Data Center Services Infrastructure For more information, see here",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.digitalocean.com/trust/subprocessors"
+ }
+}

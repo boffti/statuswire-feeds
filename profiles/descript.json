@@ -1,0 +1,413 @@
+{
+ "id": "descript",
+ "domain": "descript.com",
+ "sources": [
+  {
+   "url": "https://www.descript.com/",
+   "read": "2026-12-21",
+   "sha256": "b20090118df14baa8d80ef9fcb5465e20eb2cca942b1361630438bb7cc175901",
+   "how": "home"
+  },
+  {
+   "url": "https://www.descript.com/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "089373484d895e3531c99368ca790ddfb6d8236d904edf90eeab6523c565a4d3",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Descript is the AI video and audio editor that makes editing as easy as editing text. Record, transcribe, edit, and publish in one tool. Try it free.",
+  "quote": "Descript is the AI video and audio editor that makes editing as easy as editing text. Record, transcribe, edit, and publish in one tool. Try it free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://descript.com/",
+   "https://www.descript.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://descript.com/",
+   "https://www.descript.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "OpenRouter",
+   "catalog": "openrouter",
+   "location": "US",
+   "from": "list",
+   "quote": "OpenRouter Engineering OpenRouter privacy policy: https://openrouter.ai/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Apple ID",
+   "location": "US",
+   "from": "list",
+   "quote": "Apple ID Engineering Apple ID privacy policy: https://www.apple.com/legal/privacy/data/en/apple-id/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Common Room",
+   "location": "US",
+   "from": "list",
+   "quote": "Common Room Marketing Common Room privacy policy: https://www.commonroom.io/privacy-policy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Huggingface",
+   "location": "US",
+   "from": "list",
+   "quote": "Huggingface Engineering Huggingface privacy policy: https://huggingface.co/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Andromeda",
+   "location": "New York (LGA1)",
+   "from": "list",
+   "quote": "Andromeda Engineering Andromeda privacy policy: https://console.andromeda.ai/privacy (opens in new tab) New York (LGA1)",
+   "source": 1
+  },
+  {
+   "name": "Braintrust",
+   "catalog": "braintrust",
+   "location": "US",
+   "from": "list",
+   "quote": "Braintrust Engineering Braintrust privacy policy: https://www.braintrustdata.com/legal/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Vercel",
+   "catalog": "vercel",
+   "location": "US",
+   "from": "list",
+   "quote": "Vercel Engineering Vercel privacy policy: https://vercel.com/legal/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Anthropic API (Claude, Claude Code)",
+   "catalog": "anthropic",
+   "location": "US",
+   "from": "list",
+   "quote": "Anthropic API (Claude, Claude Code) Engineering Anthropic API (Claude, Claude Code) privacy policy: https://www.anthropic.com/legal/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Stytch",
+   "catalog": "stytch",
+   "location": "US",
+   "from": "list",
+   "quote": "Stytch Engineering Stytch privacy policy: https://stytch.com/legal/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Default",
+   "location": "US",
+   "from": "list",
+   "quote": "Default Sales & Success Default privacy policy: https://www.default.com/privacy/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Cargo",
+   "location": "US",
+   "from": "list",
+   "quote": "Cargo Sales & Success Cargo privacy policy: http://getcargo.ai/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Gong",
+   "catalog": "gong",
+   "location": "US",
+   "from": "list",
+   "quote": "Gong Sales & Success Gong privacy policy: https://www.gong.io/privacy-policy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "11Labs / Eleven Labs",
+   "location": "US",
+   "from": "list",
+   "quote": "11Labs / Eleven Labs Engineering 11Labs / Eleven Labs privacy policy: https://elevenlabs.io/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Andromeda.ai",
+   "location": "US",
+   "from": "list",
+   "quote": "Andromeda.ai Engineering Andromeda.ai privacy policy: https://console.andromeda.ai/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Forethought",
+   "catalog": "forethought",
+   "location": "US",
+   "from": "list",
+   "quote": "Forethought Support Forethought privacy policy: https://forethought.ai/privacy-policy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "location": "US",
+   "from": "list",
+   "quote": "Baseten Engineering Baseten privacy policy: https://www.baseten.co/privacy-policy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Apollo Data Enrichment",
+   "catalog": "apollo",
+   "location": "US",
+   "from": "list",
+   "quote": "Apollo Data Enrichment Sales & Success Apollo Data Enrichment privacy policy: https://www.apollo.io/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "location": "US",
+   "from": "list",
+   "quote": "AWS Engineering AWS privacy policy: https://aws.amazon.com/compliance/data-privacy-faq/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Airbyte Cloud",
+   "catalog": "airbyte",
+   "location": "US",
+   "from": "list",
+   "quote": "Airbyte Cloud Engineering, Data Airbyte Cloud privacy policy: https://airbyte.com/company/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "dbt Cloud",
+   "catalog": "dbtcloud",
+   "location": "US",
+   "from": "list",
+   "quote": "dbt Cloud Data dbt Cloud privacy policy: https://www.getdbt.com/cloud/privacy-policy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Enterpret",
+   "location": "US",
+   "from": "list",
+   "quote": "Enterpret Support, UX Research, Product/Design, Marketing Enterpret privacy policy: https://www.enterpret.com/privacy-and-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "location": "US",
+   "from": "list",
+   "quote": "Fivetran Data Fivetran privacy policy: https://www.fivetran.com/legal/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Outreach",
+   "location": "US",
+   "from": "list",
+   "quote": "Outreach Sales & Success Outreach privacy policy: https://www.outreach.io/privacy-statement (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Vitally",
+   "location": "US",
+   "from": "list",
+   "quote": "Vitally Sales Vitally privacy policy: https://www.vitally.io/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "location": "US",
+   "from": "list",
+   "quote": "Salesforce Sales Salesforce privacy policy: https://www.salesforce.com/company/privacy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "OpenAI API",
+   "catalog": "openai",
+   "location": "US",
+   "from": "list",
+   "quote": "OpenAI API Engineering OpenAI API privacy policy: https://openai.com/policies/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "SparkPost",
+   "catalog": "sparkpost",
+   "location": "US",
+   "from": "list",
+   "quote": "SparkPost Engineering SparkPost privacy policy: https://support.sparkpost.com/docs/user-guide/data-privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Chartmogul",
+   "location": "US",
+   "from": "list",
+   "quote": "Chartmogul Finance Chartmogul privacy policy: https://chartmogul.com/security/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "location": "US",
+   "from": "list",
+   "quote": "Notion General Notion privacy policy: https://www.notion.so/security (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Google Tag Manager",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Tag Manager Marketing Google Tag Manager privacy policy: https://marketingplatform.google.com/about/analytics/tag-manager/use-policy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "location": "US",
+   "from": "list",
+   "quote": "Retool Engineering, Product/Design, Support Retool privacy policy: https://docs.retool.com/page/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Zapier",
+   "catalog": "zapier",
+   "location": "US",
+   "from": "list",
+   "quote": "Zapier Engineering, Marketing, Sales Zapier privacy policy: https://zapier.com/legal/data-privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Clearbit",
+   "catalog": "clearbit",
+   "location": "US",
+   "from": "list",
+   "quote": "Clearbit Sales, Marketing Clearbit privacy policy: https://clearbit.com/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Pipedrive",
+   "location": "US",
+   "from": "list",
+   "quote": "Pipedrive Sales, Support Pipedrive privacy policy: https://www.pipedrive.com/en/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Commonroom",
+   "location": "US",
+   "from": "list",
+   "quote": "Commonroom Marketing, Support Commonroom privacy policy: https://www.commonroom.io/privacy-policy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Webflow",
+   "catalog": "webflow",
+   "location": "US",
+   "from": "list",
+   "quote": "Webflow Marketing, Support, Sales Webflow privacy policy: https://webflow.com/legal/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "location": "US",
+   "from": "list",
+   "quote": "Retool Support, Engineering Retool privacy policy: https://docs.retool.com/page/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Amplitude",
+   "location": "US",
+   "from": "list",
+   "quote": "Amplitude Engineering Amplitude privacy policy: https://amplitude.com/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "location": "US",
+   "from": "list",
+   "quote": "Stripe Engineering Stripe privacy policy: https://stripe.com/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Google Analytics",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Analytics Marketing, Data Google Analytics privacy policy: https://policies.google.com/technologies/partner-sites (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "location": "US",
+   "from": "list",
+   "quote": "Sentry Engineering Sentry privacy policy: https://sentry.io/privacy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "BigQuery",
+   "location": "US",
+   "from": "list",
+   "quote": "BigQuery Engineering, Data BigQuery privacy policy: https://cloud.google.com/bigquery/docs/data-governance-summary (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Braze",
+   "catalog": "braze",
+   "location": "US",
+   "from": "list",
+   "quote": "Braze Marketing Braze privacy policy: https://www.braze.com/company/legal/privacy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Sprig",
+   "location": "US",
+   "from": "list",
+   "quote": "Sprig UX/Design Sprig privacy policy: https://sprig.com/privacy-policy (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "location": "US",
+   "from": "list",
+   "quote": "Zendesk Support Zendesk privacy policy: https://www.zendesk.com/company/agreements-and-terms/privacy-notice/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "location": "US",
+   "from": "list",
+   "quote": "Segment Engineering, Marketing Segment privacy policy: https://segment.com/docs/privacy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "LaunchDarkly",
+   "catalog": "launchdarkly",
+   "location": "US",
+   "from": "list",
+   "quote": "LaunchDarkly Engineering LaunchDarkly privacy policy: https://launchdarkly.com/policies/privacy/ (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud",
+   "catalog": "gcp",
+   "location": "US",
+   "from": "list",
+   "quote": "Google Cloud Engineering Google Cloud privacy policy: https://cloud.google.com/terms/cloud-privacy-notice (opens in new tab) US",
+   "source": 1
+  },
+  {
+   "name": "HoneyComb",
+   "location": "US",
+   "from": "list",
+   "quote": "HoneyComb Engineering HoneyComb privacy policy: https://docs.honeycomb.io/authentication-and-security/security-overview/ (opens in new tab) US",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.descript.com/subprocessors"
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "id": "sigma",
+ "domain": "sigmacomputing.com",
+ "sources": [
+  {
+   "url": "https://www.sigmacomputing.com/",
+   "read": "2026-12-21",
+   "sha256": "b408cf75ea7e46300ef1667f8c27724a1b640024f3425c1d92ff2afcb5a340da",
+   "how": "home"
+  },
+  {
+   "url": "https://www.sigmacomputing.com/legal/subprocessors",
+   "read": "2026-12-21",
+   "sha256": "0bf88f4c635330e31b9fadabcc74147e05cd05be82f28483d45b63a7c9910560",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Business teams can analyze live warehouse data and build apps to plan budgets or approve spend. IT manages access to apps and agents in one place.",
+  "quote": "Business teams can analyze live warehouse data and build apps to plan budgets or approve spend. IT manages access to apps and agents in one place.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sigmacomputing.com/",
+   "https://www.sigmacomputing.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud Hosting",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud Hosting USA, CA, EU, AP",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "JIRA Ticketing",
+   "from": "list",
+   "quote": "Atlassian JIRA Ticketing USA",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Web Application Firewall",
+   "from": "list",
+   "quote": "Cloudflare Web Application Firewall USA",
+   "source": 1
+  },
+  {
+   "name": "Dagster",
+   "catalog": "dagster",
+   "purpose": "Data Orchestration Platform",
+   "from": "list",
+   "quote": "Dagster Data Orchestration Platform USA",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Infrastructure Monitoring",
+   "from": "list",
+   "quote": "Datadog Infrastructure Monitoring USA",
+   "source": 1
+  },
+  {
+   "name": "FiveTran",
+   "purpose": "ETL Solution",
+   "from": "list",
+   "quote": "FiveTran ETL Solution USA",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Cloud Infrastructure",
+   "from": "list",
+   "quote": "Google Cloud Platform Cloud Infrastructure USA",
+   "source": 1
+  },
+  {
+   "name": "G Suite",
+   "purpose": "Email Delivery",
+   "from": "list",
+   "quote": "G Suite Email Delivery USA",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Marketing Automation",
+   "from": "list",
+   "quote": "Hubspot Marketing Automation USA",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Support Chat in Sigma Product",
+   "from": "list",
+   "quote": "Intercom Support Chat in Sigma Product USA",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Cloud Infrastructure",
+   "from": "list",
+   "quote": "Microsoft Azure Cloud Infrastructure USA",
+   "source": 1
+  },
+  {
+   "name": "Observe Inc.",
+   "purpose": "Saas - Observability and Infrastructure Monitoring",
+   "from": "list",
+   "quote": "Observe Inc. Saas - Observability and Infrastructure Monitoring USA",
+   "source": 1
+  },
+  {
+   "name": "Panther Labs Inc.",
+   "catalog": "panther",
+   "purpose": "SAAS - Cloud Security",
+   "from": "list",
+   "quote": "Panther Labs Inc. SAAS - Cloud Security USA",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer Relationship Management",
+   "from": "list",
+   "quote": "Salesforce Customer Relationship Management USA",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "Transactional Emails",
+   "from": "list",
+   "quote": "SendGrid Transactional Emails USA",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "purpose": "Error Tracking",
+   "from": "list",
+   "quote": "Sentry Error Tracking USA",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data Warehouse",
+   "from": "list",
+   "quote": "Snowflake Data Warehouse USA",
+   "source": 1
+  },
+  {
+   "name": "Statsig",
+   "catalog": "statsig",
+   "purpose": "Feature Flagging Tool",
+   "from": "list",
+   "quote": "Statsig Feature Flagging Tool USA",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Support Request Ticketing",
+   "from": "list",
+   "quote": "Zendesk Support Request Ticketing USA",
+   "source": 1
+  },
+  {
+   "name": "Census*",
+   "purpose": "Reverse ETL",
+   "from": "list",
+   "quote": "Census* Reverse ETL USA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://security.sigmacomputing.com/",
+  "subprocessors": "https://www.sigmacomputing.com/legal/subprocessors"
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "id": "aircall",
+ "domain": "aircall.io",
+ "sources": [
+  {
+   "url": "https://aircall.io/",
+   "read": "2026-12-21",
+   "sha256": "1b6a38e49298fde782c2bd51661928ff66eee16222f168fb53743d2b6ac836dc",
+   "how": "home"
+  },
+  {
+   "url": "https://aircall.io/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "6330dd56ac0f4d55c65fedd2cbde905bdba29109f67ccafe26a7f47e73f48c4f",
+   "how": "llms"
+  },
+  {
+   "url": "https://aircall.io/subprocessorlist/",
+   "read": "2026-12-22",
+   "sha256": "64335cc0938958c221dcd6ba513a31d9980150cc5ad4e73694c4f7f907ead96e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "AI-powered customer communications platform to unify channels, automate tasks, & provide insights. Integrate with CRM & helpdesk. 250+ integrations like Hubspot, Salesforce.",
+  "quote": "AI-powered customer communications platform to unify channels, automate tasks, & provide insights. Integrate with CRM & helpdesk. 250+ integrations like Hubspot, Salesforce.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Aircall is an AI-powered, cloud-based phone system and communication platform designed for modern sales and customer support teams.",
+  "quote": "Aircall is an AI-powered, cloud-based phone system and communication platform designed for modern sales and customer support teams.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Hosting of all data in Aircall product.",
+   "location": "USA/Germany/Australia Hosting of Aircall product data, primarily in the United States, with regional storage in the EU and Australia for selected data types.",
+   "from": "list",
+   "quote": "Amazon Web Services AMAZON WEB SERVICES, INC. Via Contact Form Hosting of all data in Aircall product. USA/Germany/Australia Hosting of Aircall product data, primarily in the United States, with regional storage in the EU and Australia for selected data types. https://aws.amazon.com/",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Voice transmission services. Twilio provides services that allow switching calls between the PSTN and VoIP environment. Every call made via Aircall is transmitted to Twilio.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio Twilio, Inc. privacy@twilio.com Voice transmission services. Twilio provides services that allow switching calls between the PSTN and VoIP environment. Every call made via Aircall is transmitted to Twilio. USA https://www.twilio.com/ https://www.twilio.com/legal/privacy",
+   "source": 2
+  },
+  {
+   "name": "Ribbon",
+   "purpose": "Call authentication/verification, call security and call-routing control. Ribbon provides services that protect and secure real-time communications via Aircall and ensures calls in certain countries are duly authenticated/verified.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Ribbon Ribbon Communications International Ltd. privacy@rbbn.com Call authentication/verification, call security and call-routing control. Ribbon provides services that protect and secure real-time communications via Aircall and ensures calls in certain countries are duly authenticated/verified. USA https://ribboncommunications.com/company/company-policies/policies/privacy-policy",
+   "source": 2
+  },
+  {
+   "name": "ClickHouse",
+   "catalog": "clickhouse",
+   "purpose": "Data analytics and data processing services. ClickHouse provides database and data processing infrastructure used to analyze platform metrics and operational usage data.",
+   "location": "USA",
+   "from": "list",
+   "quote": "ClickHouse ClickHouse, Inc. privacy@clickhouse.com Data analytics and data processing services. ClickHouse provides database and data processing infrastructure used to analyze platform metrics and operational usage data. USA https://clickhouse.com/",
+   "source": 2
+  },
+  {
+   "name": "Pinecone",
+   "catalog": "pinecone",
+   "purpose": "Storage and retrieval of vector embeddings to support AI-powered search and the customer knowledge base within the Aircall product.",
+   "location": "USA/Ireland",
+   "from": "list",
+   "quote": "Pinecone Pinecone Systems, Inc. privacy@pinecone.io Storage and retrieval of vector embeddings to support AI-powered search and the customer knowledge base within the Aircall product. USA/Ireland https://www.pinecone.io/",
+   "source": 2
+  },
+  {
+   "name": "Hiya",
+   "purpose": "Provision of Branded Caller ID (display of the customer’s brand on outbound calls) and Number Reputation (spam and fraud reputation labels for the customer’s business telephone numbers) solution, in the countries where the services are available.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Hiya Hiya, Inc. dpo@hiya.com Provision of Branded Caller ID (display of the customer’s brand on outbound calls) and Number Reputation (spam and fraud reputation labels for the customer’s business telephone numbers) solution, in the countries where the services are available. USA https://www.hiya.com/",
+   "source": 2
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Monitoring for provided services/security purposes. The security tracking software provided by Datadog monitors our customers' activity (including automated access to personal data) in the Aircall system for the detection of potential security threats and generates security alerts for our teams. If a security violation is detected, we inform you accordingly. This activity is essential for preventing and potentially detecting cyberattacks and thus for Aircall’s protection of your data and the provision of our service in the required and contracted quality.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Datadog Datadog, Inc. gdpr@datadoghq.com Monitoring for provided services/security purposes. The security tracking software provided by Datadog monitors our customers' activity (including automated access to personal data) in the Aircall system for the detection of potential security threats and generates security alerts for our teams. If a security violation is detected, we inform you",
+   "source": 2
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "location": "USA",
+   "from": "list",
+   "quote": "Atlassian Atlassian Pty Ltd privacy@atlassian.com USA https://www.atlassian.com/",
+   "source": 2
+  },
+  {
+   "name": "Zendesk",
+   "location": "USA/Ireland The Personal Data is hosted in Ireland in accordance with Zendesk’s Regional Data Hosting Policy. Zendesk and its Sub-processors may process Personal Data in countries that are outside of the EEA, United Kingdom, and Switzerland if such non-European Countries processing is necessary to provide support-related or other requested services.",
+   "from": "list",
+   "quote": "Zendesk Zendesk, Inc. privacy@zendesk.com USA/Ireland The Personal Data is hosted in Ireland in accordance with Zendesk’s Regional Data Hosting Policy. Zendesk and its Sub-processors may process Personal Data in countries that are outside of the EEA, United Kingdom, and Switzerland if such non-European Countries processing is necessary to provide support-related or other requested services.",
+   "source": 2
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "location": "USA",
+   "from": "list",
+   "quote": "Intercom INTERCOM R&D UNLIMITED COMPANY legal@intercom.com USA https://www.intercom.com/",
+   "source": 2
+  },
+  {
+   "name": "PartnerHero",
+   "location": "USA/Romania",
+   "from": "list",
+   "quote": "PartnerHero Partner Hero, Inc. dataprivacy@partnerhero.com USA/Romania https://www.partnerhero.com/",
+   "source": 2
+  },
+  {
+   "name": "Pusher",
+   "catalog": "pusher",
+   "location": "USA/UK",
+   "from": "list",
+   "quote": "Pusher Pusher Ltd dataprotection@pusher.com USA/UK https://pusher.com/",
+   "source": 2
+  },
+  {
+   "name": "Rudderstack",
+   "catalog": "rudderstack",
+   "location": "USA",
+   "from": "list",
+   "quote": "Rudderstack RudderStack Inc. soumyadeb@rudderstack.com USA https://www.rudderstack.com/",
+   "source": 2
+  },
+  {
+   "name": "Looker",
+   "location": "Germany",
+   "from": "list",
+   "quote": "Looker Looker Data Sciences, Inc. looker-data-protection@google.com Germany https://www.looker.com/",
+   "source": 2
+  },
+  {
+   "name": "Startree",
+   "location": "USA",
+   "from": "list",
+   "quote": "Startree Startree, Inc. info@startree.ai USA https://startree.ai/",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Generation of conversation insights (Call summarisation, Key topics list, Talk ratio etc.) from voice transcriptions. Provision of inputs for AI Voice Agent",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft Azure Microsoft Corporation Via contact form: https://www.microsoft.com/en-us/concern/privacy Generation of conversation insights (Call summarisation, Key topics list, Talk ratio etc.) from voice transcriptions. Provision of inputs for AI Voice Agent USA https://www.microsoft.com/",
+   "source": 2
+  },
+  {
+   "name": "Deepgram",
+   "catalog": "deepgram",
+   "purpose": "Generation of transcription from call recordings",
+   "location": "USA",
+   "from": "list",
+   "quote": "Deepgram Deepgram, Inc. security@deepgram.com Generation of transcription from call recordings USA https://deepgram.com/",
+   "source": 2
+  },
+  {
+   "name": "ElevenLabs",
+   "catalog": "elevenlabs",
+   "purpose": "Provision of inputs for AI Voice Agent",
+   "location": "USA",
+   "from": "list",
+   "quote": "ElevenLabs Eleven Labs Inc. legal@elevenlabs.io Provision of inputs for AI Voice Agent USA https://elevenlabs.io/",
+   "source": 2
+  },
+  {
+   "name": "AssemblyAI",
+   "catalog": "assemblyai",
+   "purpose": "Generation of transcription from call recordings",
+   "location": "USA",
+   "from": "list",
+   "quote": "AssemblyAI AssemblyAI, Inc. legal@AssemblyAI.com Generation of transcription from call recordings USA https://www.assemblyai.com/",
+   "source": 2
+  },
+  {
+   "name": "Cartesia AI",
+   "catalog": "cartesia",
+   "purpose": "Provision of inputs for AI Voice Agent",
+   "location": "USA",
+   "from": "list",
+   "quote": "Cartesia AI Cartesia AI, Inc. security@cartesia.ai Provision of inputs for AI Voice Agent USA https://www.cartesia.ai/",
+   "source": 2
+  },
+  {
+   "name": "Firecrawl",
+   "catalog": "firecrawl",
+   "purpose": "Retrieval and processing of customer provided source data to support customer created knowledge base within the Aircall product.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Firecrawl SideGuide Technologies, Inc. help@firecrawl.com Retrieval and processing of customer provided source data to support customer created knowledge base within the Aircall product. USA https://www.firecrawl.dev/",
+   "source": 2
+  },
+  {
+   "name": "Together AI",
+   "catalog": "togetherai",
+   "purpose": "Provision of an infrastructure hosting language models used to generate AI Voice Agent responses.",
+   "location": "USA",
+   "from": "list",
+   "quote": "Together AI Together Computer, Inc. privacy@together.ai Provision of an infrastructure hosting language models used to generate AI Voice Agent responses. USA https://www.together.ai/",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://aircall.io/subprocessorlist/"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "pendo",
+ "domain": "pendo.io",
+ "sources": [
+  {
+   "url": "https://www.pendo.io/",
+   "read": "2026-12-21",
+   "sha256": "3e0644697d696413707a69635c5561d702aaf671e37e0db24fafeda352267ecc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Pendo feeds product context to the apps and AI agents you build or buy, so you can understand your users, act where it counts, and drive adoption and revenue.",
+  "quote": "Pendo feeds product context to the apps and AI agents you build or buy, so you can understand your users, act where it counts, and drive adoption and revenue.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pendo.io/",
+   "https://www.pendo.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pendo.io/",
+   "https://www.pendo.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://pendo.io/",
+   "https://www.pendo.io/llms.txt",
+   "https://www.pendo.io/data-privacy-security/",
+   "https://trust.pendo.io/",
+   "https://www.pendo.io/about/",
+   "https://www.pendo.io/sitemap_index.xml",
+   "https://www.pendo.io/pendomonium-2019/sitemap_index.xml",
+   "https://www.pendo.io/pendo-blog/sitemap_index.xml",
+   "https://www.pendo.io/pendomonium-2020/sitemap_index.xml",
+   "https://www.pendo.io/guide-2021/sitemap_index.xml",
+   "https://www.pendo.io/pendomonium-2021/sitemap_index.xml",
+   "https://www.pendo.io/how-i-pendo/sitemap_index.xml",
+   "https://www.pendo.io/guide/sitemap_index.xml",
+   "https://www.pendo.io/product-led/sitemap_index.xml",
+   "https://www.pendo.io/pendomonium/sitemap_index.xml",
+   "https://www.pendo.io/page-sitemap.xml",
+   "https://www.pendo.io/customer_page-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.pendo.io/"
+ }
+}

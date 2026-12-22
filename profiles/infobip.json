@@ -1,0 +1,110 @@
+{
+ "id": "infobip",
+ "domain": "infobip.com",
+ "sources": [
+  {
+   "url": "https://www.infobip.com/",
+   "read": "2026-12-21",
+   "sha256": "27e2aa2bc8a4018a286edcaba36d83ee6ae8e55fc11395b3ab5637b62633a311",
+   "how": "home"
+  },
+  {
+   "url": "https://www.infobip.com/policies/processors",
+   "read": "2026-12-21",
+   "sha256": "1b3e9c7bd0f2e60f0e15a6753d728d13350a34a367bdb05ac3469b3a45b5b260",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Engage your customers and prospects with simple drag and drop email, SMS, chatbot or build custom solutions with the best in class APIs",
+  "quote": "Engage your customers and prospects with simple drag and drop email, SMS, chatbot or build custom solutions with the best in class APIs",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://infobip.com/",
+   "https://www.infobip.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://infobip.com/",
+   "https://www.infobip.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Ireland Operations Limited",
+   "purpose": "Provisioning of cloud services for storage and computing, networking, monitoring and analytics, including proxying and balancing; supporting services for Text-to-Speech (TTS) and Speech-to-Text (STT); supporting GenAI services.",
+   "location": "Customer Data is hosted at the customer’s selected location, as set out in agreement for INFOBIP Services",
+   "from": "list",
+   "quote": "Microsoft Ireland Operations Limited Provisioning of cloud services for storage and computing, networking, monitoring and analytics, including proxying and balancing; supporting services for Text-to-Speech (TTS) and Speech-to-Text (STT); supporting GenAI services. Customer Data is hosted at the customer’s selected location, as set out in agreement for INFOBIP Services N/A",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Provisioning of cloud hosting for various services – data analysis, email campaigns, proxying and balancing for white-label customers. That includes auxiliary utilities such as DNS, monitoring and support. Storage, provision of products and services used for communication between Infobip platform and other origination or termination points for various communication services; supporting services for Text-to-Speech (TTS) like Amazon Polly.",
+   "location": "Customer Data is hosted at the customer’s selected location, as set out in agreement for INFOBIP Services",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Provisioning of cloud hosting for various services – data analysis, email campaigns, proxying and balancing for white-label customers. That includes auxiliary utilities such as DNS, monitoring and support. Storage, provision of products and services used for communication between Infobip platform and other origination or termination points for various communication",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "purpose": "Provisioning of Google Cloud Platform for cloud services (storage and computing, networking, monitoring and analytics, including proxying and balancing); supporting services for Text-to-Speech (TTS) and Speech-to-Text (STT).",
+   "location": "Europe, USA (TTS, STT) KSA (cloud services)",
+   "from": "list",
+   "quote": "Google LLC Provisioning of Google Cloud Platform for cloud services (storage and computing, networking, monitoring and analytics, including proxying and balancing); supporting services for Text-to-Speech (TTS) and Speech-to-Text (STT). Europe, USA (TTS, STT) KSA (cloud services) EU-U.S. Data Privacy Framework, UK Extension to the EU-U.S. Data Privacy Framework",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Google Cloud Platform – Vertex AI / GenAI)",
+   "catalog": "gcp",
+   "purpose": "Provisioning of large language model (LLM) capabilities within Infobip AgentOS platform, enabling autonomous multimodal AI-driven task execution, information retrieval and conversational assistance. Available as a selectable LLM provider*.",
+   "location": "USA, EU (per Google Cloud region selection)",
+   "from": "list",
+   "quote": "Google LLC (Google Cloud Platform – Vertex AI / GenAI) Provisioning of large language model (LLM) capabilities within Infobip AgentOS platform, enabling autonomous multimodal AI-driven task execution, information retrieval and conversational assistance. Available as a selectable LLM provider*. USA, EU (per Google Cloud region selection) EU-U.S. Data Privacy Framework, UK Extension to the EU-U.S.",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, OpCo, LLC",
+   "catalog": "openai",
+   "purpose": "Provisioning of large language model (LLM) capabilities within Infobip AgentOS platform, enabling autonomous multimodal AI-driven task execution, information retrieval and conversational assistance. Available as a selectable LLM provider*.",
+   "location": "Ireland (EU customers) USA (non-EU customers)",
+   "from": "list",
+   "quote": "OpenAI, OpCo, LLC Provisioning of large language model (LLM) capabilities within Infobip AgentOS platform, enabling autonomous multimodal AI-driven task execution, information retrieval and conversational assistance. Available as a selectable LLM provider*. Ireland (EU customers) USA (non-EU customers) EC Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Deepgram, Inc.",
+   "catalog": "deepgram",
+   "purpose": "Provisioning of Speech-to-Text (STT) and Text-to-Speech (TTS) services for voice transcription and voice interaction features",
+   "location": "USA (EU data processed under SCCs)",
+   "from": "list",
+   "quote": "Deepgram, Inc. Provisioning of Speech-to-Text (STT) and Text-to-Speech (TTS) services for voice transcription and voice interaction features USA (EU data processed under SCCs) EC Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Soniox Inc.",
+   "purpose": "Provisioning of Speech-to-Text (STT) and Text-to-Speech (TTS) services for voice transcription and voice interaction features",
+   "location": "USA (EU data processed under SCCs)",
+   "from": "list",
+   "quote": "Soniox Inc. Provisioning of Speech-to-Text (STT) and Text-to-Speech (TTS) services for voice transcription and voice interaction features USA (EU data processed under SCCs) EC Standard Contractual Clauses",
+   "source": 1
+  },
+  {
+   "name": "Oracle Systems Limited Olaya, Saudi Arabia",
+   "purpose": "Provisioning of large language model (LLM) capabilities within Infobip AgentOS platform, enabling autonomous multimodal AI-driven task execution, information retrieval and conversational assistance. Available as a selectable LLM provider*.",
+   "location": "KSA",
+   "from": "list",
+   "quote": "Oracle Systems Limited Olaya, Saudi Arabia Provisioning of large language model (LLM) capabilities within Infobip AgentOS platform, enabling autonomous multimodal AI-driven task execution, information retrieval and conversational assistance. Available as a selectable LLM provider*. KSA N/A",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.infobip.com/policies/processors"
+ }
+}

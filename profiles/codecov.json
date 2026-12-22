@@ -1,0 +1,34 @@
+{
+ "id": "codecov",
+ "domain": "codecov.io",
+ "sources": [],
+ "does": {
+  "unknown": "robots",
+  "tried": [
+   "https://codecov.io/",
+   "https://www.codecov.io/"
+  ]
+ },
+ "audience": {
+  "unknown": "robots",
+  "tried": [
+   "https://codecov.io/",
+   "https://www.codecov.io/"
+  ]
+ },
+ "kind": {
+  "unknown": "robots",
+  "tried": [
+   "https://codecov.io/",
+   "https://www.codecov.io/"
+  ]
+ },
+ "providers": {
+  "unknown": "robots",
+  "tried": [
+   "https://codecov.io/",
+   "https://www.codecov.io/"
+  ]
+ },
+ "lists": {}
+}

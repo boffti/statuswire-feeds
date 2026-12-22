@@ -1,0 +1,288 @@
+{
+ "id": "intercom",
+ "domain": "intercom.com",
+ "sources": [
+  {
+   "url": "https://www.intercom.com/",
+   "read": "2026-12-21",
+   "sha256": "f3829eda234bb146db99645e9915ea6f7662ca9f7d845e6d02be7dd52ef12b4b",
+   "how": "home"
+  },
+  {
+   "url": "https://www.intercom.com/llms.txt",
+   "read": "2026-12-21",
+   "sha256": "279385c7e57d98cae38003bda1b87da7653140c81f51f7e4a7d4f22cdf8efed0",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.intercom.com/legal/subprocessors-list",
+   "read": "2026-12-21",
+   "sha256": "129db2d74d15221a35f77a4c2585ba6539679c59ab3bda3c9412575a487121a6",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Intercom is the only helpdesk with a natively integrated AI Agent, Fin, so every customer conversation improves the next one.",
+  "quote": "Intercom is the only helpdesk with a natively integrated AI Agent, Fin, so every customer conversation improves the next one.",
+  "source": 0
+ },
+ "audience": {
+  "value": "This file helps large language models (LLMs) understand the content structure, canonical sources, and retrieval rules for intercom.com and its sister properties.",
+  "quote": "This file helps large language models (LLMs) understand the content structure, canonical sources, and retrieval rules for intercom.com and its sister properties.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. - Hosting, storage and processing (including AI processing) of Customer Data (USA).",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Inc. - Data warehouse services and processing (including AI processing) (USA).",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "from": "list",
+   "quote": "Mailgun Technologies, L.L.C. - Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services (USA).",
+   "source": 2
+  },
+  {
+   "name": "Message Systems, Inc.",
+   "from": "list",
+   "quote": "Message Systems, Inc. (d/b/a Sparkpost) - Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services (USA).",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio, Inc. - SMS and Phone functionality (USA).",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. - Transport Layer Security (\"TLS\") protection for customers using a custom domain to host their Intercom Articles (USA).",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. - AI processing (USA).",
+   "source": 2
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "PlanetScale Inc. - Database storage and caching (USA).",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, PBC - AI processing (USA).",
+   "source": 2
+  },
+  {
+   "name": "Google L.L.C.",
+   "from": "list",
+   "quote": "Google L.L.C. - AI processing (USA).",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "from": "list",
+   "quote": "Microsoft Corporation - AI processing (USA)",
+   "source": 2
+  },
+  {
+   "name": "Eleven Labs, Inc.",
+   "from": "list",
+   "quote": "Eleven Labs, Inc. - AI processing (text to speech) (USA)",
+   "source": 2
+  },
+  {
+   "name": "Ably",
+   "catalog": "ably",
+   "from": "list",
+   "quote": "Ably Realtime Ltd. – message delivery service to support real-time delivery of messages via messenger products (USA)",
+   "source": 2
+  },
+  {
+   "name": "Cartesia",
+   "catalog": "cartesia",
+   "from": "list",
+   "quote": "Cartesia AI, Inc. - AI processing (text to speech) (USA)",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) - Hosting, storage and processing (including AI processing) of Customer Data (Ireland).",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Inc. - Data warehouse services and processing (including AI processing) (Ireland).",
+   "source": 2
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "from": "list",
+   "quote": "Mailgun Technologies, L.L.C. - Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services. For EDH, Intercom relies on separate Mailgun EU email infrastructure (Belgium); however once an email is sent, it is considered data in transit over the (global) Internet and may be processed by email processing servers hosted globally.",
+   "source": 2
+  },
+  {
+   "name": "Message Systems, Inc.",
+   "from": "list",
+   "quote": "Message Systems, Inc. (d/b/a Sparkpost) Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services. For EDH, Intercom relies on separate Sparkpost EU email infrastructure; however once an email is sent, it is considered data in transit over the (global) Internet and may be processed by email processing servers hosted globally.",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio, Inc. SMS and Phone functionality (USA) - ONLY applicable if Customers elect to use SMS as part of a feature where a bot can collect phone numbers from leads and/or Phone services where Customer makes and receives phone calls, video calls and screen share from Intercom's Services. If Customers do not elect to use SMS and/or Phone, Twilio, Inc. will not be leveraged to deliver any part of",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. - Transport Layer Security (\"TLS\") protection for customers using a custom domain to host their Intercom Articles . Compute and storage infrastructure for Intercom MCP server (Ireland).",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "from": "list",
+   "quote": "Microsoft Corporation - AI processing (EU).",
+   "source": 2
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "PlanetScale Inc. - Database storage and caching (Ireland).",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. - AI processing (EU)",
+   "source": 2
+  },
+  {
+   "name": "Eleven Labs, Inc.",
+   "from": "list",
+   "quote": "Eleven Labs, Inc. - AI processing (text to speech) (EU)",
+   "source": 2
+  },
+  {
+   "name": "Ably",
+   "catalog": "ably",
+   "from": "list",
+   "quote": "Ably Realtime Ltd. – message delivery service to support real-time delivery of messages via messenger products (EU)",
+   "source": 2
+  },
+  {
+   "name": "Cartesia",
+   "catalog": "cartesia",
+   "from": "list",
+   "quote": "Cartesia AI, Inc. - AI processing (text to speech) (EU)",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) - Hosting, storage and processing (including AI processing) of Customer Data (Australia, except as set forth below). AI processing via models hosted on AWS Bedrock services occurs in the USA.",
+   "source": 2
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Inc. - Data warehouse services and processing (including AI processing) (Australia).",
+   "source": 2
+  },
+  {
+   "name": "Message Systems, Inc.",
+   "from": "list",
+   "quote": "Message Systems, Inc. (d/b/a Sparkpost) (USA) - Email delivery services for individual emails and bulk email campaigns initiated from Intercom's services. Once an email is sent, it is considered data in transit over the (global) Internet and may be processed by email processing servers hosted globally.",
+   "source": 2
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio, Inc. (USA) - ONLY applicable if Customers elect to use SMS as part of a feature where a bot can collect phone numbers from leads and/or Phone services where Customer makes and receives phone calls, video calls and screen share from Intercom's Services. If Customers do not elect to use SMS and/or Phone, Twilio, Inc. will not be leveraged to deliver any part of the Services to them.",
+   "source": 2
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare, Inc. - Transport Layer Security (\"TLS\") protection for customers using a custom domain to host their Intercom Articles (Australia).",
+   "source": 2
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. (USA) - AI processing.",
+   "source": 2
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic, PBC (USA) - AI processing.",
+   "source": 2
+  },
+  {
+   "name": "PlanetScale",
+   "catalog": "planetscale",
+   "from": "list",
+   "quote": "PlanetScale Inc. - Database storage and caching (Australia).",
+   "source": 2
+  },
+  {
+   "name": "Eleven Labs, Inc.",
+   "from": "list",
+   "quote": "Eleven Labs, Inc. - AI processing (text to speech) (USA).",
+   "source": 2
+  },
+  {
+   "name": "Ably",
+   "catalog": "ably",
+   "from": "list",
+   "quote": "Ably Realtime Ltd. – message delivery service to support real-time delivery of messages via messenger products (Australia)",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.intercom.com/",
+  "subprocessors": "https://www.intercom.com/legal/subprocessors-list"
+ }
+}

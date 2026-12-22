@@ -1,0 +1,45 @@
+{
+ "id": "nextroll",
+ "domain": "nextroll.com",
+ "sources": [],
+ "does": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nextroll.com/",
+   "https://www.nextroll.com/",
+   "https://www.nextroll.com/llms.txt"
+  ]
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nextroll.com/",
+   "https://www.nextroll.com/",
+   "https://www.nextroll.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nextroll.com/",
+   "https://www.nextroll.com/",
+   "https://www.nextroll.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "error",
+  "tried": [
+   "https://nextroll.com/",
+   "https://www.nextroll.com/",
+   "https://www.nextroll.com/llms.txt",
+   "https://www.nextroll.com/privacy",
+   "https://www.nextroll.com/trust-center",
+   "https://www.nextroll.com/about",
+   "https://www.nextroll.com/sitemap.xml",
+   "http://www.nextroll.com/terms/data-protection/subprocessors"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.nextroll.com/trust-center"
+ }
+}

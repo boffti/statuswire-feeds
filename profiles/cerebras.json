@@ -1,0 +1,45 @@
+{
+ "id": "cerebras",
+ "domain": "cerebras.ai",
+ "sources": [
+  {
+   "url": "https://www.cerebras.ai/",
+   "read": "2026-12-21",
+   "sha256": "6200efa9dcdc8b4e1270e580fb2c233a5f965875d2cfac6c8379801a0f427394",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
+  "quote": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cerebras.ai/",
+   "https://www.cerebras.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cerebras.ai/",
+   "https://www.cerebras.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cerebras.ai/",
+   "https://www.cerebras.ai/llms.txt",
+   "https://www.cerebras.ai/privacy-policy",
+   "https://trust.cerebras.ai/",
+   "https://www.cerebras.ai/company",
+   "https://www.cerebras.ai/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.cerebras.ai/"
+ }
+}

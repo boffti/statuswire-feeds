@@ -1,0 +1,42 @@
+{
+ "id": "keeper",
+ "domain": "keepersecurity.com",
+ "sources": [
+  {
+   "url": "https://www.keepersecurity.com/",
+   "read": "2026-12-21",
+   "sha256": "daf073bd7e859035a4b5e37767aed0bcff90d3992b2972eb5c747c60cbf56421",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Keeper is the unified control plane for privileged access, secrets, remote connections, endpoints and databases in a single zero-trust platform.",
+  "quote": "Keeper is the unified control plane for privileged access, secrets, remote connections, endpoints and databases in a single zero-trust platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://keepersecurity.com/",
+   "https://www.keepersecurity.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://keepersecurity.com/",
+   "https://www.keepersecurity.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://keepersecurity.com/",
+   "https://www.keepersecurity.com/llms.txt",
+   "https://www.keepersecurity.com/legal/terms-of-use/?s=privacy",
+   "https://www.keepersecurity.com/company/about/",
+   "https://www.keepersecurity.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

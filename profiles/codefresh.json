@@ -1,0 +1,50 @@
+{
+ "id": "codefresh",
+ "domain": "codefresh.io",
+ "moved": "octopus.com",
+ "sources": [
+  {
+   "url": "https://octopus.com/codefresh",
+   "read": "2026-12-21",
+   "sha256": "d5413881c684af93dc75791ef4096f9672a9079a32512a20c1e46fd29e06e70d",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Octopus acquired Codefresh in February 2024. We have fully integrated the Codefresh brand, people, and knowledge into Octopus, where we are focused on solving the big challenges around Continuous Delivery for Kubernetes and Argo CD at enterprise scale.",
+  "quote": "Octopus acquired Codefresh in February 2024. We have fully integrated the Codefresh brand, people, and knowledge into Octopus, where we are focused on solving the big challenges around Continuous Delivery for Kubernetes and Argo CD at enterprise scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codefresh.io/",
+   "https://octopus.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codefresh.io/",
+   "https://octopus.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://codefresh.io/",
+   "https://octopus.com/llms.txt",
+   "https://octopus.com/legal/privacy",
+   "https://octopus.com/company/trust",
+   "https://octopus.com/company",
+   "https://octopus.com/sitemap.xml",
+   "https://octopus.com/website.xml",
+   "https://octopus.com/devops/sitemap.xml",
+   "https://octopus.com/docs/sitemap.xml",
+   "https://octopus.com/integrations/sitemap.xml",
+   "https://handbook.octopus.com/sitemap.xml",
+   "https://octopus.com/blog/news.xml"
+  ]
+ },
+ "lists": {}
+}

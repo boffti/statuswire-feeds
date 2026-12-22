@@ -1,0 +1,213 @@
+{
+ "id": "surveymonkey",
+ "domain": "surveymonkey.com",
+ "sources": [
+  {
+   "url": "https://www.surveymonkey.com/",
+   "read": "2026-12-21",
+   "sha256": "913ad1465347fc1fd9866741e76f6c08ad5e54ec729f965af36ead96c71c7fbb",
+   "how": "home"
+  },
+  {
+   "url": "https://www.surveymonkey.com/mp/legal/subprocessor-list/",
+   "read": "2026-12-22",
+   "sha256": "b83d0df3f8a0c4748b88b4964224291d470bb6d1cd3024383e5285332483b1eb",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Easily create surveys and forms with AI and templates for employee and customer feedback, market research, event registrations and more. Get started free.",
+  "quote": "Easily create surveys and forms with AI and templates for employee and customer feedback, market research, event registrations and more. Get started free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://surveymonkey.com/",
+   "https://www.surveymonkey.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://surveymonkey.com/",
+   "https://www.surveymonkey.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Abacus.ai",
+   "purpose": "Operationalization of machine learning models",
+   "location": "USA",
+   "from": "list",
+   "quote": "Abacus.ai Operationalization of machine learning models USA SurveyMonkey",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (“AWS”)",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and data storage; generative AI technology for SurveyMonkey's AI features (AWS Bedrock)",
+   "location": "USA, Canada, Ireland",
+   "from": "list",
+   "quote": "Amazon Web Services (“AWS”) Cloud hosting and data storage; generative AI technology for SurveyMonkey's AI features (AWS Bedrock) USA, Canada, Ireland SurveyMonkey, Audience/Market Research, SM Apply, GetFeedback Digital, GetFeedback Direct, Wufoo, Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "purpose": "AI tool used to provide customer-requested professional services",
+   "location": "USA",
+   "from": "list",
+   "quote": "Anthropic AI tool used to provide customer-requested professional services USA Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Argos",
+   "purpose": "Translation services for professional services customers",
+   "location": "Poland",
+   "from": "list",
+   "quote": "Argos Translation services for professional services customers Poland Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Functional Software Inc. (Sentry.io)",
+   "catalog": "sentry",
+   "purpose": "Application error capturing and site health monitoring",
+   "location": "USA",
+   "from": "list",
+   "quote": "Functional Software Inc. (Sentry.io) Application error capturing and site health monitoring USA GetFeedback Direct",
+   "source": 1
+  },
+  {
+   "name": "Google",
+   "purpose": "Open-text response translation; hosts survey and respondent assets; NLP for respondent data",
+   "location": "USA",
+   "from": "list",
+   "quote": "Google Open-text response translation; hosts survey and respondent assets; NLP for respondent data USA GetFeedback Direct, GetFeedback Digital",
+   "source": 1
+  },
+  {
+   "name": "Heroku (Salesforce)",
+   "catalog": "heroku",
+   "purpose": "Application host and data store",
+   "location": "USA",
+   "from": "list",
+   "quote": "Heroku (Salesforce) Application host and data store USA GetFeedback Direct",
+   "source": 1
+  },
+  {
+   "name": "Inginit",
+   "purpose": "Professional services project coordination (contractors)",
+   "location": "India",
+   "from": "list",
+   "quote": "Inginit Professional services project coordination (contractors) India Professional Services",
+   "source": 1
+  },
+  {
+   "name": "IPdata",
+   "purpose": "Geolocation lookup for respondents",
+   "location": "USA",
+   "from": "list",
+   "quote": "IPdata Geolocation lookup for respondents USA GetFeedback Direct",
+   "source": 1
+  },
+  {
+   "name": "Jira",
+   "catalog": "jira",
+   "purpose": "Workflow management tool used to report, investigate and resolve product issues and outages",
+   "location": "USA",
+   "from": "list",
+   "quote": "Jira Workflow management tool used to report, investigate and resolve product issues and outages USA SurveyMonkey, Audience/Market Research, SM Apply, GetFeedback Digital, GetFeedback Direct, Wufoo, Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Merge API, Inc.",
+   "purpose": "For customers using the HRIS integration, Merge facilitates the customer-authorized transfer of data from the customer’s chosen HRIS to the the SurveyMonkey platform",
+   "location": "USA",
+   "from": "list",
+   "quote": "Merge API, Inc. For customers using the HRIS integration, Merge facilitates the customer-authorized transfer of data from the customer’s chosen HRIS to the the SurveyMonkey platform USA SurveyMonkey",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Sharepoint)",
+   "purpose": "Internal document repository",
+   "location": "USA",
+   "from": "list",
+   "quote": "Microsoft (Sharepoint) Internal document repository USA SurveyMonkey, Audience/Market Research, SM Apply, Wufoo, Professional Services",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Machine Learning services to support AI product features",
+   "location": "USA",
+   "from": "list",
+   "quote": "OpenAI Machine Learning services to support AI product features USA SurveyMonkey, GetFeedback Digital",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer Support",
+   "location": "USA",
+   "from": "list",
+   "quote": "Salesforce Customer Support USA SurveyMonkey, Audience/Market Research, SM Apply, GetFeedback Direct, Wufoo",
+   "source": 1
+  },
+  {
+   "name": "ScaleGrid",
+   "purpose": "Database hosting",
+   "location": "Ireland",
+   "from": "list",
+   "quote": "ScaleGrid Database hosting Ireland GetFeedback Digital",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Storage of usage data for analytics and product development, and quality analysis of de-identified response data",
+   "location": "USA",
+   "from": "list",
+   "quote": "Snowflake Storage of usage data for analytics and product development, and quality analysis of de-identified response data USA SurveyMonkey, Audience/Market Research, Wufoo",
+   "source": 1
+  },
+  {
+   "name": "Sparkpost (MessageBird)",
+   "catalog": "sparkpost",
+   "purpose": "Email delivery service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Sparkpost (MessageBird) Email delivery service USA SurveyMonkey, Audience/Market Research, SM Apply, Wufoo",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "SMS delivery service",
+   "location": "USA",
+   "from": "list",
+   "quote": "Twilio SMS delivery service USA SurveyMonkey, Audience/Market Research",
+   "source": 1
+  },
+  {
+   "name": "Upwork",
+   "purpose": "Professional services, customer support, and engineering team augmentation (contractors)",
+   "location": "USA, Australia, Italy, Brazil",
+   "from": "list",
+   "quote": "Upwork Professional services, customer support, and engineering team augmentation (contractors) USA, Australia, Italy, Brazil SurveyMonkey, Audience/Market Research, SM Apply, GetFeedback Digital, GetFeedback Direct, Professional Services",
+   "source": 1
+  },
+  {
+   "name": "Tredence, Valuelabs",
+   "purpose": "Data & Analytics team task augmentation (contractors)",
+   "location": "India",
+   "from": "list",
+   "quote": "Tredence, Valuelabs Data & Analytics team task augmentation (contractors) India SurveyMonkey, Audience/Market Research",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.surveymonkey.com/learn/trust-center/",
+  "subprocessors": "https://www.surveymonkey.com/mp/legal/subprocessor-list/"
+ }
+}

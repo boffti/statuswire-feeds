@@ -1,0 +1,45 @@
+{
+ "id": "island",
+ "domain": "island.io",
+ "sources": [
+  {
+   "url": "https://www.island.io/",
+   "read": "2026-12-21",
+   "sha256": "d047a36c1daf2ab541be8ceddf7c003032e94b1df47e99403db9e29e3cf4ab48",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "The Island Platform is the frontier control plane for human and AI workers. It enables, governs, and protects work across endpoint, network, data, and identity.",
+  "quote": "The Island Platform is the frontier control plane for human and AI workers. It enables, governs, and protects work across endpoint, network, data, and identity.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://island.io/",
+   "https://www.island.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://island.io/",
+   "https://www.island.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://island.io/",
+   "https://www.island.io/llms.txt",
+   "https://www.island.io/legal/privacy",
+   "https://trust.island.io/",
+   "https://www.island.io/about",
+   "https://www.island.io/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.island.io/"
+ }
+}

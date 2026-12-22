@@ -1,0 +1,110 @@
+{
+ "id": "xmatters",
+ "domain": "xmatters.com",
+ "sources": [
+  {
+   "url": "https://www.xmatters.com/",
+   "read": "2026-12-21",
+   "sha256": "13abfb41b7c82cab1ee62f2e4dc75fcd10bb426200daf5ee931251df72996590",
+   "how": "home"
+  },
+  {
+   "url": "https://www.xmatters.com/trust/privacy/sub-processors",
+   "read": "2026-12-21",
+   "sha256": "97569fe4556d862342d621b1ce37eab048286acaf8857130ee340a3bd4d8ba21",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "The xMatters platform helps DevOps, SREs, and Ops teams automate workflows, ensure infrastructure availability, and deliver products at scale.",
+  "quote": "The xMatters platform helps DevOps, SREs, and Ops teams automate workflows, ensure infrastructure availability, and deliver products at scale.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The xMatters platform helps DevOps, SREs, and Ops teams automate workflows, ensure infrastructure availability, and deliver products at scale.",
+  "quote": "The xMatters platform helps DevOps, SREs, and Ops teams automate workflows, ensure infrastructure availability, and deliver products at scale.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://xmatters.com/",
+   "https://www.xmatters.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform (GCP)",
+   "catalog": "gcp",
+   "purpose": "GCP provides hosting infrastructure for xMatters software. This includes, but is not limited to virtual machines, container clusters and virtualized networking.",
+   "location": "United States, Germany, UK, Singapore, Australia",
+   "from": "list",
+   "quote": "Google Cloud Platform (GCP) United States, Germany, UK, Singapore, Australia GCP provides hosting infrastructure for xMatters software. This includes, but is not limited to virtual machines, container clusters and virtualized networking.",
+   "source": 1
+  },
+  {
+   "name": "Alvaria (formerly Aspect Software)",
+   "purpose": "Alvaria is a primary provider of voice notifications for service delivery",
+   "location": "United States",
+   "from": "list",
+   "quote": "Alvaria (formerly Aspect Software) United States Alvaria is a primary provider of voice notifications for service delivery",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Development projects and service management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian United States Development projects and service management",
+   "source": 1
+  },
+  {
+   "name": "Mailgun Technologies",
+   "catalog": "mailgun",
+   "purpose": "Mailgun is a primary provider of email notifications to users of the xMatters platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Technologies United States Mailgun is a primary provider of email notifications to users of the xMatters platform",
+   "source": 1
+  },
+  {
+   "name": "Infobip (formerly OpenMarket)",
+   "catalog": "infobip",
+   "purpose": "Infobip is the secondary provider to deliver SMS notifications to users of the xMatters platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Infobip (formerly OpenMarket) United States Infobip is the secondary provider to deliver SMS notifications to users of the xMatters platform",
+   "source": 1
+  },
+  {
+   "name": "Twilio (SendGrid)",
+   "catalog": "twilio",
+   "purpose": "Twilio (SendGrid) is our primary and secondary provider of inbound integrations via the ‘Email Initiation’ service. It is also our secondary provider of email notifications. Twilio’s service redundancy allows it to failover to their own alternative data centers.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio (SendGrid) United States Twilio (SendGrid) is our primary and secondary provider of inbound integrations via the ‘Email Initiation’ service. It is also our secondary provider of email notifications. Twilio’s service redundancy allows it to failover to their own alternative data centers.",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc",
+   "catalog": "twilio",
+   "purpose": "Twilio is our primary provider of voice conferencing and SMS services to users of the xMatters platform, and secondary provider of voice notifications. Twilio’s service redundancy allows it to failover to their own alternative data centers.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twilio Inc United States Twilio is our primary provider of voice conferencing and SMS services to users of the xMatters platform, and secondary provider of voice notifications. Twilio’s service redundancy allows it to failover to their own alternative data centers.",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "purpose": "Zendesk is used to track and communicate all customer interaction with the technical support team. Publishing external knowledgebase articles for customers to view and manage content. Manage internal incident handling. Provisioning new and current customers. Manage customer access requests.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Zendesk United States Zendesk is used to track and communicate all customer interaction with the technical support team. Publishing external knowledgebase articles for customers to view and manage content. Manage internal incident handling. Provisioning new and current customers. Manage customer access requests.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.xmatters.com/trust/privacy/sub-processors"
+ }
+}
