@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/boffti/statuswire/main/docs/logo.svg" alt="statuswire" width="260" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boffti/statuswire/main/docs/statuswire-horizontal-dark.svg">
+  <img alt="statuswire" src="https://raw.githubusercontent.com/boffti/statuswire/main/docs/statuswire-horizontal-light.svg" height="64">
+</picture>
 
 # statuswire-feeds
 
@@ -44,7 +47,7 @@ The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; t
 - Answers are kept at Cloudflare's edge for 30 seconds, badges for 60, and logos for a week, so asking more often gets the same answer.
 - A failure is never kept.
 - A query string is not part of an address: the service redirects to the plain one. The one exception is a badge's `style` and `theme`, below; any other query on a badge redirects to the plain badge, or to the one with those options. `/mcp` ignores it.
-- One address may cause 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cached answers do not count. Each request to `/mcp` counts as one, except one refused for its `Origin` (another site's page), which reads and writes nothing. For `/mcp` an IPv6 address is counted by its /64, apart from its file requests.
+- One address may cause about 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cloudflare's count is approximate, so some more can pass. Cached answers do not count. Each request to `/mcp` counts as one, except one refused for its `Origin` (another site's page), which reads and writes nothing. For `/mcp` an IPv6 address is counted by its /64, apart from its file requests.
 
 To show a badge in a README:
 
@@ -222,34 +225,51 @@ Apple's words are the ones its page's code knows: "ongoing", "upcoming", "resolv
 
 ## Write an adapter
 
-An adapter is one function: fetch the vendor's data, return incidents in the common shape. This sketch shows the intended form; the final interface may differ.
+An adapter is one pure function in [`lib/adapters.ts`](lib/adapters.ts): the vendor's raw answer in, a list of `Item`s out. It makes no request of its own; the reader does that. `Item` is in [`lib/parse.ts`](lib/parse.ts). This is the one for Algolia, whose file gives one word per service:
 
 ```ts
-import type { Adapter } from "../types";
-
-export const example: Adapter = {
-  id: "example",
-  url: "https://status.example.com/api/incidents",
-  parse(json) {
-    return json.incidents.map((i) => ({
-      id: String(i.id),
-      title: i.title,
-      state: i.resolved_at ? "resolved" : "open",
-      startedAt: i.created_at,
-      resolvedAt: i.resolved_at ?? null,
-      updates: i.updates.map((u) => ({ at: u.posted_at, stage: u.status, body: u.text })),
-    }));
-  },
-};
+export function algoliaItems(body: string, page = ""): Item[] {
+  const j = JSON.parse(body) as Record<string, { status?: string; downtime_periods?: { s?: number; e?: number }[] }>;
+  if (!j || typeof j !== "object" || typeof j.global?.status !== "string") throw new Error("Not an Algolia status file");
+  return newest(Object.entries(j).flatMap(([area, v]): Item[] => {
+    if (!v || v.status === "operational") return [];
+    const open = arr<{ s?: number; e?: number }>(v.downtime_periods).filter((d) => typeof d.s === "number" && !d.e);
+    // The file gives no start of its own when no downtime is listed: the day keeps the entry steady between reads.
+    const start = open.length ? new Date(Math.min(...open.map((d) => d.s!))) : new Date(new Date().toISOString().slice(0, 10));
+    const name = area === "global" ? "Algolia" : area;
+    const text = `The status page reports "${words(String(v.status))}"`;
+    return [{ id: area, title: `${name}: ${words(String(v.status))}`, link: page, date: start, summary: text, update: text, phase: words(String(v.status)), state: "incident", kind: "incident", upcoming: false, start, steps: [], impact: String(v.status), ...(area !== "global" && { parts: [area] }) }];
+  }));
+}
 ```
 
-Each adapter ships with a saved sample of the vendor's real answer and a test against it, so you can fix one without touching anything else.
+Three rules for a new adapter:
+
+- **Throw when the answer is not the file you expect.** The vendor is then shown as "could not read", never as fine.
+- **Treat a status word you do not know as open, or throw.** Never read it as fine.
+- **Take ids, times and words from the source.** Do not guess them.
+
+To add one:
+
+1. Read the [reading rules](CONTRIBUTING.md#reading-rules) and check that the address may be read.
+2. Save one real answer in `lib/samples/`, and replace any person's name or address in it:
+
+   ```bash
+   curl -A "statuswire/0.1 (+status feed reader)" -o lib/samples/example.json https://status.example.com/incidents.json
+   ```
+
+3. In `lib/adapters.ts`, write the function, add its name to `Via`, and add a line to `ADAPTERS` with the `accept` header to send.
+4. In `lib/feeds.ts`, point the vendor at it. A new vendor gets a line in `HAND` with `via` set to that name, a number, a logo and a profile ([Add a vendor](CONTRIBUTING.md#add-a-vendor), steps 2 to 4). One already in the catalogue needs only a line in `DATA`.
+5. In `lib/reader.check.ts`, check the function against the sample, against the sample edited to hold an open incident, and against an answer that is not the vendor's file, which must throw. The Algolia checks there do all three.
+6. Run `pnpm check`.
+
+The dashboard reads vendors in the browser with its own copies of `lib/adapters.ts` and `lib/feeds.ts`, so open a matching pull request in [statuswire](https://github.com/boffti/statuswire).
 
 ## Run your own
 
 The reader logic contains no Cloudflare-specific calls. It talks to three small interfaces (database, file store, clock), and each environment supplies its own. `pnpm read` runs it on your machine with plain files.
 
-To run it on your own Cloudflare account (the paid Workers plan, below), `wrangler.jsonc` needs your names in place of this project's:
+To run it on your own Cloudflare account (the paid Workers plan, below), `wrangler.jsonc` needs your names in place of this project's. Wrangler comes with `pnpm install`: run each `wrangler` command below as `pnpm exec wrangler`.
 
 1. `wrangler d1 create statuswire`, and put the `database_id` it prints in `wrangler.jsonc`.
 2. `wrangler r2 bucket create statuswire-feeds`.
@@ -257,7 +277,7 @@ To run it on your own Cloudflare account (the paid Workers plan, below), `wrangl
 4. Set `ALERTS_APP_URL` and `ALERTS_LOGO_URL` under `vars` to your dashboard and your copy, or delete them (they matter only with alerts, below). Set `MCP_COUNT` as you like ([TRUST.md](TRUST.md)).
 5. `pnpm run deploy`.
 
-`pnpm run deploy` applies the pending D1 migrations to the remote database, then deploys the worker with Wrangler, using `wrangler.jsonc`. This repo's own hosted service is deployed by `.github/workflows/ci.yml`: after the checks pass on a push to `main`, it lists the migrations it is about to apply, runs `pnpm run deploy`, writes the deployed version id and the rollback command to the run's summary, and checks that feeds.statuswire.foo answers. It deploys only when the repo's `production` environment holds `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; without them, as on a fork, the deploy job does nothing.
+`pnpm run deploy` applies the pending D1 migrations to the remote database, then deploys the worker with Wrangler, using `wrangler.jsonc`. This repo's own hosted service is deployed by `.github/workflows/ci.yml`: after the checks pass on a push to `main`, it lists the migrations it is about to apply, runs `pnpm run deploy`, writes the deployed version id and the rollback command to the run's summary, and checks that feeds.statuswire.foo answers. It deploys only when the repo's `production` environment holds `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; without them, as on a fork, the deploy job does nothing. [docs/deploy.md](docs/deploy.md) covers database changes, a failed deploy and rolling back.
 
 To run webhook alerts on your copy:
 
@@ -268,9 +288,11 @@ To run webhook alerts on your copy:
 
 Alerts send from the same once-a-minute run as the reader, so they also need the paid Workers plan.
 
-On the paid plan, requests and CPU time are billed by use, so a flood of requests that miss the cache costs money. The worker's own limits (`LIMIT`, `ALERT_LIMIT`) answer `429`, but each refused request still runs the worker. Cloudflare's dashboard has three controls that sit in front of that, none of which this repo sets:
+On the paid plan, requests and CPU time are billed by use. With the cache on, as `wrangler.jsonc` has it, a request answered from the cache is billed at the same rate as one that runs the worker; it saves only the CPU time ([Docs](https://developers.cloudflare.com/workers/cache/)). So a flood of requests costs money, cached or not. The worker's own limits (`LIMIT`, `ALERT_LIMIT`) answer `429`, but each refused request still runs the worker.
 
-- **Billing > Spend limits:** a monthly limit on Workers usage charges. When it is reached, Cloudflare blocks new invocations of every Worker in the account (HTTP visitors get error `1103`; cron runs stop too) until you raise it or the next billing period starts. Blocking is not instant, so the bill can pass the limit a little. It does not cover D1, R2 or the subscription fee. [Docs](https://developers.cloudflare.com/workers/platform/spend-management/)
+Before you share your copy's address, set a spend limit and a rate limiting rule in Cloudflare's dashboard. Nothing in this repo sets them for you:
+
+- **Billing > Spend Management:** a monthly limit on Workers usage charges. When it is reached, Cloudflare blocks new invocations of every Worker in the account (HTTP visitors get error `1103`; cron runs stop too) until you raise it or the next billing period starts. Blocking is not instant, so the bill can pass the limit a little. It does not cover D1, R2 or the subscription fee. [Docs](https://developers.cloudflare.com/workers/platform/spend-management/)
 - **Billing > Billable Usage > Budget alerts:** an email when the account's usage spend for the period crosses an amount. It blocks nothing and is checked once a day. [Docs](https://developers.cloudflare.com/billing/manage/budget-alerts/)
 - **Security > Security rules > Rate limiting rules,** on the zone the worker's domain is in: counts per IP address at Cloudflare's edge, before the worker runs, so blocked requests are not Worker invocations. A Free zone gets 1 rule with a 10-second period; Pro gets 2. [Docs](https://developers.cloudflare.com/waf/rate-limiting-rules/#availability)
 
@@ -327,7 +349,7 @@ Where things are:
 
 ## Logos
 
-Each vendor's logo is the icon its own website gives browsers: the `apple-touch-icon`, a web manifest icon, a `<link rel="icon">`, or `/favicon.ico`, from the vendor's own domain or, failing that, its status page. The marks belong to their owners; they are shown only to say which service is which, as a browser tab or bookmark does.
+Each vendor's logo is the icon its own website gives browsers: the `apple-touch-icon`, a web manifest icon, a `<link rel="icon">`, or `/favicon.ico`, from the vendor's own domain or, failing that, its status page. The marks belong to their owners; they are shown only to say which service is which, as a browser tab or bookmark does. The MIT license does not cover them ([License](#license)).
 
 They are collected once, by a maintainer, and kept in this repo, so a copy you run has them too:
 
@@ -366,7 +388,7 @@ It follows the same [good manners](#good-manners) and obeys `robots.txt` for eve
 
 ## Describe a wall in a file
 
-A firm's whole wall (services, custom feeds, pinned parts, order, alert destinations) can live in one `statuswire.yaml` in its own repository. `pnpm wall:check path/to/statuswire.yaml` checks it against the catalogue, offline, and refuses any secret written into it. See [docs/statuswire-yaml.md](docs/statuswire-yaml.md) and [examples/statuswire.yaml](examples/statuswire.yaml). Agents setting one up for a project: read [AGENTS.md](AGENTS.md).
+A firm's whole wall (services, custom feeds, pinned parts, order, alert destinations) can be written down in one `statuswire.yaml` in its own repository. The file is only checked: it does not set up a wall, and neither the dashboard nor this service reads it. `pnpm wall:check path/to/statuswire.yaml` checks it against the catalogue, offline, and refuses any secret written into it. See [docs/statuswire-yaml.md](docs/statuswire-yaml.md) and [examples/statuswire.yaml](examples/statuswire.yaml). Agents writing one for a project: read [AGENTS.md](AGENTS.md).
 
 ## Good manners
 
@@ -376,10 +398,10 @@ A firm's whole wall (services, custom feeds, pinned parts, order, alert destinat
 
 ## Contributing
 
-The most useful contribution is an adapter for a vendor that is missing or broken.
+The most useful contribution is an adapter for a vendor that is missing or broken. [CONTRIBUTING.md](CONTRIBUTING.md) says how to run the checks, add a vendor and stay within the reading rules. Report a security problem privately, as [SECURITY.md](SECURITY.md) says.
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE). It covers this project's code. Code copied from another project keeps its own license: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Vendor names belong to their owners. statuswire is not affiliated with any of them.
+It does not cover vendor names, logos, or the vendors' own text quoted in this repo (in `profiles/`, `lib/samples/` and the files built from them). Those belong to their owners. statuswire is not affiliated with any of them, and showing a name, logo or quote does not mean its owner endorses statuswire. If one is yours and you want it changed or removed, [open an issue](https://github.com/boffti/statuswire-feeds/issues/new/choose).

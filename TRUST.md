@@ -96,7 +96,11 @@ The logs are stored in the Cloudflare account that runs the worker, for seven da
 
 ## Code from others in the worker
 
-The worker runs four npm packages besides this repo's own code, all for the MCP server: `@modelcontextprotocol/server` and `@modelcontextprotocol/core` (the official MCP TypeScript SDK, Apache-2.0), `zod` (MIT, which checks each tool's input and output) and `@opentelemetry/api` (Apache-2.0, a dependency of the SDK; the worker registers no tracer, so it records and sends nothing). Their versions are pinned in `pnpm-lock.yaml`. With them and its own code the worker is 1,152 KiB (243 KiB compressed), as `wrangler deploy --dry-run` reported its total upload on 21 Dec 2026. The rest of the lockfile is build and test tooling.
+The worker runs four npm packages besides this repo's own code, all for the MCP server: `@modelcontextprotocol/server` and `@modelcontextprotocol/core` (the official MCP TypeScript SDK, Apache-2.0), `zod` (MIT, which checks each tool's input and output) and `@opentelemetry/api` (Apache-2.0, a dependency of the SDK; the worker registers no tracer, so it records and sends nothing). Their versions are pinned in `pnpm-lock.yaml`. With them and its own code the worker is 2,184 KiB (387 KiB compressed), as `wrangler deploy --dry-run` reported its total upload on 23 Dec 2026.
+
+On Node and in Docker, `src/node.ts` runs the same code plus `undici` (MIT, pinned in the same lockfile), which makes the outgoing connections so that private addresses can be refused. The Docker image also holds `yaml` (ISC), which the server does not load; `pnpm wall:check` uses it.
+
+The rest of the lockfile is build and test tooling.
 
 ## Running your own copy
 
@@ -108,7 +112,7 @@ Webhook alerts stay off until you set `ALERTS_KEY` (`openssl rand -base64 32 | w
 
 **In Docker** (`Dockerfile`, `src/node.ts`): the database and files are in the `/data` volume on your machine. The container sends requests to vendors and, with alerts, to the addresses above, and nowhere else: no analytics, and no request to the hosted service. Alerts and MCP counts are off unless set. Visitors' addresses are taken from the connection, or from `CLIENT_IP_HEADER` when you set it; a `cf-connecting-ip` header sent by a visitor is ignored, unless `CLIENT_IP_HEADER` is `cf-connecting-ip` (behind a Cloudflare Tunnel, where Cloudflare sets it).
 
-`wrangler` itself sends usage data about each command to Cloudflare unless told not to. `pnpm dev`, `pnpm migrate`, `pnpm migrate:local`, `pnpm deploy` and the release workflow set `WRANGLER_SEND_METRICS=false`. If you run `wrangler` yourself, set it too. ([Wrangler telemetry](https://github.com/cloudflare/workers-sdk/blob/main/packages/wrangler/telemetry.md)) `wrangler deploy` would also send Cloudflare the names and versions of this project's npm packages; `wrangler.jsonc` turns that off (`dependencies_instrumentation`). ([Wrangler configuration](https://developers.cloudflare.com/workers/wrangler/configuration/)) `pnpm install` downloads packages from the npm registry.
+`wrangler` itself sends usage data about each command to Cloudflare unless told not to. `pnpm dev`, `pnpm migrate`, `pnpm migrate:local`, `pnpm run deploy` and the release workflow set `WRANGLER_SEND_METRICS=false`. If you run `wrangler` yourself, set it too. ([Wrangler telemetry](https://github.com/cloudflare/workers-sdk/blob/main/packages/wrangler/telemetry.md)) `wrangler deploy` would also send Cloudflare the names and versions of this project's npm packages; `wrangler.jsonc` turns that off (`dependencies_instrumentation`). ([Wrangler configuration](https://developers.cloudflare.com/workers/wrangler/configuration/)) `pnpm install` downloads packages from the npm registry.
 
 ## Reporting a problem
 

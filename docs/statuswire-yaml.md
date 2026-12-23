@@ -2,6 +2,8 @@
 
 One file that describes a firm's whole wall: the services it depends on, the parts of them it uses, the order it wants them in, and who hears about trouble. Keep it in your own repository, next to the code that depends on those services.
 
+**The file is only checked.** `pnpm wall:check` tells you whether it is valid. It does not set up a wall or send alerts, and neither the dashboard nor the feed service reads it.
+
 The file never holds a secret. Where an alert needs one (a Slack webhook address, say), the file names the environment variable that holds it.
 
 ## Check it
@@ -40,7 +42,7 @@ alerts:
   - type: email
     to: [oncall@example.com]
 
-inbound:             # the firm's own systems that will post to the wall; named now, connected later
+inbound:             # the firm's own systems, by name only
   - name: payments-api
 ```
 
@@ -54,9 +56,9 @@ A fuller one is in [examples/statuswire.yaml](../examples/statuswire.yaml).
 | `services` | Catalogue ids. A vendor's name or domain is accepted, with a warning to use the id. |
 | `custom` | Feeds outside the catalogue: `name` and `url` (https). |
 | `pins` | Per catalogue service, the parts you use, named as they appear on its status page. |
-| `order` | Service ids and custom feed names, in the order the wall should show them. Anything left out follows. |
+| `order` | Service ids and custom feed names, in the order the firm wants them. Anything left out follows. |
 | `alerts` | `type` (slack, teams, discord, webhook or email); `secret_env` for the first four, `to` for email; `services` (a list, or `all`, the default); `maintenance` (true or false, default false). |
-| `inbound` | Placeholders for private sources, by `name`. |
+| `inbound` | The firm's own systems, by `name`. Nothing connects to them. |
 
 Any other key is an error, so a typo does not pass quietly.
 
@@ -68,4 +70,4 @@ Any other key is an error, so a typo does not pass quietly.
 - Anything that looks like a secret, anywhere in the file: a Slack, Discord or Teams webhook address, an address carrying a token or password, or a known token format. The error says what it looks like and never repeats the value.
 - A `secret_env` that is not an environment variable name.
 
-Part names under `pins` are not checked against the vendor's page; that needs the live page. A pin that matches nothing is ignored by the wall.
+Part names under `pins` are not checked against the vendor's page; that needs the live page.

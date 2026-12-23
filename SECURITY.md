@@ -12,8 +12,6 @@ Use GitHub's private vulnerability reporting for this repo:
 
 Only the maintainers see the report. No email address is needed, and none is published.
 
-This works once the repo is public and private reporting is switched on. Until then there is no public way to report. The repo is private today. If you have access and cannot use the form, ask the maintainers in a private channel you already have.
-
 ## What we will do
 
 - We will acknowledge a report within 7 days.
@@ -28,16 +26,14 @@ Reports about these are welcome:
 - The public addresses (`/v1/current.json`, `/v1/vendors.json`) or the worker behind them. For example a way to write, read something that should not be public, or make the worker send requests it should not.
 - The adapters. For example a vendor's page that makes an adapter run code, fill the database with junk, or publish a false "all clear".
 - Anything that makes the service send or keep data it says it does not. See [TRUST.md](TRUST.md).
-- Release or build problems. For example a release file that does not verify, or a workflow that can be abused.
+- Build problems. For example a workflow that can be abused.
 
 Not in scope: a vendor's status page being wrong, slow or down, and anything that needs access to your own Cloudflare account.
 
 ## Supported versions
 
-statuswire-feeds is at version 0.1 and has no stable releases yet. Fixes go to the `main` branch and to the latest release.
+statuswire-feeds is at version 0.1 and has no stable releases. Fixes go to the `main` branch.
 
-## Verifying what you download
+## Workflows
 
-Releases carry a signed build record and a software bill of materials. [TRUST.md](TRUST.md#verifying-a-release) has the command to check them.
-
-The release and Scorecard workflows in `.github/workflows` pin every action to a full commit hash, keep credentials out of the checkout, and give each job only the permissions it needs.
+The workflows in `.github/workflows` pin every action to a full commit hash, keep credentials out of the checkout, and give each job only the permissions it needs.
