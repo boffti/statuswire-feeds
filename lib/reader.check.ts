@@ -343,7 +343,7 @@ import { azureDevopsItems, azureItems, m365Items } from "./adapters.ts";
 }
 
 // Suites, each against a saved real answer (December 2026), then edited for what the day's sample can't show.
-// Each event names the products it touches as its parts. HIG-333.
+// Each event names the products it touches as its parts.
 import { appleItems, salesforceItems } from "./adapters.ts";
 {
   const sample = (name: string) => readFileSync(new URL(`./samples/${name}`, import.meta.url), "utf8");
@@ -392,7 +392,7 @@ import { appleItems, salesforceItems } from "./adapters.ts";
 }
 
 // Pages with a data file of their own, each against a saved real answer (December 2026; Adobe's and Docusign's cut
-// to a few entries), then edited for what the day's sample can't show. HIG-333, HIG-363.
+// to a few entries), then edited for what the day's sample can't show.
 import { adobeItems, algoliaItems, amplitudeItems, docusignItems, zendeskItems } from "./adapters.ts";
 {
   const sample = (name: string) => readFileSync(new URL(`./samples/${name}`, import.meta.url), "utf8");
@@ -453,7 +453,7 @@ import { adobeItems, algoliaItems, amplitudeItems, docusignItems, zendeskItems }
   console.log("data-file adapters: all checks passed");
 }
 
-// Fastly (StatusCast): plain sentences, one feed entry per update, no status word in front. HIG-362.
+// Fastly (StatusCast): plain sentences, one feed entry per update, no status word in front.
 {
   assert.equal(classify("Rome (FCO) Maintenance", "The scheduled maintenance has been completed."), "ok"); // "scheduled" inside a finished notice
   assert.equal(classify("Rescheduled: Upcoming change", "Our vendor has delayed the update we announced earlier."), "incident"); // classify alone still says so; the kind decides below

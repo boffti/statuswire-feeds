@@ -2,7 +2,7 @@
 // for what Cloudflare gives it. A SQLite file for D1, a folder for R2, logos/ for the static files, counts in memory for
 // the rate limits, a timer for the once-a-minute cron. Two things Cloudflare does for the worker are done here instead:
 // refusing outgoing connections to private addresses (`guarded`), and saying who the caller is (`clientIp`).
-//   node src/node.ts            serve on PORT (8787), data in DATA_DIR (/data). Every setting: README.md, "Run in Docker"
+//   node src/node.ts            serve on PORT (8787), data in DATA_DIR (/data). Every setting: docs/run-your-own.md, "In Docker"
 //   node src/node.ts backup     a consistent copy of the database, next to it, while the server runs
 import { Resolver } from "node:dns/promises";
 import { mkdirSync, readdirSync, readFileSync } from "node:fs";

@@ -4,6 +4,8 @@ One file that describes a firm's whole wall: the services it depends on, the par
 
 **The file is only checked.** `pnpm wall:check` tells you whether it is valid. It does not set up a wall or send alerts, and neither the dashboard nor the feed service reads it.
 
+Agents writing one for a project: read [AGENTS.md](../AGENTS.md).
+
 The file never holds a secret. Where an alert needs one (a Slack webhook address, say), the file names the environment variable that holds it.
 
 ## Check it

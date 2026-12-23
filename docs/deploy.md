@@ -1,6 +1,6 @@
 # Deploying
 
-How the hosted feed service is deployed, and what to do when a deploy goes wrong. To set up your own copy, start with [Run your own](../README.md#run-your-own). The commands here work on any copy, from a checkout of this repo, with `wrangler` signed in to the account that runs it.
+How the hosted feed service is deployed, and what to do when a deploy goes wrong. To set up your own copy, start with [Run your own](run-your-own.md). The commands here work on any copy, from a checkout of this repo, with `wrangler` signed in to the account that runs it.
 
 ## A normal deploy
 

@@ -1,4 +1,4 @@
-// Vendor profiles (HIG-421): what each catalogue vendor says it does, who for, and which providers it names, read from
+// Vendor profiles: what each catalogue vendor says it does, who for, and which providers it names, read from
 // its own public pages. Every value is a quote cut from a page that was read, with that page's address and the day it
 // was read; anything the pages do not say is marked unknown, with why. Nothing here fetches; scripts/profiles.ts reads.
 // The text a quote must come from is `pageText`: the page's description tags, JSON-LD category and visible text.

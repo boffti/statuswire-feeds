@@ -202,7 +202,7 @@ async function body(request: Request): Promise<Record<string, unknown> | undefin
   }
 }
 
-// /v1/alerts and below. README.md documents the API; the dashboard's Alerts page (lib/alerts.ts there) is its client.
+// /v1/alerts and below. docs/alerts.md documents the API; the dashboard's Alerts page (lib/alerts.ts there) is its client.
 export async function alerts(request: Request, env: AlertEnv, io: Io): Promise<Response> {
   if (request.method === "OPTIONS") return answer(204);
   const key = env.ALERTS_KEY;

@@ -8,7 +8,7 @@ import type { detail } from "./reader.ts";
 import { norm as fold, suggest } from "./suggest.ts";
 
 type Event = { title: string; link: string; kind: string; phase: string; at: string };
-// /v1/current.json and /v1/vendors/<id>.json, as the README describes them.
+// /v1/current.json and /v1/vendors/<id>.json, as docs/api.md describes them.
 export type Current = { v: 1; at: string; vendors: Record<string, { state: string; unread?: string; open?: Event[]; planned?: Event[]; last?: Event }> };
 export type Detail = ReturnType<typeof detail>;
 // Where the tools read from. `current` is undefined until the reader has published; `vendor` throws when its history

@@ -144,7 +144,7 @@ for (const kind of ["slack", "discord", "json"] as const) {
   assert.ok(!body.includes("t".repeat(301)) && body.includes("u".repeat(500)) && !body.includes("u".repeat(501)), kind);
 }
 
-// HIG-419: what the vendor reports, never who is at fault. Our words never say down, outage or likely; calm copy, no
+// What the vendor reports, never who is at fault. Our words never say down, outage or likely; calm copy, no
 // exclamation marks.
 const ours = [
   ...(["opened", "updated", "resolved"] as const).map((kind) => headline("GitHub", { kind, phase: "Identified" })),
@@ -155,7 +155,7 @@ const ours = [
 assert.deepEqual(ours.slice(0, 4), ["GitHub is reporting an incident", "GitHub updated an incident: Identified", "GitHub marked an incident resolved", "GitHub no longer lists this incident"]);
 for (const s of ours) assert.ok(!/\b(down|outage|likely)\b|!(?!date\^)/i.test(s), s);
 
-// Providers named in the vendors' own text (the dashboard's HIG-379 match): same subscription, within an hour.
+// Providers named in the vendors' own text (the dashboard's match in lib/correlate.ts): same subscription, within an hour.
 assert.deepEqual(upstreams("Elevated errors from Cloudflare and AWS us-east-1"), ["AWS", "Cloudflare", "AWS us-east-1"]);
 assert.deepEqual(upstreams("All good"), []);
 {

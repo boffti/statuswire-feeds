@@ -3,7 +3,7 @@
   "name": "statuswire-feeds",
   "main": "src/worker.ts",
   "compatibility_date": "2026-12-01",
-  // One pass a minute. The reader decides who is due; a quiet vendor is read every fourth pass.
+  // One pass a minute. The reader decides who is due; a quiet vendor is due every fourth pass.
   // The hosted address. Self-hosting: put your own domain here, or delete this line to use workers.dev only.
   "routes": [{ "pattern": "feeds.statuswire.foo", "custom_domain": true }],
   // The workers.dev and preview addresses are off: they sit outside the domain, so its protections would not cover them.

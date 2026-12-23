@@ -1,4 +1,4 @@
-// The dependency map (HIG-423): which catalogue vendor lists which cloud or CDN provider, built from the vendor
+// The dependency map: which catalogue vendor lists which cloud or CDN provider, built from the vendor
 // profiles (lib/profile.ts), never filled in from memory. Each link carries where it was read, on which day, and the
 // vendor's own words. Served as /v1/dependencies.json from lib/dependencies.json, which `pnpm dependencies` writes
 // from profiles/ and lib/dependencies.check.ts holds to it.
@@ -7,7 +7,7 @@ import type { Profile, Provider } from "./profile.ts";
 // The providers the wall can match by name in incident text (the dashboard's lib/correlate.ts `upstreams`) and that
 // are in the catalogue. ponytail: six providers; more once the wall can name them.
 export const PROVIDERS = ["aws", "azure", "gcp", "cloudflare", "fastly", "akamai"] as const;
-// Strongest first. `component` (a provider on the vendor's own status page) and HIG-422's DNS and header links come later.
+// Strongest first. A provider named on the vendor's own status page, or found from DNS or headers, is not read.
 export const KINDS = ["list", "prose"] as const;
 export type Link = { vendor: string; source: (typeof KINDS)[number]; url: string; checked: string; says: string };
 export type Dependencies = { v: 1; providers: Record<string, Link[]> };

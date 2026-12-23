@@ -1,6 +1,6 @@
 // Webhook alerts, the part that knows nothing about Cloudflare: which reads are worth an alert, which addresses may
 // get one, and what each kind of receiver is sent. src/alerts.ts stores, sends and serves the API.
-// Wording follows HIG-419: say what the vendor reports, never who is at fault. Our own words never say "down",
+// The wording rule: say what the vendor reports, never who is at fault. Our own words never say "down",
 // "outage" or "likely"; the vendor's text is passed on as the vendor wrote it, cut to 500 characters.
 import { METADATA } from "./adapters.ts";
 import { type Related, relatedLine } from "./correlate.ts";

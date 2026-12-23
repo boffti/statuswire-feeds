@@ -1,5 +1,5 @@
 // Services naming the same upstream provider in their own incident text, for alert messages. Ported from the
-// dashboard's lib/correlate.ts (HIG-379). It says only what the vendors wrote and when: never that one caused the other.
+// dashboard's lib/correlate.ts. It says only what the vendors wrote and when: never that one caused the other.
 
 // Upstream providers, found by name in what a vendor wrote about its incident (title and updates). Nothing else is read.
 const NAMES: [string, RegExp][] = [

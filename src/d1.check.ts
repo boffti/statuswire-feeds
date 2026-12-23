@@ -314,8 +314,8 @@ INSERT INTO incident_updates (vendor, incident, at, n, phase, body) VALUES ('v',
 
 // What the world sees does not change with what is stored. Every adapter's saved sample goes through real passes
 // into this database: one that reads them, one in which the Statuspage vendor lists nothing (so its incidents close
-// as no longer listed), and the same again. The snapshot and every vendor's detail hash the same as they did on the
-// code before HIG-390 stored more; what is stored besides is checked after.
+// as no longer listed), and the same again. The snapshot and every vendor's detail hash the same as they did with
+// the older code, which stored more; what is stored besides is checked after.
 {
   const real = Date.now;
   Date.now = () => Date.parse("2026-12-16T19:00:00Z"); // the samples are December 2026 reads
