@@ -1,8 +1,10 @@
-# Only what the image needs: package files, src, lib, migrations, logos.
+# Only what the image needs: package files, licences, src, lib, migrations, logos.
 *
 !package.json
 !pnpm-lock.yaml
 !pnpm-workspace.yaml
+!LICENSE
+!THIRD_PARTY_NOTICES.md
 !src/
 !lib/
 !migrations/

@@ -16,6 +16,8 @@ claude mcp add --transport http statuswire https://feeds.statuswire.foo/mcp
 
 Any other MCP app: add a remote (HTTP) server with that address and no authentication.
 
+On your own copy it is `/mcp` under the feed service's address, or `/feeds/mcp` under the wall's when the wall serves it.
+
 An app that only starts local commands can run the same server on your machine over stdio, from a checkout of this repo after `pnpm install`:
 
 ```bash

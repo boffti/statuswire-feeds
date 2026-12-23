@@ -1,8 +1,9 @@
 // How well each vendor's status page is being read: /v1/health.json. Built from what the reader already stores, the
 // current rows and the state log (vendor_log), so it adds no reads of anyone's page. The log has a row each time a
 // vendor's state changes, "could not read" included, not one per read: so "failing since" and "readable" are known
-// to the minute of the read that changed them, and when a working vendor was last read is not stored at all (it
-// is read every 1 to 4 minutes while the reader runs, which `published` shows). No platform calls in here.
+// to the minute of the read that changed them, and when a working vendor was last read is not stored at all (one
+// with an open incident is read every minute and a quiet one every few minutes, while the reader runs, which `published`
+// shows). No platform calls in here.
 import type { Row } from "./reader.ts";
 
 export const HEALTH = "v1/health.json";

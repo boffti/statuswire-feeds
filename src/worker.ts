@@ -21,7 +21,8 @@ import { type AlertEnv, alerts, drain, unset } from "./alerts.ts";
 // served as static files through this code (wrangler.jsonc, `assets`).
 // MCP_COUNT "on" keeps usage counts for /mcp in the database (src/counts.ts); anything else, or unset, counts nothing.
 // AlertEnv (src/alerts.ts) is webhook alerts: off unless the ALERTS_KEY secret is set.
-type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string } & AlertEnv;
+// PREFIX is set per request by src/node.ts, and only there: the path a proxy serves this copy under, such as /feeds.
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string; PREFIX?: string } & AlertEnv;
 // The runtime's fetch has to be called as a plain function, so it is wrapped and not handed over as is.
 const send: typeof fetch = (input, init) => fetch(input, init);
 
@@ -164,7 +165,7 @@ async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionCon
       })()),
     vendor: (id: string) => vendorDetail(env, id),
   };
-  const handler = createMcpHandler(() => mcpServer(source, url.origin, console.error, count), { maxRequestBodySize: MCP_BODY, logger: {} });
+  const handler = createMcpHandler(() => mcpServer(source, url.origin + (env.PREFIX ?? ""), console.error, count), { maxRequestBodySize: MCP_BODY, logger: {} });
   return sealed(await handler.fetch(request, parsedBody === undefined ? undefined : { parsedBody }));
 }
 
@@ -203,7 +204,7 @@ export default {
     // every one. Send the caller to the plain address instead, or for a badge to the one way of asking for its look.
     // The address is rebuilt from `path`, which has no leading slashes, so it can never read as another site (`//host`).
     const query = want ? lookQuery(want) : "";
-    if (url.search !== query) return new Response(null, { status: 308, headers: { ...PUBLIC, location: `/${path}${query}` } });
+    if (url.search !== query) return new Response(null, { status: 308, headers: { ...PUBLIC, location: `${env.PREFIX ?? ""}/${path}${query}` } });
     if (path === "v1/vendors.json") return json(VENDORS);
     if (path === "v1/dependencies.json") return json(DEPS);
     if (path === "v1/graph.json") return json(GRAPH_JSON);

@@ -1,6 +1,6 @@
 # The published files
 
-The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up, so please read it as often as you like.
+The hosted copy is at `https://feeds.statuswire.foo`. Any website may read it; there is no key and no sign-up, so please read it as often as you like. On your own copy the same paths are under `/feeds` at your wall's address.
 
 The `v1` in the path is a promise: fields may be added, but none will be removed or change meaning.
 

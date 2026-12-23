@@ -13,7 +13,8 @@ WORKDIR /app
 # Node runs the TypeScript as it is (type stripping): there is no build step. The code belongs to root and is only
 # read; the server's user can write nowhere but /data.
 COPY --from=deps /app/node_modules ./node_modules
-COPY package.json ./
+# This repo's licence and notices. Each npm package in node_modules carries its own.
+COPY package.json LICENSE THIRD_PARTY_NOTICES.md ./
 COPY src ./src
 COPY lib ./lib
 COPY migrations ./migrations
