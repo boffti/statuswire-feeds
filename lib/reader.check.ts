@@ -69,6 +69,22 @@ import { readFeed, currentState } from "./parse.ts";
   const order = dueList([{ id: "a", url: "" }, { id: "b", url: "" }, { id: "new", url: "" }], new Map([["a", ok], ["b", busy]]), 0);
   assert.deepEqual(order.slice(0, 2).map((v) => v.id), ["new", "b"]); // a cap drops the quiet ones first
 
+  // More due than one pass can read, for hours: every open one is still read every minute, and the quiet ones take
+  // turns, so none waits more than two rounds. (Before, the end of the catalogue was dropped every time.)
+  const many = Array.from({ length: 1000 }, (_, i) => ({ id: `vendor${i}`, url: "" }));
+  const states = new Map<string, Row>(many.map((v, i) => [v.id, { ...(i % 16 ? ok : busy), id: v.id }])); // 63 open
+  const lastRead = new Map<string, number>(), waits = { open: 0, quiet: 0 };
+  for (let m = 0; m <= 240; m++) {
+    for (const v of dueList(many, states, m).slice(0, 250)) {
+      const kind = states.get(v.id)!.state === "ok" ? "quiet" : "open";
+      waits[kind] = Math.max(waits[kind], m - (lastRead.get(v.id) ?? 0));
+      lastRead.set(v.id, m);
+    }
+  }
+  assert.equal(lastRead.size, many.length, `${many.length - lastRead.size} vendors were never read in four hours`);
+  assert.ok(Math.min(...lastRead.values()) > 240 - 8, "a vendor stopped being read");
+  assert.deepEqual(waits, { open: 1, quiet: 8 });
+
   const day = (n: number) => new Date(Date.now() - n * 86_400_000).toUTCString();
   const feed = (state: string) =>
     `<rss><channel><title>T &amp; Co</title><item><title>API errors</title><link>https://x.test/i/1</link><pubDate>${day(0.01)}</pubDate>` +

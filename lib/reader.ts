@@ -44,7 +44,7 @@ const calm = (r?: Row) => !!r && !r.unread && r.state === "ok"; // nothing open 
 const quiet = (r?: Row) => calm(r) && !r!.planned.length; // and nothing announced either
 
 // Who to read this minute. Computed from the clock and the vendor's id, so nothing has to be stored to
-// schedule: a calm vendor comes up every QUIET minutes, spread evenly; anything open, never read or
+// schedule: a calm vendor comes due every QUIET minutes, spread evenly (when more are due than fit, see dueList); anything open, never read or
 // just failed comes up every minute. A vendor that keeps failing drops back to the calm pace.
 export function due(v: Vendor, row: Row | undefined, minute: number): boolean {
   if (!row) return true;
@@ -52,10 +52,14 @@ export function due(v: Vendor, row: Row | undefined, minute: number): boolean {
   return minute % QUIET === hash(v.id) % QUIET;
 }
 
-// Most urgent first, so a cap on reads per cycle drops the quiet ones.
+// Most urgent first, so a cap on reads per cycle drops quiet ones, and different ones each time: the order within a
+// rank is a circle whose starting point moves on every round by the golden ratio, so whoever is dropped now is not
+// dropped again on their next turn. ponytail: that holds while under a third of the quiet ones due are dropped; raise
+// `max` (and check LOCK_MS in src/d1.ts) before the catalogue grows past that.
 export function dueList(vendors: Vendor[], rows: Map<string, Row>, minute: number): Vendor[] {
   const rank = (v: Vendor) => (!rows.get(v.id) ? 0 : calm(rows.get(v.id)) ? 2 : 1);
-  return vendors.filter((v) => due(v, rows.get(v.id), minute)).sort((a, b) => rank(a) - rank(b));
+  const turn = (v: Vendor) => Math.imul(hash(v.id) - Math.floor(minute / QUIET), 0x9e3779b1) >>> 0;
+  return vendors.filter((v) => due(v, rows.get(v.id), minute)).sort((a, b) => rank(a) - rank(b) || turn(a) - turn(b));
 }
 
 const event = (i: Item, at: Date): Event => ({ title: i.title, link: i.link, kind: i.kind, phase: i.phase, at: at.toISOString() });
@@ -192,7 +196,7 @@ export async function cycle(env: Env, vendors: Vendor[], max = 250) {
     }),
   );
   // Publish before saving. If publishing fails, nothing was saved, so each change is found and published
-  // again the next time its vendor is read (within QUIET minutes); saving first would leave a stale snapshot
+  // again the next time its vendor is read (in a round or two, see dueList); saving first would leave a stale snapshot
   // that no later pass knew to replace.
   published ||= minute % BEAT === 0;
   if (published) await env.files.put(SNAPSHOT, JSON.stringify(snapshot(vendors, rows, now)));
