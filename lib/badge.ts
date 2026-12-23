@@ -14,7 +14,7 @@ export function badgeState(entry?: { state?: string; unread?: string }): BadgeSt
   return entry.state === "ok" ? "operational" : entry.state === "incident" || entry.state === "maintenance" ? entry.state : "unknown";
 }
 
-const escape = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+export const escape = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
 // About how wide 11px Verdana draws the text. `textLength` then makes the drawn text exactly that wide, so a
 // viewer with another font still fits it in the box.

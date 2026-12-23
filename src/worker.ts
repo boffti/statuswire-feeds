@@ -6,6 +6,7 @@ import { alone, d1, r2 } from "./d1.ts";
 import { HEALTH, HEALTH_DAYS, health } from "../lib/health.ts";
 import NUMBERS from "../lib/numbers.json" with { type: "json" };
 import { badge, badgeState, base64, type Logo, type Look, look, lookQuery, pill } from "../lib/badge.ts";
+import { known, type Shape, type Snapshot, type Theme, yourApp } from "../lib/your-app.ts";
 import LOGO_INDEX from "../lib/logos.json" with { type: "json" };
 import DEPENDENCIES from "../lib/dependencies.json" with { type: "json" };
 import GRAPH from "../lib/graph.json" with { type: "json" };
@@ -39,7 +40,7 @@ const PUBLIC = { ...SAFE, "cache-control": "public, max-age=30" };
 // A failure is never kept: the next caller should get a fresh try.
 const fail = (status: number, text: string, wait: number) => new Response(text, { status, headers: { ...SAFE, "cache-control": "no-store", "retry-after": String(wait) } });
 // A badge is kept a minute, as often as the reader runs. One that could not be drawn from the snapshot is not kept.
-const svg = (body: string, status = 200, extra = {}) => new Response(body, { status, headers: { "content-type": "image/svg+xml; charset=utf-8", ...SAFE, ...extra, "cache-control": status === 200 ? "public, max-age=60" : "no-store" } });
+const svg = (body: BodyInit | null, status = 200, extra = {}) => new Response(body, { status, headers: { "content-type": "image/svg+xml; charset=utf-8", ...SAFE, ...extra, "cache-control": status === 200 || status === 304 ? "public, max-age=60" : "no-store" } });
 // The pill styles itself with an inline <style> and carries its logo as a data: image, so its policy allows those two
 // and nothing else: still no script, no outside address, no framing. Opened on its own in a tab it then draws as it does
 // through <img>. The flat badge keeps the shared policy.
@@ -70,6 +71,21 @@ async function badgeLogo(id: string, url: URL, files?: Fetcher): Promise<Logo | 
   } catch {
     return undefined;
   }
+}
+// "Your app" (lib/your-app.ts), drawn from the snapshot like a badge. Its logos and font are a file deployed with this code,
+// already in base64, so a request only joins strings. A browser that has this very picture is told so and is not sent it
+// again. With no snapshot, or one too old, it is the grey picture, still with status 200: GitHub's image proxy drops a
+// picture sent with an error. The ETag is made from the picture itself, so the grey one never passes for a good one.
+const APP = { "content-security-policy": "default-src 'none'; font-src data:; img-src data:; style-src 'unsafe-inline'; frame-ancestors 'none'" };
+async function yourAppSvg(request: Request, env: Bindings, url: URL, shape: Shape, theme: Theme): Promise<Response> {
+  const [file, art] = await Promise.all([env.FILES.get(SNAPSHOT), env.LOGOS?.fetch(new URL(`/your-app/${shape}.txt`, url)).catch(() => undefined)]);
+  if (!art?.ok) return fail(503, "The logos could not be read just now", 60);
+  const vendors = known(file ? (JSON.parse(await file.text()) as Snapshot) : undefined, Date.now());
+  const [before, after] = yourApp(shape, theme, vendors);
+  const body = new TextEncoder().encode(before + (await art.text()) + after);
+  const tag = base64(new Uint8Array(await crypto.subtle.digest("SHA-256", body))).slice(0, 22), headers = { ...APP, etag: `W/"${tag}"` };
+  // Compared without the W/ and the quotes: Cloudflare or a proxy may have changed those.
+  return request.headers.get("if-none-match")?.includes(tag) ? svg(null, 304, headers) : svg(body, 200, headers);
 }
 const VENDORS = JSON.stringify({ v: 1, vendors: POPULAR.map(({ id, name, category, page, domain }) => ({ id, number: NUMBER[id], name, category, page, ...(domain && { domain }), ...(LOGO[id] && { logo: true }) })) });
 
@@ -206,11 +222,12 @@ export default {
     // here. ponytail: keyed by IP address, counted per Cloudflare location and approximate (their words); many
     // people behind one address share it. The address is used for the count and is not stored by this code.
     if (env.LIMIT && !(await env.LIMIT.limit({ key: request.headers.get("cf-connecting-ip") ?? "unknown" })).success) return fail(429, "Too many requests. Answers change twice a minute at most.", 30);
-    // A status badge for one vendor, drawn from the snapshot the wall reads.
+    const app = /^v1\/your-app(-phone)?(-dark)?\.svg$/.exec(path);
+    if (app) return yourAppSvg(request, env, url, app[1] ? "phone" : "wide", app[2] ? "dark" : "light");
+    // A status badge for one vendor, drawn from the snapshot the wall reads. When that is too old to be now, it is "Unknown".
     if (asked) {
       const [file, logo] = await Promise.all([env.FILES.get(SNAPSHOT), want!.style === "flat" ? undefined : badgeLogo(asked, url, env.LOGOS)]);
-      const entry = file ? (JSON.parse(await file.text()) as { vendors?: Record<string, { state?: string; unread?: string }> }).vendors?.[asked] : undefined;
-      const state = badgeState(entry);
+      const state = badgeState(known(file ? (JSON.parse(await file.text()) as Snapshot) : undefined, Date.now())?.[asked]);
       return svg(want!.style === "flat" ? badge(NAME.get(asked)!, state) : pill(NAME.get(asked)!, state, want!.theme, logo), file ? 200 : 503, policy(want!));
     }
     if (path === SNAPSHOT) {
@@ -240,6 +257,6 @@ export default {
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/dependencies.json, /v1/graph.json, /v1/badge/<id>.svg, /v1/logo/<id>, webhook alerts at /v1/alerts, or the MCP server at /mcp", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/dependencies.json, /v1/graph.json, /v1/badge/<id>.svg, /v1/logo/<id>, /v1/your-app.svg, webhook alerts at /v1/alerts, or the MCP server at /mcp", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;
