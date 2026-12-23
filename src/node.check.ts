@@ -146,6 +146,9 @@ const event = (db: DatabaseSync) =>
     assert.equal((await http(port, "/v1/graph.json")).status, 200);
     assert.equal((await http(port, "/v1/current.json")).status, 503);
     assert.equal((await http(port, "/v1/logo/github")).headers.get("content-type"), "image/png");
+    // "Your app" reads its logos from logos/ too. Nothing is published yet, so it is the grey picture.
+    const app = await http(port, "/v1/your-app.svg");
+    assert.deepEqual([app.status, app.headers.get("content-type"), (await app.text()).includes("data:image/webp;base64,")], [200, "image/svg+xml; charset=utf-8", true]);
     const head = await http(port, "/v1/vendors.json", { method: "HEAD" });
     assert.deepEqual([head.status, await head.text()], [200, ""]);
     assert.deepEqual([(await http(port, "/v1/alerts")).status], [404]); // alerts off without ALERTS_KEY

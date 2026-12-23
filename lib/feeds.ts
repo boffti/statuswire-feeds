@@ -18,7 +18,7 @@ const HAND: Source[] = [
   { id: "supabase", name: "Supabase", category: "Hosting", url: "https://status.supabase.com/history.rss", page: "https://status.supabase.com" },
   { id: "cloudflare", name: "Cloudflare", category: "Cloud", url: "https://www.cloudflarestatus.com/history.rss", page: "https://www.cloudflarestatus.com" },
   { id: "aws", name: "AWS", category: "Cloud", url: "https://status.aws.amazon.com/rss/all.rss", page: "https://health.aws.amazon.com/health/status" },
-  // Microsoft: three public sources, each its own format. See the README for what the Microsoft 365 one covers.
+  // Microsoft: three public sources, each its own format. See docs/adapters.md for what the Microsoft 365 one covers.
   { id: "m365", name: "Microsoft 365", category: "Productivity", domain: "microsoft.com", url: "https://status.cloud.microsoft/api/posts/m365Consumer", page: "https://status.cloud.microsoft", via: "m365" },
   { id: "azure", name: "Azure", category: "Cloud", domain: "azure.microsoft.com", url: "https://azure.status.microsoft/en-us/status/feed/", page: "https://azure.status.microsoft/en-us/status/", via: "azure" },
   { id: "azuredevops", name: "Azure DevOps", category: "Dev tools", domain: "dev.azure.com", url: "https://status.dev.azure.com/_apis/status/health?api-version=7.1-preview.1", page: "https://status.dev.azure.com", via: "azuredevops" },
@@ -29,7 +29,7 @@ const HAND: Source[] = [
   { id: "appledeveloper", name: "Apple Developer", category: "Dev tools", domain: "developer.apple.com", url: "https://www.apple.com/support/systemstatus/data/developer/system_status_en_US.js", page: "https://developer.apple.com/system-status/", via: "apple", relay: true },
   { id: "adobe", name: "Adobe", category: "Design", domain: "adobe.com", url: "https://data.status.adobe.com/adobestatus/StatusEvents", page: "https://status.adobe.com", via: "adobe", relay: true },
   { id: "zendesk", name: "Zendesk", category: "Support", domain: "zendesk.com", url: "https://status.zendesk.com/api/ssp/incidents.json?days_back=30", page: "https://status.zendesk.com", via: "zendesk", relay: true },
-  // Pages with a data file of their own and no feed (HIG-333, HIG-363).
+  // Pages with a data file of their own and no feed.
   { id: "algolia", name: "Algolia", category: "Dev tools", domain: "algolia.com", url: "https://status.algolia.com/2/status/service/all/period/current", page: "https://status.algolia.com", via: "algolia" },
   { id: "amplitude", name: "Amplitude", category: "Analytics", domain: "amplitude.com", url: "https://status.amplitude.com/api/incidents/history", page: "https://status.amplitude.com", via: "amplitude", relay: true },
   { id: "docusign", name: "Docusign", category: "Productivity", domain: "docusign.com", url: "https://health.docusign.com/production/1ds/ssg/apps/health/dynamic/incidents.json", page: "https://health.docusign.com/status", via: "docusign" },

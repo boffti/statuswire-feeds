@@ -1,5 +1,5 @@
 # statuswire-feeds in Docker: src/node.ts runs src/worker.ts with a SQLite file and a folder in /data.
-# Build: docker build -t statuswire-feeds .    Run: README.md, "Run in Docker", or the dashboard repo's compose.yaml.
+# Build: docker build -t statuswire-feeds .    Run: docs/run-your-own.md, "In Docker", or the dashboard repo's compose.yaml.
 FROM node:24.23.0-alpine3.23 AS deps
 WORKDIR /app
 # The same pnpm as CI (.github/workflows/ci.yml). Production dependencies only, exactly as pnpm-lock.yaml has them.

@@ -1,0 +1,28 @@
+name: Vendor or logo change
+description: Change or remove a vendor, its logo or its quoted text
+body:
+  - type: input
+    id: vendor
+    attributes:
+      label: Vendor
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: What should happen?
+      options:
+        - Change the logo
+        - Remove the logo
+        - Change the name, status page or quoted text
+        - Read the status page differently
+        - Remove the vendor
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What to change and, if you can, a public page that shows it. Say if you work for the vendor. This issue is public, so leave out private contact details.
+    validations:
+      required: true

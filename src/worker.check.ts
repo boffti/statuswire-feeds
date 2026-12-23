@@ -33,8 +33,8 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
 // Badges: drawn from the snapshot, an SVG kept a minute, readable from any site. An unknown id costs no read.
 // The pill by default; `?style=flat` is the old badge, with the same headers, status and rules.
 {
-  let reads = 0;
-  const snapFile = { get: async () => (reads++, { text: async () => '{"v":1,"vendors":{"github":{"state":"incident"},"slack":{"state":"ok","unread":"timed out"}}}' }) };
+  let reads = 0, at = new Date().toISOString();
+  const snapFile = { get: async () => (reads++, { text: async () => JSON.stringify({ v: 1, at, vendors: { github: { state: "incident" }, slack: { state: "ok", unread: "timed out" }, stripe: { state: "ok" } } }) }) };
   const headers = (r: Response) => [r.status, r.headers.get("content-type"), r.headers.get("cache-control"), r.headers.get("access-control-allow-origin"), r.headers.get("set-cookie"), r.headers.get("x-content-type-options")];
   const gh = await ask("/v1/badge/github.svg", snapFile);
   assert.deepEqual(headers(gh), [200, "image/svg+xml; charset=utf-8", "public, max-age=60", "*", null, "nosniff"]);
@@ -70,6 +70,15 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   assert.deepEqual([early.status, early.headers.get("cache-control"), (await early.text()).includes(">Unknown</text>")], [503, "no-store", true]); // nothing published yet
   const earlyFlat = await ask("/v1/badge/github.svg?style=flat", bucket());
   assert.deepEqual([earlyFlat.status, earlyFlat.headers.get("cache-control"), (await earlyFlat.text()).includes(">unknown</text>")], [503, "no-store", true]);
+  // A snapshot from over 10 minutes ago means the reader has stopped: neither red nor green is shown as now.
+  at = new Date(Date.now() - 11 * 60_000).toISOString();
+  for (const id of ["github", "stripe"]) {
+    const [old, oldFlat] = [await ask(`/v1/badge/${id}.svg`, snapFile), await ask(`/v1/badge/${id}.svg?style=flat`, snapFile)];
+    assert.deepEqual([old.status, (await old.text()).includes(">Unknown</text>"), (await oldFlat.text()).includes(">unknown</text>")], [200, true, true], id);
+  }
+  at = new Date().toISOString();
+  assert.ok((await (await ask("/v1/badge/stripe.svg", snapFile)).text()).includes(">Operational</text>"));
+  reads = 8;
   // Any other query string goes to the one address for that look, without a read: an odd style is the pill, and a
   // theme means nothing to the flat badge. The query cannot make new cache entries.
   const moved = async (path: string) => { const r = await ask(path, snapFile); return [r.status, r.headers.get("location"), r.headers.get("cache-control")]; };
