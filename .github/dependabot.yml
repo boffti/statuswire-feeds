@@ -1,18 +1,21 @@
-# Opens a pull request when a new version ships: of an action pinned in .github/workflows, or of an npm package.
-# pnpm is covered by the "npm" ecosystem: https://docs.github.com/en/code-security/dependabot/ecosystems-supported-by-dependabot/supported-ecosystems-and-repositories
+# One pull request a week with every new version: npm packages ("npm" covers pnpm too) and the actions pinned in .github/workflows.
+# Security fixes don't wait for it: Dependabot opens those as soon as a fix is out.
 # Format: https://docs.github.com/en/code-security/dependabot/working-with-dependabot/dependabot-options-reference
 version: 2
+multi-ecosystem-groups:
+  weekly-updates:
+    schedule:
+      interval: "weekly"
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
-    schedule:
-      interval: "weekly"
-  # Minor and patch updates come in one pull request; a major version gets its own.
+    patterns: ["*"]
+    multi-ecosystem-group: "weekly-updates"
   - package-ecosystem: "npm"
     directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 3
-    groups:
-      minor-and-patch:
-        update-types: ["minor", "patch"]
+    patterns: ["*"]
+    multi-ecosystem-group: "weekly-updates"
+    # Node's types follow the Node version in .nvmrc, so a new major comes with that, by hand.
+    ignore:
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
