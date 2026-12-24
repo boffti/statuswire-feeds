@@ -17,7 +17,7 @@ It usually takes one to two minutes. A failed check in step 6 marks the run as f
 
 The deploy job needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the repo's `production` environment. Limit that environment to the `main` branch. Without them the job does nothing.
 
-To deploy by hand, run `pnpm run deploy`.
+To deploy by hand, run `pnpm run deploy`. The workflow deploys the project's own copy with usage counts on. By hand, the same is `pnpm run deploy --var MCP_COUNT:on`; without it the counts stop until the next deploy from GitHub.
 
 ## Database changes
 

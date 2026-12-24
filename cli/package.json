@@ -1,0 +1,14 @@
+{
+  "name": "statuswire",
+  "version": "0.1.0",
+  "description": "Ask what the services your build depends on say on their own status pages.",
+  "type": "module",
+  "bin": { "statuswire": "statuswire.js" },
+  "files": ["statuswire.js"],
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/boffti/statuswire-feeds.git", "directory": "cli" },
+  "homepage": "https://github.com/boffti/statuswire-feeds/tree/main/cli#readme",
+  "bugs": "https://github.com/boffti/statuswire-feeds/issues",
+  "keywords": ["status", "status-page", "incident", "ci", "github-actions"]
+}

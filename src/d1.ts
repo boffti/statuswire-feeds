@@ -63,10 +63,14 @@ WHERE phase IS NOT excluded.phase OR stamped IS NOT excluded.stamped OR (exclude
   OR (excluded.step_text IS NOT NULL AND step_text IS NOT excluded.step_text)`;
 // A vendor's recent history: anything still open (planned windows not yet begun are open), and whatever
 // finished, or is dated, since the cutoff. ponytail: capped at 200 incidents; page it if a vendor ever has more in a month.
-const HISTORY = `SELECT id, link, title, kind, state, phase, started_at, ended_at, updated_at, upcoming,
+const PAST = `SELECT vendor, id, link, title, kind, state, phase, started_at, ended_at, updated_at, upcoming,
   (SELECT json_group_array(json_array(at, n, phase, body, stamped)) FROM incident_updates u WHERE u.vendor = i.vendor AND u.incident = i.id) AS updates
-FROM incidents i WHERE vendor = ? AND (state != 'ok' OR COALESCE(ended_at, updated_at) >= ?)
+FROM incidents i`;
+const HISTORY = `${PAST} WHERE vendor = ? AND (state != 'ok' OR COALESCE(ended_at, updated_at) >= ?)
 ORDER BY updated_at DESC LIMIT 200`;
+// The same for several vendors at once (src/ask.ts): what is open, and what ended since the cutoff. No LIMIT: one that
+// cut a vendor off would read as "nothing reported". The caller keeps the cutoff to a week or less.
+const RECENT = `${PAST} WHERE vendor IN (SELECT value FROM json_each(?)) AND (state != 'ok' OR COALESCE(ended_at, updated_at) >= ?)`;
 // Alerts (lib/alerts.ts, `changes`): the vendor's open incidents as stored before this read, and the events found by
 // comparing them with what it lists now, written as one statement. The unique key (vendor, incident, kind, phase)
 // makes a retried read or an owed history write each event once.
@@ -141,10 +145,16 @@ const LAST_FAIL = "SELECT vendor, state, reason, MAX(at) AS at FROM vendor_log W
 const FAILING_SINCE = `SELECT vendor, state, MIN(at) AS at FROM vendor_log l WHERE state = 'unread'
   AND at > COALESCE((SELECT MAX(at) FROM vendor_log g WHERE g.vendor = l.vendor AND g.state != 'unread'), -1) GROUP BY vendor`;
 
-type Stored = { id: string; link: string; title: string; kind: Past["kind"]; state: Past["state"]; phase: string; started_at: number; ended_at: number | null; updated_at: number; upcoming: number; updates: string };
+type Stored = { vendor: string; id: string; link: string; title: string; kind: Past["kind"]; state: Past["state"]; phase: string; started_at: number; ended_at: number | null; updated_at: number; upcoming: number; updates: string };
+
+const past = (r: Stored): Past => ({
+  id: r.id, title: r.title, link: r.link, kind: r.kind, state: r.state, phase: r.phase,
+  start: r.started_at, ...(r.ended_at != null && { end: r.ended_at }), at: r.updated_at, upcoming: r.upcoming === 1,
+  updates: (JSON.parse(r.updates) as [number, number, string, string, number][]).map(([at, n, phase, body, stamped]) => ({ at, n, phase, body, stamped: stamped === 1 })),
+});
 
 // `alerts`: also record alert events (only when the copy has ALERTS_KEY, so a copy without alerts stores none).
-export function d1(sql: Sql, now: () => number, alerts = false): Db & { history: History; healthLog(from: number): Promise<Pick<HealthInput, "window" | "before" | "lastFail" | "failingSince">> } {
+export function d1(sql: Sql, now: () => number, alerts = false): Db & { history: History; recent(vendors: string[], since: number): Promise<Map<string, Past[]>>; healthLog(from: number): Promise<Pick<HealthInput, "window" | "before" | "lastFail" | "failingSince">> } {
   const batches = async (statements: Stmt[]) => {
     for (let i = 0; i < statements.length; i += CHUNK) await sql.batch(statements.slice(i, i + CHUNK));
   };
@@ -185,12 +195,12 @@ export function d1(sql: Sql, now: () => number, alerts = false): Db & { history:
       ]);
       return {
         ...(rows.results[0] && { row: JSON.parse(rows.results[0].row) as Row }),
-        incidents: found.results.map((r) => ({
-          id: r.id, title: r.title, link: r.link, kind: r.kind, state: r.state, phase: r.phase,
-          start: r.started_at, ...(r.ended_at != null && { end: r.ended_at }), at: r.updated_at, upcoming: r.upcoming === 1,
-          updates: (JSON.parse(r.updates) as [number, number, string, string, number][]).map(([at, n, phase, body, stamped]) => ({ at, n, phase, body, stamped: stamped === 1 })),
-        })),
+        incidents: found.results.map(past),
       };
+    },
+    recent: async (vendors, since) => {
+      const { results } = await sql.prepare(RECENT).bind(JSON.stringify(vendors), since).all<Stored>();
+      return new Map(vendors.map((v) => [v, results.filter((r) => r.vendor === v).map(past)]));
     },
   };
 }

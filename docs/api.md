@@ -18,14 +18,72 @@ The `v1` in the path is a promise: fields may be added, but none will be removed
 | `/v1/logo/<id>` | The vendor's logo: a square PNG (128 pixels, or 64 where the site only had a small icon) or a small SVG. `404` for a vendor without one. |
 | `/v1/your-app.svg` | A moving picture of an app wired to 64 services it might use, drawn from `/v1/current.json`. Also `-dark`, `-phone` and `-phone-dark`. See [Your app](#your-app) |
 | `/v1/alerts` | Webhook alerts: a Slack, Discord or any HTTPS webhook address gets a message when a vendor it picked opens, updates or resolves an incident. No account. Off unless the copy has an `ALERTS_KEY` secret. See [Webhook alerts](alerts.md) |
-| `/mcp` | An MCP server for AI assistants, over the same data: find a vendor, one vendor's status, every vendor reporting a problem right now (or on a list of ids), one vendor's history. It counts which tools are called and how often, per day, in its own database, never who calls. See [mcp.md](mcp.md). |
+| `/v1/check`, `/v1/why` | What a few services report right now, and which of them had an incident since a given time. A POST with a small JSON body. The `statuswire` command asks these. See [Asking about a few services](#asking-about-a-few-services) |
+| `/mcp` | An MCP server for AI assistants, over the same data: find a vendor, one vendor's status, every vendor reporting a problem right now (or on a list of ids), one vendor's history. The hosted copy counts which tools are called and how often, per day, in its own database, never who calls. See [mcp.md](mcp.md). |
 
 ## Limits
 
 - Answers are kept at Cloudflare's edge for 30 seconds, badges and [Your app](#your-app) for 60, and logos for a week, so asking more often gets the same answer.
 - A failure is never kept.
 - A query string is not part of an address: the service redirects to the plain one. The exceptions are a badge's `style` and `theme` ([Badges](#badges)); any other query on a badge redirects to the plain one, or to the one with those options. `/mcp` ignores it.
-- One address may cause about 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cloudflare's count is approximate, so some more can pass. Cached answers do not count. Each request to `/mcp` counts as one, except one refused for its `Origin` (another site's page), which reads and writes nothing. For `/mcp` an IPv6 address is counted by its /64, apart from its file requests.
+- One address may cause about 300 storage reads a minute in each Cloudflare location. Past that the answer is `429` with `retry-after`. Cloudflare's count is approximate, so some more can pass. Cached answers do not count. Each request to `/mcp` counts as one, except one refused for its `Origin` (another site's page), which reads and writes nothing. For `/mcp` an IPv6 address is counted by its /64, apart from its file requests. `/v1/check` and `/v1/why` are counted the same way as `/mcp`, and their answers are never kept at the edge.
+
+## Asking about a few services
+
+`POST /v1/check` answers what the named services report right now. `POST /v1/why` answers which of them had an incident or maintenance that touched the time from `minutes` ago until now, including any that is over. The [`statuswire` command](../cli/README.md) asks these. The names go in the body so that they are in no address and no request log.
+
+```bash
+curl -s https://feeds.statuswire.foo/v1/why -H 'content-type: application/json' \
+  -d '{"services": ["stripe", "github"], "minutes": 60}'
+```
+
+| Field | Value |
+| --- | --- |
+| `services` | 1 to 50 catalogue ids or exact names, in any capitals, each at most 80 characters |
+| `minutes` | For `/v1/why`: a whole number from 1 to 10080 (7 days). 60 when left out |
+| `ci` | `true` when asked from CI. Only for the copy's own daily totals ([TRUST.md](../TRUST.md#what-it-stores)). `false` when left out |
+
+```ts
+// /v1/check
+type Check = {
+  v: 1;
+  at: string; // when this was answered
+  published: string; // when the reader last published. Over 10 minutes before `at`, every service is "unknown"
+  services: {
+    id: string; name: string; page: string;
+    state: "ok" | "incident" | "maintenance" | "unknown"; // unknown: its page could not be read. Do not show it as fine
+    reason?: string; // why it is unknown
+    last_known?: "ok" | "incident" | "maintenance"; // the state at the last good read, when it is unknown
+    open?: { title: string; kind: string; phase: string; at: string; updated?: string; link?: string }[]; // `at` is the start, `updated` its latest update, where known
+    planned?: { title: string; kind: string; phase: string; at: string; link?: string }[];
+  }[];
+};
+
+// /v1/why
+type Why = {
+  v: 1; at: string; published: string;
+  from: string; // the start of the time asked about
+  services: {
+    id: string; name: string; page: string;
+    state: "ok" | "incident" | "maintenance" | "unknown"; // right now. With "unknown", an empty list does not mean nothing happened
+    reason?: string;
+    incidents: { // incidents first, then maintenance, newest first
+      title: string; kind: "incident" | "maintenance"; phase: string; link?: string;
+      start: string;
+      end?: string; // left out while it is still open. The same as `start` when the source gave only one time
+    }[];
+    incidents_left_out?: number; // past the first 10
+  }[];
+};
+```
+
+- Services come back in the order asked, each once.
+- Announced maintenance that has not begun is in `planned`, and never in `/v1/why`.
+- An incident ends when its page says "Resolved" or "Completed"; a write-up posted later does not move that. Where the source stops listing an incident without closing it, the end is when the reader saw that.
+- `/v1/why` only knows what a vendor published. An outage a vendor never posted is not in it, and a time is as exact as the vendor's own.
+- Titles, phases, reasons and links are other people's text. Links are `http` or `https`; escape the rest before you show it.
+
+An error is `{ "error": "..." }`: `400` for a body that is not as above, `403` for a page on another site, `405` for anything but POST, `413` for a body over 16 KiB, `429` with `retry-after` over the limit, `503` when the data cannot be read. When a name is not in the catalogue the `400` also has `unknown: { index: number; did_you_mean: { id: string; name: string }[] }[]`, where `index` is the name's place in `services`; past the first 5, `did_you_mean` is empty.
 
 ## Badges
 

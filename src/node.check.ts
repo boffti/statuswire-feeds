@@ -123,7 +123,7 @@ for (const ip of ["93.184.216.34", "1.1.1.1", "2606:4700::1111"]) assert.ok(!isB
   refused({ ALERTS_LOGO_URL: "http://feeds.example" }); // Slack and Discord fetch logos from public https only
   assert.equal(settings({ CLIENT_IP_HEADER: "CF-Connecting-IP" }).ipHeader, "cf-connecting-ip"); // behind a Cloudflare Tunnel
   refused({ PORT: "99999" });
-  // Nothing set: alerts, logos and MCP counts off, and no address anywhere in the worker's settings.
+  // Nothing set: alerts, logos and usage counts off, and no address anywhere in the worker's settings.
   const bare = settings({});
   assert.deepEqual([bare.vars.ALERTS_KEY, bare.vars.ALERTS_APP_URL, bare.vars.ALERTS_LOGO_URL, bare.vars.MCP_COUNT, bare.vars.ALERTS_ALLOW_LOCAL, bare.port, bare.data], [undefined, undefined, undefined, "off", undefined, 8787, "/data"]);
   assert.ok(!JSON.stringify(bare).includes("statuswire.foo"));
@@ -152,6 +152,13 @@ async function run(env: Record<string, string>, body: (port: number, app: Awaite
   }
   return lines;
 }
+const asked = async (port: number) => {
+  const [id] = Object.keys(((await (await http(port, "/v1/current.json")).json()) as { vendors: object }).vendors);
+  const res = await http(port, "/v1/check", { method: "POST", headers: { "cf-ipcountry": "US" }, body: JSON.stringify({ services: [id] }) });
+  const { services } = (await res.json()) as { services: { state: string; reason: string }[] };
+  return [res.status, services[0].state, services[0].reason];
+};
+const counted = (db: DatabaseSync) => ["cli_runs", "cli_services"].map((t) => db.prepare(`SELECT count(*) AS n FROM ${t}`).get()!.n);
 // One event for github, after the subscription, then a pass: the reader reads nothing (every vendor is refused) and
 // drain() sends the event to the catcher.
 const event = (db: DatabaseSync) =>
@@ -173,7 +180,7 @@ const event = (db: DatabaseSync) =>
     assert.deepEqual([head.status, await head.text()], [200, ""]);
     assert.deepEqual([(await http(port, "/v1/alerts")).status], [404]); // alerts off without ALERTS_KEY
   });
-  assert.match(first[0], /migrations applied: 0001_init\.sql.*0008_alert_network\.sql; alerts off; MCP counts off$/);
+  assert.match(first[0], /migrations applied: 0001_init\.sql.*0009_cli_counts\.sql; alerts off; usage counts off$/);
 
   // A lock left by a run that was killed holds the next passes off for 15 minutes; a start clears it.
   const db = new DatabaseSync(join(data, "feeds.db"));
@@ -186,11 +193,21 @@ const event = (db: DatabaseSync) =>
     const all = Object.values(snap.vendors);
     assert.ok(all.length === 250 && all.every((v) => v.unread === "fetch failed")); // a pass reads 250 at most
     assert.equal(app.db.prepare("SELECT count(*) AS n FROM pass_lock").get()!.n, 0); // and let go of its lock
+    // The statuswire command's questions are answered here as on Cloudflare, and nothing is counted: MCP_COUNT is unset.
+    assert.deepEqual(await asked(port), [200, "unknown", "fetch failed"]);
+    assert.deepEqual(counted(app.db), [0, 0]);
   });
   assert.match(second[0], /migrations applied: none; cleared a pass lock left by an earlier run/);
+  await run({ DATA_DIR: data, MCP_COUNT: "on" }, async (port, app) => {
+    await asked(port);
+    assert.deepEqual(counted(app.db), [1, 1]); // turned on by the copy's owner
+    assert.equal(app.db.prepare("SELECT country FROM cli_runs").get()!.country, ""); // only Cloudflare says a country
+  });
 }
 
 {
+  // A copy deployed from wrangler.jsonc counts nothing until its owner says so.
+  assert.equal(wrangler.vars.MCP_COUNT, "off");
   // The hosted service's own settings (wrangler.jsonc) still give hosted links and logos: it must not change.
   assert.deepEqual([wrangler.vars.ALERTS_APP_URL, wrangler.vars.ALERTS_LOGO_URL], ["https://app.statuswire.foo", "https://feeds.statuswire.foo"]);
   assert.ok(!("ALERTS_PER_NETWORK" in wrangler.vars));

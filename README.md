@@ -77,9 +77,19 @@ curl -s https://feeds.statuswire.foo/v1/current.json | jq .vendors.github
 | `/v1/badge/<id>.svg` | A live badge |
 | `/v1/logo/<id>` | The vendor's logo |
 | `/v1/your-app.svg` | A moving picture of an app and the services it uses, live |
+| `/v1/check`, `/v1/why` | What the [command](#ask-from-a-terminal-or-ci) asks: a few services now, or since a build started |
 | `/mcp` | The same data, for AI assistants |
 
 The `v1` is a promise: fields may be added, but none will be removed or change meaning. [The published files](docs/api.md) has every field, option and limit.
+
+## Ask from a terminal or CI
+
+```bash
+npx statuswire check stripe github npm   # what they report right now
+npx statuswire why stripe github npm     # after a failed build: which had an incident since it started
+```
+
+It warns and exits 0; `check --stop` exits 1 when a listed service has an open incident. If statuswire cannot be reached, it says so and exits 0. `why` only knows what a vendor published on its status page. [The command](cli/README.md) has a CI example, the flags and what it sends.
 
 ## Ask from an AI assistant
 
@@ -122,7 +132,7 @@ After about a minute, open http://127.0.0.1:8787/v1/current.json. It fills up ov
 ## Trust
 
 - **Reads** public status pages in the vendor list, says who it is, and stops at any check for people.
-- **Stores** what those pages said, any alerts people set up, and a daily count of which MCP tools are called. Reading the data needs no account, and no log line names who asked. A copy run with Docker or Node counts nothing unless you turn it on; one deployed to Cloudflare counts until you turn it off.
+- **Stores** what those pages said, any alerts people set up, and, only where the copy's owner turned it on, daily totals of which MCP tools are called and how the command is used. The hosted copy keeps them. Reading the data needs no account, and no log line names who asked. Your own copy counts nothing unless you turn it on.
 - **Sends** requests to the status pages it reads, and alerts to webhook addresses people add, which are kept encrypted. Add to Slack and Add to Discord also contact Slack or Discord. A copy without an `ALERTS_KEY` sends no alerts.
 
 [TRUST.md](TRUST.md) lists all of it. If you run a status page and want it read differently, or not at all, [open an issue](https://github.com/boffti/statuswire-feeds/issues/new/choose).
@@ -131,7 +141,7 @@ After about a minute, open http://127.0.0.1:8787/v1/current.json. It fills up ov
 
 | | |
 | --- | --- |
-| **Use it** | [The published files](docs/api.md) · [MCP server](docs/mcp.md) · [Webhook alerts](docs/alerts.md) · [statuswire.yaml](docs/statuswire-yaml.md) |
+| **Use it** | [The published files](docs/api.md) · [The command](cli/README.md) · [MCP server](docs/mcp.md) · [Webhook alerts](docs/alerts.md) · [statuswire.yaml](docs/statuswire-yaml.md) |
 | **Run it** | [Run your own](docs/run-your-own.md) · [How the hosted copy is deployed](docs/deploy.md) |
 | **Add to it** | [Write an adapter](docs/adapters.md) · [Logos, profiles and the dependency map](docs/catalogue-data.md) · [How it works](docs/how-it-works.md) |
 | **Check it** | [Trust](TRUST.md) · [Security](SECURITY.md) |

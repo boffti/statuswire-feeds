@@ -61,7 +61,7 @@ It reads the JSON-RPC request and nothing else about the caller. No log line nam
 
 ## Usage counts
 
-With `MCP_COUNT` set to `on` (it is, in `wrangler.jsonc`), the worker counts what is called, per UTC day, in its own database, table `mcp_counts`. It never records who called, and sends the counts nowhere.
+With `MCP_COUNT` set to `on` (it is `off` in `wrangler.jsonc`; the hosted copy is deployed with it on), the worker counts what is called, per UTC day, in its own database, table `mcp_counts`. It never records who called, and sends the counts nowhere.
 
 Each tool call and each `initialize`, `server/discover`, `tools/list` or `ping` adds one to one row. Nothing else is counted: not a notification, another method, a body that is not valid JSON-RPC, a batch, a body that is too large, a `GET`, a request refused for its `Origin`, or a request over the rate limit, which writes nothing at all.
 
@@ -77,7 +77,7 @@ Each tool call and each `initialize`, `server/discover`, `tools/list` or `ping` 
 
 Nothing else is stored: no IP address, user agent, MCP app name or version, arguments, request id or time finer than the day. Every value comes from a fixed list or the catalogue, so a typo, or a secret pasted into a question, is never stored. The count is written after the answer is built and is not waited for; if the write fails, the answer is the same and one log line says so. It costs one database write per counted request.
 
-Print the last 30 days, per tool and per day, the vendors asked about most, and the list sizes:
+Print the last 30 days, per tool and per day, the vendors asked about most, and the list sizes. The same command also prints the `statuswire` command's totals, which are a minimum, since one address is counted at most about 10 times a minute:
 
 ```bash
 pnpm mcp:counts            # the local database, the one `pnpm dev` writes
@@ -88,7 +88,7 @@ The counts have no public address. `scripts/mcp.ts` (stdio) counts nothing.
 
 ## Run your own
 
-The server is part of the worker, so a copy deployed from this repo serves `/mcp` with no further setup, and its answers point at its own files. It keeps the usage counts above in its own database; set `MCP_COUNT` to `off` in `wrangler.jsonc` to count nothing.
+The server is part of the worker, so a copy deployed from this repo serves `/mcp` with no further setup, and its answers point at its own files. It counts nothing unless you set `MCP_COUNT` to `on` in `wrangler.jsonc`; the usage counts above are then kept in its own database.
 
 `scripts/mcp.ts` serves the same tools on your machine over stdio. With `--from` it reads any copy's public files, or the folder `pnpm read` writes:
 

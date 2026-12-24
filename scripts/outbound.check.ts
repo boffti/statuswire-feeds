@@ -6,7 +6,7 @@
 import { execSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 
-const SKIP = /\.check\.ts$|^lib\/feeds\.ts$|^lib\/samples\//;
+const SKIP = /\.check\.(ts|js)$|^lib\/feeds\.ts$|^lib\/samples\//;
 const files = execSync("git ls-files -co --exclude-standard", { encoding: "utf8" })
   .split("\n")
   .filter((f) => /\.(ts|tsx|mjs|js|css|jsonc)$/.test(f) && !SKIP.test(f) && existsSync(f));
