@@ -18,6 +18,7 @@ export type AlertEnv = {
   ALERTS_APP_URL?: string; // where stop links point: the dashboard. Required with ALERTS_KEY (`unset`)
   ALERTS_LOGO_URL?: string; // the feed service Slack and Discord fetch vendor logos from; unset or "" for no logos
   ALERTS_MAX?: string; // subscriptions this copy takes, 10,000 when unset
+  ALERTS_PER_NETWORK?: string; // "off": no cap per network. Only src/node.ts sets it, on a copy that cannot tell visitors apart
   ALERTS_ALLOW_LOCAL?: string; // "on" only in .dev.vars: plain HTTP to this machine, for local testing
   SLACK_CLIENT_ID?: string;
   SLACK_CLIENT_SECRET?: string;
@@ -188,8 +189,9 @@ const bearer = (request: Request) => /^Bearer ([A-Za-z0-9_-]{20,100})$/.exec(req
 const TEST = `UPDATE alert_subs SET tests = CASE WHEN tests_from <= ?1 THEN 1 ELSE tests + 1 END, tests_from = CASE WHEN tests_from <= ?1 THEN ?2 ELSE tests_from END
 WHERE id = ?3 AND (tests_from <= ?1 OR tests < ${TESTS_PER_HOUR}) RETURNING id`;
 
-// Active subscriptions sharing a network value, for the cap of PER_NETWORK on adding one and on turning one back on.
-const active = async (io: Io, net: string) => (await io.sql.prepare("SELECT COUNT(*) AS n FROM alert_subs WHERE net = ? AND paused IS NULL").bind(net).all<{ n: number }>()).results[0].n;
+// Whether a network has all the active subscriptions it may, on adding one and on turning one back on.
+const crowded = async (env: AlertEnv, io: Io, net: string) =>
+  env.ALERTS_PER_NETWORK !== "off" && (await io.sql.prepare("SELECT COUNT(*) AS n FROM alert_subs WHERE net = ? AND paused IS NULL").bind(net).all<{ n: number }>()).results[0].n >= PER_NETWORK;
 const full = `This network already has ${PER_NETWORK} alert subscriptions. Stop one before adding another.`;
 
 async function body(request: Request): Promise<Record<string, unknown> | undefined> {
@@ -240,7 +242,7 @@ export async function alerts(request: Request, env: AlertEnv, io: Io): Promise<R
       return answer(200, view({ ...row, vendors: JSON.stringify(vendors) }));
     }
     // POST /v1/alerts/:id/test. A 2xx turns a paused subscription back on, but not past its network's cap.
-    if (row.paused && row.net && (await active(io, row.net)) >= PER_NETWORK) return no(429, full);
+    if (row.paused && row.net && (await crowded(env, io, row.net))) return no(429, full);
     const now = io.now();
     if (!(await io.sql.prepare(TEST).bind(now - HOUR, now, id).all()).results.length) return no(429, `At most ${TESTS_PER_HOUR} test messages an hour. Try again later.`, { "retry-after": "3600" });
     const aesKey = await aes(key);
@@ -270,7 +272,7 @@ async function create(request: Request, env: AlertEnv, io: Io, key: string): Pro
   // shared by about 65,000 IPv4 addresses. ponytail: counted before the test send, so requests racing in the same
   // second can pass the cap by a few; ALERT_LIMIT (10 a minute) bounds that.
   const net = hex(await hmac(key, `net:${limitKey(request.headers.get("cf-connecting-ip"), 48)}`)).slice(0, 4);
-  if ((await active(io, net)) >= PER_NETWORK) return no(429, full);
+  if (await crowded(env, io, net)) return no(429, full);
   let raw: unknown = b.url;
   let channel: string | undefined;
   if (raw === undefined) {

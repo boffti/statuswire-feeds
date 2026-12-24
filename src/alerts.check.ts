@@ -141,6 +141,13 @@ allow = true;
   calls = [];
   const full = await add(10, "2001:db8:5:ffff::2"); // another /64 in the same /48
   assert.deepEqual([full.status, full.json.error, calls.length], [429, "This network already has 10 alert subscriptions. Stop one before adding another.", 0]);
+  // A copy that cannot tell visitors apart (src/node.ts) has no such cap, and its limit still holds.
+  const together = (more: object) => call("POST", "/v1/alerts", { ip: "2001:db8:5:ffff::2", env: { ...env, ALERTS_PER_NETWORK: "off", ...more }, body: { url: "https://net13.example/h", vendors: ["npm"] } });
+  routes.set("https://net13.example/h", okay);
+  assert.equal((await together({ ALERTS_MAX: "5" })).status, 503);
+  const past = await together({});
+  assert.equal(past.status, 201);
+  db.prepare("DELETE FROM alert_subs WHERE id = ?").run(past.json.id);
   assert.equal((await add(10, "198.51.100.7")).status, 201);
   const nets = (db.prepare("SELECT DISTINCT net FROM alert_subs WHERE hint LIKE 'net%'").all() as { net: string }[]).map((r) => r.net).sort();
   const mac = (k: string) => createHmac("sha256", KEY).update(`net:${k}`).digest("hex").slice(0, 4);

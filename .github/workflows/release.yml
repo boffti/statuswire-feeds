@@ -1,5 +1,5 @@
 # Release: on a version tag, bundle the worker, sign a build record (provenance) and a software bill of materials
-# (SBOM) for it, and attach everything to a GitHub release.
+# (SBOM) for it, and attach everything to a GitHub release. The Docker image goes to ghcr.io, signed the same way.
 #
 # Sources, read on 2026-12-16:
 #   Attestation action and its required permissions: https://github.com/actions/attest (README)
@@ -15,9 +15,19 @@
 #   Creating a release: https://cli.github.com/manual/gh_release_create
 #   Action versions and hashes: resolved from each repo's git tags through the GitHub API on the same date.
 #
+# Sources for the image jobs, read on 2026-12-23:
+#   Pushing by digest and joining the platforms: https://docs.docker.com/build/exporters/image-registry/ and
+#     https://docs.docker.com/reference/cli/docker/buildx/imagetools/create/
+#   Native arm64 runners (`ubuntu-24.04-arm`): https://docs.docker.com/build/ci/github-actions/multi-platform/
+#   Attesting an image: https://github.com/actions/attest#container-image
+#   `queue: max`: https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idconcurrency
+#   The registry, its labels and the token's rights:
+#     https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry
+#   A package is private when it is first pushed, even from a public repo: someone makes it public once, by hand.
+#
 # While this repo is private this workflow cannot finish. The attestation action's README says that artifact
-# attestations in private repos need GitHub Enterprise Cloud. A failed run publishes nothing: the release is the last
-# step and runs only after both attestations succeed.
+# attestations in private repos need GitHub Enterprise Cloud. A failed run makes no release: that is the last
+# step, and it runs only after the image is tagged and both attestations succeed.
 # When the repo is public:
 #   - Signing uses the public Sigstore instance (a public transparency log) instead of GitHub's private one.
 #     Source: the actions/attest README.
@@ -25,6 +35,10 @@
 #   - Nothing in this file needs to change.
 # npm provenance (the `--provenance` flag of `npm publish`) is not used: this package is private and is not published
 # to npm. It would become possible only if it were published from a public repo.
+
+# After a failed release: "Re-run failed jobs" picks up where it stopped. If the code needs a fix, tag the next version.
+# "Re-run all jobs" builds a new image, so if the failed run got as far as tagging one, use "Re-run failed jobs".
+# Finish or replace a failed release before tagging an older version, or "latest" can end up on the older one.
 
 name: Release
 
@@ -36,8 +50,10 @@ on:
 # No permissions by default. Each job asks for what it needs.
 permissions: {}
 
+# One release at a time, whatever its version: each decides which image tags it may move. The others wait their turn.
 concurrency:
-  group: release-${{ github.ref_name }}
+  group: release
+  queue: max
   cancel-in-progress: false
 
 jobs:
@@ -48,6 +64,18 @@ jobs:
     permissions:
       contents: read
     steps:
+      # Every other job waits for this one. Run again after it finished, a release would build a new image and move its
+      # version tag to it.
+      - name: Stop if this version is released already
+        run: |
+          released="$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[] | select(.draft | not) | .tag_name')"
+          if grep -Fxq -- "$GITHUB_REF_NAME" <<< "$released"; then
+            echo "::error::$GITHUB_REF_NAME is released already. Tag the next version instead."
+            exit 1
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       - name: Check out the tag
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -104,9 +132,137 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
+  # The Docker image, built on each processor's own runner, pushed without a tag, and started once from the registry.
+  image:
+    name: Image (${{ matrix.arch }})
+    needs: build # the checks have passed
+    strategy:
+      matrix:
+        include:
+          - { arch: amd64, runner: ubuntu-latest }
+          - { arch: arm64, runner: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.runner }}
+    permissions:
+      contents: read
+      packages: write # push to ghcr.io
+    outputs:
+      # Each run of the matrix sets only its own.
+      amd64: ${{ steps.push.outputs.amd64 }}
+      arm64: ${{ steps.push.outputs.arm64 }}
+    env:
+      IMAGE: ghcr.io/${{ github.repository }}
+      ARCH: ${{ matrix.arch }}
+    steps:
+      - name: Check out the tag
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Buildx
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+
+      - name: Sign in to ghcr.io
+        run: echo "$GH_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      # --provenance=false: Buildx's own record is not signed. The job below signs one.
+      - name: Build and push, with no tag yet
+        id: push
+        run: |
+          docker buildx build . \
+            --platform "linux/$ARCH" \
+            --provenance=false \
+            --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+            --label "org.opencontainers.image.licenses=MIT" \
+            --label "org.opencontainers.image.version=${GITHUB_REF_NAME#v}" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+            --output "type=image,name=$IMAGE,push-by-digest=true,name-canonical=true,push=true" \
+            --metadata-file image.json
+          echo "$ARCH=$(jq -er '."containerimage.digest"' image.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Start it and wait until it is healthy
+        run: |
+          docker run --detach --name try --env FIRST_PASS=off "$IMAGE@$(jq -er '."containerimage.digest"' image.json)"
+          for _ in $(seq 40); do
+            [ "$(docker inspect --format '{{.State.Health.Status}}' try)" = healthy ] && exit 0
+            sleep 3
+          done
+          docker logs try
+          exit 1
+
+  image-tags:
+    name: Sign and tag the image
+    needs: image
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read # list the releases
+      packages: write # tag the image, and store its attestation beside it
+      id-token: write # request the short-lived signing certificate
+      attestations: write # store the attestation
+      artifact-metadata: write # as in the publish job
+    env:
+      IMAGE: ghcr.io/${{ github.repository }}
+    steps:
+      - name: Set up Buildx
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+
+      - name: Sign in to ghcr.io
+        run: echo "$GH_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      # --tag with a digest pushes it under that digest and no name, so nobody can pull a version that is not signed yet.
+      - name: One image for both processors, with no tag yet
+        id: index
+        run: |
+          both=("$IMAGE@$AMD64" "$IMAGE@$ARM64")
+          index="$(docker buildx imagetools create --dry-run "${both[@]}")"
+          digest="sha256:$(printf %s "$index" | sha256sum | cut -d ' ' -f 1)"
+          docker buildx imagetools create --tag "$IMAGE@$digest" --metadata-file index.json "${both[@]}"
+          echo "digest=$(jq -er '."containerimage.descriptor".digest' index.json)" >> "$GITHUB_OUTPUT"
+        env:
+          AMD64: ${{ needs.image.outputs.amd64 }}
+          ARM64: ${{ needs.image.outputs.arm64 }}
+
+      # Check it with: gh attestation verify oci://ghcr.io/<owner>/<repo>:<version> --owner <owner>
+      - name: Attest build provenance
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-name: ${{ env.IMAGE }}
+          subject-digest: ${{ steps.index.outputs.digest }}
+          push-to-registry: true
+
+      # The full version, now that it is signed. The shorter tags, which `docker compose pull` follows (compose.yaml in the dashboard repo),
+      # move with it only when it is higher than every published release, so an older version released late moves nothing
+      # back. Releases are compared and not git tags: a tag whose release failed must not hold them back. A pre-release
+      # (v1.2.3-rc.1) is never the highest here.
+      # The first job has looked for a finished release already. A single job can be run again without that one, so this
+      # looks too.
+      # ponytail: a fix to an older line (0.9.1 after 1.0.0) gets its full version only. Compare within each line if two
+      # are ever kept up side by side.
+      - name: Tag it
+        run: |
+          released="$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[] | select(.draft | not) | .tag_name')"
+          if grep -Fxq -- "$GITHUB_REF_NAME" <<< "$released"; then
+            echo "::error::$GITHUB_REF_NAME is released already. Its image stays as it is."
+            exit 1
+          fi
+          version="${GITHUB_REF_NAME#v}"
+          highest="$(printf '%s\n' "$released" "$GITHUB_REF_NAME" |
+            sed -nE 's#^v([0-9]+\.[0-9]+\.[0-9]+)$#\1#p' | sort -V | tail -n 1)"
+          tags=(--tag "$IMAGE:$version")
+          if [ "$version" = "$highest" ]; then
+            tags+=(--tag "$IMAGE:${version%.*}" --tag "$IMAGE:${version%%.*}" --tag "$IMAGE:latest")
+          fi
+          docker buildx imagetools create "${tags[@]}" "$IMAGE@$DIGEST"
+        env:
+          DIGEST: ${{ steps.index.outputs.digest }}
+          GH_TOKEN: ${{ github.token }}
+
   publish:
     name: Attest and publish
-    needs: build
+    needs: [build, image-tags]
     runs-on: ubuntu-latest
     permissions:
       contents: write # create the release

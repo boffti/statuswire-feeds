@@ -3,14 +3,15 @@
 // the rate limits, a timer for the once-a-minute cron. Two things Cloudflare does for the worker are done here instead:
 // refusing outgoing connections to private addresses (`guarded`), and saying who the caller is (`clientIp`).
 //   node src/node.ts            serve on PORT (8787), data in DATA_DIR (/data). Every setting: docs/run-your-own.md, "In Docker"
-//   node src/node.ts backup     a consistent copy of the database, next to it, while the server runs
+//   node src/node.ts backup     a consistent copy of the database, while the server runs: to a file, or `-` for standard output
+//   node src/node.ts restore    put a backup back, read from standard input, while the server is stopped
 import { Resolver } from "node:dns/promises";
-import { mkdirSync, readdirSync, readFileSync } from "node:fs";
+import { closeSync, copyFileSync, createReadStream, createWriteStream, existsSync, fsyncSync, linkSync, mkdirSync, openSync, readdirSync, readFileSync, renameSync, rmSync } from "node:fs";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { BlockList, isIP, type LookupFunction } from "node:net";
 import { join, relative, resolve, sep } from "node:path";
-import { Readable } from "node:stream";
+import { Readable, type Writable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import { DatabaseSync, type SQLInputValue } from "node:sqlite";
 import { Agent, buildConnector, fetch as undiciFetch } from "undici";
@@ -39,14 +40,27 @@ export function settings(env: Env) {
   };
   const key = env.ALERTS_KEY?.trim() || undefined;
   if (key && key.length < 32) problems.push("ALERTS_KEY is shorter than 32 characters. Make one with: openssl rand -base64 32");
-  const app = url("ALERTS_APP_URL");
-  if (key && !app && !problems.some((p) => p.startsWith("ALERTS_APP_URL"))) problems.push("ALERTS_KEY is set but ALERTS_APP_URL is not: alerts need the address of your dashboard, which their stop links open");
+  // An env file's `ALERTS_KEY=   # a comment` can arrive as the comment: long enough, and known to anyone who read the docs.
+  if (key?.startsWith("#")) problems.push("ALERTS_KEY starts with #, so it is a comment, not a key. Put comments on their own line, and make a key with: openssl rand -base64 32");
+  // WALL_URL: the dashboard's address, when it serves this feed service at /feeds (the dashboard repo's compose.yaml). It
+  // stands in for the two alert addresses, each of which can still be set on its own.
+  const wall = url("WALL_URL");
+  const app = url("ALERTS_APP_URL") ?? wall;
+  if (key && !app && !problems.some((p) => /^(ALERTS_APP|WALL)_URL/.test(p))) problems.push("ALERTS_KEY is set but WALL_URL is not (nor ALERTS_APP_URL): alerts need the address of your dashboard, which their stop links open");
   // Slack and Discord fetch the logo themselves, so only a public https address is any use.
-  const logos = url("ALERTS_LOGO_URL", true);
+  const logos = url("ALERTS_LOGO_URL", true) ?? (wall?.startsWith("https://") ? `${wall}/feeds` : undefined);
   const port = Number(env.PORT || 8787);
   if (!Number.isInteger(port) || port < 0 || port > 65535) problems.push("PORT must be a port number"); // 0: any free port
+  const most = env.ALERTS_MAX?.trim() || undefined;
+  if (most && !(/^\d+$/.test(most) && Number(most) > 0)) problems.push("ALERTS_MAX must be a whole number above 0, digits only, like 500");
   const ipHeader = env.CLIENT_IP_HEADER?.trim().toLowerCase() || undefined;
   if (ipHeader && !/^[a-z0-9-]+$/.test(ipHeader)) problems.push("CLIENT_IP_HEADER must be a header name, like x-real-ip");
+  // Without a header, a copy behind a proxy sees every visitor at the proxy's address, and a cap per network would be one
+  // cap for the whole install. A copy that visitors reach directly sees each one's own address, and the cap would be
+  // right there, but the two look the same from in here. So it is off without a header, and the total is low instead.
+  // The dashboard repo's compose.yaml always names the header the wall uses, and passes on the wall's own setting as
+  // well: set but empty, the wall was told of no header and sends no address.
+  const oneNetwork = !ipHeader || env.RELAY_CLIENT_IP_HEADER?.trim() === "";
   if (problems.length) throw new Error(`statuswire-feeds will not start:\n- ${problems.join("\n- ")}`);
   return {
     port,
@@ -60,7 +74,8 @@ export function settings(env: Env) {
       ALERTS_KEY: key,
       ALERTS_APP_URL: app,
       ALERTS_LOGO_URL: logos,
-      ALERTS_MAX: env.ALERTS_MAX,
+      ALERTS_MAX: most ?? (oneNetwork ? "100" : undefined), // unset: 10,000 (src/alerts.ts)
+      ALERTS_PER_NETWORK: oneNetwork ? "off" : undefined,
       ALERTS_ALLOW_LOCAL: env.ALERTS_ALLOW_LOCAL === "on" ? "on" : undefined,
       SLACK_CLIENT_ID: env.SLACK_CLIENT_ID,
       SLACK_CLIENT_SECRET: env.SLACK_CLIENT_SECRET,
@@ -287,6 +302,12 @@ export function toRequest(req: IncomingMessage, ipHeader?: string): Request {
   const body = req.method === "GET" || req.method === "HEAD" ? undefined : (Readable.toWeb(req) as ReadableStream);
   return new Request(url, { method: req.method, headers, body, duplex: "half" } as RequestInit);
 }
+// The path a proxy serves this feed service under, when it says so (x-forwarded-prefix, such as /feeds): links and
+// redirects written here start with it. Believed only from the proxy that CLIENT_IP_HEADER vouches for.
+export function prefix(headers: IncomingMessage["headers"], ipHeader?: string): string {
+  const sent = ipHeader ? headers["x-forwarded-prefix"] : undefined;
+  return typeof sent === "string" && /^(\/[a-z0-9_-]+)+$/i.test(sent) ? sent : "";
+}
 async function reply(res: ServerResponse, r: Response, head: boolean) {
   const headers: Record<string, string | string[]> = {};
   r.headers.forEach((v, k) => (headers[k] = v));
@@ -318,11 +339,11 @@ export async function start(env: Env = process.env, options: { resolve?: Resolve
     pending.add(t);
   };
   const ctx = { waitUntil: keep, passThroughOnException() {}, props: {} } as unknown as ExecutionContext;
-  const bindings = { DB: sqlite(db), FILES: folder(files), LOGOS: logos(), LIMIT: limiter(300), ALERT_LIMIT: limiter(10), ...cfg.vars } as never;
+  const bindings = { DB: sqlite(db), FILES: folder(files), LOGOS: logos(), LIMIT: limiter(300), ALERT_LIMIT: limiter(10), ...cfg.vars };
 
   const server = createServer(async (req, res) => {
     try {
-      await reply(res, await worker.fetch!(toRequest(req, cfg.ipHeader) as never, bindings, ctx), req.method === "HEAD");
+      await reply(res, await worker.fetch!(toRequest(req, cfg.ipHeader) as never, { ...bindings, PREFIX: prefix(req.headers, cfg.ipHeader) } as never, ctx), req.method === "HEAD");
     } catch (e) {
       console.error(`request failed: ${e instanceof Error ? e.message : e}`);
       if (!res.headersSent) res.writeHead(500, { "content-type": "text/plain" });
@@ -337,7 +358,7 @@ export async function start(env: Env = process.env, options: { resolve?: Resolve
   let running: Promise<unknown> | undefined;
   let timer: NodeJS.Timeout | undefined;
   const pass = () => {
-    const p = worker.scheduled!({ cron: "* * * * *", scheduledTime: Date.now(), noRetry() {} } as never, bindings).catch((e) => console.error(`pass failed: ${e instanceof Error ? e.message : e}`));
+    const p = worker.scheduled!({ cron: "* * * * *", scheduledTime: Date.now(), noRetry() {} } as never, bindings as never).catch((e) => console.error(`pass failed: ${e instanceof Error ? e.message : e}`));
     running = Promise.all([running, p]);
   };
   const next = () => (timer = setTimeout(() => (pass(), next()), 60_000 - (Date.now() % 60_000)));
@@ -346,6 +367,7 @@ export async function start(env: Env = process.env, options: { resolve?: Resolve
   const address = server.address();
   const port = typeof address === "object" && address ? address.port : cfg.port;
   log(`statuswire-feeds listening on port ${port}, data in ${cfg.data}; migrations applied: ${applied.length ? applied.join(", ") : "none"}${stale ? "; cleared a pass lock left by an earlier run" : ""}; alerts ${cfg.vars.ALERTS_KEY ? "on" : "off"}; MCP counts ${cfg.vars.MCP_COUNT}`);
+  // FIRST_PASS: internal, not a setting. The checks and the release workflow turn the pass at the start off.
   if (env.FIRST_PASS !== "off") pass();
   next();
 
@@ -365,27 +387,162 @@ export async function start(env: Env = process.env, options: { resolve?: Resolve
   return { port, db, stop, pass: () => (pass(), running) };
 }
 
-// `node src/node.ts backup [file]`: VACUUM INTO a new file, a consistent copy even while the server writes.
+// `node src/node.ts backup [file]`: a consistent copy even while the server writes. VACUUM INTO refuses a file that is
+// there, so it is written aside and renamed into place: the same command works every day. One that fails, on a full disk
+// say, takes what it had written with it.
 export function backup(data: string, to = join(data, `backup-${new Date().toISOString().replace(/[:.]/g, "-")}.db`)) {
-  const db = open(join(data, "feeds.db"));
+  const file = join(data, "feeds.db");
+  if (!existsSync(file)) throw new Error(`No backup was made. There is no database in ${data}`); // opening it would make one
+  const aside = `${to}.tmp`;
+  const clear = () => ["", "-journal"].forEach((end) => rmSync(aside + end, { force: true }));
   try {
-    db.prepare("VACUUM INTO ?").run(to);
+    const db = open(file);
+    try {
+      if (!db.prepare("SELECT count(*) AS n FROM d1_migrations").get()!.n) throw new Error("the database is empty");
+      clear();
+      db.prepare("VACUUM INTO ?").run(aside);
+      renameSync(aside, to);
+    } finally {
+      db.close();
+    }
+  } catch (e) {
+    throw new Error(`No backup was made: ${e instanceof Error ? e.message : e}`);
   } finally {
-    db.close();
+    clear();
   }
   return to;
 }
+// `backup -`: the copy goes to standard output, and nothing is left in the data folder.
+export async function backupTo(data: string, out: Writable) {
+  const file = backup(data, join(data, `backup-${process.pid}.out`));
+  try {
+    await pipeline(createReadStream(file), out);
+  } finally {
+    rmSync(file, { force: true });
+  }
+}
+
+// `node src/node.ts restore < backup.db`, with the server stopped. The backup is written by this process, so the server
+// can write to it, and checked before anything is replaced. The old database is kept beside the new one: the wrong
+// file can be a sound backup. A copy kept by an earlier restore gets a number, and no restore ever deletes one.
+//
+// It can be killed at any moment. feeds.db is there throughout, the old one or the new one, never missing: a start
+// without it would make an empty database. The old one gets its second name first, then the new one takes its place in
+// one rename. src/node.check.ts kills it before and after every step.
+const KEPT = "feeds.db.before-restore";
+const flush = (path: string) => {
+  const fd = openSync(path, "r");
+  try {
+    fsyncSync(fd);
+  } finally {
+    closeSync(fd);
+  }
+};
+// Whether a database holds anything a person would miss. One that has only been set up does not, nor an empty file.
+const holds = (db: DatabaseSync) =>
+  db
+    .prepare("SELECT name FROM sqlite_schema WHERE type = 'table' AND name NOT IN ('d1_migrations', 'pass_lock') AND name NOT LIKE 'sqlite%'")
+    .all()
+    .some(({ name }) => db.prepare(`SELECT 1 FROM "${name}" LIMIT 1`).get());
+
+export async function restore(data: string, from: Readable) {
+  mkdirSync(data, { recursive: true });
+  const file = join(data, "feeds.db");
+  const next = `${file}.restore`;
+  const kept = join(data, KEPT);
+  const naming = `${kept}.new`;
+  const why = (e: unknown) => (e instanceof Error ? e.message : String(e));
+  try {
+    await pipeline(from, createWriteStream(next)).catch((e) => {
+      throw new Error(`Nothing was restored: ${why(e)}`); // a full disk, or a backup cut short on its way in
+    });
+    let subs: number;
+    try {
+      const db = new DatabaseSync(next, { readOnly: true });
+      try {
+        if (db.prepare("PRAGMA integrity_check").get()!.integrity_check !== "ok") throw new Error("it is damaged");
+        if (!db.prepare("SELECT count(*) AS n FROM d1_migrations").get()!.n) throw new Error("it is empty");
+        subs = Number(db.prepare("SELECT count(*) AS n FROM alert_subs").get()!.n);
+      } finally {
+        db.close();
+      }
+    } catch (e) {
+      throw new Error(`Nothing was restored. That is not a statuswire-feeds backup: ${why(e)}`);
+    }
+
+    // Leaving WAL mode writes the last changes from the -wal into the database and removes it. It needs the database to
+    // itself, so it fails while a server has it open. A damaged database is what a restore is for, so that is passed
+    // over; any other failure stops here, with everything still in place.
+    let keep = existsSync(file);
+    if (keep) {
+      let old: DatabaseSync | undefined;
+      try {
+        old = new DatabaseSync(file);
+        old.exec("PRAGMA journal_mode = DELETE");
+        keep = holds(old);
+      } catch (e) {
+        const code = Number((e as { errcode?: number }).errcode) & 0xff; // SQLite's: 5 busy, 6 locked, 11 corrupt, 26 not a database
+        if (code === 5 || code === 6) throw new Error("Nothing was restored. The feed service is still running: stop it first");
+        if (code !== 11 && code !== 26) throw new Error(`Nothing was restored: ${why(e)}`);
+      } finally {
+        old?.close();
+      }
+    }
+    flush(next); // a power cut after the renames must not leave a file whose contents never reached the disk
+    let moved: string | undefined;
+    if (keep) {
+      rmSync(naming, { force: true });
+      try {
+        linkSync(file, naming);
+      } catch {
+        // A file system without hard links.
+        try {
+          copyFileSync(file, naming);
+          flush(naming);
+        } catch (e) {
+          throw new Error(`Nothing was restored: the database there could not be kept: ${why(e)}`);
+        }
+      }
+      let n = 1;
+      while (["", "-wal"].some((end) => existsSync(`${kept}.${n}${end}`))) n++;
+      for (const end of ["", "-wal"])
+        if (existsSync(kept + end)) {
+          renameSync(kept + end, `${kept}.${n}${end}`);
+          moved = `${KEPT}.${n}`;
+        }
+      renameSync(naming, kept);
+      // SQLite has written the -wal into the database by now. One it could not goes along, for whoever repairs it.
+      if (existsSync(`${file}-wal`)) renameSync(`${file}-wal`, `${kept}-wal`);
+      flush(data);
+    }
+    for (const end of ["-wal", "-shm"]) rmSync(file + end, { force: true });
+    renameSync(next, file);
+    flush(data);
+    return { subs, kept: keep, moved };
+  } finally {
+    for (const end of ["", "-wal", "-shm"]) rmSync(next + end, { force: true });
+    rmSync(naming, { force: true });
+  }
+}
 
 if (import.meta.main) {
-  if (process.argv[2] === "backup") {
-    console.log(`backed up to ${backup(process.env.DATA_DIR || "/data", process.argv[3])}`);
-  } else {
-    try {
+  const [, , command, file] = process.argv;
+  const data = process.env.DATA_DIR || "/data";
+  try {
+    if (command === "backup" && file === "-") {
+      await backupTo(data, process.stdout);
+    } else if (command === "backup") {
+      console.log(`backed up to ${backup(data, file)}`);
+    } else if (command === "restore") {
+      const { subs, kept, moved } = await restore(data, process.stdin);
+      console.log(`restored; alerts in it: ${subs}.${kept ? ` The database it replaced is kept as ${KEPT}.` : ""}${moved ? ` The one kept before is now ${moved}.` : ""} Start the feed service again.`);
+      process.exit(0);
+    } else {
       const app = await start();
       for (const signal of ["SIGTERM", "SIGINT"] as const) process.once(signal, () => void app.stop().then(() => process.exit(0)));
-    } catch (e) {
-      console.error(e instanceof Error ? e.message : e);
-      process.exit(1);
     }
+  } catch (e) {
+    console.error(e instanceof Error ? e.message : e);
+    process.exit(1);
   }
 }

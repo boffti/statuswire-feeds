@@ -3,15 +3,16 @@
 // whole start with its migrations, lock, pass, alerts and stop, and that no address defaults to the hosted service.
 // Names are resolved by a stand-in so nothing here needs the internet; every connection is real.
 import assert from "node:assert/strict";
-import { spawn } from "node:child_process";
-import { mkdtempSync, readdirSync, readFileSync } from "node:fs";
+import { spawn, spawnSync } from "node:child_process";
+import { copyFileSync, createReadStream, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { createServer, request as httpRequest, type Server } from "node:http";
 import type { AddressInfo } from "node:net";
 import { tmpdir } from "node:os";
+import { Readable } from "node:stream";
 import { join } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { fetch as plain } from "undici";
-import { backup, clientIp, guarded, isBlockedAddress, migrate, open, type Resolve, settings, start, toRequest } from "./node.ts";
+import { backup, clientIp, guarded, isBlockedAddress, migrate, open, type Resolve, restore, settings, start, toRequest } from "./node.ts";
 
 const listen = async (handler: Parameters<typeof createServer>[1]) => {
   const server = createServer(handler);
@@ -98,6 +99,25 @@ for (const ip of ["93.184.216.34", "1.1.1.1", "2606:4700::1111"]) assert.ok(!isB
   const refused = (env: Record<string, string>) => assert.throws(() => settings(env), /will not start/);
   const KEY = "k".repeat(16) + "0123456789abcdef";
   refused({ ALERTS_KEY: KEY }); // alerts on, but nowhere for stop links to point
+  // The comment after an empty setting in an env file, read as the setting: long enough, and known to everyone.
+  assert.throws(() => settings({ ALERTS_KEY: "# the output of: openssl rand -base64 32", WALL_URL: "https://status.example" }), /a comment, not a key/);
+  // A key someone already uses keeps working, whatever is in it: with another, the addresses people saved are lost.
+  const phrase = "correct horse battery staple #1 correct horse";
+  assert.equal(settings({ ALERTS_KEY: phrase, WALL_URL: "https://status.example" }).vars.ALERTS_KEY, phrase);
+  // The cap per network is off only where visitors cannot be told apart, and the total is low there unless it is set.
+  const most = (env: Record<string, string>) => settings(env).vars.ALERTS_MAX;
+  assert.deepEqual([most({}), most({ ALERTS_MAX: "" }), most({ CLIENT_IP_HEADER: "x-real-ip", RELAY_CLIENT_IP_HEADER: "" }), most({ ALERTS_MAX: "500" })], ["100", "100", "100", "500"]);
+  for (const bad of ["10,000", "1e6", "0", "00", "-5", "lots", "5.5", "10 alerts"]) assert.throws(() => settings({ ALERTS_MAX: bad }), /will not start:\n- ALERTS_MAX must be a whole number above 0/, bad);
+  assert.deepEqual([most({ CLIENT_IP_HEADER: "x-real-ip" }), most({ CLIENT_IP_HEADER: "x-real-ip", ALERTS_MAX: "20" })], [undefined, "20"]);
+  const cap = (env: Record<string, string>) => settings(env).vars.ALERTS_PER_NETWORK;
+  assert.deepEqual([cap({}), cap({ CLIENT_IP_HEADER: "x-real-ip", RELAY_CLIENT_IP_HEADER: "" })], ["off", "off"]);
+  assert.deepEqual([cap({ CLIENT_IP_HEADER: "x-real-ip" }), cap({ CLIENT_IP_HEADER: "x-real-ip", RELAY_CLIENT_IP_HEADER: "cf-connecting-ip" }), cap({ CLIENT_IP_HEADER: "x-real-ip", ALERTS_PER_NETWORK: "off" })], [undefined, undefined, undefined]);
+  refused({ ALERTS_KEY: KEY, WALL_URL: "status.example" });
+  // One address does for both alert settings, and either can still be set on its own. No logo without https.
+  const urls = (env: Record<string, string>) => { const { vars } = settings({ ALERTS_KEY: KEY, ...env }); return [vars.ALERTS_APP_URL, vars.ALERTS_LOGO_URL]; };
+  assert.deepEqual(urls({ WALL_URL: "https://status.example/" }), ["https://status.example", "https://status.example/feeds"]);
+  assert.deepEqual(urls({ WALL_URL: "http://localhost:3080" }), ["http://localhost:3080", undefined]);
+  assert.deepEqual(urls({ WALL_URL: "https://status.example", ALERTS_APP_URL: "https://a.example", ALERTS_LOGO_URL: "https://f.example" }), ["https://a.example", "https://f.example"]);
   refused({ ALERTS_KEY: "short", ALERTS_APP_URL: "http://localhost:3000" });
   refused({ ALERTS_KEY: KEY, ALERTS_APP_URL: "javascript:alert(1)" });
   refused({ ALERTS_LOGO_URL: "http://feeds.example" }); // Slack and Discord fetch logos from public https only
@@ -173,6 +193,7 @@ const event = (db: DatabaseSync) =>
 {
   // The hosted service's own settings (wrangler.jsonc) still give hosted links and logos: it must not change.
   assert.deepEqual([wrangler.vars.ALERTS_APP_URL, wrangler.vars.ALERTS_LOGO_URL], ["https://app.statuswire.foo", "https://feeds.statuswire.foo"]);
+  assert.ok(!("ALERTS_PER_NETWORK" in wrangler.vars));
   caught.length = 0;
   await run({ DATA_DIR: tmp(), ALERTS_KEY: KEY, ALERTS_ALLOW_LOCAL: "on", ALERTS_APP_URL: wrangler.vars.ALERTS_APP_URL, ALERTS_LOGO_URL: wrangler.vars.ALERTS_LOGO_URL }, async (port, app) => {
     const made = await subscribe(port);
@@ -217,7 +238,34 @@ const event = (db: DatabaseSync) =>
 }
 await close(catcher.server);
 
-// ---------- migrations twice, backup ----------
+// ---------- served under a path by a proxy: links and redirects carry it, and only a trusted proxy can say so ----------
+{
+  const where = async (port: number, prefix: string) => {
+    const sent = { host: "status.example", "x-forwarded-proto": "https", "x-forwarded-prefix": prefix };
+    // node:http, because fetch sets its own Host.
+    const ask = (method: string, path: string, headers = {}, body = "") =>
+      new Promise<{ location?: string; text: string }>((ok, no) => {
+        const r = httpRequest({ port, host: "127.0.0.1", method, path, headers: { ...sent, ...headers } }, (res) => {
+          let text = "";
+          res.on("data", (c) => (text += c)).on("end", () => ok({ location: res.headers.location, text }));
+        });
+        r.on("error", no).end(body);
+      });
+    const call = { jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "find_vendor", arguments: { query: "github" } } };
+    const mcp = await ask("POST", "/mcp", { "content-type": "application/json", accept: "application/json, text/event-stream", "mcp-protocol-version": "2025-06-18" }, JSON.stringify(call));
+    return [(await ask("GET", "/v1/current.json?x=1")).location, /https?:\/\/[^"\\]*\/v1\/vendors\.json/.exec(mcp.text)?.[0]];
+  };
+  await run({ DATA_DIR: tmp(), CLIENT_IP_HEADER: "x-real-ip" }, async (port) => {
+    assert.deepEqual(await where(port, "/feeds"), ["/feeds/v1/current.json", "https://status.example/feeds/v1/vendors.json"]);
+    for (const odd of ["//evil.example", "/feeds/", "/a b", "/..", "feeds", "https://evil.example"])
+      assert.deepEqual(await where(port, odd), ["/v1/current.json", "https://status.example/v1/vendors.json"], odd);
+  });
+  await run({ DATA_DIR: tmp() }, async (port) => {
+    assert.deepEqual(await where(port, "/feeds"), ["/v1/current.json", "http://status.example/v1/vendors.json"]);
+  });
+}
+
+// ---------- migrations twice, backup, restore ----------
 {
   const all = readdirSync(new URL("../migrations/", import.meta.url)).filter((f) => f.endsWith(".sql")).length;
   const data = tmp();
@@ -226,6 +274,73 @@ await close(catcher.server);
   assert.deepEqual(migrate(db), []);
   db.close();
   assert.equal(new DatabaseSync(backup(data)).prepare("SELECT count(*) AS n FROM d1_migrations").get()!.n, all);
+
+  // The same backup command works every day, and the newer copy replaces the older.
+  const add = (dir: string, name: string) => {
+    const d = open(join(dir, "feeds.db"));
+    d.prepare("INSERT INTO mcp_counts (day, kind, name, outcome) VALUES ('2026-01-01', 'tool', ?, 'ok')").run(name);
+    return d;
+  };
+  const names = (file: string) => {
+    const d = new DatabaseSync(file, { readOnly: true });
+    try {
+      return d.prepare("SELECT name FROM mcp_counts ORDER BY name").all().map((r) => r.name);
+    } finally {
+      d.close();
+    }
+  };
+  const copy = join(data, "backup.db");
+  backup(data, copy);
+  add(data, "kept").close();
+  assert.equal(backup(data, copy), copy);
+  assert.deepEqual(names(copy), ["kept"]);
+  assert.deepEqual(readdirSync(data).filter((f) => f.endsWith(".tmp")), []);
+
+  // A backup that fails takes its half-written copy with it, and leaves the good one alone.
+  {
+    const before = readdirSync(data).sort();
+    mkdirSync(join(data, "taken")); // renaming a file onto a folder fails, after the copy is written
+    assert.throws(() => backup(data, join(data, "taken")), /No backup was made/);
+    rmSync(join(data, "taken"), { recursive: true });
+    assert.deepEqual([readdirSync(data).sort(), names(copy)], [before, ["kept"]]);
+  }
+  // No database, or one with nothing in it: no backup, and none is made by looking.
+  const bare = tmp();
+  assert.throws(() => backup(bare, join(bare, "b.db")), /There is no database/);
+  assert.deepEqual(readdirSync(bare), []);
+  open(join(bare, "feeds.db")).close();
+  assert.throws(() => backup(bare, join(bare, "b.db")), /No backup was made: no such table/);
+  assert.deepEqual(readdirSync(bare), ["feeds.db"]);
+
+  // Restore over a data folder in use since, whose server was killed: its -wal and -shm files are still there.
+  const used = tmp();
+  const file = join(used, "feeds.db");
+  const seed = open(file);
+  migrate(seed);
+  const live = add(used, "later");
+  assert.ok(existsSync(`${file}-wal`));
+  // While a server has the database open, nothing is touched.
+  await assert.rejects(restore(used, createReadStream(copy)), /still running: stop it first/);
+  assert.ok(existsSync(`${file}-wal`));
+  live.close();
+  seed.close();
+  for (const end of ["-wal", "-shm"]) writeFileSync(file + end, "left by a server that was killed");
+  assert.deepEqual(await restore(used, createReadStream(copy)), { subs: 0, kept: true, moved: undefined });
+  // The one it replaced is kept beside it, whole. The next restore gives that one a number.
+  const old = `${file}.before-restore`;
+  assert.deepEqual([readdirSync(used).sort(), names(old)], [["feeds.db", "feeds.db.before-restore"], ["later"]]);
+  assert.deepEqual(await restore(used, createReadStream(old)), { subs: 0, kept: true, moved: "feeds.db.before-restore.1" }); // and it can be put back
+  assert.deepEqual([readdirSync(used).sort(), names(file), names(old)], [["feeds.db", "feeds.db.before-restore", "feeds.db.before-restore.1"], ["later"], ["kept"]]);
+  await restore(used, createReadStream(copy));
+  const back = open(file);
+  assert.deepEqual([migrate(back), back.prepare("SELECT name FROM mcp_counts").all().map((r) => r.name)], [[], ["kept"]]);
+  back.close();
+
+  // Not a backup: refused, and what is there stays.
+  await assert.rejects(restore(used, Readable.from((async function* () { yield Buffer.from("SQLite"); throw new Error("cut short"); })())), /Nothing was restored: cut short/);
+  for (const junk of ["", "not a database at all, only some text that is long enough to be one, or so it might seem"])
+    await assert.rejects(restore(used, Readable.from([Buffer.from(junk)])), /Nothing was restored/);
+  assert.deepEqual([names(file), readdirSync(used).filter((f) => /restore($|-)/.test(f) && !f.includes("before"))], [["kept"], []]);
 }
 
 // ---------- the real process: refuses a bad setting, stops cleanly on SIGTERM ----------
@@ -239,7 +354,142 @@ await close(catcher.server);
   };
   const bad = node({ DATA_DIR: tmp(), ALERTS_KEY: KEY });
   assert.equal(await bad.exit, 1);
-  assert.match(bad.out(), /ALERTS_KEY is set but ALERTS_APP_URL is not/);
+  assert.match(bad.out(), /ALERTS_KEY is set but WALL_URL is not/);
+
+  // backup and restore as a person runs them: through a pipe, nothing else on standard output, nothing left behind.
+  const from = tmp();
+  const db = open(join(from, "feeds.db"));
+  migrate(db);
+  const cli = (data: string, args: string[], input?: Buffer) =>
+    spawnSync(process.execPath, ["--experimental-strip-types", "--no-warnings", new URL("./node.ts", import.meta.url).pathname, ...args], { env: { PATH: process.env.PATH, DATA_DIR: data }, input, maxBuffer: 1e8 });
+  const saved = cli(from, ["backup", "-"]);
+  assert.deepEqual([saved.status, saved.stdout.subarray(0, 15).toString(), readdirSync(from).filter((f) => f.startsWith("backup"))], [0, "SQLite format 3", []]);
+  db.close();
+  const to = tmp();
+  const put = cli(to, ["restore"], saved.stdout);
+  assert.deepEqual([put.status, put.stdout.toString(), readdirSync(to)], [0, "restored; alerts in it: 0. Start the feed service again.\n", ["feeds.db"]]);
+  const used = open(join(to, "feeds.db"));
+  used.exec("INSERT INTO mcp_counts (day, kind, name, outcome) VALUES ('2026-01-01', 'tool', 'x', 'ok')");
+  used.close();
+  const again = cli(to, ["restore"], saved.stdout);
+  assert.match(again.stdout.toString(), /^restored; alerts in it: 0\. The database it replaced is kept as feeds\.db\.before-restore\. Start/);
+  // A volume with no database: an error and nothing on standard output, so the command after && does not run.
+  for (const args of [["backup", "-"], ["backup"]]) {
+    const none = tmp();
+    const r = cli(none, args);
+    assert.deepEqual([r.status, r.stdout.length, readdirSync(none)], [1, 0, []]);
+    assert.match(r.stderr.toString(), /^No backup was made\. There is no database in .*\n$/);
+  }
+  const no = cli(to, ["restore"], Buffer.from("nonsense"));
+  assert.equal(no.status, 1);
+  assert.match(no.stderr.toString(), /Nothing was restored/);
+
+  // A restore killed before each of its steps, then a start, then the restore again. Whatever the moment: there is always
+  // a feeds.db, so no start makes an empty one, and the database that was there is in one of the two places, whole.
+  const kill = join(tmp(), "kill.mjs");
+  writeFileSync(kill, `import fs from "node:fs"; import { syncBuiltinESMExports } from "node:module"; import { DatabaseSync } from "node:sqlite";
+    let left = Number(process.env.KILL_AT);
+    for (const f of ["rmSync", "renameSync", "linkSync", "copyFileSync"]) {
+      const real = fs[f];
+      fs[f] = (...a) => {
+        if (f === "linkSync" && process.env.NO_LINKS) throw new Error("no hard links here");
+        if (left-- === 0) { process.kill(process.pid, "SIGKILL"); for (;;); }
+        return real(...a);
+      };
+    }
+    // SQLite clears up the -wal of nearly any database it opens. For one it leaves behind, put it back.
+    const wal = process.env.DATA_DIR + "/feeds.db-wal";
+    const was = process.env.KEEP_WAL && fs.existsSync(wal) && fs.readFileSync(wal);
+    const close = DatabaseSync.prototype.close;
+    DatabaseSync.prototype.close = function () {
+      close.call(this);
+      if (was && !fs.existsSync(wal)) fs.writeFileSync(wal, was);
+    };
+    syncBuiltinESMExports();`);
+  const put1 = (dir: string, name: string) => {
+    const d = open(join(dir, "feeds.db"));
+    migrate(d);
+    d.prepare("INSERT INTO mcp_counts (day, kind, name, outcome) VALUES ('2026-01-01', 'tool', ?, 'ok')").run(name);
+    return d;
+  };
+  const named = (f: string) => {
+    const d = new DatabaseSync(f, { readOnly: true });
+    try {
+      return String(d.prepare("SELECT group_concat(name) AS n FROM (SELECT name FROM mcp_counts ORDER BY name)").get()!.n);
+    } finally {
+      d.close();
+    }
+  };
+  const source = tmp();
+  put1(source, "backup").close();
+  const wanted = readFileSync(backup(source));
+  const elsewhere = tmp();
+  put1(elsewhere, "older").close();
+  const [broken, brokenWal] = [Buffer.alloc(8192, "damaged "), Buffer.alloc(4096, "its wal ")];
+  for (const damaged of [false, true])
+    for (const links of [true, false]) {
+      let steps = 0;
+      for (let done = false; !done; steps++) {
+        const dir = tmp();
+        const [file, old] = [join(dir, "feeds.db"), join(dir, "feeds.db.before-restore")];
+        if (damaged) (writeFileSync(file, broken), writeFileSync(`${file}-wal`, brokenWal));
+        else {
+          // As a killed server leaves it: the last changes are only in the -wal.
+          const from = tmp();
+          const d = put1(from, "original");
+          for (const end of ["", "-wal"]) copyFileSync(join(from, `feeds.db${end}`), file + end);
+          d.close();
+        }
+        copyFileSync(join(elsewhere, "feeds.db"), old);
+        writeFileSync(`${old}-wal`, "the older one's wal");
+        const restoring = (at: number) =>
+          spawnSync(process.execPath, ["--experimental-strip-types", "--no-warnings", "--import", kill, new URL("./node.ts", import.meta.url).pathname, "restore"], { env: { PATH: process.env.PATH, DATA_DIR: dir, KILL_AT: String(at), ...(links ? {} : { NO_LINKS: "1" }), ...(damaged ? { KEEP_WAL: "1" } : {}) }, input: wanted });
+        const r = restoring(steps);
+        done = r.status === 0;
+        assert.ok(done || r.signal === "SIGKILL", `${r.stderr}`);
+        const at = `${damaged ? "damaged" : "sound"}, ${links ? "links" : "copies"}, killed before step ${steps}`;
+        const is = (f: string, b: Buffer | string) => existsSync(f) && readFileSync(f).equals(Buffer.from(b));
+        const kept = () => readdirSync(dir).filter((f) => /before-restore(\.\d+)?$/.test(f)).map((f) => join(dir, f));
+        assert.ok(existsSync(file), at);
+        const swapped = is(file, wanted);
+        if (done) assert.ok(swapped, at);
+        if (damaged) {
+          const whole = (f: string) => is(f, broken) && is(`${f}-wal`, brokenWal);
+          // Between the two moves the -wal is still under the old name, beside a feeds.db that is the same file.
+          assert.ok(is(file, broken) || kept().some(whole), at);
+          assert.ok([`${file}-wal`, ...kept().map((f) => `${f}-wal`)].some((f) => is(f, brokenWal)), at);
+          assert.equal(restoring(-1).status, 0, at);
+          assert.ok(kept().some((f) => is(f, broken)) && kept().some((f) => is(`${f}-wal`, brokenWal)), `${at}, then restored`);
+        } else {
+          assert.equal(named(file), swapped ? "backup" : "original", at);
+          if (swapped) assert.equal(named(old), "original", at);
+          await run({ DATA_DIR: dir }, async (_, app) => void app.db.exec("INSERT INTO mcp_counts (day, kind, name, outcome) VALUES ('2026-01-02', 'tool', 'since', 'ok')"));
+          assert.equal(named(file), swapped ? "backup,since" : "original,since", at);
+          assert.equal(restoring(-1).status, 0, at);
+          assert.equal(named(old), swapped ? "backup,since" : "original,since", `${at}, then restored`);
+          assert.ok(kept().some((f) => named(f).startsWith("original")), `${at}, then restored`);
+          assert.ok(kept().some((f) => named(f) === "older"), at);
+        }
+        assert.ok(readdirSync(dir).some((f) => f.endsWith("-wal") && is(join(dir, f), "the older one's wal")), at);
+        assert.equal(named(file), "backup", at);
+        assert.deepEqual(readdirSync(dir).filter((f) => /\.(restore|new)|feeds\.db-/.test(f)), [], at);
+      }
+      assert.ok(steps > 6, `only ${steps} steps`);
+    }
+  // A database that was only set up, or an empty file, is not kept, and what is kept stays under its name.
+  {
+    const dir = tmp();
+    const [file, old] = [join(dir, "feeds.db"), join(dir, "feeds.db.before-restore")];
+    put1(dir, "original").close();
+    const put2 = () => restore(dir, Readable.from([wanted]));
+    assert.deepEqual([(await put2()).kept, named(old)], [true, "original"]);
+    rmSync(file);
+    await run({ DATA_DIR: dir }, async () => {});
+    assert.deepEqual([await put2(), named(old), named(file)], [{ subs: 0, kept: false, moved: undefined }, "original", "backup"]);
+    writeFileSync(file, "");
+    assert.deepEqual([(await put2()).kept, named(old)], [false, "original"]);
+    assert.deepEqual([(await put2()).moved, named(`${old}.1`), named(old)], ["feeds.db.before-restore.1", "original", "backup"]);
+  }
 
   const good = node({ DATA_DIR: tmp(), PORT: "0", FIRST_PASS: "off" });
   for (let i = 0; i < 100 && !good.out().includes("listening"); i++) await new Promise((r) => setTimeout(r, 50));

@@ -105,19 +105,19 @@ An adapter is one pure function: the vendor's raw answer in, a list of incidents
 
 ## Run your own
 
-You need Docker:
+Most people want it with the wall. That is [two commands](https://github.com/boffti/statuswire#quick-start), and the wall's guide covers alerts, backups and updates.
+
+For the feed service alone, you need Docker:
 
 ```bash
-git clone https://github.com/boffti/statuswire-feeds.git
-cd statuswire-feeds
-docker build -t statuswire-feeds .
-docker run -d --name statuswire-feeds \
-  -p 127.0.0.1:8787:8787 -v statuswire-feeds:/data statuswire-feeds
+docker run -d --name statuswire-feeds --restart unless-stopped \
+  -p 127.0.0.1:8787:8787 -v statuswire-feeds:/data \
+  ghcr.io/boffti/statuswire-feeds:0
 ```
 
-After about a minute, open http://127.0.0.1:8787/v1/current.json. It fills up over the first few passes.
+After about a minute, open http://127.0.0.1:8787/v1/current.json. It fills up over the first few minutes.
 
-[Run your own](docs/run-your-own.md) also covers Cloudflare, plain Node, alerts and what it can cost. To run it with the wall, use the wall's [self-hosting guide](https://github.com/boffti/statuswire/blob/main/docs/self-host.md).
+[Run your own](docs/run-your-own.md) also covers settings, Cloudflare, plain Node and what it can cost.
 
 ## Trust
 

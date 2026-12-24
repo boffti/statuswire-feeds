@@ -34,15 +34,78 @@ For webhook alerts locally, put test values in `.dev.vars` (git ignores it): `AL
 
 ## In Docker
 
-`src/node.ts` runs the same worker on Node 24, without Cloudflare: a SQLite file and a folder in `/data` stand in for D1 and R2, and a timer runs the pass each minute. It refuses to connect to private, loopback and link-local addresses, as Cloudflare does.
+`src/node.ts` runs the same worker on Node 24, without Cloudflare. A SQLite file and a folder in `/data` stand in for D1 and R2, and a timer runs the pass each minute. It refuses to connect to private, loopback and link-local addresses, as Cloudflare does.
 
 ```bash
-docker build -t statuswire-feeds .
-docker run -d --name statuswire-feeds -p 127.0.0.1:8787:8787 -v statuswire-feeds:/data statuswire-feeds
-curl http://127.0.0.1:8787/v1/current.json   # after the first pass, about a minute
+docker run -d --name statuswire-feeds --restart unless-stopped \
+  -p 127.0.0.1:8787:8787 -v statuswire-feeds:/data \
+  ghcr.io/boffti/statuswire-feeds:0
 ```
 
-It runs as a non-root user and writes only to `/data`. Alerts and MCP counts are off unless set. `docker stop` lets a running pass finish (up to 25 seconds). Back up the database with `docker exec statuswire-feeds node --no-warnings src/node.ts backup /data/backup.db`. Settings are environment variables: `PORT`, `DATA_DIR`, `MCP_COUNT`, `ALERTS_KEY`, `ALERTS_APP_URL`, `ALERTS_LOGO_URL`, the Slack and Discord ids and secrets, and `CLIENT_IP_HEADER` (the header your reverse proxy sets to the visitor's address, such as `x-real-ip`, or `cf-connecting-ip` behind a Cloudflare Tunnel; without it, limits count per connecting address). A bad setting stops it at startup with the reason. The dashboard repo's `compose.yaml` runs it with the dashboard ([docs/self-host.md](https://github.com/boffti/statuswire/blob/main/docs/self-host.md)).
+Then open <http://127.0.0.1:8787/v1/current.json>. It answers after the first pass, in about a minute. A pass reads up to 250 vendors, so the first full round of the catalogue takes about 4 to 5 minutes. Until then the vendors still to come are missing from it.
+
+It runs as a non-root user and writes only to `/data`. `docker stop -t 30 statuswire-feeds` lets a running pass finish, which takes up to 25 seconds.
+
+To build the image from a checkout of this repo instead: `docker build -t statuswire-feeds .`
+
+### Settings
+
+Environment variables, passed with `-e`. All are optional. A bad one stops it at startup with the reason.
+
+| Setting | Without it | What it is |
+| --- | --- | --- |
+| `WALL_URL` | not set | Your dashboard's address, when the dashboard serves this service at `/feeds`. It stands in for the two alert addresses below. |
+| `ALERTS_KEY` | alerts are off | Turns webhook alerts on, and encrypts the addresses people add. Make it with `openssl rand -base64 32`, and keep it: without it the stored addresses cannot be read. |
+| `ALERTS_MAX` | `100`, or `10000` with `CLIENT_IP_HEADER` set | The most alerts this copy takes. |
+| `ALERTS_APP_URL` | `WALL_URL` | Your dashboard's address, for the links in alerts. Alerts need this or `WALL_URL`. |
+| `ALERTS_LOGO_URL` | `WALL_URL` and `/feeds`, if that is `https` | This service's public `https` address. Slack and Discord fetch vendor logos from it. |
+| `SLACK_CLIENT_ID`, `SLACK_CLIENT_SECRET` | no Add to Slack button | Your own Slack app. |
+| `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET` | no Add to Discord button | Your own Discord application. |
+| `CLIENT_IP_HEADER` | limits count each connecting address | The header your reverse proxy sets to the visitor's address, such as `x-real-ip`, or `cf-connecting-ip` behind a Cloudflare Tunnel. The proxy must replace what the visitor sent. |
+| `MCP_COUNT` | `off` | `on` counts MCP tool calls by day, in your own database. |
+| `PORT` | `8787` | The port inside the container. |
+| `DATA_DIR` | `/data` | The folder for the database and files. |
+
+Set `CLIENT_IP_HEADER` before you let others add alerts. With it, one network can have 10. Without it, a proxy makes every visitor look like one, so one person can use up all of `ALERTS_MAX`.
+
+With `CLIENT_IP_HEADER` set, an `x-forwarded-prefix` header from your proxy, such as `/feeds`, is put in front of the paths in redirects and MCP answers.
+
+### Back up and restore
+
+Back up while it runs. The copy is consistent, and the command can be repeated:
+
+```bash
+docker exec statuswire-feeds node --no-warnings src/node.ts backup - > statuswire-feeds-new.db &&
+  mv statuswire-feeds-new.db "statuswire-feeds-$(date +%F).db"
+```
+
+A backup that fails says why and leaves the last good file as it was. It needs free space in the volume for one more copy of the database while it runs.
+
+To restore, stop it, put the copy back, and start it. Use the name of your own backup file:
+
+```bash
+docker stop -t 30 statuswire-feeds
+docker run --rm -i -v statuswire-feeds:/data ghcr.io/boffti/statuswire-feeds:0 \
+  node --no-warnings src/node.ts restore < statuswire-feeds-2026-01-31.db
+docker start statuswire-feeds
+```
+
+The restore checks the copy first and changes nothing if it is not a backup, or if the service is still running. Do not copy the file into the volume yourself: the old database's `-wal` file would break it.
+
+The database it replaced is kept in the volume as `feeds.db.before-restore`. It takes as much space as that database did. The next restore renames it to `feeds.db.before-restore.1`, and so on. None deletes it. To go back to it, use this as the second command above:
+
+```bash
+docker run --rm -v statuswire-feeds:/data ghcr.io/boffti/statuswire-feeds:0 \
+  sh -c "node --no-warnings src/node.ts restore < /data/feeds.db.before-restore"
+```
+
+To delete it (each numbered copy, `.1`, `.2` and so on, needs its own delete):
+
+```bash
+docker exec statuswire-feeds rm /data/feeds.db.before-restore
+```
+
+A backup holds alert addresses in encrypted form. Keep `ALERTS_KEY` with your other secrets, not beside the backup.
 
 ## On Cloudflare
 
