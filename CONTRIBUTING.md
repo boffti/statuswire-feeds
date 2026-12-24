@@ -27,7 +27,8 @@ A pull request that changes what the service reads, stores or sends also updates
 | `src/worker.ts`, `src/d1.ts` | The Cloudflare side: timer, D1, R2 and the public addresses |
 | `lib/mcp.ts`, `scripts/mcp.ts` | The MCP server's tools, and the same server over stdio on your machine ([docs/mcp.md](docs/mcp.md)) |
 | `lib/alerts.ts`, `src/alerts.ts` | Webhook alerts: what is worth one and what is sent (no platform calls), then the API, storage and sending on Cloudflare |
-| `src/counts.ts`, `scripts/mcp-counts.ts` | The MCP server's usage counts, and the script that prints them |
+| `cli/`, `src/ask.ts` | The `statuswire` command (its own npm package, one plain JavaScript file with no build step), and the two addresses it asks |
+| `src/counts.ts`, `scripts/mcp-counts.ts` | The usage counts of the MCP server and the command, and the script that prints them |
 | `migrations/` | The database schema |
 
 ## Add a vendor

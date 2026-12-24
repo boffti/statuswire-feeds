@@ -30,16 +30,20 @@
   // namespace_id is any whole number that is unique in your Cloudflare account.
   // ALERT_LIMIT: changes to webhook alerts (add, test, change, delete) one address may make a minute. Cloudflare allows
   // a period of 10 or 60 seconds only.
+  // COUNT_LIMIT: how many runs of the statuswire command one address may add to the usage counts a minute. Past it the
+  // command is still answered, and not counted: one run can write 51 rows.
   "ratelimits": [
     { "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } },
-    { "name": "ALERT_LIMIT", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } }
+    { "name": "ALERT_LIMIT", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } },
+    { "name": "COUNT_LIMIT", "namespace_id": "1003", "simple": { "limit": 10, "period": 60 } }
   ],
   // Workers Logs keeps the worker's own log lines and errors. The per-request record (address, headers with the caller's
   // IP, location) is off: `invocation_logs` in Cloudflare's Wrangler configuration docs, read 2026-12-16.
   "observability": { "logs": { "enabled": true, "invocation_logs": false } },
-  // "on": the MCP server at /mcp counts which tools are called and how often, per day, in this worker's own database
-  // (table mcp_counts; TRUST.md says what is and is not kept). Never who calls, and sent nowhere. Read them with
-  // `pnpm mcp:counts`. Self-hosting: set it to "off", or delete it, to count nothing.
+  // MCP_COUNT: "on" keeps daily totals of how the MCP server and the statuswire command are used, in this worker's own
+  // database (TRUST.md says what is and is not kept). Never who asks, and sent nowhere. Read them with `pnpm mcp:counts`.
+  // It is off here, so a copy counts nothing until its owner turns it on. The project's own copy is deployed with it on:
+  // MCP_COUNT in .github/workflows/ci.yml.
   // ALERTS_APP_URL: the dashboard that webhook alerts' stop links open (<it>/alerts#stop=…). Self-hosting: your own.
   // ALERTS_LOGO_URL: this feed service's public address. Slack's and Discord's servers fetch <it>/v1/logo/<vendor id>
   // to show the vendor's logo in an alert. Self-hosting: your own public address, or "" for alerts without logos.
@@ -48,7 +52,7 @@
   // the Add to Slack and Add to Discord buttons SLACK_CLIENT_ID, SLACK_CLIENT_SECRET, DISCORD_CLIENT_ID and
   // DISCORD_CLIENT_SECRET. Optional vars: ALERTS_MAX (subscriptions this copy takes, 10000 when unset). For `pnpm dev`,
   // put test values in .dev.vars, which git ignores; ALERTS_ALLOW_LOCAL = "on" there lets alerts go to this machine.
-  "vars": { "MCP_COUNT": "on", "ALERTS_APP_URL": "https://app.statuswire.foo", "ALERTS_LOGO_URL": "https://feeds.statuswire.foo" },
+  "vars": { "MCP_COUNT": "off", "ALERTS_APP_URL": "https://app.statuswire.foo", "ALERTS_LOGO_URL": "https://feeds.statuswire.foo" },
   // Wrangler sends the names and versions of this project's npm packages to Cloudflare on each deploy unless this is off
   // (`dependencies_instrumentation` in Cloudflare's Wrangler configuration docs, read 2026-12-16).
   "dependencies_instrumentation": { "enabled": false }

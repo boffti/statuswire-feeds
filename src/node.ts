@@ -183,7 +183,7 @@ export const logos = (root = join(ROOT, "logos")) => ({
   },
 });
 
-// ---------- rate limits: the worker's LIMIT and ALERT_LIMIT, counted in memory ----------
+// ---------- rate limits: the worker's LIMIT, ALERT_LIMIT and COUNT_LIMIT, counted in memory ----------
 
 // A fixed one-minute window per key, as approximate as Cloudflare's. Counts reset on restart; old keys are dropped.
 export function limiter(limit: number, now = Date.now) {
@@ -339,7 +339,7 @@ export async function start(env: Env = process.env, options: { resolve?: Resolve
     pending.add(t);
   };
   const ctx = { waitUntil: keep, passThroughOnException() {}, props: {} } as unknown as ExecutionContext;
-  const bindings = { DB: sqlite(db), FILES: folder(files), LOGOS: logos(), LIMIT: limiter(300), ALERT_LIMIT: limiter(10), ...cfg.vars };
+  const bindings = { DB: sqlite(db), FILES: folder(files), LOGOS: logos(), LIMIT: limiter(300), ALERT_LIMIT: limiter(10), COUNT_LIMIT: limiter(10), ...cfg.vars };
 
   const server = createServer(async (req, res) => {
     try {
@@ -366,7 +366,7 @@ export async function start(env: Env = process.env, options: { resolve?: Resolve
   await new Promise<void>((ok) => server.listen(cfg.port, ok));
   const address = server.address();
   const port = typeof address === "object" && address ? address.port : cfg.port;
-  log(`statuswire-feeds listening on port ${port}, data in ${cfg.data}; migrations applied: ${applied.length ? applied.join(", ") : "none"}${stale ? "; cleared a pass lock left by an earlier run" : ""}; alerts ${cfg.vars.ALERTS_KEY ? "on" : "off"}; MCP counts ${cfg.vars.MCP_COUNT}`);
+  log(`statuswire-feeds listening on port ${port}, data in ${cfg.data}; migrations applied: ${applied.length ? applied.join(", ") : "none"}${stale ? "; cleared a pass lock left by an earlier run" : ""}; alerts ${cfg.vars.ALERTS_KEY ? "on" : "off"}; usage counts ${cfg.vars.MCP_COUNT}`);
   // FIRST_PASS: internal, not a setting. The checks and the release workflow turn the pass at the start off.
   if (env.FIRST_PASS !== "off") pass();
   next();

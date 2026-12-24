@@ -33,7 +33,7 @@
 #     Source: the actions/attest README.
 #   - Anyone can run `gh attestation verify` without access to the repo.
 #   - Nothing in this file needs to change.
-# npm provenance (the `--provenance` flag of `npm publish`) is not used: this package is private and is not published
+# npm provenance (the `--provenance` flag of `npm publish`) is not used: this package (the service, not cli/) is private and is not published
 # to npm. It would become possible only if it were published from a public repo.
 
 # After a failed release: "Re-run failed jobs" picks up where it stopped. If the code needs a fix, tag the next version.

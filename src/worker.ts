@@ -16,13 +16,14 @@ import { counter } from "./counts.ts";
 import { limitKey } from "./ip.ts";
 import { capped } from "./body.ts";
 import { type AlertEnv, alerts, drain, unset } from "./alerts.ts";
+import { ask } from "./ask.ts";
 
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
 // served as static files through this code (wrangler.jsonc, `assets`).
-// MCP_COUNT "on" keeps usage counts for /mcp in the database (src/counts.ts); anything else, or unset, counts nothing.
+// MCP_COUNT "on" keeps usage counts for /mcp and the statuswire command in the database (src/counts.ts); anything else, or unset, counts nothing.
 // AlertEnv (src/alerts.ts) is webhook alerts: off unless the ALERTS_KEY secret is set.
 // PREFIX is set per request by src/node.ts, and only there: the path a proxy serves this copy under, such as /feeds.
-type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string; PREFIX?: string } & AlertEnv;
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; COUNT_LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string; PREFIX?: string } & AlertEnv;
 // The runtime's fetch has to be called as a plain function, so it is wrapped and not handed over as is.
 const send: typeof fetch = (input, init) => fetch(input, init);
 
@@ -195,6 +196,8 @@ export default {
     if (url.pathname === "/mcp") return mcp(request, env, url, ctx);
     // Webhook alerts take writes, so they are routed before the read-only rule (src/alerts.ts).
     if (url.pathname === "/v1/alerts" || url.pathname.startsWith("/v1/alerts/")) return alerts(request, env, { sql: env.DB, fetch: send, now: Date.now });
+    // The statuswire command asks by POST, so that the services in the question are not in an address (src/ask.ts).
+    if (url.pathname === "/v1/check" || url.pathname === "/v1/why") return ask(request, env, url, ctx);
     if (request.method !== "GET" && request.method !== "HEAD") return new Response("Read only", { status: 405, headers: { allow: "GET, HEAD" } });
     const path = url.pathname.replace(/^\/+/, "");
     // A badge's look comes from its query string (lib/badge.ts, `look`): `?style=flat` or `?theme=light|dark`.
@@ -258,6 +261,6 @@ export default {
         return fail(503, "The history could not be read just now", 60);
       }
     }
-    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/dependencies.json, /v1/graph.json, /v1/badge/<id>.svg, /v1/logo/<id>, /v1/your-app.svg, webhook alerts at /v1/alerts, or the MCP server at /mcp", { status: 404, headers: PUBLIC });
+    return new Response("Not found. Try /v1/current.json, /v1/vendors.json, /v1/vendors/<id>.json, /v1/health.json, /v1/dependencies.json, /v1/graph.json, /v1/badge/<id>.svg, /v1/logo/<id>, /v1/your-app.svg, webhook alerts at /v1/alerts, the statuswire command's /v1/check and /v1/why, or the MCP server at /mcp", { status: 404, headers: PUBLIC });
   },
 } satisfies ExportedHandler<Bindings>;

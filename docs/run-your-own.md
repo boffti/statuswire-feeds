@@ -62,7 +62,7 @@ Environment variables, passed with `-e`. All are optional. A bad one stops it at
 | `SLACK_CLIENT_ID`, `SLACK_CLIENT_SECRET` | no Add to Slack button | Your own Slack app. |
 | `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET` | no Add to Discord button | Your own Discord application. |
 | `CLIENT_IP_HEADER` | limits count each connecting address | The header your reverse proxy sets to the visitor's address, such as `x-real-ip`, or `cf-connecting-ip` behind a Cloudflare Tunnel. The proxy must replace what the visitor sent. |
-| `MCP_COUNT` | `off` | `on` counts MCP tool calls by day, in your own database. |
+| `MCP_COUNT` | `off` | `on` counts MCP tool calls and uses of the `statuswire` command by day, in your own database. |
 | `PORT` | `8787` | The port inside the container. |
 | `DATA_DIR` | `/data` | The folder for the database and files. |
 
@@ -116,7 +116,7 @@ To run it on your own Cloudflare account (the paid Workers plan), `wrangler.json
 1. `wrangler d1 create statuswire`, and put the `database_id` it prints in `wrangler.jsonc`.
 2. `wrangler r2 bucket create statuswire-feeds`.
 3. Change `routes` to your own domain, or delete it and set `workers_dev` to `true` for a `*.workers.dev` address.
-4. Set `ALERTS_APP_URL` and `ALERTS_LOGO_URL` under `vars` to your dashboard and your copy, or delete them (they matter only with alerts, below). Set `MCP_COUNT` as you like ([TRUST.md](../TRUST.md)).
+4. Set `ALERTS_APP_URL` and `ALERTS_LOGO_URL` under `vars` to your dashboard and your copy, or delete them (they matter only with alerts, below). `MCP_COUNT` is `off`; set it to `on` to count how your copy is used ([TRUST.md](../TRUST.md)).
 5. `pnpm run deploy`.
 
 `pnpm run deploy` applies the pending D1 migrations to the remote database, then deploys the worker with Wrangler, using `wrangler.jsonc`. The project's own copy is deployed from GitHub: [deploy.md](deploy.md) says how, and covers database changes, a failed deploy and rolling back.
