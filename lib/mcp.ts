@@ -118,6 +118,8 @@ const Id = z.string().regex(/^[a-z0-9-]{1,40}$/, "a vendor id in the catalogue, 
 // what outside status pages said, which is open-world, though no tool fetches a page itself. App stores compare these
 // hints with what a tool does (OpenAI's review requirements for remote MCP servers, read 2026-12-26).
 // Each tool also repeats its title in its annotations, where Anthropic's directory looks for it.
+// The inputs are strict: an argument a tool does not have is refused by name, not ignored, so a misspelled `days` cannot
+// quietly give the answer for the default.
 const CATALOGUE_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
 const READ_ONLY = { ...CATALOGUE_ONLY, openWorldHint: true } as const;
 
@@ -191,7 +193,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
   server.registerTool("find_vendor", {
     title: "Find a vendor",
     description: "Search the services statuswire covers by name, id, website or category. Returns each one's id, name, category and status page. Use when a service involved in a problem or a question has to be matched to its id, or to see which services of one kind are covered, such as payments or email. Reads no status.",
-    inputSchema: z.object({
+    inputSchema: z.strictObject({
       query: z.string().min(1).max(80).describe("Part of the name, id, domain or category, such as \"github\", \"stripe.com\" or \"payments\""),
       limit: z.number().int().min(1).max(MAX_LIST).default(10).describe(`Most results to return, up to ${MAX_LIST}`),
     }),
@@ -208,7 +210,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
   server.registerTool("vendor_status", {
     title: "Vendor status",
     description: "What this vendor's status page reports right now: its state (ok, incident, maintenance or unknown), anything open or planned, and its last finished incident. ok means the vendor reports nothing open, not that the service works for everyone. Use when a deploy, build, login, payment, email or API call that depends on this service fails, hangs or is slow, or when the user asks about the service. An open incident is not proof that it caused the problem.",
-    inputSchema: z.object({ vendor: z.string().min(1).max(80).describe("The vendor's id or its exact name, such as \"github\" or \"GitHub\"") }),
+    inputSchema: z.strictObject({ vendor: z.string().min(1).max(80).describe("The vendor's id or its exact name, such as \"github\" or \"GitHub\"") }),
     outputSchema: z.object({
       found: z.boolean(), vendor: StatusOut.optional(), did_you_mean: z.array(z.object({ id: z.string(), name: z.string() })).optional(),
       at: z.string().optional(), source: z.string(), vendor_text: z.string(),
@@ -233,7 +235,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
   server.registerTool("current_problems", {
     title: "Current problems",
     description: "Every vendor whose status page reports an open incident or maintenance under way right now, or that statuswire could not read. Pass ids to check only those, such as the services on a statuswire wall. Use when a failure or slowdown could involve several outside services, or it is not known which one, and before a release or migration that depends on them. An open incident is not proof that it caused the problem.",
-    inputSchema: z.object({
+    inputSchema: z.strictObject({
       ids: z.array(Id).min(1).max(MAX_WALL).optional().describe(`Only these vendor ids, up to ${MAX_WALL}. Leave out to check every vendor`),
       include_maintenance: z.boolean().default(true).describe("Include vendors whose only problem is maintenance"),
       limit: z.number().int().min(1).max(MAX_PROBLEMS).default(50).describe(`Most vendors to return, up to ${MAX_PROBLEMS}; incidents come first`),
@@ -267,7 +269,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
   server.registerTool("vendor_history", {
     title: "Vendor history",
     description: "One vendor's incidents and maintenance over the last 1 to 30 days, newest first, each with its latest updates as the vendor wrote them. Use when a problem started or ended earlier, comes and goes, or keeps coming back, or when the user asks how often a service reports incidents.",
-    inputSchema: z.object({
+    inputSchema: z.strictObject({
       id: Id.describe("The vendor's id in the catalogue, such as \"github\""),
       days: z.number().int().min(1).max(30).default(7).describe("How many days back, up to 30"),
       include_maintenance: z.boolean().default(true).describe("Include maintenance, planned maintenance too. Set to false for incidents only: some vendors list dozens of maintenance windows"),

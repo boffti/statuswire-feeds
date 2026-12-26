@@ -53,8 +53,8 @@ Titles, phases, reasons and update text are written by the vendors. The server's
 ## Limits
 
 - A request is one JSON-RPC message, at most 64 KiB. A larger body gets `413`; a batch (a JSON array of messages) gets `400`, since MCP took batching out of the protocol in revision 2025-06-18.
-- A `current_problems` call takes at most 200 ids; arguments past the schema are refused before any tool runs.
-- Each request to `/mcp`, apart from one refused for its `Origin`, counts against the same rate limit as the files: about 300 a minute from one address in each Cloudflare location, then `429` with `retry-after`, its body a JSON-RPC error. An IPv4 address has one count for the files and `/mcp` together. For `/mcp` an IPv6 address is counted by its /64, the block one network is usually given, which is a separate count from its file requests.
+- A `current_problems` call takes at most 200 ids; arguments past the schema, and arguments a tool does not have, are refused before any tool runs.
+- Each request to `/mcp`, apart from one refused for its `Origin`, counts against the same rate limit as the files: about 300 a minute from one address in each Cloudflare location, then `429` with `retry-after`, its body a JSON-RPC error. An IPv4 address has one count for the files and `/mcp` together. For `/mcp` an IPv6 address is counted by its /64, the block one network is usually given, which is a separate count from its file requests. Requests from the addresses Anthropic publishes for its connectors share one count of 6,000 a minute instead, because everybody who uses the connector in claude.ai arrives from them.
 - A request with an `Origin` header for another site gets `403`, with fixed text, so a web page cannot call it from a visitor's browser. That check comes before the rate limit, so such a request reads and writes nothing and costs the visitor none of their limit. MCP apps send none.
 - `GET` answers `405`: there is no event stream to open, and nothing changes the tool list.
 - No tool fetches an address it is given. The tools read the snapshot and the history this service already holds.

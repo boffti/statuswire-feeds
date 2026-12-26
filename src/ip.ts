@@ -14,6 +14,14 @@ export function limitKey(ip: string | null, bits: 48 | 64 = 64): string {
   return `${groups.slice(0, bits / 16).map((g) => g.toString(16)).join(":")}::/${bits}`;
 }
 
+// The addresses that Anthropic calls connectors from, for everybody who uses one in claude.ai: 160.79.104.0/21 and
+// 153.61.216.0/21 (platform.claude.com/docs/en/api/ip-addresses, "Connectors", read 2026-12-26).
+const CLAUDE = [[160, 79, 104], [153, 61, 216]] as const;
+export function fromClaude(ip: string | null): boolean {
+  const b = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.\d{1,3}$/.exec(ip ?? "")?.slice(1).map(Number);
+  return !!b && CLAUDE.some(([x, y, z]) => b[0] === x && b[1] === y && b[2] >= z && b[2] < z + 8);
+}
+
 // An IPv6 address as its eight 16-bit groups, or undefined when it is not one. A dotted IPv4 tail is two groups.
 function expand(addr: string): number[] | undefined {
   let text = addr;

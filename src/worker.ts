@@ -13,7 +13,7 @@ import GRAPH from "../lib/graph.json" with { type: "json" };
 import { createMcpHandler, originValidationResponse } from "@modelcontextprotocol/server";
 import { mcpServer, type Current } from "../lib/mcp.ts";
 import { counter } from "./counts.ts";
-import { limitKey } from "./ip.ts";
+import { fromClaude, limitKey } from "./ip.ts";
 import { capped } from "./body.ts";
 import { type AlertEnv, alerts, drain, unset } from "./alerts.ts";
 import { ask } from "./ask.ts";
@@ -24,7 +24,7 @@ import { ask } from "./ask.ts";
 // OPENAI_APPS_CHALLENGE is the token OpenAI gives to prove who runs this domain, before it lists the MCP server. Public once served; unset, its address is a 404.
 // AlertEnv (src/alerts.ts) is webhook alerts: off unless the ALERTS_KEY secret is set.
 // PREFIX is set per request by src/node.ts, and only there: the path a proxy serves this copy under, such as /feeds.
-type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; COUNT_LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string; OPENAI_APPS_CHALLENGE?: string; PREFIX?: string } & AlertEnv;
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; CLAUDE_LIMIT?: RateLimit; COUNT_LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string; OPENAI_APPS_CHALLENGE?: string; PREFIX?: string } & AlertEnv;
 // The runtime's fetch has to be called as a plain function, so it is wrapped and not handed over as is.
 const send: typeof fetch = (input, init) => fetch(input, init);
 
@@ -132,7 +132,11 @@ async function mcp(request: Request, env: Bindings, url: URL, ctx?: ExecutionCon
   // reads and writes nothing.
   if (originValidationResponse(request, [url.hostname])) return refuse(403, -32000, "Forbidden: a page on another site may not call this server");
   // Every other request counts against the limit. Nothing is written for one over it.
-  if (env.LIMIT && !(await env.LIMIT.limit({ key: limitKey(request.headers.get("cf-connecting-ip")) })).success) {
+  // Everybody who uses the connector in claude.ai arrives from Anthropic's few addresses, so those share one larger
+  // count (CLAUDE_LIMIT). Without that binding they are counted like anybody else.
+  const ip = request.headers.get("cf-connecting-ip");
+  const [limit, key] = env.CLAUDE_LIMIT && fromClaude(ip) ? [env.CLAUDE_LIMIT, "claude"] : [env.LIMIT, limitKey(ip)];
+  if (limit && !(await limit.limit({ key })).success) {
     const res = refuse(429, -32000, "Too many requests. Answers change twice a minute at most.");
     res.headers.set("retry-after", "30");
     return res;

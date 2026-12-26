@@ -32,10 +32,13 @@
   // a period of 10 or 60 seconds only.
   // COUNT_LIMIT: how many runs of the statuswire command one address may add to the usage counts a minute. Past it the
   // command is still answered, and not counted: one run can write 51 rows.
+  // CLAUDE_LIMIT: requests a minute to /mcp from Anthropic's own addresses together. Everybody who uses the connector in
+  // claude.ai shares those addresses (src/ip.ts), so 300 for each address would refuse people for what others ask.
   "ratelimits": [
     { "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } },
     { "name": "ALERT_LIMIT", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } },
-    { "name": "COUNT_LIMIT", "namespace_id": "1003", "simple": { "limit": 10, "period": 60 } }
+    { "name": "COUNT_LIMIT", "namespace_id": "1003", "simple": { "limit": 10, "period": 60 } },
+    { "name": "CLAUDE_LIMIT", "namespace_id": "1004", "simple": { "limit": 6000, "period": 60 } }
   ],
   // Workers Logs keeps the worker's own log lines and errors. The per-request record (address, headers with the caller's
   // IP, location) is off: `invocation_logs` in Cloudflare's Wrangler configuration docs, read 2026-12-16.

@@ -6,7 +6,7 @@ import worker from "./worker.ts";
 // The worker never waits on the context here: MCP_COUNT is unset, so nothing is counted.
 const NO_CTX = { waitUntil() {}, passThroughOnException() {} } as never;
 import { link, MAX_INPUT_ELEMENTS } from "../lib/mcp.ts";
-import { limitKey } from "./ip.ts";
+import { fromClaude, limitKey } from "./ip.ts";
 
 const at = "2026-12-18T12:00:00.000Z";
 const open = (title: string) => ({ title, link: "https://x.example/1", kind: "incident", phase: "Investigating", at });
@@ -237,6 +237,32 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   const DB = { prepare: (q: string) => ({ bind: () => ({ all: async () => ({ results: q.includes("FROM vendors") ? [{ row: JSON.stringify({ id: "github", state: "ok", open: [], planned: [] }) }] : [] }) }) }) };
   const files = await worker.fetch(new Request("https://feeds.example/v1/vendors/github.json", { headers: { "cf-connecting-ip": "203.0.113.9" } }) as never, { FILES: { get: async () => null }, DB, LIMIT } as never, NO_CTX);
   assert.deepEqual([files.status, used.get("203.0.113.9")], [200, 2]);
+}
+
+// Everybody in claude.ai arrives from Anthropic's published addresses, so those share one larger count, and nobody else's.
+{
+  assert.deepEqual(
+    ["160.79.104.0", "160.79.111.255", "153.61.216.0", "153.61.223.255", "160.79.103.255", "160.79.112.0", "153.61.215.255", "153.61.224.0", "203.0.113.9", "2001:db8::1", null].map(fromClaude),
+    [true, true, true, true, false, false, false, false, false, false, false],
+  );
+  const keys: string[] = [];
+  const as = (name: string) => ({ limit: async ({ key }: { key: string }) => (keys.push(`${name} ${key}`), { success: name === "claude" }) });
+  const list = { jsonrpc: "2.0", id: 1, method: "tools/list", params: { _meta: meta } };
+  const both = { LIMIT: as("each"), CLAUDE_LIMIT: as("claude") };
+  const answers = [];
+  for (const ip of ["160.79.106.35", "153.61.216.7", "203.0.113.9"]) answers.push((await post(list, both, { "cf-connecting-ip": ip })).status);
+  // A copy without the binding counts them like anybody else.
+  answers.push((await post(list, { LIMIT: as("each") }, { "cf-connecting-ip": "160.79.106.35" })).status);
+  assert.deepEqual([answers, keys], [[200, 200, 429, 429], ["claude claude", "claude claude", "each 203.0.113.9", "each 160.79.106.35"]]);
+}
+
+// An argument a tool does not have is refused by name, before anything is read.
+{
+  reads = 0;
+  for (const [name, args] of [["find_vendor", { query: "github", max: 5 }], ["vendor_status", { vendor: "github", max: 5 }], ["current_problems", { max: 5 }], ["vendor_history", { id: "github", max: 5 }]] as const) {
+    const { result } = await read(await post({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name, arguments: args, _meta: meta } }));
+    assert.deepEqual([result.isError, /max/.test(result.content[0].text), reads], [true, true, 0], name);
+  }
 }
 
 // The edge: same rate limit as the files, no page in a browser, no GET, nothing about the caller in the logs.
