@@ -21,9 +21,10 @@ import { ask } from "./ask.ts";
 // LIMIT is optional: a copy deployed without the rate-limit binding simply has no limit. LOGOS is the logos/ folder,
 // served as static files through this code (wrangler.jsonc, `assets`).
 // MCP_COUNT "on" keeps usage counts for /mcp and the statuswire command in the database (src/counts.ts); anything else, or unset, counts nothing.
+// OPENAI_APPS_CHALLENGE is the token OpenAI gives to prove who runs this domain, before it lists the MCP server. Public once served; unset, its address is a 404.
 // AlertEnv (src/alerts.ts) is webhook alerts: off unless the ALERTS_KEY secret is set.
 // PREFIX is set per request by src/node.ts, and only there: the path a proxy serves this copy under, such as /feeds.
-type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; COUNT_LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string; PREFIX?: string } & AlertEnv;
+type Bindings = { DB: D1Database; FILES: R2Bucket; LIMIT?: RateLimit; COUNT_LIMIT?: RateLimit; LOGOS?: Fetcher; MCP_COUNT?: string; OPENAI_APPS_CHALLENGE?: string; PREFIX?: string } & AlertEnv;
 // The runtime's fetch has to be called as a plain function, so it is wrapped and not handed over as is.
 const send: typeof fetch = (input, init) => fetch(input, init);
 
@@ -208,6 +209,9 @@ export default {
     // The address is rebuilt from `path`, which has no leading slashes, so it can never read as another site (`//host`).
     const query = want ? lookQuery(want) : "";
     if (url.search !== query) return new Response(null, { status: 308, headers: { ...PUBLIC, location: `${env.PREFIX ?? ""}/${path}${query}` } });
+    // The exact token as plain text and nothing else (developers.openai.com/plugins/deploy/submission, read 2026-12-26). Never kept, so a new token shows at once.
+    if (path === ".well-known/openai-apps-challenge" && env.OPENAI_APPS_CHALLENGE)
+      return new Response(env.OPENAI_APPS_CHALLENGE.trim(), { headers: { "content-type": "text/plain; charset=utf-8", ...SAFE, "cache-control": "no-store" } });
     if (path === "v1/vendors.json") return json(VENDORS);
     if (path === "v1/dependencies.json") return json(DEPS);
     if (path === "v1/graph.json") return json(GRAPH_JSON);

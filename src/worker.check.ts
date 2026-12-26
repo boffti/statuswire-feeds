@@ -30,6 +30,14 @@ assert.ok(list.vendors.every((v) => v.logo === undefined || v.logo === true));
 assert.ok(list.vendors.every((v) => Number.isInteger(v.number))); // every vendor has its permanent number
 assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (await ask("/nope", bucket())).status], [405, 404]);
 
+// OpenAI's domain check: the token alone, as plain text, or a 404 on a copy that has none.
+{
+  const path = "/.well-known/openai-apps-challenge";
+  const res = await worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: bucket(), OPENAI_APPS_CHALLENGE: "token-123\n" } as never, NO_CTX);
+  assert.deepEqual([res.status, await res.text(), res.headers.get("content-type"), res.headers.get("cache-control")], [200, "token-123", "text/plain; charset=utf-8", "no-store"]);
+  assert.equal((await ask(path, bucket())).status, 404);
+}
+
 // Badges: drawn from the snapshot, an SVG kept a minute, readable from any site. An unknown id costs no read.
 // The pill by default; `?style=flat` is the old badge, with the same headers, status and rules.
 {
