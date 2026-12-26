@@ -66,7 +66,8 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   const list = (await read(await post({ jsonrpc: "2.0", id: 1, method: "tools/list", params: { _meta: meta } }))).result.tools as any[];
   assert.deepEqual(list.map((t) => t.name), ["find_vendor", "vendor_status", "current_problems", "vendor_history"]);
   for (const t of list) {
-    assert.deepEqual(t.annotations, { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: t.name !== "find_vendor" }, t.name);
+    assert.ok(t.title, t.name);
+    assert.deepEqual(t.annotations, { title: t.title, readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: t.name !== "find_vendor" }, t.name);
     assert.ok(t.description && t.inputSchema.type === "object" && t.outputSchema.type === "object", t.name);
     assert.doesNotMatch(t.description, /working|broken|is .* down\?/i, t.name); // it reports what vendors say, nothing more
   }
