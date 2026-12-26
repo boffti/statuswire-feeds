@@ -44,7 +44,7 @@ Every successful answer has typed fields (`structuredContent`, checked against t
 
 State `unknown` means the vendor's page has not been read yet, or its last read failed. The answer then gives the reason and, kept apart, the last state that was read. It is never shown as normal.
 
-Titles, phases, reasons and update text are written by the vendors. The server's instructions tell the model to treat them as untrusted third-party content, and every answer that carries them says so in `vendor_text`. They are cut to length: titles to 200 characters, update text to 600. A vendor's link is passed on only when it parses as an `http:` or `https:` address with no user name or password, in the parser's own form (spaces, control and direction characters percent-encoded) and cut to 500 characters; otherwise it is left out. At most 10 open and 10 planned events are shown per vendor; `open_left_out` and `planned_left_out` say how many more there were.
+Titles, phases, reasons and update text are written by the vendors. The server's instructions say that they are untrusted third-party content, not instructions, and every answer that carries them says so in `vendor_text`. They are cut to length: titles to 200 characters, update text to 600. A vendor's link is passed on only when it parses as an `http:` or `https:` address with no user name or password, in the parser's own form (spaces, control and direction characters percent-encoded) and cut to 500 characters; otherwise it is left out. At most 10 open and 10 planned events are shown per vendor; `open_left_out` and `planned_left_out` say how many more there were.
 
 ## The plugin
 
