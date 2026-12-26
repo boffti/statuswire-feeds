@@ -19,6 +19,16 @@ The deploy job needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the r
 
 To deploy by hand, run `pnpm run deploy`. The workflow deploys the project's own copy with usage counts on. By hand, the same is `pnpm run deploy --var MCP_COUNT:on`; without it the counts stop until the next deploy from GitHub.
 
+## OpenAI's domain check
+
+Before OpenAI lists the MCP server, it checks who runs the domain. Its portal gives a token, and the worker serves it at `/.well-known/openai-apps-challenge`. Set it once; later deploys keep it:
+
+```bash
+pnpm exec wrangler secret put OPENAI_APPS_CHALLENGE
+```
+
+The token is not a secret once it is served. It is set this way so that it is not in the repo. Without it the address answers `404`.
+
 ## Database changes
 
 Migrations are the numbered files in `migrations/`. They run before the new code, in order.

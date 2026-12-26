@@ -111,7 +111,11 @@ const StatusOut = z.object({
   planned: z.array(EventOut).optional(), planned_left_out: z.number().optional(), last_incident: EventOut.optional(),
 });
 const Id = z.string().regex(/^[a-z0-9-]{1,40}$/, "a vendor id from find_vendor, such as github");
-const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
+// The catalogue is a fixed list this project keeps, so finding a vendor in it is closed-world. The other tools pass on
+// what outside status pages said, which is open-world, though no tool fetches a page itself. App stores compare these
+// hints with what a tool does (OpenAI's review requirements for remote MCP servers, read 2026-12-26).
+const CATALOGUE_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
+const READ_ONLY = { ...CATALOGUE_ONLY, openWorldHint: true } as const;
 
 // A failure says so plainly and the same way every time; what went wrong stays in the server's own log.
 const failed = (text: string) => ({ isError: true, content: [{ type: "text" as const, text }] });
@@ -188,7 +192,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
       limit: z.number().int().min(1).max(MAX_LIST).default(10).describe(`Most results to return, up to ${MAX_LIST}`),
     }),
     outputSchema: z.object({ total: z.number(), vendors: z.array(z.object({ id: z.string(), name: z.string(), category: z.string(), page: z.string() })), source: z.string() }),
-    annotations: READ_ONLY,
+    annotations: CATALOGUE_ONLY,
   }, async ({ query, limit }) => {
     note.ran = true;
     const exact = named(query);
@@ -244,7 +248,8 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
     const asked = ids ? [...new Set(ids)] : POPULAR.map((v) => v.id);
     const known = asked.flatMap((id) => BY_ID.get(id) ?? []);
     const order = { incident: 0, unknown: 1, maintenance: 2, ok: 3 } as Record<string, number>;
-    const problems = known.map((v) => status(v, snap.now))
+    // Without each vendor's last finished incident, which is no current problem and a third of the answer's size.
+    const problems = known.map((v) => { const { last_incident: _, ...s }: ReturnType<typeof status> & { last_incident?: unknown } = status(v, snap.now); return s; })
       .filter((s) => s.state === "incident" || s.state === "unknown" || (include_maintenance && s.state === "maintenance"))
       .sort((a, b) => order[a.state] - order[b.state] || a.name.localeCompare(b.name));
     const missing = asked.filter((id) => !BY_ID.has(id));
@@ -261,6 +266,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
     inputSchema: z.object({
       id: Id.describe("The vendor's id, from find_vendor"),
       days: z.number().int().min(1).max(30).default(7).describe("How many days back, up to 30"),
+      include_maintenance: z.boolean().default(true).describe("Include maintenance, planned maintenance too. Set to false for incidents only: some vendors list dozens of maintenance windows"),
       limit: z.number().int().min(1).max(MAX_INCIDENTS).default(10).describe(`Most incidents to return, up to ${MAX_INCIDENTS}`),
     }),
     outputSchema: z.object({
@@ -273,7 +279,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
       at: z.string(), source: z.string(), vendor_text: z.string(),
     }),
     annotations: READ_ONLY,
-  }, async ({ id, days, limit }) => {
+  }, async ({ id, days, include_maintenance, limit }) => {
     note.ran = true;
     const v = BY_ID.get(id);
     if (v) note.vendor = id;
@@ -287,7 +293,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
       return UNAVAILABLE;
     }
     const since = new Date(Date.parse(d.at) - days * 86_400_000).toISOString();
-    const recent = d.incidents.filter((i) => !i.end || i.upcoming || i.at >= since);
+    const recent = d.incidents.filter((i) => (!i.end || i.upcoming || i.at >= since) && (include_maintenance || i.kind !== "maintenance"));
     const out = {
       id, name: v.name, page: v.page, state: d.unread || !d.state ? "unknown" : d.state, ...(d.unread && { reason: cut(d.unread, 200) }),
       total: recent.length,

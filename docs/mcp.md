@@ -31,20 +31,24 @@ claude mcp add --transport stdio statuswire -- node --experimental-strip-types -
 
 ## Tools
 
-All four only read. Each is marked read-only, idempotent and closed-world in its annotations.
+All four only read. Each is marked read-only and idempotent in its annotations. `find_vendor` is also marked closed-world, because it reads only this project's own catalogue. The other three are marked open-world, because their answers carry text that outside status pages wrote.
 
 | Tool | Answers | Reads |
 | --- | --- | --- |
 | `find_vendor` | Which id a name, website or category has. `query`, `limit` (up to 20) | The catalogue only |
 | `vendor_status` | What one vendor's status page reports right now: its state, anything open or planned, its last finished incident. `vendor` (id or exact name); a name it does not know gets the closest ids | `/v1/current.json` |
-| `current_problems` | Every vendor reporting an incident or maintenance, or whose page could not be read. `ids` (up to 200, such as a wall's), `include_maintenance`, `limit` (up to 100). Incidents first | `/v1/current.json` |
-| `vendor_history` | One vendor's incidents of the last `days` (1 to 30), newest first, each with its five newest updates. `id`, `days`, `limit` (up to 20) | `/v1/vendors/<id>.json` |
+| `current_problems` | Every vendor reporting an incident or maintenance, or whose page could not be read. `ids` (up to 200, such as a wall's), `include_maintenance`, `limit` (up to 100). Incidents first, without each vendor's last finished incident | `/v1/current.json` |
+| `vendor_history` | One vendor's incidents of the last `days` (1 to 30), newest first, each with its five newest updates. `id`, `days`, `include_maintenance` (`false` for incidents only), `limit` (up to 20) | `/v1/vendors/<id>.json` |
 
 Every successful answer has typed fields (`structuredContent`, checked against the tool's output schema) and the same as JSON text. It says when its data was published (`at`) and which public file it came from (`source`).
 
 State `unknown` means the vendor's page has not been read yet, or its last read failed. The answer then gives the reason and, kept apart, the last state that was read. It is never shown as normal.
 
 Titles, phases, reasons and update text are written by the vendors. The server's instructions tell the model to treat them as untrusted third-party content, and every answer that carries them says so in `vendor_text`. They are cut to length: titles to 200 characters, update text to 600. A vendor's link is passed on only when it parses as an `http:` or `https:` address with no user name or password, in the parser's own form (spaces, control and direction characters percent-encoded) and cut to 500 characters; otherwise it is left out. At most 10 open and 10 planned events are shown per vendor; `open_left_out` and `planned_left_out` say how many more there were.
+
+## The plugin
+
+[`plugin/`](../plugin) packages this server with two skills, for Claude and for ChatGPT and Codex. To try it in Claude Code from a checkout: `claude --plugin-dir ./plugin`.
 
 ## Limits
 

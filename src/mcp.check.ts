@@ -61,12 +61,12 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   return (await read(res)).result as { isError?: boolean; structuredContent?: any; content: { text: string }[] };
 }
 
-// The tools: four, read-only, closed world, each with typed input and output. Listed the same way to a 2025 client.
+// The tools: four, read-only, open world where they pass on what vendors wrote, each with typed input and output. Listed the same way to a 2025 client.
 {
   const list = (await read(await post({ jsonrpc: "2.0", id: 1, method: "tools/list", params: { _meta: meta } }))).result.tools as any[];
   assert.deepEqual(list.map((t) => t.name), ["find_vendor", "vendor_status", "current_problems", "vendor_history"]);
   for (const t of list) {
-    assert.deepEqual(t.annotations, { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false }, t.name);
+    assert.deepEqual(t.annotations, { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: t.name !== "find_vendor" }, t.name);
     assert.ok(t.description && t.inputSchema.type === "object" && t.outputSchema.type === "object", t.name);
     assert.doesNotMatch(t.description, /working|broken|is .* down\?/i, t.name); // it reports what vendors say, nothing more
   }
@@ -132,6 +132,7 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   assert.deepEqual(mine.problems.map((p: any) => [p.id, p.state]), [["github", "incident"], ["stripe", "maintenance"]]); // vercel is fine
   assert.ok(all.checked > 400 && all.problems.length === 50 && all.total > 50); // most vendors are unread in this snapshot
   const wall = (await call("current_problems", { ids: ["github", "stripe", "vercel", "slack", "not-a-vendor"], include_maintenance: false })).structuredContent;
+  assert.ok(all.problems.every((p: any) => !("last_incident" in p))); // a finished incident is not a current problem
   assert.deepEqual([wall.problems.map((p: any) => p.id), wall.checked, wall.not_in_catalogue], [["github", "slack"], 4, ["not-a-vendor"]]);
 }
 
@@ -150,6 +151,7 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
           return { results: [
             { id: "1", link: "https://x/1", title: "API errors", kind: "incident", state: "incident", phase: "Identified", started_at: now - day, ended_at: null, updated_at: now, upcoming: 0, updates: JSON.stringify(steps) },
             { id: "2", link: "https://x/2", title: "Old", kind: "incident", state: "ok", phase: "Resolved", started_at: now - 20 * day, ended_at: now - 19 * day, updated_at: now - 19 * day, upcoming: 0, updates: "[]" },
+            { id: "3", link: "https://x/3", title: "Database upgrade", kind: "maintenance", state: "ok", phase: "Completed", started_at: now - 15 * day, ended_at: now - 14 * day, updated_at: now - 14 * day, upcoming: 0, updates: "[]" },
           ] };
         },
       }),
@@ -159,7 +161,8 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
   assert.deepEqual([week.state, week.total, week.source, asked[0][0]], ["incident", 1, "https://feeds.example/v1/vendors/github.json", "github"]);
   const inc = week.incidents[0];
   assert.deepEqual([inc.updates_total, inc.updates.length, inc.updates[0].phase, inc.updates[0].text.length], [8, 5, "step 7", 600]);
-  assert.equal((await call("vendor_history", { id: "github", days: 30 }, { DB })).structuredContent.total, 2);
+  assert.equal((await call("vendor_history", { id: "github", days: 30 }, { DB })).structuredContent.total, 3);
+  assert.deepEqual((await call("vendor_history", { id: "github", days: 30, include_maintenance: false }, { DB })).structuredContent.incidents.map((i: any) => i.title), ["API errors", "Old"]);
   const broken = { prepare: () => ({ bind: () => ({ all: async () => { throw new Error("D1_ERROR: overloaded"); } }) }) };
   assert.equal((await call("vendor_history", { id: "github" }, { DB: broken })).isError, true);
   assert.equal((await call("vendor_history", { id: "nope" }, { DB })).isError, true);
