@@ -48,7 +48,7 @@ Titles, phases, reasons and update text are written by the vendors. The server's
 
 ## The plugin
 
-[`plugin/`](../plugin) packages this server with two skills, for Claude and for ChatGPT and Codex. To try it in Claude Code from a checkout: `claude --plugin-dir ./plugin`.
+[statuswire-plugin](https://github.com/matangilabs/statuswire-plugin) packages this server with two skills, for Claude and for ChatGPT and Codex.
 
 ## Limits
 
