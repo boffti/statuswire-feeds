@@ -114,6 +114,7 @@ const Id = z.string().regex(/^[a-z0-9-]{1,40}$/, "a vendor id from find_vendor, 
 // The catalogue is a fixed list this project keeps, so finding a vendor in it is closed-world. The other tools pass on
 // what outside status pages said, which is open-world, though no tool fetches a page itself. App stores compare these
 // hints with what a tool does (OpenAI's review requirements for remote MCP servers, read 2026-12-26).
+// Each tool also repeats its title in its annotations, where Anthropic's directory looks for it.
 const CATALOGUE_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
 const READ_ONLY = { ...CATALOGUE_ONLY, openWorldHint: true } as const;
 
@@ -192,7 +193,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
       limit: z.number().int().min(1).max(MAX_LIST).default(10).describe(`Most results to return, up to ${MAX_LIST}`),
     }),
     outputSchema: z.object({ total: z.number(), vendors: z.array(z.object({ id: z.string(), name: z.string(), category: z.string(), page: z.string() })), source: z.string() }),
-    annotations: CATALOGUE_ONLY,
+    annotations: { title: "Find a vendor", ...CATALOGUE_ONLY },
   }, async ({ query, limit }) => {
     note.ran = true;
     const exact = named(query);
@@ -209,7 +210,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
       found: z.boolean(), vendor: StatusOut.optional(), did_you_mean: z.array(z.object({ id: z.string(), name: z.string() })).optional(),
       at: z.string().optional(), source: z.string(), vendor_text: z.string(),
     }),
-    annotations: READ_ONLY,
+    annotations: { title: "Vendor status", ...READ_ONLY },
   }, async ({ vendor }) => {
     note.ran = true;
     const v = named(vendor);
@@ -238,7 +239,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
       checked: z.number(), problems: z.array(StatusOut), total: z.number(), not_in_catalogue: z.array(z.string()).optional(),
       at: z.string(), source: z.string(), vendor_text: z.string(),
     }),
-    annotations: READ_ONLY,
+    annotations: { title: "Current problems", ...READ_ONLY },
   }, async ({ ids, include_maintenance, limit }) => {
     note.ran = true;
     note.list = bucket(ids && new Set(ids).size);
@@ -278,7 +279,7 @@ export function mcpServer(source: Source, base: string, log: (line: string) => v
       })),
       at: z.string(), source: z.string(), vendor_text: z.string(),
     }),
-    annotations: READ_ONLY,
+    annotations: { title: "Vendor history", ...READ_ONLY },
   }, async ({ id, days, include_maintenance, limit }) => {
     note.ran = true;
     const v = BY_ID.get(id);
