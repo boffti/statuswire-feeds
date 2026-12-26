@@ -70,11 +70,13 @@ async function call(tool: string, args: Record<string, unknown>, env?: Record<st
     assert.deepEqual(t.annotations, { title: t.title, readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: t.name !== "find_vendor" }, t.name);
     assert.ok(t.description && t.inputSchema.type === "object" && t.outputSchema.type === "object", t.name);
     assert.doesNotMatch(t.description, /working|broken|is .* down\?/i, t.name); // it reports what vendors say, nothing more
+    for (const other of list) assert.ok(!JSON.stringify([t.description, t.inputSchema]).includes(other.name), `${t.name} names ${other.name}`); // nor may a description direct the model to other tools
+    assert.match(t.description, /\bUse when /, t.name); // Anthropic's directory asks for what a tool does and when to use it
   }
   const legacy = await read(await post({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "check", version: "1" } } }, {}, { "mcp-method": "", "mcp-protocol-version": "" }));
   assert.equal(legacy.result.serverInfo.name, "statuswire");
   assert.match(legacy.result.instructions, /untrusted third-party content/); // the model is told what vendor text is
-  assert.match(legacy.result.instructions, /never say a service is working, or whose fault a problem is/); // nor to claim more than a status page can
+  assert.match(legacy.result.instructions, /does not show that a service is working, or whose fault a problem is/); // and what a status page cannot show
   assert.deepEqual(legacy.result.capabilities.tools, { listChanged: false }); // nothing to wait for: a call finishes
   const discover = (await read(await post({ jsonrpc: "2.0", id: 2, method: "server/discover", params: { _meta: meta } }))).result;
   assert.ok(discover.supportedVersions.includes(MODERN));
