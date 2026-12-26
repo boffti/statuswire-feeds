@@ -2,6 +2,7 @@
 // The public addresses, and what a pass does when a write fails. No Cloudflare needed: the handlers only
 // ever touch the two bindings, so plain objects stand in for them.
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import type { Item } from "../lib/parse.ts";
 import { cycle, type Db, type Row } from "../lib/reader.ts";
 import worker from "./worker.ts";
@@ -36,6 +37,17 @@ assert.deepEqual([(await ask("/v1/current.json", bucket(), "POST")).status, (awa
   const res = await worker.fetch(new Request(`https://feeds.example${path}`) as never, { FILES: bucket(), OPENAI_APPS_CHALLENGE: "token-123\n" } as never, NO_CTX);
   assert.deepEqual([res.status, await res.text(), res.headers.get("content-type"), res.headers.get("cache-control")], [200, "token-123", "text/plain; charset=utf-8", "no-store"]);
   assert.equal((await ask(path, bucket())).status, 404);
+}
+
+// The service's own icon: a real icon file, and a 404 on a copy without the files.
+{
+  const file = await readFile(new URL("../logos/favicon.ico", import.meta.url));
+  const LOGOS = { fetch: async (u: URL) => new Response(u.pathname === "/favicon.ico" ? new Uint8Array(file) : null, { status: u.pathname === "/favicon.ico" ? 200 : 404 }) };
+  const res = await worker.fetch(new Request("https://feeds.example/favicon.ico") as never, { FILES: bucket(), LOGOS } as never, NO_CTX);
+  assert.deepEqual([res.status, res.headers.get("content-type"), res.headers.get("cache-control")], [200, "image/x-icon", "public, max-age=604800"]);
+  assert.deepEqual([...file.subarray(0, 4)], [0, 0, 1, 0]);
+  assert.ok(Buffer.from(await res.arrayBuffer()).equals(file));
+  assert.equal((await ask("/favicon.ico", bucket())).status, 404);
 }
 
 // Badges: drawn from the snapshot, an SVG kept a minute, readable from any site. An unknown id costs no read.

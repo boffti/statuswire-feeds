@@ -51,8 +51,8 @@ const PILL = { "content-security-policy": "default-src 'none'; img-src data:; st
 const policy = (want: Look) => (want.style === "flat" ? {} : PILL);
 // A logo changes only when a maintainer runs scripts/logos.ts and deploys, so it is kept a week. The sandbox keeps an
 // SVG opened on its own from running anything, on top of the content-security-policy every answer has.
-const IMAGE = { png: "image/png", svg: "image/svg+xml" };
-const image = (body: ReadableStream | null, ext: "png" | "svg") => new Response(body, { headers: { "content-type": IMAGE[ext], ...SAFE, "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; sandbox", "cache-control": "public, max-age=604800" } });
+const IMAGE = { png: "image/png", svg: "image/svg+xml", ico: "image/x-icon" };
+const image = (body: ReadableStream | null, ext: keyof typeof IMAGE) => new Response(body, { headers: { "content-type": IMAGE[ext], ...SAFE, "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; sandbox", "cache-control": "public, max-age=604800" } });
 const json = (body: string) => new Response(body, { headers: { "content-type": "application/json; charset=utf-8", ...PUBLIC } });
 
 // The catalogue, as the world sees it: who is covered and where their status page is. Not how we read them.
@@ -215,6 +215,11 @@ export default {
     if (path === "v1/vendors.json") return json(VENDORS);
     if (path === "v1/dependencies.json") return json(DEPS);
     if (path === "v1/graph.json") return json(GRAPH_JSON);
+    // This service's own icon, for the apps that show one beside its address (logos/favicon.ico, the landing page's file).
+    if (path === "favicon.ico" && env.LOGOS) {
+      const file = await env.LOGOS.fetch(new URL("/favicon.ico", url));
+      if (file.ok) return image(file.body, "ico");
+    }
     // A vendor's logo, from the files deployed with this code: no storage read, so not counted against the limit.
     // A vendor without one (or an id the catalogue does not know) gets a 404 the browser may keep an hour.
     const logo = /^v1\/logo\/([a-z0-9-]+)$/.exec(path)?.[1];
