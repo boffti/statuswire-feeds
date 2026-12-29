@@ -1,0 +1,54 @@
+{
+ "id": "fossa",
+ "domain": "fossa.com",
+ "sources": [
+  {
+   "url": "https://fossa.com/",
+   "read": "2026-12-29",
+   "sha256": "4a133c62e329a4ecb7e6107a28a67cce79e97c305d2023e8584627f67d030b23",
+   "how": "home"
+  },
+  {
+   "url": "https://fossa.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "4f07913b8ec7ccbfb256fac28c1505c9f77eb5d363f174051c16fac6692342b2",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "FOSSA secures the software supply chain with automated SBOM generation, software composition analysis, license compliance, and vulnerability management.",
+  "quote": "FOSSA secures the software supply chain with automated SBOM generation, software composition analysis, license compliance, and vulnerability management.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Our platform helps engineering, security, and legal teams manage open source license compliance, software composition analysis (SCA), vulnerability remediation, and software bill of materials (SBOM) generation across the SDLC.",
+  "quote": "Our platform helps engineering, security, and legal teams manage open source license compliance, software composition analysis (SCA), vulnerability remediation, and software bill of materials (SBOM) generation across the SDLC.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fossa.com/",
+   "https://fossa.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fossa.com/",
+   "https://fossa.com/llms.txt",
+   "https://docs.fossa.com/docs/privacy-policy",
+   "https://fossa.com/trust/",
+   "https://fossa.com/about/",
+   "https://fossa.com/sitemap.xml",
+   "https://fossa.com/sitemap-markdown.xml",
+   "https://fossa.com/packages/sitemap.xml",
+   "https://fossa.com/packages/sitemaps/maven-1.xml",
+   "https://fossa.com/packages/sitemaps/npm-1.xml",
+   "https://fossa.com/packages/sitemaps/pypi-1.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://fossa.com/trust/"
+ }
+}

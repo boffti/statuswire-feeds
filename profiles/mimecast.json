@@ -1,0 +1,42 @@
+{
+ "id": "mimecast",
+ "domain": "mimecast.com",
+ "sources": [
+  {
+   "url": "https://www.mimecast.com/",
+   "read": "2026-12-29",
+   "sha256": "09803adc36267ed5059ff744832da9d8a591240c67564aa7232d28c21af05830",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Email and collaboration security, data protection, AI security, behavior management and data governance. Five solutions, one Mimecast platform.",
+  "quote": "Email and collaboration security, data protection, AI security, behavior management and data governance. Five solutions, one Mimecast platform.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mimecast.com/",
+   "https://www.mimecast.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mimecast.com/",
+   "https://www.mimecast.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mimecast.com/",
+   "https://www.mimecast.com/llms.txt",
+   "https://www.mimecast.com/legal/",
+   "https://www.mimecast.com/legal/privacy-statement/",
+   "https://www.mimecast.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

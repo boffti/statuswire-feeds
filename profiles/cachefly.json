@@ -1,0 +1,49 @@
+{
+ "id": "cachefly",
+ "domain": "cachefly.com",
+ "sources": [
+  {
+   "url": "https://www.cachefly.com/",
+   "read": "2026-12-29",
+   "sha256": "f6363e7ace0757278c3e24cba2cdebb15dc6198b3f960f2d7e8d6250c0d4951f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "CacheFly is the premium private CDN for platforms where performance and control are a competitive advantage.",
+  "quote": "CacheFly is the premium private CDN for platforms where performance and control are a competitive advantage.",
+  "source": 0
+ },
+ "audience": {
+  "value": "CacheFly is a premier CDN specializing in ultra-low latency, high-throughput performance for businesses that demand speed and reliability.",
+  "quote": "CacheFly is a premier CDN specializing in ultra-low latency, high-throughput performance for businesses that demand speed and reliability.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cachefly.com/",
+   "https://www.cachefly.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cachefly.com/",
+   "https://www.cachefly.com/llms.txt",
+   "https://www.cachefly.com/dpa/",
+   "https://www.cachefly.com/privacy-policy/",
+   "https://www.cachefly.com/about-us/",
+   "https://www.cachefly.com/sitemap_index.xml",
+   "https://www.cachefly.com/page-sitemap.xml",
+   "https://www.cachefly.com/slide-page-sitemap.xml",
+   "https://www.cachefly.com/post-sitemap.xml",
+   "https://www.cachefly.com/category-sitemap.xml",
+   "https://www.cachefly.com/post_tag-sitemap.xml",
+   "https://www.cachefly.com/fusion_tb_category-sitemap.xml",
+   "https://www.cachefly.com/element_category-sitemap.xml",
+   "https://www.cachefly.com/author-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

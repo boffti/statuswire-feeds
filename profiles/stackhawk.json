@@ -1,0 +1,49 @@
+{
+ "id": "stackhawk",
+ "domain": "stackhawk.com",
+ "sources": [
+  {
+   "url": "https://www.stackhawk.com/",
+   "read": "2026-12-29",
+   "sha256": "ac34726fd83403b85801c69fcb343ebe40cb3d38e0dc09709ff1577758c8fcdc",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Secure AI-generated code before it ships. StackHawk enables coding agents to find, fix, and verify exploitable vulnerabilities automatically.",
+  "quote": "Secure AI-generated code before it ships. StackHawk enables coding agents to find, fix, and verify exploitable vulnerabilities automatically.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stackhawk.com/",
+   "https://www.stackhawk.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stackhawk.com/",
+   "https://www.stackhawk.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stackhawk.com/",
+   "https://www.stackhawk.com/llms.txt",
+   "https://www.stackhawk.com/privacy-policy/",
+   "https://www.stackhawk.com/security/",
+   "https://www.stackhawk.com/sitemap_index.xml",
+   "https://www.stackhawk.com/page-sitemap.xml",
+   "https://www.stackhawk.com/post-sitemap.xml",
+   "https://www.stackhawk.com/customer-sitemap.xml",
+   "https://www.stackhawk.com/event-sitemap.xml",
+   "https://www.stackhawk.com/resource-sitemap.xml",
+   "https://www.stackhawk.com/news-press-category-sitemap.xml",
+   "https://www.stackhawk.com/video-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

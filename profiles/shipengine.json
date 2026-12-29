@@ -1,0 +1,51 @@
+{
+ "id": "shipengine",
+ "domain": "shipengine.com",
+ "moved": "shipstation.com",
+ "sources": [
+  {
+   "url": "https://www.shipstation.com/fulfillment/api/",
+   "read": "2026-12-29",
+   "sha256": "ee0655df158604f07b8301e40af71c487d58d8c78ce09ac2323a9439f700a0ce",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Streamline fulfillment with ShipStation's API. Use custom features for inventory, faster processing, address validation, package tracking, and rate comparison.",
+  "quote": "Streamline fulfillment with ShipStation's API. Use custom features for inventory, faster processing, address validation, package tracking, and rate comparison.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://shipengine.com/",
+   "https://www.shipstation.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://shipengine.com/",
+   "https://www.shipstation.com/llms.txt",
+   "https://www.shipstation.com/about-us/",
+   "https://www.shipstation.com/sitemap_index.xml",
+   "https://www.shipstation.com/en-gb/sitemap_index.xml",
+   "https://www.shipstation.com/en-au/sitemap_index.xml",
+   "https://www.shipstation.com/en-ca/sitemap_index.xml",
+   "https://www.shipstation.com/page-sitemap.xml",
+   "https://www.shipstation.com/shipshape_page-sitemap.xml",
+   "https://www.shipstation.com/post-sitemap.xml",
+   "https://www.shipstation.com/shipshow_session-sitemap.xml",
+   "https://www.shipstation.com/events-sitemap.xml",
+   "https://www.shipstation.com/partners-sitemap.xml",
+   "https://www.shipstation.com/press-sitemap.xml",
+   "https://www.shipstation.com/stories-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,46 @@
+{
+ "id": "novu",
+ "domain": "novu.co",
+ "sources": [
+  {
+   "url": "https://www.novu.co/",
+   "read": "2026-12-29",
+   "sha256": "252ba0fe9cd71fde9f8eb1c639bcd2f3c1736756be384fdbc816d0a6ac636b4b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Novu is the open-source notification and agent communication infrastructure. Connect AI agents and products to customers across in-app, email, SMS, push, WhatsApp, Slack, Microsoft Teams, and Telegram with one API. Start with npx novu connect.",
+  "quote": "Novu is the open-source notification and agent communication infrastructure. Connect AI agents and products to customers across in-app, email, SMS, push, WhatsApp, Slack, Microsoft Teams, and Telegram with one API. Start with npx novu connect.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://novu.co/",
+   "https://www.novu.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://novu.co/",
+   "https://www.novu.co/llms.txt",
+   "https://www.novu.co/dpa/",
+   "https://www.novu.co/privacy/",
+   "https://trust.novu.co/",
+   "https://www.novu.co/security/",
+   "https://www.novu.co/next-sitemap.xml",
+   "https://www.novu.co/sitemap-index.xml",
+   "https://www.novu.co/next-sitemap-0.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.novu.co/"
+ }
+}

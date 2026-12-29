@@ -84,6 +84,16 @@ const SUMMARY: Source[] = [
   sp("udemy", "Udemy", "Productivity", "udemy.com", "status.udemy.com"),
   sp("vim", "Vim", "Data", "getvim.com", "status.getvim.com"),
   sp("wetransfer", "WeTransfer", "Productivity", "wetransfer.com", "status.wetransfer.com"),
+  sp("agilitycms", "Agility CMS", "Dev tools", "agilitycms.com", "status.agilitycms.com"),
+  sp("arcticwolf", "Arctic Wolf", "Security", "arcticwolf.com", "status.arcticwolf.com"),
+  sp("dixa", "Dixa", "Support", "dixa.io", "status.dixa.io"),
+  sp("ecwid", "Ecwid", "Commerce", "ecwid.com", "status.ecwid.com"),
+  sp("finix", "Finix", "Payments", "finix.com", "status.finix.com"),
+  sp("hevodata", "Hevo Data", "Data", "hevodata.com", "status.hevodata.com"),
+  sp("increase", "Increase", "Payments", "increase.com", "status.increase.com"),
+  sp("mendio", "Mend.io", "Security", "mend.io", "status.mend.io"),
+  sp("personio", "Personio", "HR", "personio.de", "status.personio.de"),
+  sp("sentinelone", "SentinelOne", "Security", "sentinelone.com", "status.sentinelone.com"),
   // Intercom's page moved to finstatus.com, which has no summary list. Its incident history is in the same shape.
   { id: "intercom", name: "Intercom", category: "Support", domain: "intercom.com", page: "https://www.finstatus.com", url: "https://www.finstatus.com/api/v2/incidents.json", via: "statuspage" },
 ];

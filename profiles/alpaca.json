@@ -1,0 +1,50 @@
+{
+ "id": "alpaca",
+ "domain": "alpaca.markets",
+ "sources": [
+  {
+   "url": "https://alpaca.markets/",
+   "read": "2026-12-29",
+   "sha256": "3501774f73e7da627992e66408e8eead7ed3e68a5594730b572aa7bec657c48e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Build brokerage products with Alpaca’s self-clearing infrastructure, and automate trading across US stocks, options, and crypto through one agent-first API.",
+  "quote": "Build brokerage products with Alpaca’s self-clearing infrastructure, and automate trading across US stocks, options, and crypto through one agent-first API.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://alpaca.markets/",
+   "https://alpaca.markets/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://alpaca.markets/",
+   "https://alpaca.markets/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://alpaca.markets/",
+   "https://alpaca.markets/llms.txt",
+   "https://files.alpaca.markets/disclosures/PrivacyPolicy.pdf",
+   "https://alpaca.markets/security",
+   "https://alpaca.markets/about",
+   "https://alpaca.markets/sitemap.xml",
+   "https://alpaca.markets/learn/sitemap.xml",
+   "https://alpaca.markets/support/sitemap.xml",
+   "https://alpaca.markets/eu/sitemap.xml",
+   "https://alpaca.markets/ca/sitemap.xml",
+   "https://alpaca.markets/jp/sitemap.xml",
+   "https://alpaca.markets/in/sitemap.xml",
+   "https://alpaca.markets/support/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

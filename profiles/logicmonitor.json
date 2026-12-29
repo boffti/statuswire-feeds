@@ -1,0 +1,47 @@
+{
+ "id": "logicmonitor",
+ "domain": "logicmonitor.com",
+ "sources": [
+  {
+   "url": "https://www.logicmonitor.com/",
+   "read": "2026-12-29",
+   "sha256": "d4d34da0bd2452ad8a18452c8e8cf957b33d281dd58cab557c703305edd888d2",
+   "how": "home"
+  },
+  {
+   "url": "https://www.logicmonitor.com/security",
+   "read": "2026-12-29",
+   "sha256": "64d060291d6be40702374514179a4ef44122f5f76c7abef3a0521f71086e6f67",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "LogicMonitor is the AI-first platform for Autonomous IT, enabling enterprises to operate complex digital systems with greater resilience, efficiency, and confidence.",
+  "quote": "LogicMonitor is the AI-first platform for Autonomous IT, enabling enterprises to operate complex digital systems with greater resilience, efficiency, and confidence.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://logicmonitor.com/",
+   "https://www.logicmonitor.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://logicmonitor.com/",
+   "https://www.logicmonitor.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Operated out of top-tier data centers and AWS regions, all with best-of-breed physical security Secure practices We maintain and use all customer data in alignment with the EU General Data Protection Regulation (GDPR) requirements.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

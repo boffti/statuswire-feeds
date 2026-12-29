@@ -1,0 +1,45 @@
+{
+ "id": "collibra",
+ "domain": "collibra.com",
+ "sources": [
+  {
+   "url": "https://www.collibra.com/",
+   "read": "2026-12-29",
+   "sha256": "506af3e4d94b652d5cf1a441cc5d12ff650c7a4804a9b6b5ce79eabef2ae93e0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Collibra is the Enterprise AI Control Plane. Built over eighteen years of ontology engineering, it governs context and control across any data, any model, any agent — for AI leaders who need certainty at the speed of AI.",
+  "quote": "Collibra is the Enterprise AI Control Plane. Built over eighteen years of ontology engineering, it governs context and control across any data, any model, any agent — for AI leaders who need certainty at the speed of AI.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://collibra.com/",
+   "https://www.collibra.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://collibra.com/",
+   "https://www.collibra.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://collibra.com/",
+   "https://www.collibra.com/llms.txt",
+   "https://www.collibra.com/legal",
+   "https://search.collibra.com/#f-source=Blog,Collibra.com&q=Data%20Privacy",
+   "https://www.collibra.com/company/trust-center",
+   "https://www.collibra.com/legal/documents/collibra-subprocessors"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.collibra.com/company/trust-center"
+ }
+}

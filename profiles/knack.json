@@ -1,0 +1,47 @@
+{
+ "id": "knack",
+ "domain": "knack.com",
+ "sources": [
+  {
+   "url": "https://www.knack.com/",
+   "read": "2026-12-29",
+   "sha256": "89757cee339dc699af151414047088c51f038564a1416a658e4c12086077ebff",
+   "how": "home"
+  },
+  {
+   "url": "https://www.knack.com/tour/security/",
+   "read": "2026-12-29",
+   "sha256": "0dc89cbaea5a228d5c119f24893c3a8dbdeca111256e74b6d81c561f0415d33c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Build robust applications with our No-Code AI App Builder and premier app builder platform. Try Knack for free today!",
+  "quote": "Build robust applications with our No-Code AI App Builder and premier app builder platform. Try Knack for free today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://knack.com/",
+   "https://www.knack.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://knack.com/",
+   "https://www.knack.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Data Centers and Network Our cloud provider (AWS) maintains ISO 27001, SOC2, along with many other certifications.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

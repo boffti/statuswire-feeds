@@ -1,0 +1,47 @@
+{
+ "id": "testrail",
+ "domain": "testrail.com",
+ "sources": [
+  {
+   "url": "https://www.testrail.com/",
+   "read": "2026-12-29",
+   "sha256": "4233d3686b6d673a2411f9d2a810a224da144006dd615afefb35ca6f802c65f3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "TestRail is AI-driven test management software to plan, execute, and report on manual and automated testing, requirements, and release readiness.",
+  "quote": "TestRail is AI-driven test management software to plan, execute, and report on manual and automated testing, requirements, and release readiness.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://testrail.com/",
+   "https://www.testrail.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://testrail.com/",
+   "https://www.testrail.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://testrail.com/",
+   "https://www.testrail.com/llms.txt",
+   "https://www.testrail.com/about/security/",
+   "https://www.testrail.com/about/",
+   "https://www.testrail.com/sitemap_index.xml",
+   "https://www.testrail.com/page-sitemap.xml",
+   "https://www.testrail.com/post-sitemap.xml",
+   "https://www.testrail.com/resource-sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://app.vanta.com/gurock.com/trust/0t9ajsvvzbor49xvihzy4"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "umbraco",
+ "domain": "umbraco.com",
+ "sources": [
+  {
+   "url": "https://umbraco.com/",
+   "read": "2026-12-29",
+   "sha256": "6f4d65a62c9aa47907138599df27893b69037d920ca322715646d9cb1561777e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Umbraco is the leading open-source ASP.NET Core CMS | More than 700,000 websites worldwide are powered by our flexible and editor-friendly CMS",
+  "quote": "Umbraco is the leading open-source ASP.NET Core CMS | More than 700,000 websites worldwide are powered by our flexible and editor-friendly CMS",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://umbraco.com/",
+   "https://umbraco.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://umbraco.com/",
+   "https://umbraco.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://umbraco.com/",
+   "https://umbraco.com/llms.txt",
+   "https://umbraco.com/trust-center/",
+   "https://umbraco.com/about-us/",
+   "https://umbraco.com/sitemap/"
+  ]
+ },
+ "lists": {
+  "trust": "https://umbraco.com/trust-center/"
+ }
+}

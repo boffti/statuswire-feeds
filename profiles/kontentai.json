@@ -1,0 +1,50 @@
+{
+ "id": "kontentai",
+ "domain": "kontent.ai",
+ "sources": [
+  {
+   "url": "https://kontent.ai/",
+   "read": "2026-12-29",
+   "sha256": "76ce7990e0e784c26924a4d0a931aee16d569f5a19cc940fe0ba32cc94fdf781",
+   "how": "home"
+  },
+  {
+   "url": "https://kontent.ai/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "e6d34fb3769a138efeb31c26bb523e8cc90e0e9e94be278138e5b2dedd253c7d",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Maximize the impact of your valuable content with Kontent.ai ➜ the CMS designed to streamline operations, reduce risk, and speed up time to value ✔ Discover more!",
+  "quote": "Maximize the impact of your valuable content with Kontent.ai ➜ the CMS designed to streamline operations, reduce risk, and speed up time to value ✔ Discover more!",
+  "source": 0
+ },
+ "audience": {
+  "value": "Kontent.ai is the world’s first Agentic CMS and the only platform that helps organizations intelligently operate content at scale.",
+  "quote": "Kontent.ai is the world’s first Agentic CMS and the only platform that helps organizations intelligently operate content at scale.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://kontent.ai/",
+   "https://kontent.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://kontent.ai/",
+   "https://kontent.ai/llms.txt",
+   "https://kontent.ai/switching-between-data-processing-services/",
+   "https://kontent.ai/privacy/",
+   "https://trustcenter.kontent.ai/",
+   "https://trustcenter.kontent.ai/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click&torrent=",
+   "https://kontent.ai/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trustcenter.kontent.ai/"
+ }
+}

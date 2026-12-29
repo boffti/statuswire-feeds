@@ -1,0 +1,85 @@
+{
+ "id": "embrace",
+ "domain": "embrace.io",
+ "sources": [
+  {
+   "url": "https://embrace.io/",
+   "read": "2026-12-29",
+   "sha256": "ef862568bda12eba3a9a9a653e4fca86b184fbe328559fb6b976615c34afa15b",
+   "how": "home"
+  },
+  {
+   "url": "https://embrace.io/docs/dpa/subprocessors/",
+   "read": "2026-12-29",
+   "sha256": "cd39a7d4e7f77f8fed954b5d0cf242a3b5a790ab1033bc97c1cf0ad154846c10",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Embrace offers real user monitoring (RUM) for mobile and web, helping engineering teams quickly identify issues, boost app performance, and improve user experience with full visibility and context.",
+  "quote": "Embrace offers real user monitoring (RUM) for mobile and web, helping engineering teams quickly identify issues, boost app performance, and improve user experience with full visibility and context.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://embrace.io/",
+   "https://embrace.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://embrace.io/",
+   "https://embrace.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc",
+   "catalog": "aws",
+   "purpose": "Infrastructure services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc United States Infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "OVH US, LLC",
+   "purpose": "Infrastructure services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OVH US, LLC United States Infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc",
+   "catalog": "aws",
+   "purpose": "Infrastructure services",
+   "location": "European Union",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc European Union Infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "OVH Groupe SA",
+   "purpose": "Infrastructure services",
+   "location": "European Union",
+   "from": "list",
+   "quote": "OVH Groupe SA European Union Infrastructure services",
+   "source": 1
+  },
+  {
+   "name": "SCALEWAY S.A.S.",
+   "purpose": "Infrastructure services",
+   "location": "European Union",
+   "from": "list",
+   "quote": "SCALEWAY S.A.S. European Union Infrastructure services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.embrace.io/",
+  "subprocessors": "https://embrace.io/docs/dpa/subprocessors/"
+ }
+}

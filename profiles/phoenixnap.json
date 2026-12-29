@@ -1,0 +1,54 @@
+{
+ "id": "phoenixnap",
+ "domain": "phoenixnap.com",
+ "sources": [
+  {
+   "url": "https://phoenixnap.com/",
+   "read": "2026-12-29",
+   "sha256": "f46aa8489af0cab98d58feaafc1ce1948b4a58c71068748214f915ae8708ca67",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "OpEx-based IT services for accelerating your digital transformation. Easily deploy automated bare metal to fit any use case. Start today!",
+  "quote": "OpEx-based IT services for accelerating your digital transformation. Easily deploy automated bare metal to fit any use case. Start today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phoenixnap.com/",
+   "https://phoenixnap.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phoenixnap.com/",
+   "https://phoenixnap.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://phoenixnap.com/",
+   "https://phoenixnap.com/llms.txt",
+   "https://phoenixnap.com/cs/legal/",
+   "https://phoenixnap.com/infrastructure-solutions/legal-it/eu-u-s-data-privacy-framework-program-eu-u-s-dpf-compliant-privacy-policy",
+   "https://phoenixnap.com/about",
+   "https://phoenixnap.com/sitemap_index.xml",
+   "https://phoenixnap.com/blog/sitemap.xml",
+   "https://phoenixnap.com/kb/sitemap_index.xml",
+   "https://phoenixnap.com/page-sitemap.xml",
+   "https://phoenixnap.com/kb/page-sitemap.xml",
+   "https://phoenixnap.com/blog/page-sitemap.xml",
+   "https://phoenixnap.com/glossary/page-sitemap.xml",
+   "https://phoenixnap.com/experience-sitemap.xml",
+   "https://phoenixnap.com/newsroom-sitemap.xml",
+   "https://phoenixnap.com/kb/post-sitemap.xml",
+   "https://phoenixnap.com/blog/post-sitemap.xml",
+   "https://phoenixnap.com/glossary/post-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

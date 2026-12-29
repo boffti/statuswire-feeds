@@ -1,0 +1,47 @@
+{
+ "id": "cloudbees",
+ "domain": "cloudbees.com",
+ "sources": [
+  {
+   "url": "https://www.cloudbees.com/",
+   "read": "2026-12-29",
+   "sha256": "2cc29b89e2d0f24abb01bfc213bf7ca3197373aa6b886d5123636769494d2e4e",
+   "how": "home"
+  },
+  {
+   "url": "https://www.cloudbees.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "995f6bc7df520332fb9046c6b2ad35097835d77019880cf1ab475f8d389c6a00",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Cloudbees connects and governs everything after code, so essential software can move safely from creation to the real world at AI speed.",
+  "quote": "Cloudbees connects and governs everything after code, so essential software can move safely from creation to the real world at AI speed.",
+  "source": 0
+ },
+ "audience": {
+  "value": "CloudBees helps enterprise DevOps, platform engineering, and security teams unify CI/CD tools, enforce continuous compliance, and govern software delivery at scale.",
+  "quote": "CloudBees helps enterprise DevOps, platform engineering, and security teams unify CI/CD tools, enforce continuous compliance, and govern software delivery at scale.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudbees.com/",
+   "https://www.cloudbees.com/llms.txt",
+   "https://www.cloudbees.com/legal/privacy-policy",
+   "https://www.cloudbees.com/company/trust-center",
+   "https://www.cloudbees.com/about-us",
+   "https://www.cloudbees.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.cloudbees.com/company/trust-center"
+ }
+}

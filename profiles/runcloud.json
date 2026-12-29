@@ -1,0 +1,44 @@
+{
+ "id": "runcloud",
+ "domain": "runcloud.io",
+ "sources": [
+  {
+   "url": "https://runcloud.io/",
+   "read": "2026-12-29",
+   "sha256": "2d81929fb711818129f2a44c112e4dd6ec6da2e7231a240bd62dd924638d13d9",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "PHP cloud server control panel that support Digital Ocean, Linode, AWS, Vultr, Azure and other custom VPS. Git deployment webhook and easiest control panel to manage Laravel, Cake, Symphony or WordPress.",
+  "quote": "PHP cloud server control panel that support Digital Ocean, Linode, AWS, Vultr, Azure and other custom VPS. Git deployment webhook and easiest control panel to manage Laravel, Cake, Symphony or WordPress.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://runcloud.io/",
+   "https://runcloud.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://runcloud.io/",
+   "https://runcloud.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://runcloud.io/",
+   "https://runcloud.io/llms.txt",
+   "https://runcloud.io/sitemap.xml",
+   "https://runcloud.io/main-sitemap.xml",
+   "https://runcloud.io/blog-sitemap.xml",
+   "https://runcloud.io/docs-sitemap.xml",
+   "https://runcloud.io/apidocs-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

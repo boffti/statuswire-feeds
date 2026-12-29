@@ -1,0 +1,47 @@
+{
+ "id": "dust",
+ "domain": "dust.tt",
+ "sources": [
+  {
+   "url": "https://dust.tt/",
+   "read": "2026-12-29",
+   "sha256": "d0c8f86b89dd16302378f714d97f1b0c7f8d0a52bf18fc5a5a29b22538229d56",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Dust connects your company knowledge, tools, and teams so you can create, share, and run agents across real workflows. Use different models for different tasks, with people in control.",
+  "quote": "Dust connects your company knowledge, tools, and teams so you can create, share, and run agents across real workflows. Use different models for different tasks, with people in control.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dust.tt/",
+   "https://dust.tt/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dust.tt/",
+   "https://dust.tt/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://dust.tt/",
+   "https://dust.tt/llms.txt",
+   "https://dust.tt/home/solutions/legal",
+   "https://dust.tt/home/platform-privacy",
+   "https://dust.tt/security",
+   "https://dust.tt/home/security",
+   "https://dust.tt/home/about",
+   "https://dust.tt/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://dust.tt/security"
+ }
+}

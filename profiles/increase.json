@@ -1,0 +1,44 @@
+{
+ "id": "increase",
+ "domain": "increase.com",
+ "sources": [
+  {
+   "url": "https://increase.com/",
+   "read": "2026-12-29",
+   "sha256": "885c8f9d1bae179dbc623a0462b4859b2f2c14540f3203ab550bfe8a6169e59a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Banking for ambitious technology companies. Build great financial products with an API-first bank.",
+  "quote": "Banking for ambitious technology companies. Build great financial products with an API-first bank.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://increase.com/",
+   "https://increase.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://increase.com/",
+   "https://increase.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://increase.com/",
+   "https://increase.com/llms.txt",
+   "https://increase.com/privacy",
+   "https://increase.com/security",
+   "https://increase.com/company",
+   "https://increase.com/sitemap.xml",
+   "https://increase.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

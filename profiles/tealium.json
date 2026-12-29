@@ -1,0 +1,78 @@
+{
+ "id": "tealium",
+ "domain": "tealium.com",
+ "sources": [
+  {
+   "url": "https://tealium.com/",
+   "read": "2026-12-29",
+   "sha256": "ff13ef14c777c8bd0f609d42893c9cb691191f9267da4b8ab094cc65e03c2c04",
+   "how": "home"
+  },
+  {
+   "url": "https://tealium.com/subprocessors/",
+   "read": "2026-12-29",
+   "sha256": "859c508d0303df488c3816a2ce59dfe0d1eaafa35bd0da8deda71282893720ad",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Discover Tealium's cutting-edge products designed to revolutionize your data strategy. Explore our suite of tools for data integration, management, and analytics to optimize customer experiences and drive digital transformation. See how our solutions can elevate your business's data capabilities.",
+  "quote": "Discover Tealium's cutting-edge products designed to revolutionize your data strategy. Explore our suite of tools for data integration, management, and analytics to optimize customer experiences and drive digital transformation. See how our solutions can elevate your business's data capabilities.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tealium.com/",
+   "https://tealium.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tealium.com/",
+   "https://tealium.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "Cloud hosting and infrastructure provider used to process Customer Data.",
+   "location": "As instructed by Customer during deployment of services. Customer User Data hosted in the United States. Web Application user interface console is hosted in the US",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Cloud hosting and infrastructure provider used to process Customer Data. As instructed by Customer during deployment of services. Customer User Data hosted in the United States. Web Application user interface console is hosted in the US Standard Contractual Clauses AWS Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "catalog": "aws",
+   "purpose": "AWS’s web application firewall (WAF), to assist in protecting web applications from malicious attacks like SQL injection and cross-site scripting (XSS), ensuring robust security and continuous availability.",
+   "location": "As instructed by Customer during deployment of services.",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) AWS’s web application firewall (WAF), to assist in protecting web applications from malicious attacks like SQL injection and cross-site scripting (XSS), ensuring robust security and continuous availability. As instructed by Customer during deployment of services. Standard Contractual Clauses AWS Subprocessors",
+   "source": 1
+  },
+  {
+   "name": "Workato",
+   "catalog": "workato",
+   "purpose": "Data Connect: SaaS to SaaS integration between Tealium’s CDP and Customer’s use of Workato for the Data Connect Services.",
+   "location": "As specified by Customer during deployment of Services.",
+   "from": "list",
+   "quote": "Workato Data Connect: SaaS to SaaS integration between Tealium’s CDP and Customer’s use of Workato for the Data Connect Services. As specified by Customer during deployment of Services. Standard Contractual Clauses Workato Security Workato Legal",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "purpose": "Processing Customer Data for analytics, data management, and AI capabilities. All Services using Databricks for AI capabilities are managed through feature opt-ins (either via a product purchase or through the use of controls in the Services), where Customer can choose which AI features it wishes to enable.",
+   "location": "As specified by Customer during deployment of Services.",
+   "from": "list",
+   "quote": "Databricks Processing Customer Data for analytics, data management, and AI capabilities. All Services using Databricks for AI capabilities are managed through feature opt-ins (either via a product purchase or through the use of controls in the Services), where Customer can choose which AI features it wishes to enable. As specified by Customer during deployment of Services. Standard Contractual",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://tealium.com/subprocessors/"
+ }
+}

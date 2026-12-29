@@ -1,0 +1,145 @@
+{
+ "id": "automox",
+ "domain": "automox.com",
+ "sources": [
+  {
+   "url": "https://www.automox.com/",
+   "read": "2026-12-29",
+   "sha256": "30262488cfb7afeb8944435ce61c9ed1c081585f0a4208ffbe2b52aa66ada7ad",
+   "how": "home"
+  },
+  {
+   "url": "https://www.automox.com/legal/authorized-subprocessors",
+   "read": "2026-12-29",
+   "sha256": "01d1f4f3663f9b1798612db686477bb186e62a75c98a596e628df231d460a3be",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Automox is built to close the gap between AI-speed threats and human-speed response. Patch what's patchable, mitigate what isn't, and govern all your Windows, macOS, and Linux endpoints with policy-driven automation.",
+  "quote": "Automox is built to close the gap between AI-speed threats and human-speed response. Patch what's patchable, mitigate what isn't, and govern all your Windows, macOS, and Linux endpoints with policy-driven automation.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://automox.com/",
+   "https://www.automox.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://automox.com/",
+   "https://www.automox.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Provider of on-demand cloud computing platforms",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. United States Provider of on-demand cloud computing platforms",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "Provider of AI-assisted analysis of support and product usage data",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC United States Provider of AI-assisted analysis of support and product usage data",
+   "source": 1
+  },
+  {
+   "name": "Apilayer Data Products GmbH",
+   "purpose": "Provider of zip code geolocation for public IP addresses",
+   "location": "Austria",
+   "from": "list",
+   "quote": "Apilayer Data Products GmbH Austria Provider of zip code geolocation for public IP addresses",
+   "source": 1
+  },
+  {
+   "name": "Chameleon Intelligent Tech Inc.",
+   "catalog": "chameleon",
+   "purpose": "Provider of in-product customer engagement experiences",
+   "location": "United States",
+   "from": "list",
+   "quote": "Chameleon Intelligent Tech Inc. United States Provider of in-product customer engagement experiences",
+   "source": 1
+  },
+  {
+   "name": "ChurnZero Inc.",
+   "purpose": "Provider of customer success platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "ChurnZero Inc. United States Provider of customer success platform",
+   "source": 1
+  },
+  {
+   "name": "Fivetran Inc.",
+   "catalog": "fivetran",
+   "purpose": "Provider of data extraction, loading, and transformation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fivetran Inc. United States Provider of data extraction, loading, and transformation",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "Provider of AI-powered features",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. United States Provider of AI-powered features",
+   "source": 1
+  },
+  {
+   "name": "Raintank Inc. d/b/a Grafana Labs",
+   "purpose": "Provider of infrastructure monitoring and analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Raintank Inc. d/b/a Grafana Labs United States Provider of infrastructure monitoring and analytics",
+   "source": 1
+  },
+  {
+   "name": "Segment.io, Inc.",
+   "catalog": "segment",
+   "purpose": "Provider of cloud-based application analytics service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Segment.io, Inc. United States Provider of cloud-based application analytics service",
+   "source": 1
+  },
+  {
+   "name": "Splashtop Inc.",
+   "catalog": "splashtop",
+   "purpose": "Provider of remote support features",
+   "location": "United States",
+   "from": "list",
+   "quote": "Splashtop Inc. United States Provider of remote support features",
+   "source": 1
+  },
+  {
+   "name": "ThoughtSpot, Inc. (f/k/a Mode Analytics)",
+   "purpose": "Provider of analysis and reporting service",
+   "location": "United States",
+   "from": "list",
+   "quote": "ThoughtSpot, Inc. (f/k/a Mode Analytics) United States Provider of analysis and reporting service",
+   "source": 1
+  },
+  {
+   "name": "Twillio Inc.",
+   "purpose": "Provider of Email Delivery",
+   "location": "United States",
+   "from": "list",
+   "quote": "Twillio Inc. United States Provider of Email Delivery",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.automox.com/legal/authorized-subprocessors"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "id": "liquidweb",
+ "domain": "liquidweb.com",
+ "sources": [
+  {
+   "url": "https://www.liquidweb.com/",
+   "read": "2026-12-29",
+   "sha256": "d48e7a52f6a7d12793e0a1f92671a3a00a920b20b40d6a9181f170e5dd91edb9",
+   "how": "home"
+  },
+  {
+   "url": "https://www.liquidweb.com/policies/sub-processor-list/",
+   "read": "2026-12-29",
+   "sha256": "29282bfdd9a1419d1e055a4ab94e94637653325e0b4539c797d3adbd47862442",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Liquid Web delivers hosting solutions built for uptime, performance, and security. Host websites and workloads with dedicated servers, managed hosting, and compliant infrastructure now.",
+  "quote": "Liquid Web delivers hosting solutions built for uptime, performance, and security. Host websites and workloads with dedicated servers, managed hosting, and compliant infrastructure now.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://liquidweb.com/",
+   "https://www.liquidweb.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://liquidweb.com/",
+   "https://www.liquidweb.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Rackspace, Inc.",
+   "purpose": "Managed hosting and cloud infrastructure provider used to host and support application environments and related services. May process customer data stored within hosted systems solely for the purpose of providing infrastructure and operational support.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Rackspace, Inc. United States Managed hosting and cloud infrastructure provider used to host and support application environments and related services. May process customer data stored within hosted systems solely for the purpose of providing infrastructure and operational support.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure provider used to host applications, databases, and related systems. Processes customer data stored within the platform as necessary to provide secure cloud computing, storage, and networking services.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. United States Cloud infrastructure provider used to host applications, databases, and related systems. Processes customer data stored within the platform as necessary to provide secure cloud computing, storage, and networking services.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content delivery network (CDN), DNS, and web security provider used to improve website performance, availability, and protection from malicious traffic. May process IP addresses and limited request metadata as part of traffic routing and security services.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cloudflare Inc. United States Content delivery network (CDN), DNS, and web security provider used to improve website performance, availability, and protection from malicious traffic. May process IP addresses and limited request metadata as part of traffic routing and security services.",
+   "source": 1
+  },
+  {
+   "name": "CodeGuard",
+   "purpose": "Website backup and monitoring service used to create and store encrypted backups of website files and databases for disaster recovery and restoration purposes.",
+   "location": "United States",
+   "from": "list",
+   "quote": "CodeGuard United States Website backup and monitoring service used to create and store encrypted backups of website files and databases for disaster recovery and restoration purposes.",
+   "source": 1
+  },
+  {
+   "name": "Akamai Technologies, Inc.",
+   "catalog": "akamai",
+   "purpose": "Edge delivery, content acceleration, and security services used to improve website performance and mitigate distributed denial-of-service (DDoS) attacks and other web threats. May process limited traffic metadata to deliver and secure content.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Akamai Technologies, Inc. United States Edge delivery, content acceleration, and security services used to improve website performance and mitigate distributed denial-of-service (DDoS) attacks and other web threats. May process limited traffic metadata to deliver and secure content.",
+   "source": 1
+  },
+  {
+   "name": "BlogVault",
+   "purpose": "Website backup, staging, and migration service used to maintain secure copies of website data and support recovery, deployment, and maintenance activities.",
+   "location": "India",
+   "from": "list",
+   "quote": "BlogVault India Website backup, staging, and migration service used to maintain secure copies of website data and support recovery, deployment, and maintenance activities.",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Workspace)",
+   "purpose": "Collaboration and productivity services used for email, file storage, video conferencing, and internal organizational operations through Google Workspace. May process personal data contained within communications and stored documents.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC (Workspace) United States Collaboration and productivity services used for email, file storage, video conferencing, and internal organizational operations through Google Workspace. May process personal data contained within communications and stored documents.",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Analytics)",
+   "purpose": "Web analytics service used to measure website usage, performance, and visitor behavior. Processes IP addresses, device identifiers, and website interaction data to generate aggregated analytics reports.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC (Analytics) United States Web analytics service used to measure website usage, performance, and visitor behavior. Processes IP addresses, device identifiers, and website interaction data to generate aggregated analytics reports.",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Tag Manager)",
+   "purpose": "Tag management system used to deploy and manage website analytics and marketing tags without modifying website code. May process limited event and device metadata associated with tag execution.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC (Tag Manager) United States Tag management system used to deploy and manage website analytics and marketing tags without modifying website code. May process limited event and device metadata associated with tag execution.",
+   "source": 1
+  },
+  {
+   "name": "Impact Tech, Inc.",
+   "purpose": "Affiliate marketing platform used to track referrals, conversions, and commissions from affiliate partners. May process tracking identifiers, referral URLs, and limited marketing attribution data.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Impact Tech, Inc. United States Affiliate marketing platform used to track referrals, conversions, and commissions from affiliate partners. May process tracking identifiers, referral URLs, and limited marketing attribution data.",
+   "source": 1
+  },
+  {
+   "name": "LinkedIn Corporation (LinkedIn Insight Tag)",
+   "catalog": "linkedin",
+   "purpose": "Marketing analytics and conversion tracking pixel used to measure effectiveness of LinkedIn advertising campaigns.",
+   "location": "United States",
+   "from": "list",
+   "quote": "LinkedIn Corporation (LinkedIn Insight Tag) United States Marketing analytics and conversion tracking pixel used to measure effectiveness of LinkedIn advertising campaigns.",
+   "source": 1
+  },
+  {
+   "name": "Meta Platforms, Inc. (Meta Pixel)",
+   "purpose": "Advertising and conversion tracking technology used to measure performance of advertising campaigns and improve ad targeting.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Meta Platforms, Inc. (Meta Pixel) United States Advertising and conversion tracking technology used to measure performance of advertising campaigns and improve ad targeting.",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Bing / Microsoft Advertising)",
+   "purpose": "Advertising and analytics platform used to manage paid search campaigns and measure ad performance. May process IP addresses, device identifiers, and website interaction data through tracking tags to attribute conversions and optimize advertising campaigns.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Corporation (Bing / Microsoft Advertising) United States Advertising and analytics platform used to manage paid search campaigns and measure ad performance. May process IP addresses, device identifiers, and website interaction data through tracking tags to attribute conversions and optimize advertising campaigns.",
+   "source": 1
+  },
+  {
+   "name": "CHEQ AI Technologies Ltd.",
+   "purpose": "Security and fraud-prevention platform used to detect and block invalid traffic, bot activity, and malicious interactions with digital marketing campaigns and websites. May process IP addresses and device metadata to identify fraudulent or automated traffic.",
+   "location": "Israel / United States",
+   "from": "list",
+   "quote": "CHEQ AI Technologies Ltd. Israel / United States Security and fraud-prevention platform used to detect and block invalid traffic, bot activity, and malicious interactions with digital marketing campaigns and websites. May process IP addresses and device metadata to identify fraudulent or automated traffic.",
+   "source": 1
+  },
+  {
+   "name": "Salesforce, Inc. (Pardot / Marketing Cloud Account Engagement)",
+   "catalog": "salesforce",
+   "purpose": "Marketing automation platform used to manage lead generation, email marketing campaigns, and prospect engagement. Processes contact information, behavioral interaction data, and marketing attribution data associated with leads and customers.",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce, Inc. (Pardot / Marketing Cloud Account Engagement) United States Marketing automation platform used to manage lead generation, email marketing campaigns, and prospect engagement. Processes contact information, behavioral interaction data, and marketing attribution data associated with leads and customers.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.liquidweb.com/policies/sub-processor-list/"
+ }
+}

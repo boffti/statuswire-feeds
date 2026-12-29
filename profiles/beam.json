@@ -1,0 +1,131 @@
+{
+ "id": "beam",
+ "domain": "beam.cloud",
+ "sources": [
+  {
+   "url": "https://www.beam.cloud/",
+   "read": "2026-12-29",
+   "sha256": "f1ffcb885d5afd8a469e93fa9c907948670c429d2ee0e045c4e19e372e6c6d4b",
+   "how": "home"
+  },
+  {
+   "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+   "read": "2026-12-29",
+   "sha256": "c5a1ef00c7126b2ae546e462256b22d283ffb84933479099201790017ee6da66",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Sandboxes, VMs and GPUs for agents and models. Sandboxes start in half a second, and you only pay while your code is running.",
+  "quote": "Sandboxes, VMs and GPUs for agents and models. Sandboxes start in half a second, and you only pay while your code is running.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://beam.cloud/",
+   "https://www.beam.cloud/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://beam.cloud/",
+   "https://www.beam.cloud/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud infrastructure: compute, storage, networking",
+   "location": "United States (other regions where selected by the customer)",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud infrastructure: compute, storage, networking Customer Data; account and usage data; system logs United States (other regions where selected by the customer)",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Google Cloud)",
+   "catalog": "gcp",
+   "purpose": "Cloud infrastructure: compute, storage, networking",
+   "location": "United States (other regions where selected by the customer)",
+   "from": "list",
+   "quote": "Google LLC (Google Cloud) Cloud infrastructure: compute, storage, networking Customer Data; account and usage data; system logs United States (other regions where selected by the customer)",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment processing and invoicing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment processing and invoicing Billing contact and payment details, transaction history United States",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Error and performance monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) Error and performance monitoring Error reports, which may include account identifiers, request metadata, and stack traces United States",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc.",
+   "catalog": "posthog",
+   "purpose": "Product and web analytics, session replay, in-product surveys",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog, Inc. Product and web analytics, session replay, in-product surveys Usage events, device and IP data, session recordings of Beam properties with all text and inputs masked, survey responses United States",
+   "source": 1
+  },
+  {
+   "name": "Google LLC (Google Analytics)",
+   "purpose": "Web analytics for beam.cloud and docs.beam.cloud",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC (Google Analytics) Web analytics for beam.cloud and docs.beam.cloud Usage events, device data, approximate location United States",
+   "source": 1
+  },
+  {
+   "name": "Mintlify, Inc.",
+   "catalog": "mintlify",
+   "purpose": "Hosting for docs.beam.cloud",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mintlify, Inc. Hosting for docs.beam.cloud Visitor IP and device data, documentation search queries United States",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Customer support and in-app messaging",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon Customer support and in-app messaging Support conversations, account contact details United States",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Shared support channels and community workspace",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Shared support channels and community workspace Messages and profile information in Beam’s Slack workspace United States",
+   "source": 1
+  },
+  {
+   "name": "Loops",
+   "catalog": "loops",
+   "purpose": "Account, billing, and security notifications; marketing email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Loops Account, billing, and security notifications; marketing email Email address, name, notification content, marketing engagement United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://docs.beam.cloud/v2/security/subprocessor-list"
+ }
+}

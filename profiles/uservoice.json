@@ -1,0 +1,43 @@
+{
+ "id": "uservoice",
+ "domain": "uservoice.com",
+ "sources": [
+  {
+   "url": "https://uservoice.com/",
+   "read": "2026-12-29",
+   "sha256": "8afa93a8bfa3e60258cb41644788682551f686c8d3e59ebd17642b2b2793ddd9",
+   "how": "home"
+  },
+  {
+   "url": "https://uservoice.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "e1ca875dbdbd0220a61cc1ed2e7bee11c6afe503b5b2084e359e5acc38270ffe",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "UserVoice is the AI-powered customer feedback platform for enterprise. Capture feedback anywhere, weigh it by revenue, and close the loop. Rated 4.5/5 on G2 from 240+ reviews.",
+  "quote": "UserVoice is the AI-powered customer feedback platform for enterprise. Capture feedback anywhere, weigh it by revenue, and close the loop. Rated 4.5/5 on G2 from 240+ reviews.",
+  "source": 0
+ },
+ "audience": {
+  "value": "UserVoice is an AI-powered customer feedback and customer intelligence platform for enterprise software teams.",
+  "quote": "UserVoice is an AI-powered customer feedback and customer intelligence platform for enterprise software teams.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://uservoice.com/",
+   "https://uservoice.com/llms.txt",
+   "https://uservoice.com/tos",
+   "https://uservoice.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

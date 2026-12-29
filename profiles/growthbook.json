@@ -1,0 +1,119 @@
+{
+ "id": "growthbook",
+ "domain": "growthbook.io",
+ "sources": [
+  {
+   "url": "https://www.growthbook.io/",
+   "read": "2026-12-29",
+   "sha256": "818701591e6c93c15ba3b3283c0f4069118db194aee714603140fc371ca05e92",
+   "how": "home"
+  },
+  {
+   "url": "https://www.growthbook.io/legal/subprocessors",
+   "read": "2026-12-29",
+   "sha256": "546a3eca09a9a18fa16e6f8015e89af2b4f8d24d5f4192d2febd9de2ae6962aa",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "The 1st warehouse-native platform for experimentation, feature flags, and product analytics. Open source and fully transparent. Trusted by 4,000+ companies.",
+  "quote": "The 1st warehouse-native platform for experimentation, feature flags, and product analytics. Open source and fully transparent. Trusted by 4,000+ companies.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Trusted by 4,000+ companies.",
+  "quote": "Trusted by 4,000+ companies.",
+  "source": 0
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud hosting provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud hosting provider United States —",
+   "source": 1
+  },
+  {
+   "name": "SendGrid (Twilio Inc.)",
+   "catalog": "twilio",
+   "purpose": "Communications technology provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid (Twilio Inc.) Communications technology provider United States Email notifications (e.g., invitations) sent by GrowthBook are sent via SendGrid.",
+   "source": 1
+  },
+  {
+   "name": "Fastly, Inc.",
+   "catalog": "fastly",
+   "purpose": "CDN",
+   "location": "Global",
+   "from": "list",
+   "quote": "Fastly, Inc. CDN Global Global CDN ensures high performance of SDKs by serving feature requests from the edge location nearest the request.",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Data storage and processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB, Inc. Data storage and processing United States MongoDB Atlas is hosted on AWS and provides a database for GrowthBook.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Data storage and processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "ClickHouse, Inc. Data storage and processing United States ClickHouse Cloud stores all event data sent to the Managed Warehouse product.",
+   "source": 1
+  },
+  {
+   "name": "Claude (Anthropic)",
+   "catalog": "anthropic",
+   "purpose": "AI services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Claude (Anthropic) AI services provider United States When enabled in the app, Claude (Anthropic) powers AI features and services.",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "AI services provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI AI services provider United States When enabled in the app, OpenAI powers AI features and services.",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Logs and observability",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc. Logs and observability United States —",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Error monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) Error monitoring United States —",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.growthbook.io/legal/subprocessors"
+ }
+}

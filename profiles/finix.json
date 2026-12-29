@@ -1,0 +1,44 @@
+{
+ "id": "finix",
+ "domain": "finix.com",
+ "sources": [
+  {
+   "url": "https://finix.com/",
+   "read": "2026-12-29",
+   "sha256": "6c97aeac83721dd015448f1896bd6b9a052afeea98d0c5152c064da2c9208106",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Finix is a payments technology provider enabling businesses to accept and send payments online or in person.",
+  "quote": "Finix is a payments technology provider enabling businesses to accept and send payments online or in person.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://finix.com/",
+   "https://finix.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://finix.com/",
+   "https://finix.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://finix.com/",
+   "https://finix.com/llms.txt",
+   "https://finix.com/terms-and-policies/privacy-policy",
+   "https://trust.finix.com/",
+   "https://finix.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.finix.com/"
+ }
+}

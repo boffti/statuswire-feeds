@@ -1,0 +1,41 @@
+{
+ "id": "ecwid",
+ "domain": "ecwid.com",
+ "sources": [
+  {
+   "url": "https://www.ecwid.com/",
+   "read": "2026-12-29",
+   "sha256": "e8827f7dc131d7b23dc9d2765aa61eecd3c76b392ea68c2fcab05b20575443b3",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Launch your online store easily—no tech skills required. Build a brand-new ecommerce site or add an online store to your existing website. No transaction fees.",
+  "quote": "Launch your online store easily—no tech skills required. Build a brand-new ecommerce site or add an online store to your existing website. No transaction fees.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ecwid.com/",
+   "https://www.ecwid.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ecwid.com/",
+   "https://www.ecwid.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ecwid.com/",
+   "https://www.ecwid.com/llms.txt",
+   "https://www.ecwid.com/sitemap.xml",
+   "https://www.ecwid.com/sitemap.rss"
+  ]
+ },
+ "lists": {}
+}

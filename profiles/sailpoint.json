@@ -1,0 +1,219 @@
+{
+ "id": "sailpoint",
+ "domain": "sailpoint.com",
+ "sources": [
+  {
+   "url": "https://www.sailpoint.com/",
+   "read": "2026-12-29",
+   "sha256": "ab5ff3f93f3079da32da7db6d4a9cf59bf05023c574d97bfa88156e4f121494a",
+   "how": "home"
+  },
+  {
+   "url": "https://www.sailpoint.com/legal/sub-processors",
+   "read": "2026-12-29",
+   "sha256": "399d7f396d2452f90fc0213ab1aeb742deeccdf41cdbce645d513d02d1584d4d",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "One platform to secure every identity! See how to dynamically adjust access, automate decisions, and enforce least privilege as threats evolve.",
+  "quote": "One platform to secure every identity! See how to dynamically adjust access, automate decisions, and enforce least privilege as threats evolve.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sailpoint.com/",
+   "https://www.sailpoint.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://sailpoint.com/",
+   "https://www.sailpoint.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Hosting and processing provider for the SaaS Services core infrastructure. Hosting occurs in the region elected by Customer at the start of the SaaS Services; primary cloud (storage, databases, SQS, KMS encryption, Bedrock inference) for Agentic Fabric Products, Entro.",
+   "location": "Customer selected location from SailPoint’s available hosting regions*",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Customer selected location from SailPoint’s available hosting regions* ISC, IDN, IIQ CMS, AI Services for IIQ/IDN, CAM, SaaS Management, NERM, FedRAMP, Agentic Fabric Products, Entro Hosting and processing provider for the SaaS Services core infrastructure. Hosting occurs in the region elected by Customer at the start of the SaaS Services; primary cloud (storage,",
+   "source": 1
+  },
+  {
+   "name": "Box",
+   "catalog": "box",
+   "purpose": "Document Repository used for FedRAMP Package and continuous monitoring.",
+   "location": "US",
+   "from": "list",
+   "quote": "Box US FedRAMP Document Repository used for FedRAMP Package and continuous monitoring.",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse, Inc.",
+   "catalog": "clickhouse",
+   "purpose": "Logging platform used to process application log data for troubleshooting, incident investigation, customer support, dashboards, and log analysis.",
+   "location": "Same location that customer selects for hosting",
+   "from": "list",
+   "quote": "ClickHouse, Inc. Same location that customer selects for hosting ISC, IDN, AI Services for IDN, CAM, NERM, ARM Logging platform used to process application log data for troubleshooting, incident investigation, customer support, dashboards, and log analysis.",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Web infrastructure and security provider used to deliver network performance, security, and reliability functionalities.",
+   "location": "Same location that customer selects for hosting",
+   "from": "list",
+   "quote": "Cloudflare Same location that customer selects for hosting ISC, IDN, AI Services for IDN, CAM, SaaS Management, NERM, FedRAMP, Agentic Fabric Products, Entro Web infrastructure and security provider used to deliver network performance, security, and reliability functionalities.",
+   "source": 1
+  },
+  {
+   "name": "Confluent",
+   "catalog": "confluent",
+   "purpose": "Provides a Kafka-based messaging infrastructure that enables asynchronous communication between microservices critical for maintaining system responsiveness.",
+   "location": "Same location that customer selects for hosting",
+   "from": "list",
+   "quote": "Confluent Same location that customer selects for hosting ISC, IDN, AI Services for IIQ/IDN, CAM, SaaS Management Provides a Kafka-based messaging infrastructure that enables asynchronous communication between microservices critical for maintaining system responsiveness.",
+   "source": 1
+  },
+  {
+   "name": "Datadog",
+   "catalog": "datadog",
+   "purpose": "Real-time infrastructure and application monitoring, log aggregation, and performance analytics platform. Helps ensure system health, supports proactive incident detection, and facilitates root-cause analysis during troubleshooting.",
+   "location": "US",
+   "from": "list",
+   "quote": "Datadog US ISC, IDN, IIQ CMS, SaaS Management, NERM, FedRAMP Real-time infrastructure and application monitoring, log aggregation, and performance analytics platform. Helps ensure system health, supports proactive incident detection, and facilitates root-cause analysis during troubleshooting.",
+   "source": 1
+  },
+  {
+   "name": "Descope",
+   "catalog": "descope",
+   "purpose": "End-user authentication and identity (SSO, OIDC, SCIM, MFA, MCP OAuth 2.0).",
+   "location": "US",
+   "from": "list",
+   "quote": "Descope US Entro End-user authentication and identity (SSO, OIDC, SCIM, MFA, MCP OAuth 2.0).",
+   "source": 1
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "purpose": "In-product session analytics within the web application.",
+   "location": "US, European Union",
+   "from": "list",
+   "quote": "FullStory US, European Union Entro In-product session analytics within the web application.",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Hosting and processing provider for the browser-extension-enabled variant of SailPoint Accelerated Application Management and Shadow AI Remediation; secondary cloud (KE connector workloads, managed data stores, Vertex AI, privately hosted SLM endpoint) for Agentic Fabric Products and Entro.",
+   "location": "US, European Union",
+   "from": "list",
+   "quote": "Google Cloud Platform US, European Union SAAM (browser extension variant only) and SAIR, Agentic Fabric Products, Entro Hosting and processing provider for the browser-extension-enabled variant of SailPoint Accelerated Application Management and Shadow AI Remediation; secondary cloud (KE connector workloads, managed data stores, Vertex AI, privately hosted SLM endpoint) for Agentic Fabric Products",
+   "source": 1
+  },
+  {
+   "name": "IBM (DataStax)",
+   "purpose": "PaaS back-end database services used to provide insights on large-scale data.",
+   "location": "Same location that customer selects for hosting",
+   "from": "list",
+   "quote": "IBM (DataStax) Same location that customer selects for hosting ISC, Observability and Insights PaaS back-end database services used to provide insights on large-scale data.",
+   "source": 1
+  },
+  {
+   "name": "IpRegistry",
+   "purpose": "IP intelligence / threat enrichment API.",
+   "location": "US",
+   "from": "list",
+   "quote": "IpRegistry US Agentic Fabric Products, Entro IP intelligence / threat enrichment API.",
+   "source": 1
+  },
+  {
+   "name": "LangSmith",
+   "catalog": "langsmith",
+   "purpose": "Agent trace and observability platform that processes agent activity data to enable debugging, evaluation, and optimization of AI agents.",
+   "location": "US, European Union",
+   "from": "list",
+   "quote": "LangSmith US, European Union ISC, AI Services for IIQ/IDN, SAAM, NERM Agent trace and observability platform that processes agent activity data to enable debugging, evaluation, and optimization of AI agents.",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Microsoft Azure)",
+   "catalog": "azure",
+   "purpose": "Hosting provider for the ARM SaaS Services core infrastructure. Hosting occurs in the region elected by Customer at the start of the ARM SaaS Services.",
+   "location": "Customer selected location from SailPoint’s available hosting regions**",
+   "from": "list",
+   "quote": "Microsoft Corporation (Microsoft Azure) Customer selected location from SailPoint’s available hosting regions** ARM, FedRAMP Hosting provider for the ARM SaaS Services core infrastructure. Hosting occurs in the region elected by Customer at the start of the ARM SaaS Services.",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Inc.",
+   "catalog": "mongodb",
+   "purpose": "Back-end database services, used to support dynamic schemas and data storage.",
+   "location": "Same location that customer selects for hosting",
+   "from": "list",
+   "quote": "MongoDB, Inc. Same location that customer selects for hosting ARM, NERM, FedRAMP Back-end database services, used to support dynamic schemas and data storage.",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io, Inc.",
+   "catalog": "pendo",
+   "purpose": "Analytics provider used to analyze and improve the Services.",
+   "location": "US",
+   "from": "list",
+   "quote": "Pendo.io, Inc. US ISC, IDN, AI Services for IIQ/IDN, CAM, SaaS Management, ARM, NERM Analytics provider used to analyze and improve the Services.",
+   "source": 1
+  },
+  {
+   "name": "Qlik",
+   "purpose": "Embedded Business Intelligence platform for storing data model and visualization configurations. Allows users to interact with dashboards and reports directly within the SaaS interface.",
+   "location": "Same location that customer selects for hosting",
+   "from": "list",
+   "quote": "Qlik Same location that customer selects for hosting ISC, IDN, AI Services for IIQ/IDN, FedRAMP Embedded Business Intelligence platform for storing data model and visualization configurations. Allows users to interact with dashboards and reports directly within the SaaS interface.",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Cloud data warehousing for structured analytics. Aggregates data from various sources, enabling advanced querying and reporting.",
+   "location": "Same location that customer selects for hosting",
+   "from": "list",
+   "quote": "Snowflake Same location that customer selects for hosting ISC, IDN, AI Services for IIQ/IDN, CAM, SaaS Management, ARM, NERM, FedRAMP Cloud data warehousing for structured analytics. Aggregates data from various sources, enabling advanced querying and reporting.",
+   "source": 1
+  },
+  {
+   "name": "Tines",
+   "catalog": "tines",
+   "purpose": "Alerting automation for a specific customer solution.",
+   "location": "US",
+   "from": "list",
+   "quote": "Tines US Agentic Fabric Products, Entro Alerting automation for a specific customer solution.",
+   "source": 1
+  },
+  {
+   "name": "Twilio, Inc.",
+   "catalog": "twilio",
+   "purpose": "Two-factor authentication communication via mobile device provider for the SaaS Services if Customer elects to enable this feature. Supports product-related communications, including onboarding account setup, password reset, account security notifications, or other notices related to the product functions.",
+   "location": "US",
+   "from": "list",
+   "quote": "Twilio, Inc. US ISC, IDN, AI Services for IIQ/IDN, SaaS Management, ARM, Agentic Fabric Products, Entro Two-factor authentication communication via mobile device provider for the SaaS Services if Customer elects to enable this feature. Supports product-related communications, including onboarding account setup, password reset, account security notifications, or other notices related to the product",
+   "source": 1
+  },
+  {
+   "name": "ServiceNow, Inc.",
+   "purpose": "ServiceNow, Inc.",
+   "location": "US",
+   "from": "list",
+   "quote": "ServiceNow, Inc. US Product Support and Professional Services, FedRAMP Ticketing system for Support and Maintenance Services. Facilitates ticket creation, tracking, and resolution workflows.",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.sailpoint.com/why-us/trust",
+  "subprocessors": "https://www.sailpoint.com/legal/sub-processors"
+ }
+}

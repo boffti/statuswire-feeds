@@ -1,0 +1,52 @@
+{
+ "id": "buttercms",
+ "domain": "buttercms.com",
+ "sources": [
+  {
+   "url": "https://buttercms.com/",
+   "read": "2026-12-29",
+   "sha256": "7a04547bf3dca3e8163a15f33da42141f4e9d9a945a911fddbdb56680943fbb7",
+   "how": "home"
+  },
+  {
+   "url": "https://buttercms.com/security/",
+   "read": "2026-12-29",
+   "sha256": "550730526d16d78ff76d45c33c828f5fa8f69a4606f2e50ccad30d7a74ddfb5b",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "ButterCMS is a headless CMS trusted by SaaS, eCommerce, and enterprise teams. Fast integration, flexible APIs, and no-hassle content management.",
+  "quote": "ButterCMS is a headless CMS trusted by SaaS, eCommerce, and enterprise teams. Fast integration, flexible APIs, and no-hassle content management.",
+  "source": 0
+ },
+ "audience": {
+  "value": "ButterCMS is a headless CMS trusted by SaaS, eCommerce, and enterprise teams.",
+  "quote": "ButterCMS is a headless CMS trusted by SaaS, eCommerce, and enterprise teams.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buttercms.com/",
+   "https://buttercms.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "How we protect your content Our infrastructure runs on Heroku and Amazon Web Services (AWS), which delivers infrastructure as a service with prime security capabilities.",
+   "source": 1
+  },
+  {
+   "name": "Heroku",
+   "catalog": "heroku",
+   "from": "prose",
+   "quote": "How we protect your content Our infrastructure runs on Heroku and Amazon Web Services (AWS), which delivers infrastructure as a service with prime security capabilities.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

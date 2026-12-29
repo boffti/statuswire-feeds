@@ -1,0 +1,45 @@
+{
+ "id": "tuist",
+ "domain": "tuist.dev",
+ "sources": [
+  {
+   "url": "https://tuist.dev/",
+   "read": "2026-12-29",
+   "sha256": "f86179ab9e10f263b46513f1ac78bb7e53a91c85bfcb2ea7fde6d62086c4301b",
+   "how": "home"
+  },
+  {
+   "url": "https://tuist.dev/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "deb1956673ccc9d6232cbf12ae9200d66dee3eff61a23edf277f6771d1b776b5",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Tuist offers managed CI runners, coding agent sandboxes, build caching, and test insights for Xcode, Gradle, Bazel, and more.",
+  "quote": "Tuist offers managed CI runners, coding agent sandboxes, build caching, and test insights for Xcode, Gradle, Bazel, and more.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Tuist is build infrastructure for engineering teams and coding agents using Xcode, Gradle, Bazel, Cargo (Rust), Mix (Elixir), and Struo.",
+  "quote": "Tuist is build infrastructure for engineering teams and coding agents using Xcode, Gradle, Bazel, Cargo (Rust), Mix (Elixir), and Struo.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tuist.dev/",
+   "https://tuist.dev/llms.txt",
+   "https://tuist.dev/privacy",
+   "https://tuist.dev/security",
+   "https://tuist.dev/about",
+   "https://tuist.dev/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

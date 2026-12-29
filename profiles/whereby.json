@@ -1,0 +1,43 @@
+{
+ "id": "whereby",
+ "domain": "whereby.com",
+ "sources": [
+  {
+   "url": "https://whereby.com/",
+   "read": "2026-12-29",
+   "sha256": "88b1c50ebc021af10608798bf37759c48656a6b59ca5c7984abab1c937efce46",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Host quick instant meetings or embed video calls into your platform with Whereby’s video conferencing API and SDK.",
+  "quote": "Host quick instant meetings or embed video calls into your platform with Whereby’s video conferencing API and SDK.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://whereby.com/",
+   "https://whereby.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://whereby.com/",
+   "https://whereby.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://whereby.com/",
+   "https://whereby.com/llms.txt",
+   "https://whereby.com/information/tos/privacy-policy/",
+   "https://whereby.com/information/security/",
+   "https://whereby.com/information/about-us/",
+   "https://whereby.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,52 @@
+{
+ "id": "fireblocks",
+ "domain": "fireblocks.com",
+ "sources": [
+  {
+   "url": "https://www.fireblocks.com/",
+   "read": "2026-12-29",
+   "sha256": "b325b013476da9733f4071b2e412187a29946f9150e22fb279deb5b16a8071bd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Fireblocks offers enterprise grade digital asset and stablecoin infrastructure that powers financial possibility for organizations of all sizes.",
+  "quote": "Fireblocks offers enterprise grade digital asset and stablecoin infrastructure that powers financial possibility for organizations of all sizes.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Fireblocks offers enterprise grade digital asset and stablecoin infrastructure that powers financial possibility for organizations of all sizes.",
+  "quote": "Fireblocks offers enterprise grade digital asset and stablecoin infrastructure that powers financial possibility for organizations of all sizes.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fireblocks.com/",
+   "https://www.fireblocks.com/",
+   "https://www.fireblocks.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://fireblocks.com/",
+   "https://www.fireblocks.com/",
+   "https://www.fireblocks.com/llms.txt",
+   "https://www.fireblocks.com/privacy-policy",
+   "https://www.fireblocks.com/platforms/security",
+   "https://www.fireblocks.com/sitemap_index.xml",
+   "https://www.fireblocks.com/page-sitemap.xml",
+   "https://www.fireblocks.com/post-sitemap.xml",
+   "https://www.fireblocks.com/resources-sitemap.xml",
+   "https://www.fireblocks.com/press-sitemap.xml",
+   "https://www.fireblocks.com/platforms-sitemap.xml",
+   "https://www.fireblocks.com/customers-sitemap.xml",
+   "https://www.fireblocks.com/academy-resources-sitemap.xml",
+   "https://www.fireblocks.com/events-sitemap.xml",
+   "https://www.fireblocks.com/webinars-sitemap.xml",
+   "https://www.fireblocks.com/reports-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

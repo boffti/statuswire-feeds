@@ -1,0 +1,70 @@
+{
+ "id": "nutanix",
+ "domain": "nutanix.com",
+ "sources": [
+  {
+   "url": "https://www.nutanix.com/",
+   "read": "2026-12-29",
+   "sha256": "6e091b01e10fb8bcbb9e50c2d8422c9fd81ad22f8bd4aefa72da1aff3cf2b639",
+   "how": "home"
+  },
+  {
+   "url": "https://www.nutanix.com/ko/trust/subprocessors",
+   "read": "2026-12-29",
+   "sha256": "752c5e5b626baf578f3b6d4c085808dc47c6dd2a674e2e243b42ed2d2bbe351e",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "We offer a unified platform that seamlessly integrates infrastructure and management to enable smooth operations of data and apps across clouds.",
+  "quote": "We offer a unified platform that seamlessly integrates infrastructure and management to enable smooth operations of data and apps across clouds.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nutanix.com/",
+   "https://www.nutanix.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://nutanix.com/",
+   "https://www.nutanix.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom Mailchimp",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS 2023년 10월 16일",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce 2023년 10월 16일",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake 2023년 10월 16일",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.nutanix.com/ko/trust/subprocessors"
+ }
+}

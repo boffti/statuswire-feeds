@@ -1,0 +1,44 @@
+{
+ "id": "signoz",
+ "domain": "signoz.io",
+ "sources": [
+  {
+   "url": "https://signoz.io/",
+   "read": "2026-12-29",
+   "sha256": "afb280280e3883a61da1038463f903f3341c51a83cf57935435a5cd53869d9b0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "SigNoz Cloud is a one-stop observability tool built on top of OpenTelemetry. Get APM, logs, traces, metrics, exceptions, AI observability & alerts in a single tool.",
+  "quote": "SigNoz Cloud is a one-stop observability tool built on top of OpenTelemetry. Get APM, logs, traces, metrics, exceptions, AI observability & alerts in a single tool.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://signoz.io/",
+   "https://signoz.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://signoz.io/",
+   "https://signoz.io/llms.txt",
+   "https://signoz.io/legal/",
+   "https://trust.signoz.io/subprocessors",
+   "https://signoz.io/legal/privacy/",
+   "https://trust.signoz.io/",
+   "https://signoz.io/about-us/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.signoz.io/"
+ }
+}

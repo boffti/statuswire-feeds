@@ -1,0 +1,41 @@
+{
+ "id": "vellum",
+ "domain": "vellum.ai",
+ "sources": [
+  {
+   "url": "https://www.vellum.ai/",
+   "read": "2026-12-29",
+   "sha256": "aa46daa5cd77128bc00903d71f6d6a52f0bef62f0dbfbbc8a0916698b640dd83",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "An assistant that knows you deeply, evolves alongside you, and belongs to no one else. Powered by memory that remembers the way you do.",
+  "quote": "An assistant that knows you deeply, evolves alongside you, and belongs to no one else. Powered by memory that remembers the way you do.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vellum.ai/",
+   "https://www.vellum.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "PersonalAssistantApplication",
+  "quote": "PersonalAssistantApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://vellum.ai/",
+   "https://www.vellum.ai/llms.txt",
+   "https://www.vellum.ai/docs/privacy-policy",
+   "https://www.vellum.ai/about-us",
+   "https://www.vellum.ai/sitemap.xml",
+   "https://www.vellum.ai/docs/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

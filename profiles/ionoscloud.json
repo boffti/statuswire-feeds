@@ -1,0 +1,43 @@
+{
+ "id": "ionoscloud",
+ "domain": "ionos.cloud",
+ "moved": "cloud.ionos.de",
+ "sources": [
+  {
+   "url": "https://cloud.ionos.de/",
+   "read": "2026-12-29",
+   "sha256": "ec5d8ecf0633663f444bd8b6e25d00db7057fe539cccf38f76ec929aec648e4c",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Die IONOS CLOUD ist der optimale Partner für die Digitalisierung von Unternehmen jeglicher Größe. Jetzt kostenlos anmelden.",
+  "quote": "Die IONOS CLOUD ist der optimale Partner für die Digitalisierung von Unternehmen jeglicher Größe. Jetzt kostenlos anmelden.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ionos.cloud/",
+   "https://cloud.ionos.de/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ionos.cloud/",
+   "https://cloud.ionos.de/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ionos.cloud/",
+   "https://cloud.ionos.de/llms.txt",
+   "https://cloud.ionos.de/sitemap.xml",
+   "https://cloud.ionos.de/sitemap-pages.xml",
+   "https://cloud.ionos.de/partner-network/sitemap_index.xml"
+  ]
+ },
+ "lists": {}
+}

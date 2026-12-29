@@ -1,0 +1,46 @@
+{
+ "id": "orcasecurity",
+ "domain": "orcasecurity.io",
+ "moved": "orca.security",
+ "sources": [
+  {
+   "url": "https://orca.security/",
+   "read": "2026-12-29",
+   "sha256": "8aa7bca085cbf5ec974b32390d5e9b7bdc65dc3c3a4d6e359269ac2f1d31cf93",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Secure your multi-cloud environment from build to runtime with the industry-leading CNAPP. Featuring comprehensive AI security and workload defense.",
+  "quote": "Secure your multi-cloud environment from build to runtime with the industry-leading CNAPP. Featuring comprehensive AI security and workload defense.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://orcasecurity.io/",
+   "https://orca.security/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://orcasecurity.io/",
+   "https://orca.security/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://orcasecurity.io/",
+   "https://orca.security/llms.txt",
+   "https://orca.security/privacy-policy/",
+   "https://trustcenter.orca.security/",
+   "https://trustcenter.orca.security/?author=1&itemName=security_grades&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://orca.security/about/"
+  ]
+ },
+ "lists": {
+  "trust": "https://trustcenter.orca.security/"
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "id": "plane",
+ "domain": "plane.so",
+ "sources": [
+  {
+   "url": "https://plane.so/",
+   "read": "2026-12-29",
+   "sha256": "337fadd0efa339c3c2bf7a3f2edba5e2684884c627fa264b8eef76f33c1fa563",
+   "how": "home"
+  },
+  {
+   "url": "https://plane.so/legals/sub-processors",
+   "read": "2026-12-29",
+   "sha256": "6533ab4309521bb947af462fb660f068a94e8e57ea49fd28a1d2dd1fc05b8368",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Project management for teams and AI agents. Plan, track, and ship with Projects, Wiki, and AI. Available on cloud, self-hosted, and air-gapped.",
+  "quote": "Project management for teams and AI agents. Plan, track, and ship with Projects, Wiki, and AI. Available on cloud, self-hosted, and air-gapped.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Project management for teams and AI agents.",
+  "quote": "Project management for teams and AI agents.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Vercel, Inc.",
+   "catalog": "vercel",
+   "purpose": "Application Hosting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vercel, Inc. Application Hosting United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "purpose": "Content Delivery and Security",
+   "location": "Global",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Content Delivery and Security Global",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "purpose": "Service Monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Datadog, Inc. Service Monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "Functional Software, Inc. (Sentry)",
+   "catalog": "sentry",
+   "purpose": "Error Monitoring",
+   "location": "United States",
+   "from": "list",
+   "quote": "Functional Software, Inc. (Sentry) Error Monitoring United States",
+   "source": 1
+  },
+  {
+   "name": "PostHog, Inc.",
+   "catalog": "posthog",
+   "purpose": "Product Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "PostHog, Inc. Product Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Google Analytics (Google LLC)",
+   "purpose": "Website Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Analytics (Google LLC) Website Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Clarity (Microsoft Corporation)",
+   "purpose": "Website Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Clarity (Microsoft Corporation) Website Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon Customer Support United States",
+   "source": 1
+  },
+  {
+   "name": "Mailmodo",
+   "purpose": "Email Marketing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailmodo Email Marketing United States",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies, LLC",
+   "catalog": "slack",
+   "purpose": "Internal Communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Technologies, LLC Internal Communications United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe, Inc.",
+   "catalog": "stripe",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe, Inc. Payment Processing United States",
+   "source": 1
+  },
+  {
+   "name": "OpenAI, L.L.C.",
+   "catalog": "openai",
+   "purpose": "AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenAI, L.L.C. AI Services United States",
+   "source": 1
+  },
+  {
+   "name": "Anthropic, PBC",
+   "catalog": "anthropic",
+   "purpose": "AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Anthropic, PBC AI Services United States",
+   "source": 1
+  },
+  {
+   "name": "Groq, Inc.",
+   "catalog": "groq",
+   "purpose": "AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Groq, Inc. AI Services United States",
+   "source": 1
+  },
+  {
+   "name": "Cohere, Inc.",
+   "catalog": "cohere",
+   "purpose": "AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Cohere, Inc. AI Services United States",
+   "source": 1
+  },
+  {
+   "name": "Baseten, Inc.",
+   "catalog": "baseten",
+   "purpose": "AI Services",
+   "location": "United States",
+   "from": "list",
+   "quote": "Baseten, Inc. AI Services United States",
+   "source": 1
+  },
+  {
+   "name": "Common Room, Inc.",
+   "purpose": "Enrichment and Demand Generation",
+   "location": "United States",
+   "from": "list",
+   "quote": "Common Room, Inc. Enrichment and Demand Generation United States",
+   "source": 1
+  },
+  {
+   "name": "HubSpot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "CRM",
+   "location": "United States",
+   "from": "list",
+   "quote": "HubSpot, Inc. CRM United States",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace (Google LLC)",
+   "catalog": "googleworkspace",
+   "purpose": "Internal Productivity",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Workspace (Google LLC) Internal Productivity United States",
+   "source": 1
+  },
+  {
+   "name": "Intuit Inc. (QuickBooks)",
+   "catalog": "quickbooks",
+   "purpose": "Accounting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intuit Inc. (QuickBooks) Accounting United States",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trust.plane.so/",
+  "subprocessors": "https://plane.so/legals/sub-processors"
+ }
+}

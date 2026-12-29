@@ -1,0 +1,34 @@
+{
+ "id": "lansweeper",
+ "domain": "lansweeper.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://lansweeper.com/",
+   "https://www.lansweeper.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://lansweeper.com/",
+   "https://www.lansweeper.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://lansweeper.com/",
+   "https://www.lansweeper.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://lansweeper.com/",
+   "https://www.lansweeper.com/"
+  ]
+ },
+ "lists": {}
+}

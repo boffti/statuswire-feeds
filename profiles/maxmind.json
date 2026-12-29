@@ -1,0 +1,47 @@
+{
+ "id": "maxmind",
+ "domain": "maxmind.com",
+ "sources": [
+  {
+   "url": "https://www.maxmind.com/en/home",
+   "read": "2026-12-29",
+   "sha256": "55e5a29a98bae509f1e7867de60d1de944abde63a662694c1099cd05f0218e84",
+   "how": "home"
+  },
+  {
+   "url": "https://www.maxmind.com/en/company/commitment-to-security",
+   "read": "2026-12-29",
+   "sha256": "22a79fe865e3e39a494ef57c88ccae76c0551f6dfc0993a91b2e07420de05ad2",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Customize content and comply with regulations using in-depth IP address data. Prevent fraud and chargebacks, manage cyber risk, and flag proxy users.",
+  "quote": "Customize content and comply with regulations using in-depth IP address data. Prevent fraud and chargebacks, manage cyber risk, and flag proxy users.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://maxmind.com/",
+   "https://www.maxmind.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://maxmind.com/",
+   "https://www.maxmind.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "prose",
+   "quote": "We host our services with Google Cloud Platform , meaning your data is protected in these highly secure data centers.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}

@@ -72,6 +72,12 @@
   "sha": "82d5dde2b97527a64925c69342bd6470918ac5498598e48416bd4c0403e07dc6",
   "tone": "mixed"
  },
+ "addigy": {
+  "ext": "png",
+  "url": "https://addigy.com/wp-content/uploads/2019/10/cropped-Addigy_Favicon_80x80-192x192.png",
+  "sha": "d6fba6d8b700d412d10c2f70ff5061e894e9a39a4305360a0641c7281f5ff9e0",
+  "tone": "mixed"
+ },
  "adguard": {
   "ext": "png",
   "url": "https://st2.adguardcdn.com/favicons/adguard/apple-touch-icon.png",
@@ -92,6 +98,18 @@
  "affirm": {
   "ext": "png",
   "url": "https://affirm.com/favicon.ico",
+  "tone": "mixed"
+ },
+ "aftership": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/27705/aftership-colored.png",
+  "sha": "6f614e6987cc72c5c9a2e861f5294c6e539b0f583dc993556ba7757f342ff8df",
+  "tone": "mixed"
+ },
+ "agilitycms": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/240160/yellow.png",
+  "sha": "704e5bf0c1b76be9aa703f5daf4e4e25c3e11b3961523410e3c2a3fbbe96a5b3",
   "tone": "mixed"
  },
  "aha": {
@@ -161,6 +179,12 @@
   "url": "https://www.akamai.com/content/dam/site/favicon/android-chrome-192x192.png",
   "tone": "mixed"
  },
+ "akeyless": {
+  "ext": "png",
+  "url": "https://www.akeyless.io/wp-content/uploads/2025/11/cropped-favicon-1.png",
+  "sha": "c07e8ed1bcdcc39da11d7e04a3bff0ce5736ae3b7f4edf51ff1d63ca34a5afa1",
+  "tone": "mixed"
+ },
  "akute": {
   "ext": "png",
   "url": "https://framerusercontent.com/images/CEZRVBJLeJVfUhv6U8JYoGl6KgA.png",
@@ -184,6 +208,12 @@
   "url": "https://www.alloy.com/icons/512.png",
   "sha": "feef67296422ee4232b1ab0d0588d501218ff7d244cc2b4e3b293a8a3e413d25",
   "tone": "dark"
+ },
+ "alpaca": {
+  "ext": "png",
+  "url": "https://alpaca.markets/favicon.ico?favicon.2a4patxqpow_g.ico",
+  "sha": "6699e33ed6f14899c83e02db6989c8b09f1e328bc42ddc8d5c72119aa8785321",
+  "tone": "mixed"
  },
  "amp": {
   "ext": "png",
@@ -300,6 +330,12 @@
   "sha": "f17d455355840e3201c5ba4e265ed904d73244e0efcda8791a8c3107f43ef0cb",
   "tone": "mixed"
  },
+ "arcticwolf": {
+  "ext": "png",
+  "url": "https://arcticwolf.com/wp-content/uploads/2019/11/aw-favicon-rebrand.png",
+  "sha": "79c460f284b66f805c79b0f83da8e625b8ed4fb25fbbbbee619d6861497c460e",
+  "tone": "mixed"
+ },
  "arize": {
   "ext": "png",
   "url": "https://arize.com/icon1.png?icon1.1-a3d0erd912w.png",
@@ -413,6 +449,12 @@
   "sha": "e30b135998b07768fb3f3eb8d73161592379602574f595d9d7e2712a090dbde1",
   "tone": "dark"
  },
+ "automox": {
+  "ext": "png",
+  "url": "https://www.automox.com/apple-icon.png?098330026b84c798",
+  "sha": "c4591765176e3b08de7974623f85be891a33aa443b77cf0a7257843836cfa19d",
+  "tone": "mixed"
+ },
  "auvik": {
   "ext": "png",
   "url": "https://www.auvik.com/android-chrome-512x512.png",
@@ -476,6 +518,12 @@
   "sha": "ff1a5ebb13328ce13d0885a8824b4b19bbc3a875cb4c45f785c09d3e73057644",
   "tone": "mixed"
  },
+ "beam": {
+  "ext": "png",
+  "url": "https://www.beam.cloud/icon-192.png",
+  "sha": "9f4f4997c66b9bc734fa51857dbcb21070407380a0a7c93140eb48f0de9b2976",
+  "tone": "mixed"
+ },
  "beehiiv": {
   "ext": "png",
   "url": "https://beehiiv-marketing-images.s3.amazonaws.com/Redesign2023/favicon.png",
@@ -495,6 +543,12 @@
   "ext": "svg",
   "url": "https://cdn.prod.website-files.com/64b205c9041f2a26ac7cb23f/64b572b9bb1169138c45f110_webclip.svg",
   "sha": "873bf4db771b0419b562b5d79725a0b789b07cb812fbd8574a732707d94f553b",
+  "tone": "mixed"
+ },
+ "bigpanda": {
+  "ext": "png",
+  "url": "https://www.bigpanda.io/apple-icon.png?apple-icon.0i2kf59rn746o.png?dpl=dpl_8WXPWhB9Lv21znuWqM3dW1V9M4Vk",
+  "sha": "424fd1efde520d3d5dbc330f1d8ede6994877d2615bbd6e8ac663323cf7b2341",
   "tone": "mixed"
  },
  "bitbucket": {
@@ -627,6 +681,12 @@
   "url": "https://meta-q.cdn.bubble.io/cdn-cgi/image/f=auto,w=128,fit=contain,dpr=1/f1530294839424x143528842134401200/Icon-no-clearspace.png",
   "tone": "dark"
  },
+ "buddy": {
+  "ext": "png",
+  "url": "https://buddy.works/favicon.ico",
+  "sha": "39945d809eea676e16eda0618a9f9e6dee4b91e5c4cf848c0f91df04937e163b",
+  "tone": "mixed"
+ },
  "budibase": {
   "ext": "png",
   "url": "https://budibase.com/icon-512.png?v=7",
@@ -664,6 +724,12 @@
   "url": "https://bunny.net/icons/icon-192x192.png?v=1ca91ab4134c7fdacfd5e433633a1572",
   "tone": "mixed"
  },
+ "buttercms": {
+  "ext": "svg",
+  "url": "https://cdn.buttercms.com/E9s0C9vETriyFGeiPn77",
+  "sha": "9d6e3dddfcf65a67a96edeb886834defed775ea5f3f9ef0b15ff4aed1f2e95af",
+  "tone": "mixed"
+ },
  "buttondown": {
   "ext": "png",
   "url": "https://static-assets.buttondown.com/images/icons/icon@192.png",
@@ -673,6 +739,12 @@
   "ext": "png",
   "url": "https://www.bynder.com/apple-touch-icon.png",
   "sha": "3b0f94b34645fa0a69dc9c5b44829de9e072356336d0ab2d632a2b44add6e9be",
+  "tone": "mixed"
+ },
+ "cachefly": {
+  "ext": "png",
+  "url": "https://www.cachefly.com/wp-content/uploads/2023/09/favicon_magenta-copy.png",
+  "sha": "ab592bb20f5996765889a5c1c4d9e4bc675088c06bfd380c66f6260236d3b6ed",
   "tone": "mixed"
  },
  "calcom": {
@@ -727,6 +799,12 @@
   "sha": "9859eab3d2d7b373d7c5cf7415179c3b4a0cc438cb9c5d78aaf29fb011b96d36",
   "tone": "mixed"
  },
+ "catchpoint": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/61027bb0bc31fc6cafefbc0c/6b0f0019acc6ad70a5b7dfcb_cropped-lm-icon-color-e1743437286900.png",
+  "sha": "ffbb9d2d402ecae4a4b25695d82b71b1a788b66fde985d8902edd76d73f1d663",
+  "tone": "dark"
+ },
  "causal": {
   "ext": "png",
   "url": "https://www.lucanet.com/etc.clientlibs/lucanet/clientlibs/clientlib-base/resources/favicons/apple-icon.png",
@@ -742,6 +820,12 @@
  "cerebras": {
   "ext": "png",
   "url": "https://cdn.sanity.io/images/e4qjo92p/production/e7a55ae5ab7e2c4fdfd4e66a51f628d1f2f44207-967x967.png?w=512&h=512&fit=max&auto=format",
+  "tone": "mixed"
+ },
+ "cerebrium": {
+  "ext": "png",
+  "url": "https://www.datocms-assets.com/180613/1770487378-iiynr41hlhnjq7vtreipiv8k6eo.png?auto=format&h=192&w=192",
+  "sha": "4c7375bff3c2e74c0c8a8ecd32ea21e93184dd8b2652262bd12aca5cff8fcab7",
   "tone": "mixed"
  },
  "chainguard": {
@@ -882,6 +966,18 @@
   "url": "https://www.cloudamqp.com/img/icons/icon-192.png",
   "tone": "mixed"
  },
+ "cloudbees": {
+  "ext": "svg",
+  "url": "https://cdn.prod.website-files.com/695e1939655d6c0175b126da/69712fc6dc61f354e7d8715e_CloudBees-webclip.svg",
+  "sha": "e8bea75f0af1b3f6118e2748b755dda29d9a38a08758a040f3d6428683e30ceb",
+  "tone": "mixed"
+ },
+ "cloudconvert": {
+  "ext": "png",
+  "url": "https://static.cloudconvert.com/build/assets/apple-touch-icon-gaCvqugM.png",
+  "sha": "6e92c3da434627d81fe5b9302185c3438ce6a4e4d8cc5f7197e737015d139a78",
+  "tone": "mixed"
+ },
  "cloudflare": {
   "ext": "png",
   "url": "https://www.cloudflare.com/favicon.ico",
@@ -973,6 +1069,18 @@
   "url": "https://s2.coinmarketcap.com/static/cloud/img/logo_512x512_1.png",
   "sha": "e11192723ac59733aa7b0b98bf26fd4a1d0598ebb2978537b8224b30e4b61497",
   "tone": "mixed"
+ },
+ "collibra": {
+  "ext": "png",
+  "url": "https://www.collibra.com/astro-assets/favicons/favicon-512.png",
+  "sha": "1074dd0dc64bab4090e345bf778b7e2529729596a41079fcc3d16412f06ba05b",
+  "tone": "mixed"
+ },
+ "column": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/291241/column-symbol-black.png",
+  "sha": "692ef2ae7d4f1ce2f4d6f9ceca778d6e1a76fc893cbc56b05fe64126435b5f34",
+  "tone": "dark"
  },
  "comet": {
   "ext": "png",
@@ -1143,6 +1251,12 @@
   "sha": "29a4162500d0b6e3f1b2054947abc47ae154b3def76d7d3cf35062fe3a29899f",
   "tone": "mixed"
  },
+ "crusoe": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/6855c1aa175582ee23e0aa19/68934b7ef165ad996914d921_Webclip.png",
+  "sha": "adb285ac92ad3066d12f12e914aa7e4ce3a5af4361aa503f930038bb3ec251c6",
+  "tone": "mixed"
+ },
  "customerio": {
   "ext": "png",
   "url": "https://customer.io/web-app-manifest-512x512.png",
@@ -1230,6 +1344,12 @@
   "url": "https://deepgram.com/icon-512.png",
   "tone": "mixed"
  },
+ "deepinfra": {
+  "ext": "png",
+  "url": "https://deepinfra.com/fav-192.png",
+  "sha": "04c6da8033fd9c0c2455787f0ad64ff16aaccb71df14ecaf4b38c59facdd1116",
+  "tone": "mixed"
+ },
  "deepl": {
   "ext": "png",
   "url": "https://www.deepl.com/favicon.ico?favicon.2q65ixsfts1dv.ico",
@@ -1277,6 +1397,12 @@
  "dev": {
   "ext": "png",
   "url": "https://dev.to/favicon.ico",
+  "tone": "mixed"
+ },
+ "devcycle": {
+  "ext": "png",
+  "url": "https://devcycle.com/apple-icon.png?1d62bb615e6d0102",
+  "sha": "7646ba4dde6c12c44a3f16b0230330aecd5e522c1da2d96c5550d2ec3ed518c3",
   "tone": "mixed"
  },
  "dialpad": {
@@ -1433,6 +1559,12 @@
   "url": "https://d35aaqx5ub95lt.cloudfront.net/images/pwa-icon-circle-512.png",
   "tone": "mixed"
  },
+ "dust": {
+  "ext": "png",
+  "url": "https://dust.tt/static/AppIcon.png",
+  "sha": "55f19224197ea0a2c40bcb05506f49df6fc0a697447f6d88b41c7eab274ca52c",
+  "tone": "mixed"
+ },
  "dwolla": {
   "ext": "png",
   "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/13655/favicon-dwolla-96x96.png",
@@ -1461,6 +1593,12 @@
   "url": "https://www.easypost.com/wp-content/uploads/2025/03/icon.svg",
   "tone": "mixed"
  },
+ "ecwid": {
+  "ext": "png",
+  "url": "https://ecwid.com/favicon.ico",
+  "sha": "11be2fed89544a2706950200fc9ef722344ff9e021a583be9a51cb5e2427ced2",
+  "tone": "mixed"
+ },
  "egnyte": {
   "ext": "png",
   "url": "https://www.egnyte.com/sites/default/files/2020-03/iPhone-6-Plus.png",
@@ -1470,6 +1608,12 @@
  "elastic": {
   "ext": "png",
   "url": "https://www.elastic.co/icon-512.png",
+  "tone": "mixed"
+ },
+ "elasticemail": {
+  "ext": "png",
+  "url": "https://elasticemail.com/favicon.ico?favicon.1an-eiok9gg4_.ico",
+  "sha": "d5cd08a1eb969a91408d79ddf0e7708e07d2ffd2e47467753a128fd76dd90f22",
   "tone": "mixed"
  },
  "elegantthemes": {
@@ -1487,6 +1631,18 @@
  "elevenlabs": {
   "ext": "png",
   "url": "https://elevenlabs.io/android-chrome-512x512.png",
+  "tone": "mixed"
+ },
+ "emailoctopus": {
+  "ext": "png",
+  "url": "https://emailoctopus.com/icon-512.png",
+  "sha": "3037a50518de9c5387f3c2052267045a773607a757f0f62ad73e2489d912df1f",
+  "tone": "mixed"
+ },
+ "embrace": {
+  "ext": "png",
+  "url": "https://embrace.io/wp-content/themes/embraceio/library/images/favicon/apple-icon-114x114.png",
+  "sha": "b5ab9a1534204ee771dbc92bdb0143a8473efcc81e841a09854534052e6c26c5",
   "tone": "mixed"
  },
  "engineyard": {
@@ -1639,10 +1795,22 @@
   "sha": "e0ed75db1916d671d1c0232c9465db1a72298a0de02e49e8af61bc2658f38046",
   "tone": "mixed"
  },
+ "finix": {
+  "ext": "png",
+  "url": "https://finix.com/favicon-512.png",
+  "sha": "1ae01010a9654e96f10abc2c0677760c0d0540bc93ca181c30b9724be54dc6d9",
+  "tone": "mixed"
+ },
  "firebase": {
   "ext": "png",
   "url": "https://firebase.google.com/_pwa/firebase/icons/icon-192x192.png",
   "tone": "mixed"
+ },
+ "fireblocks": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/151265/favicon-26-7115c60f-a8b3-41ac-b58c-ae17b5dc6aa7.png",
+  "sha": "3ea0f7a411e5f820c6f9911bd977d7240da0497acb38cbe2aa81ca1848d67b60",
+  "tone": "dark"
  },
  "firebolt": {
   "ext": "png",
@@ -1693,6 +1861,12 @@
   "ext": "png",
   "url": "https://cdn.prod.website-files.com/67d3f59af6cbe778200469c9/683473039103180a46bbd840_Forethought%20Webclip%20-%20Blue%20on%20Dark.png",
   "sha": "f026efaebab57de7a7b8561e44517bd8b45cacde3869b2c86d44d486ded647c6",
+  "tone": "mixed"
+ },
+ "fossa": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/53724/favicon-794894cb-a168-48ce-b4e0-fffc5728acd4.png",
+  "sha": "c4d1019ed3f0ab7861f6a5b077950a7da390ec46e553bc4f7dff3677b38439b7",
   "tone": "mixed"
  },
  "fountain": {
@@ -1962,6 +2136,12 @@
   "sha": "3c29e9891a184582f67b6a2cd6c4a96bbfb20bbe7d7249d8f7feaa2ebd13832e",
   "tone": "mixed"
  },
+ "gradle": {
+  "ext": "png",
+  "url": "https://develocity.ai/apple-icon.png?apple-icon.0wmlv1bnrdbn5.png",
+  "sha": "4ce3eb13db71dc3f1be5b078ebd5152f5b0c3d48d9ee7bbc907a3c5735906265",
+  "tone": "mixed"
+ },
  "grafanacloud": {
   "ext": "png",
   "url": "https://grafana.com/mw/icons/apple-icon.png",
@@ -2003,6 +2183,12 @@
  "groq": {
   "ext": "png",
   "url": "https://groq.com/icon-512x512.png",
+  "tone": "mixed"
+ },
+ "growthbook": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/6978e7d86b5629eb801262d8/6978fd20f59434b4a2cdd952_webclip.png",
+  "sha": "7b7e523e4d8bea2554dd095cd76620170a0926d953766a4f84d6be000b6785d4",
   "tone": "mixed"
  },
  "guru": {
@@ -2097,6 +2283,12 @@
  "hetzner": {
   "ext": "png",
   "url": "https://www.hetzner.com/_resources/themes/hetzner/images/favicons/apple-icon-114x114.png",
+  "tone": "mixed"
+ },
+ "hevodata": {
+  "ext": "png",
+  "url": "https://res.cloudinary.com/hevo/image/upload/v1763715985/website-rewamp/favicon/white/fav_white_2x_v3tkls.png",
+  "sha": "337e17a77a187a823396a463bce6b17eb2be6017a9551bcf74cb7636732df6e6",
   "tone": "mixed"
  },
  "hex": {
@@ -2264,6 +2456,12 @@
   "url": "https://incident.io/icons/icon-192x192.png",
   "tone": "mixed"
  },
+ "increase": {
+  "ext": "png",
+  "url": "https://increase.com/apple-touch-icon.png",
+  "sha": "ca1f7b4e8fdaea0bca2836c97142aa2cadaa0b3c0ee04191e4266451a2de16de",
+  "tone": "mixed"
+ },
  "infisical": {
   "ext": "png",
   "url": "https://infisical.com/infisical.ico",
@@ -2334,6 +2532,12 @@
   "ext": "png",
   "url": "https://invideo.io/apple-touch-icon.png",
   "sha": "9074de126f99469a94cd9a48397e479158bbc5d5b696a9c9ca9f86389b9f5150",
+  "tone": "mixed"
+ },
+ "ionoscloud": {
+  "ext": "png",
+  "url": "https://cloud.ionos.de/apple-touch-icon-180x180.png",
+  "sha": "65a74227257648f0e4589bcef7c8d21e516cd53b9b3d5cf1e4a4017447bcd27c",
   "tone": "mixed"
  },
  "ironclad": {
@@ -2444,6 +2648,12 @@
   "sha": "33d76e08dd2a47c738f0ecd82bbcd385df93de6964e6a88037cecc60f4198041",
   "tone": "mixed"
  },
+ "justcall": {
+  "ext": "png",
+  "url": "https://cdn.justcall.io/assets-marketing/images/favicon.png",
+  "sha": "d0d7507cf84220f64c1b7bdef1f3e7927149d78812ac90ee62c43467c04de83a",
+  "tone": "mixed"
+ },
  "justworks": {
   "ext": "png",
   "url": "https://www.justworks.com/favicon.png",
@@ -2485,10 +2695,22 @@
   "sha": "44df7339ca49523263c247789ea958d58d0eafb30033f4e80498c13de538e44b",
   "tone": "mixed"
  },
+ "katalon": {
+  "ext": "svg",
+  "url": "https://katalon.info/hubfs/katalon_small_transparent.svg",
+  "sha": "93aff03c142f804663469f094d610b9db707801e244797a0170a9c82e2dee6af",
+  "tone": "mixed"
+ },
  "kayako": {
   "ext": "png",
   "url": "https://kayako.com/wp-content/uploads/2024/07/cropped-kayako-icon-192x192.png",
   "sha": "559a98cec5e4ed9d84803958c893134e377a11591d64fa3ba2c24d55bf939457",
+  "tone": "mixed"
+ },
+ "keboola": {
+  "ext": "png",
+  "url": "https://www.keboola.com/apple-icon.png?apple-icon.2bx3dslpypuv0.png",
+  "sha": "63d814ed3891ccad9d99ecd0c503030e06b7ad021e46a7db9808cd3b73cff397",
   "tone": "mixed"
  },
  "keeper": {
@@ -2535,6 +2757,12 @@
   "url": "https://www.klaviyo.com/icons/icon-192x192.png",
   "tone": "mixed"
  },
+ "knack": {
+  "ext": "png",
+  "url": "https://www.knack.com/uploads/2023/06/cropped-favicon-1-192x192.png",
+  "sha": "ad2f9bd7890067318904b4eae3a2a8ee067ab6cc2f87c43dd5b9d5eb8b6f0e59",
+  "tone": "mixed"
+ },
  "knock": {
   "ext": "svg",
   "url": "https://knock.app/favicon/favicon-dark.svg",
@@ -2549,6 +2777,12 @@
  "kong": {
   "ext": "png",
   "url": "https://konghq.com/favicon-180.png",
+  "tone": "mixed"
+ },
+ "kontentai": {
+  "ext": "png",
+  "url": "https://kontent.ai/img/favicon/apple-touch-icon.png",
+  "sha": "3899d3d16d73ecfec2c9955cc572959d9b109fba9da577fe92500fc975ec9d37",
   "tone": "mixed"
  },
  "koyeb": {
@@ -2596,6 +2830,12 @@
  "langsmith": {
   "ext": "png",
   "url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/69a17e4f0c916c644f4de1cd_webclip%20lg.png",
+  "tone": "mixed"
+ },
+ "lansweeper": {
+  "ext": "png",
+  "url": "https://statushq-us-bucket.s3.us-east-1.amazonaws.com/uploads/status_pages/favicon/original/14595-LS-Logo-sm.png",
+  "sha": "f534526f7420d58533aa77b2e0eefda3691000cb4ec7bb5b59066628497eaa9b",
   "tone": "mixed"
  },
  "laravelforge": {
@@ -2684,6 +2924,12 @@
   "url": "https://assets.linode.com/icons/apple-touch-icon-114x114.png",
   "tone": "mixed"
  },
+ "liquidweb": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/29678/lw_fav-e4559841-4cd7-4f5d-813c-41ab878e8855.png",
+  "sha": "8f06131788c16d27244256ca55c00e94ef5414830f9066cb6d784b0054e84a03",
+  "tone": "mixed"
+ },
  "lithic": {
   "ext": "png",
   "url": "https://cdn.prod.website-files.com/669fb74007a2fb8f4db2a8fd/6a68dc521721e17241b0aab8_webclip.png",
@@ -2715,6 +2961,12 @@
   "ext": "png",
   "url": "https://www.loggly.com/wp-content/uploads/2024/01/cropped-SW_Logo_Stacked_Web_Orange-192x192.png",
   "tone": "mixed"
+ },
+ "logicmonitor": {
+  "ext": "png",
+  "url": "https://www.logicmonitor.com/wp-content/uploads/2026/07/cropped-lm-icon-color-e1743437286900.png",
+  "sha": "92bd33357ef9262f7202b4e396830ed9c2eda1e10d48fabc8ca7e190e4cfdd8c",
+  "tone": "dark"
  },
  "logrocket": {
   "ext": "png",
@@ -2793,6 +3045,12 @@
   "url": "https://www.mailerlite.com/site/themes/new/img/favicons/apple-touch-icon.png",
   "tone": "mixed"
  },
+ "mailersend": {
+  "ext": "png",
+  "url": "https://www.mailersend.com/img/containers/favicon/android-chrome-384x384.png/ea2cbedddfeccb346bca66412e3ede71/android-chrome-384x384.png",
+  "sha": "f29d47b7fad2978b4cbfd6a07193f9529d238232ffb7de7b66291ca1bb3c369c",
+  "tone": "mixed"
+ },
  "mailgun": {
   "ext": "png",
   "url": "https://www.mailgun.com/wp-content/themes/simpletexting-theme-blank/assets/favicon/android-chrome-512x512.png",
@@ -2836,6 +3094,12 @@
   "url": "https://mastodon.social/packs/assets/android-chrome-192x192-jYKJbpas.png",
   "tone": "mixed"
  },
+ "materialize": {
+  "ext": "png",
+  "url": "https://materialize.com/__static/2ebc0c2921b422086461292d657e7653d94ac39a/apple-touch-icon.png",
+  "sha": "c93f935d068363cf91ce567a9423185a8859dd1dc2bb4eb6e0129f8fb2170815",
+  "tone": "mixed"
+ },
  "mathworks": {
   "ext": "png",
   "url": "https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/favicon.20261202202115524.ico",
@@ -2876,6 +3140,12 @@
   "sha": "a697705eb48a20c09561ab83c56d55be05a6aa21bbfa4ba703a96519a3f5bf71",
   "tone": "mixed"
  },
+ "maxmind": {
+  "ext": "png",
+  "url": "https://image.status.io/pqI92vCRzLC6.ico",
+  "sha": "8c56338f4313555463060ee1bded93f6e149fc0803ed1c795e7ccf8155c9d375",
+  "tone": "mixed"
+ },
  "maze": {
   "ext": "png",
   "url": "https://www.datocms-assets.com/38511/1762960626-image.png?w=114&h=114",
@@ -2908,6 +3178,18 @@
   "url": "https://status.memcachier.com/favicon.ico",
   "tone": "mixed"
  },
+ "mendio": {
+  "ext": "png",
+  "url": "https://www.mend.io/wp-content/uploads/2025/08/cropped-Mend-io-favicon-outline-200px-192x192.png",
+  "sha": "f813d587cec1d841fa36b65a9c29e8b42b69896bfe97e0f691116449bdee4921",
+  "tone": "mixed"
+ },
+ "mendix": {
+  "ext": "png",
+  "url": "https://mendix.com/apple-touch-icon.png",
+  "sha": "0f90f0ede52b232515c9cd05a4119e010d3fc82d17fc54cb60d4e87b8f6a2eb7",
+  "tone": "mixed"
+ },
  "mercadopago": {
   "ext": "svg",
   "url": "https://http2.mlstatic.com/frontend-assets/mp-web-navigation/ui-navigation/7.9.0/mercadopago/favicon.svg",
@@ -2935,10 +3217,22 @@
   "sha": "110a920950a86afba9e38bf818b06d6f1e4a34628c3c7293b1e046f35cf52651",
   "tone": "mixed"
  },
+ "mezmo": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/626ad01a9cdb24810e68c024/68daab6373fa3a84666303bd_favicon-mezmo-256.png",
+  "sha": "f83b8dcc40f461e494e7f50aa180a84542c37eeaf8965226a6fc74029658b3e0",
+  "tone": "mixed"
+ },
  "mightynetworks": {
   "ext": "png",
   "url": "https://www.onmighty.com/apple-touch-icon.png",
   "sha": "b44a002261e701355915677108c64509f6f3c6b55b007c83efebf081031963c8",
+  "tone": "mixed"
+ },
+ "mimecast": {
+  "ext": "png",
+  "url": "https://www.mimecast.com/apple-icon.png?apple-icon.268rvj9z2-nxs.png",
+  "sha": "616458ea9b1ec022980ecbc7bf97ec39f3ea94e20dcd41aa234894b0653d7de5",
   "tone": "mixed"
  },
  "mindbox": {
@@ -3212,10 +3506,22 @@
   "sha": "dabc1c93e18c32003bc5230975efbd92a12e610f9848fab1b1ff5a4586b32e6a",
   "tone": "mixed"
  },
+ "novu": {
+  "ext": "png",
+  "url": "https://www.novu.co/favicon/favicon.png",
+  "sha": "cc65c45ca409c43574fb11c0c15a23c00a750101d2188e1f67fbab2c9cf88b5b",
+  "tone": "mixed"
+ },
  "npm": {
   "ext": "png",
   "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/4668/social-square-for_small_sizes.png",
   "tone": "mixed"
+ },
+ "nutanix": {
+  "ext": "png",
+  "url": "https://www.nutanix.com/apple-touch-icon.png",
+  "sha": "eb664ccd6e85353daf8d109d351f8097d6f4b403d65f79c47848d0d31bc4b13a",
+  "tone": "dark"
  },
  "nutshell": {
   "ext": "png",
@@ -3244,6 +3550,12 @@
   "ext": "png",
   "url": "https://odoocdn.com/web/image/website/1/favicon?unique=dd95875",
   "sha": "2aa2794b17efc8bc1ba9869d1a18ee8bdf3b8677a2bbfad3fa31d27dc1709864",
+  "tone": "mixed"
+ },
+ "ohdear": {
+  "ext": "png",
+  "url": "https://ohdear.app/img/favicons/android-chrome-512x512.png",
+  "sha": "90f40dfa5d342da69963398a0896784d8bdb71d1780e87c5dbd51393c62acb69",
   "tone": "mixed"
  },
  "okendo": {
@@ -3311,6 +3623,12 @@
   "sha": "8b913b2647b46068b980b6b48f377ed4908dd8e0a8bd808f640dc598ac2f628d",
   "tone": "mixed"
  },
+ "orcasecurity": {
+  "ext": "png",
+  "url": "https://orca.security/wp-content/themes/orca-2023/assets/images/favicon/apple-touch-icon.png",
+  "sha": "ddc5e9686db629d3034e3a6048a974414e979e3136fd3a6e20deb075018826b5",
+  "tone": "mixed"
+ },
  "osano": {
   "ext": "png",
   "url": "https://www.osano.com/hubfs/v2/icons/favicon/android-icon-192x192.png",
@@ -3320,6 +3638,12 @@
  "otter": {
   "ext": "png",
   "url": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e943a80919a98b5e9bf69_apple-icon.png",
+  "tone": "mixed"
+ },
+ "outsystems": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/69a8527778df147812f39db3/69c6e0903c7ab21c4446a93b_OutSystems-logo-digital-2018-alternative-color%20(1).png",
+  "sha": "dfe2f88f87caa933d2773511b68c2c962ab1d808c6d7f4a6a3f098fc5f78784b",
   "tone": "mixed"
  },
  "overleaf": {
@@ -3403,6 +3727,12 @@
   "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/36797/favicon.png",
   "tone": "mixed"
  },
+ "parabola": {
+  "ext": "png",
+  "url": "https://prowork.ai/images/favicon-192.png",
+  "sha": "da0a48928776509f58b5b00386363177575896cf16253a20daddd83d8cbb3a64",
+  "tone": "mixed"
+ },
  "paragon": {
   "ext": "png",
   "url": "https://framerusercontent.com/images/jXhPXy168my6nWMFqrNkicWzpsg.png",
@@ -3477,10 +3807,22 @@
   "sha": "d18d8b856232a237bfda992111c53c0132d27c71888b87e93593bd382c031704",
   "tone": "mixed"
  },
+ "personio": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/55290/favicon-843b9a0d-ca32-4b91-bcfc-6e6b32bc3c72.png",
+  "sha": "7f8c43a9fd7a0222c6c4efc51be0c06ba12b84558250e386ff275d4c88cbde33",
+  "tone": "dark"
+ },
  "phantom": {
   "ext": "png",
   "url": "https://phantom.com/_web_platform_assets/apple-touch-icon.png",
   "sha": "2fd6e4d1526a96f3e70374cdfe05cfb2cc84b4ca94c0f90ffca9b55f91c1ba85",
+  "tone": "mixed"
+ },
+ "phoenixnap": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/199424/phoenixNAP-Logo-Globe.png",
+  "sha": "ecf87908936ea6c4628374dcfeb272087e47159a988aa4868d713264308529c5",
   "tone": "mixed"
  },
  "php": {
@@ -3550,6 +3892,12 @@
   "url": "https://plain.com/icon.svg?icon.0y_sar9k3t59h.svg",
   "tone": "mixed"
  },
+ "plane": {
+  "ext": "png",
+  "url": "https://plane.so/favicon/favicon-256x256.png",
+  "sha": "163c463e939d92f0325e4a440f39e17fe06ec8c9fa01244d701ca48397635965",
+  "tone": "mixed"
+ },
  "planetscale": {
   "ext": "png",
   "url": "https://planetscale.com/icon-512.png",
@@ -3589,6 +3937,12 @@
   "url": "https://www.plivo.com/favicon/apple-touch-icon.png",
   "tone": "mixed"
  },
+ "ploi": {
+  "ext": "png",
+  "url": "https://ploi.io/android-chrome-512x512.png",
+  "sha": "41738144b4c68a94fc3d7fc6113197d380c4fce900d3a419996e48ebe5ecba16",
+  "tone": "mixed"
+ },
  "podia": {
   "ext": "png",
   "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/322681/podia-favicon_5x.png",
@@ -3604,6 +3958,12 @@
  "polar": {
   "ext": "png",
   "url": "https://polar.sh/favicon.png",
+  "tone": "mixed"
+ },
+ "porter": {
+  "ext": "png",
+  "url": "https://www.porter.run/icon-512.png",
+  "sha": "d63679452a1f395f61c2679b84c3a67987f640a24c9dca57842cad1dc56e52b0",
   "tone": "mixed"
  },
  "portkey": {
@@ -3656,6 +4016,12 @@
   "url": "https://prezi.com/favicon.ico",
   "tone": "mixed"
  },
+ "primer": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/6acf46085080e16b51f92790/6ae219f6ba0750a4d04b57d0_primer-webclip-256.png",
+  "sha": "17bf83e2186a997d04dcfe5fcc3c2f295bc221d32182f888ad89bb7786ca4ee9",
+  "tone": "mixed"
+ },
  "printful": {
   "ext": "png",
   "url": "https://www.printful.com/icons-512.png",
@@ -3664,6 +4030,12 @@
  "prisma": {
   "ext": "png",
   "url": "https://www.prisma.io/apple-icon.png?apple-icon.2fqk5558kkh79.png",
+  "tone": "mixed"
+ },
+ "prismatic": {
+  "ext": "png",
+  "url": "https://prismatic.io/web-app-manifest-512x512.png",
+  "sha": "d992261cc98311d7ca7dc1a95aed5525d76d0dbc0fdb04a31fb99ddf5113fa23",
   "tone": "mixed"
  },
  "prismic": {
@@ -3776,6 +4148,12 @@
   "url": "https://radar.com/apple-icon.png?apple-icon.18u0gl1xx1wm3.png",
   "tone": "mixed"
  },
+ "rainforestqa": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/60da68c37e57671c365004bd/68d2effea839caeba47367c9_webclip.png",
+  "sha": "3aa5e3113089cda791b977bc64db24e4e54f06947a9d39430da50bd514b4808f",
+  "tone": "mixed"
+ },
  "rapid7": {
   "ext": "png",
   "url": "https://rapid7.com/apple-touch-icon.png",
@@ -3852,6 +4230,12 @@
  "redpanda": {
   "ext": "png",
   "url": "https://cdn.prod.website-files.com/68ed36e99e31581dedf5dc7c/68fbe910c263282ff5f65171_webclip.png",
+  "tone": "mixed"
+ },
+ "relevanceai": {
+  "ext": "png",
+  "url": "https://cdn.relevanceai.com/images/favicon-256x256.png",
+  "sha": "5631d11628ddc581d3b3f21a0552b109abc3074f3d8e7357d5f617862409c84c",
   "tone": "mixed"
  },
  "remind": {
@@ -3958,6 +4342,12 @@
   "url": "https://rootly.com/brand/favicon.svg",
   "tone": "mixed"
  },
+ "rubrik": {
+  "ext": "png",
+  "url": "https://www.rubrik.com/images/favicon/favicon-128x128.png",
+  "sha": "cb81a7ba2b3142236adf71551d3e1e37978cd0b4e25bf6be6c2b1a08b695ee33",
+  "tone": "mixed"
+ },
  "rubygems": {
   "ext": "png",
   "url": "https://rubygems.org/apple-touch-icons/apple-touch-icon-114x114.png",
@@ -3967,6 +4357,12 @@
   "ext": "png",
   "url": "https://www.rudderstack.com/images/logos/logo-mark-dark.png",
   "tone": "dark"
+ },
+ "runcloud": {
+  "ext": "png",
+  "url": "https://cf1.cdn.runcloud.io/apple-touch-icon-144x144.png",
+  "sha": "50fcf3923c8a4bb957808f0fdb9124d01c36853ca67176538acf783d9942367d",
+  "tone": "mixed"
  },
  "runpod": {
   "ext": "png",
@@ -3988,6 +4384,12 @@
   "ext": "png",
   "url": "https://www.sage.com/Areas/SageDotCom/img/favicon/android-chrome-512x512.png",
   "sha": "d3adf96432544ad30ae360cb6546ee9a2ddee2d49183bc1750f5ae1dc6ee8e09",
+  "tone": "mixed"
+ },
+ "sailpoint": {
+  "ext": "png",
+  "url": "https://www.sailpoint.com/icon.png?icon.43cvd27n5co6j.png",
+  "sha": "bae86999025cdd3d0abf04af66617d7d1eb4b1095920d7077bcc6b934e47cb3b",
   "tone": "mixed"
  },
  "salesforce": {
@@ -4037,6 +4439,12 @@
  "scaleway": {
   "ext": "png",
   "url": "https://www.scaleway.com/favicon/website/512.png",
+  "tone": "mixed"
+ },
+ "scoutapm": {
+  "ext": "png",
+  "url": "https://www.scoutapm.com/assets/images/webclip.png",
+  "sha": "eae04e14371e180a47e4072487629e11d9425f82cb0c048a7493c17a2185d0c2",
   "tone": "mixed"
  },
  "scrapingbee": {
@@ -4091,6 +4499,12 @@
   "sha": "9a61157627c9e86f587d2538dd24aedf15622a57115cdc4ea524cae64b539509",
   "tone": "mixed"
  },
+ "sentinelone": {
+  "ext": "png",
+  "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/920090/favicon-362fcb37-5230-4cec-aad0-59db7e8dcf62.ico",
+  "sha": "5b4b6eb689dad5ee9aa0c15d07c697762d580443a8d2fc3d7f33433e04bd4753",
+  "tone": "mixed"
+ },
  "sentry": {
   "ext": "png",
   "url": "https://sentry.io/favicon.ico",
@@ -4112,6 +4526,18 @@
   "ext": "png",
   "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/139993/S4_circle_4_icon_RGB-a31b170c-b5dd-449d-931a-273e554a864d.png",
   "sha": "d4c9f6127a260556433548077590efa5e3a125e3ae4e634ecaf375754819f100",
+  "tone": "mixed"
+ },
+ "shipbob": {
+  "ext": "png",
+  "url": "https://www.shipbob.com/wp-content/themes/shipbob-2022/resources/icons/favicon.ico",
+  "sha": "8759e9d8b15391d2f23a3a690fa129fb3046e6ae518b49fb720d292bdf45694d",
+  "tone": "mixed"
+ },
+ "shipengine": {
+  "ext": "png",
+  "url": "https://www.shipstation.com/wp-content/uploads/2024/08/favicon.png",
+  "sha": "611792f60492e66d8662a711c788d17d73a78fef329853e6e2ec1e0bde6e590d",
   "tone": "mixed"
  },
  "shippo": {
@@ -4170,6 +4596,12 @@
   "sha": "6ddb20b53315d221c4ec694da9a2501bdc2a7e91c4f9da0125956b4f6cbe82b2",
   "tone": "mixed"
  },
+ "signoz": {
+  "ext": "png",
+  "url": "https://signoz.io/static/favicons/apple-touch-icon.png",
+  "sha": "6a2f49ec981534ef3c7fc3ac1340b8a309b5f6f1d5309620a0006d8a7089a585",
+  "tone": "mixed"
+ },
  "simplepractice": {
   "ext": "png",
   "url": "https://www.simplepractice.com/icon-192x192.png",
@@ -4220,6 +4652,12 @@
   "url": "https://a.slack-edge.com/9cc0056/img/icons/favicon-32.png",
   "tone": "mixed"
  },
+ "slido": {
+  "ext": "png",
+  "url": "https://www.slido.com/apple-touch-icon-180x180.png",
+  "sha": "42b4199b44b1a53d6c7910a15e5d48e8d6cef3b6c73f0d3e93105c6ceaa35361",
+  "tone": "mixed"
+ },
  "smartling": {
   "ext": "png",
   "url": "https://dka575ofm4ao0.cloudfront.net/pages-favicon_logos/original/29208/NN1CaEuSKbDrUJBy5rcg",
@@ -4235,6 +4673,12 @@
  "smartsheet": {
   "ext": "png",
   "url": "https://www.smartsheet.com/sites/default/files/favicons/android-chrome-192x192.png",
+  "tone": "mixed"
+ },
+ "smtp2go": {
+  "ext": "png",
+  "url": "https://www.smtp2go.com/favicon.ico",
+  "sha": "b7753c9db8f2e343189367a8233cc844f71ad10b3d4d9d44c578080a824b5c8e",
   "tone": "mixed"
  },
  "snyk": {
@@ -4257,6 +4701,12 @@
  "sonarqubecloud": {
   "ext": "png",
   "url": "https://www.sonarsource.com/app-icon.png",
+  "tone": "mixed"
+ },
+ "sonatype": {
+  "ext": "svg",
+  "url": "https://www.sonatype.com/hubfs/1-2025_Website-Assets/logos/favicon-2025.svg",
+  "sha": "06f40b59a2ac5955ad1f9363a4ac36b2486262c64071a2bd1a6550ed43fffd01",
   "tone": "mixed"
  },
  "sourcegraph": {
@@ -4298,6 +4748,12 @@
   "sha": "abb712d8b462a8d9712cff46190bac56d71803f3120bba3c9c2b9cb666a91911",
   "tone": "mixed"
  },
+ "spinupwp": {
+  "ext": "png",
+  "url": "https://cdn.spinupwp.com/wp-content/uploads/2026/10/12171646/favicon.png",
+  "sha": "37c5dfac4f4cae30dd8b2e2c749e57e110cbbd988cb3860f1a9e8e6e707aa9db",
+  "tone": "mixed"
+ },
  "splashtop": {
   "ext": "png",
   "url": "https://www.splashtop.com/favicon-512x512.png",
@@ -4326,6 +4782,12 @@
   "sha": "7d0380ac9f958d834ef8262fa372cf152136f27e2baf33dddc8770bf53356fc6",
   "tone": "mixed"
  },
+ "spreedly": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/69425f6d131b9d00a72f1b11/69425f6d131b9d00a72f1c64_Fav%20256.png",
+  "sha": "53ae7a4c2b0180b9d62b3ac1fbaaf898eac17c044d288b1828df72f21b0721fa",
+  "tone": "mixed"
+ },
  "sproutsocial": {
   "ext": "png",
   "url": "https://media.sproutsocial.com/uploads/favicon_apple-touch.png",
@@ -4351,6 +4813,12 @@
   "ext": "png",
   "url": "https://images.squarespace-cdn.com/content/v1/6213c340453c3f502425776e/804f0e8b-0028-4262-a8b0-b9f1c5de72c0/favicon.ico?format=100w",
   "sha": "3ad1fd122c6db232b8628a48be8f194ecf975b89949b144a46a0c3bd540922fa",
+  "tone": "mixed"
+ },
+ "stackhawk": {
+  "ext": "png",
+  "url": "https://www.stackhawk.com/wp-content/uploads/2025/03/icon-512x512-2-300x300.png",
+  "sha": "e0ea8e1f8323b659452adff345972abfffdbaee5b2cf2d8f0f8208bb68debc8c",
   "tone": "mixed"
  },
  "stackit": {
@@ -4384,6 +4852,12 @@
  "statuscake": {
   "ext": "png",
   "url": "https://www.statuscake.com/wp-content/uploads/fbrfg/android-chrome-256x256.png?v=3",
+  "tone": "mixed"
+ },
+ "stellate": {
+  "ext": "png",
+  "url": "https://stellate.co/apple-touch-icon.png",
+  "sha": "9235354ae07b31e04eac0725de5756730a68ace3eaa9f4ae33a307f2f78da75a",
   "tone": "mixed"
  },
  "stitch": {
@@ -4556,6 +5030,12 @@
   "sha": "58d857e8a75bc2db7f2838e8602daa8b3301910bb70367fc3a9ccc29da7e4bc9",
   "tone": "mixed"
  },
+ "tealium": {
+  "ext": "png",
+  "url": "https://tealium.com/apple-touch-icon.png",
+  "sha": "4f91e883ea71c7e5d0a62cccc5c5115d082485c3ff77a611470cd6ff690601a7",
+  "tone": "mixed"
+ },
  "teamtailor": {
   "ext": "png",
   "url": "https://www.teamtailor.com/apple-touch-icon.png",
@@ -4606,6 +5086,12 @@
   "ext": "png",
   "url": "https://termly.io/wp-content/themes/genesis-tly-v4/images/favicons/favicon-192.png",
   "sha": "147ca3df4f9a793335fa0efcc05b7d083ceb28ef1aca818717d35c24dbe77717",
+  "tone": "mixed"
+ },
+ "testrail": {
+  "ext": "png",
+  "url": "https://www.testrail.com/wp-content/uploads/2025/09/cropped-Testrail-Favicon-192x192.png",
+  "sha": "5d736ca1dda90a83ce70ef1554978bcda2a9b32eeca3ad13c7ce71150c337dc5",
   "tone": "mixed"
  },
  "thinkific": {
@@ -4682,6 +5168,12 @@
   "sha": "3581778748092b978d1946f28b55a8a7a1a09bb21e5da4c6ee3356f9e65dc08c",
   "tone": "mixed"
  },
+ "topdesk": {
+  "ext": "png",
+  "url": "https://www.topdesk.com/en/wp-content/themes/macgyver/img/browsericons/apple-touch-icon.png",
+  "sha": "976faee0d4d65d5de92784b2b333585336025481ddf72a92eb5795dfd013c905",
+  "tone": "mixed"
+ },
  "totango": {
   "ext": "png",
   "url": "https://cdn.prod.website-files.com/674eeb9a1f72bb9513507dfd/6b1b00d5879aaa7fcdbafd29_odie-favicon.png",
@@ -4692,6 +5184,12 @@
   "ext": "png",
   "url": "https://transcend.io/android-chrome-512x512.png",
   "sha": "1d6879992523b742a72643ded91c6fcaf62d5508d3900443c9ca48e861b1728e",
+  "tone": "mixed"
+ },
+ "transifex": {
+  "ext": "png",
+  "url": "https://xtm.ai/hubfs/XTM-u4m/images/XTM_favicon_192x192px.png",
+  "sha": "85ac371da8f06f3d02b63def270d4a618c196bb153cee18eb5071cd1fa5c53ae",
   "tone": "mixed"
  },
  "transistor": {
@@ -4750,6 +5248,12 @@
   "sha": "677eff312862ed100de27cdcadfa33a18faf5a2d1c867e30ca73a3f63ce1844d",
   "tone": "mixed"
  },
+ "tuist": {
+  "ext": "svg",
+  "url": "https://tuist.dev/favicon-dd2b9f98ca005db15b521dd867114fcb.svg?vsn=d",
+  "sha": "41e74af290151449f9f141fea5631c3132e76ef9bcaa9ad52f1afd1a59873a3d",
+  "tone": "mixed"
+ },
  "tumblr": {
   "ext": "png",
   "url": "https://assets.tumblr.com/pop/manifest/icon_transparent_512-f2cb4399.png",
@@ -4786,6 +5290,12 @@
   "url": "https://assets.twitch.tv/assets/favicon-32-5c61aa63605bca4f740d.png",
   "tone": "mixed"
  },
+ "tyk": {
+  "ext": "svg",
+  "url": "https://tyk.io/assets/e642be8a0c-Tyk-site-favicon.svg",
+  "sha": "702e896108e945249f7ec63fe34658a00be244c30e9b99836e9163bcc913b3e4",
+  "tone": "mixed"
+ },
  "typeform": {
   "ext": "png",
   "url": "https://cdn.prod.website-files.com/66ffe2174aa8e8d5661c2708/68b6f00951eb33cd19b77288_Frame%201867174.png",
@@ -4807,6 +5317,12 @@
   "ext": "png",
   "url": "https://ui.com/uicom/apple-touch-icon.png",
   "sha": "eb56768ca9ca460dca8243b9f5fcf03ed79284c24b017db534fe0d393031a0af",
+  "tone": "mixed"
+ },
+ "umbraco": {
+  "ext": "png",
+  "url": "https://umbraco.com/favicon.ico",
+  "sha": "aefa478d5252b5df5d0049d8497400fb0e53e583b39a39d6f526245cea1783c6",
   "tone": "mixed"
  },
  "unbounce": {
@@ -4863,9 +5379,21 @@
   "sha": "f6dcb69f5623852613f8ab0a0bf5ae824c8d47a35c96ebfd5da7b892b9fdce41",
   "tone": "mixed"
  },
+ "uservoice": {
+  "ext": "png",
+  "url": "https://cdn.prod.website-files.com/695efde3fa813ad129507522/6994d5fff19746bf18d41b06_Frame%201000000984.png",
+  "sha": "017493ce396e4c064f136e671ce941ea651f70fe39822f5d4747f42d698c5a23",
+  "tone": "mixed"
+ },
  "v0": {
   "ext": "png",
   "url": "https://v0.app/chat-static/assets/icon-dark-512x512.png",
+  "tone": "mixed"
+ },
+ "valtown": {
+  "ext": "png",
+  "url": "https://static2.esm.town/assets/favicon-pr3vG7or.ico",
+  "sha": "5a5b57f1fad34fc218513f324d39218ab8c820fade4bcdf1bf9e2e7bcf5181db",
   "tone": "mixed"
  },
  "vanta": {
@@ -4882,6 +5410,12 @@
   "ext": "png",
   "url": "https://www.vecteezy.com/apple-touch-icon.png",
   "sha": "3c7bbfe2b0e589d8be5b3f345e783f8727effe5c0d3d5ddbc3b9fccffdb68f8b",
+  "tone": "mixed"
+ },
+ "vellum": {
+  "ext": "svg",
+  "url": "https://www.vellum.ai/favicon.svg",
+  "sha": "d7a2c505db092111f1cad7ebd21c9c4d4eb2ea0e33b3365b6569ddc8bae339a5",
   "tone": "mixed"
  },
  "veracode": {
@@ -4999,6 +5533,12 @@
   "sha": "af1eb161c7256785e9321e67369f875357c1adbe3c0fce927cf2a90c949625ee",
   "tone": "mixed"
  },
+ "whereby": {
+  "ext": "png",
+  "url": "https://framerusercontent.com/images/9DmRJHW8LmJuCFGTonMWHxWWzo.png",
+  "sha": "c598e87b3d4f1865cec40eedf5d0de01f3252828883a090a99e3be49d51c5c0d",
+  "tone": "mixed"
+ },
  "whimsical": {
   "ext": "png",
   "url": "https://whimsical.com/_next_public/favicon-32.png",
@@ -5068,6 +5608,12 @@
   "url": "https://www.workvivo.com/android-icon-192x192.png",
   "sha": "3d50e3adca575556f83a31669a2fc1cc3f26f6a19ceecf0cdcab6543a300f7b0",
   "tone": "mixed"
+ },
+ "writer": {
+  "ext": "png",
+  "url": "https://writer.com/wp-content/uploads/2021/08/writer-w-logo-1.png?w=192",
+  "sha": "4650b3917a14fc8958d79823b695173747d3acc3d77736f9439a44c8b10cc7fe",
+  "tone": "dark"
  },
  "xai": {
   "ext": "png",
@@ -5162,6 +5708,12 @@
   "ext": "png",
   "url": "https://d1eipm3vz40hy0.cloudfront.net/images/logos/favicons/zendesk-icon-152.png",
   "sha": "f6dd3c2235d7b7b0ef384366e71d8ea260ea58f95bbd8d82b986fd6ede3d4964",
+  "tone": "mixed"
+ },
+ "zenhub": {
+  "ext": "png",
+  "url": "https://www.zenhub.com/assets/webflow/62a0cba289d9d714113fe3b8_favicon-256x.png",
+  "sha": "3502e6547708a8239a1d6efa03ecf6010935c6db53ab841127b5d0933e24aa20",
   "tone": "mixed"
  },
  "zep": {

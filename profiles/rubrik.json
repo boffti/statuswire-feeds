@@ -1,0 +1,44 @@
+{
+ "id": "rubrik",
+ "domain": "rubrik.com",
+ "sources": [
+  {
+   "url": "https://www.rubrik.com/",
+   "read": "2026-12-29",
+   "sha256": "104f197a578da62d4d17eb762991859959821c8401ec755bbc1320ec882354e2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Protect data, secure identities, and govern AI agents on one agentic platform. Restore after ransomware and cyberattacks at machine speed with immutable backups.",
+  "quote": "Protect data, secure identities, and govern AI agents on one agentic platform. Restore after ransomware and cyberattacks at machine speed with immutable backups.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rubrik.com/",
+   "https://www.rubrik.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "SecurityApplication",
+  "quote": "SecurityApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "pdf",
+  "tried": [
+   "https://rubrik.com/",
+   "https://www.rubrik.com/llms.txt",
+   "https://www.rubrik.com/legal",
+   "https://www.rubrik.com/viewer?asset=ds-rubrik-third-party-subprocessors.pdf",
+   "https://www.rubrik.com/legal/privacy-policy",
+   "https://www.rubrik.com/trust",
+   "https://www.rubrik.com/company"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.rubrik.com/trust"
+ }
+}

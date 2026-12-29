@@ -1,0 +1,45 @@
+{
+ "id": "zenhub",
+ "domain": "zenhub.com",
+ "sources": [
+  {
+   "url": "https://www.zenhub.com/",
+   "read": "2026-12-29",
+   "sha256": "8240077f608cff7792306b0e4541a716c5c67d90c62f071b073eb0de3b7316c0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Zenhub brings project management right into GitHub. Plan, update, report, and automate projects and processes without ever leaving GitHub",
+  "quote": "Zenhub brings project management right into GitHub. Plan, update, report, and automate projects and processes without ever leaving GitHub",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zenhub.com/",
+   "https://www.zenhub.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zenhub.com/",
+   "https://www.zenhub.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://zenhub.com/",
+   "https://www.zenhub.com/llms.txt",
+   "https://www.zenhub.com/privacy-policy",
+   "https://trust.zenhub.com/",
+   "https://www.zenhub.com/about-us",
+   "https://www.zenhub.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.zenhub.com/"
+ }
+}

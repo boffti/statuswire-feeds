@@ -1,0 +1,43 @@
+{
+ "id": "cloudconvert",
+ "domain": "cloudconvert.com",
+ "sources": [
+  {
+   "url": "https://cloudconvert.com/",
+   "read": "2026-12-29",
+   "sha256": "c1d9d63e42dc090b4be96b40a21e7325944526d596488704422c0c070eb2443a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "File converter service - more than 200 different audio, video, document, ebook, archive, image, spreadsheet and presentation formats supported.",
+  "quote": "File converter service - more than 200 different audio, video, document, ebook, archive, image, spreadsheet and presentation formats supported.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudconvert.com/",
+   "https://cloudconvert.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudconvert.com/",
+   "https://cloudconvert.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://cloudconvert.com/",
+   "https://cloudconvert.com/llms.txt",
+   "https://cloudconvert.com/privacy",
+   "https://cloudconvert.com/security",
+   "https://cloudconvert.com/about",
+   "https://cloudconvert.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

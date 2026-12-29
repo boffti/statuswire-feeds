@@ -1,0 +1,47 @@
+{
+ "id": "spinupwp",
+ "domain": "spinupwp.com",
+ "sources": [
+  {
+   "url": "https://spinupwp.com/",
+   "read": "2026-12-29",
+   "sha256": "c80c547f3a00f67c0d65f41764c9bfa69791166d44508e1f5f104314a7e0502c",
+   "how": "home"
+  },
+  {
+   "url": "https://spinupwp.com/privacy/",
+   "read": "2026-12-29",
+   "sha256": "4448d07f780699bc3472b71c0d5049f196d6703c0b5d79bc5a45528d650766f9",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Spin up your own ultra fast WordPress server with SpinupWP, a modern cloud server control panel designed to manage WordPress sites and serve them lightning fast.",
+  "quote": "Spin up your own ultra fast WordPress server with SpinupWP, a modern cloud server control panel designed to manage WordPress sites and serve them lightning fast.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://spinupwp.com/",
+   "https://spinupwp.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://spinupwp.com/",
+   "https://spinupwp.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "DigitalOcean",
+   "catalog": "digitalocean",
+   "from": "prose",
+   "quote": "Our application and its databases run on DigitalOcean servers in the United States.",
+   "source": 1
+  }
+ ],
+ "lists": {}
+}
