@@ -16,7 +16,7 @@ ON CONFLICT (day, kind, name, outcome, vendor, list) DO UPDATE SET count = count
 //   rows naming none:      current_problems x 3 outcomes x 5 list values ('', none, 1-10, 11-50, 51-200)       = 15
 //                          the other 3 tools and "unknown" x 3 outcomes                                        = 12
 //                          4 protocol methods x 2 outcomes (ok, refused)                                       =  8
-// 6V + 35 in all: 6 x 969 + 35 = 5,849 with today's 969 vendors, whatever callers send. Prune by day if that ever matters.
+// 6V + 35 in all: 6 x 1,062 + 35 = 6,407 with today's 1,062 vendors, whatever callers send. Prune by day if that ever matters.
 export const day = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 
 // Counts one request. Returns at once; `wait` (the worker's ctx.waitUntil) keeps the write alive after the answer has
@@ -40,7 +40,7 @@ export function counter(db: CountDb, wait: (p: Promise<unknown>) => void, now: (
 // ponytail: rows are never deleted. One day can hold at most
 //   cli_runs:      2 commands x 2 (in CI or not) x 937 countries (the shapes COUNTRY allows, and '')  = 3,748
 //                  (Cloudflare sends about 250 codes, so about 1,000 in practice)
-//   cli_services:  2 commands x V catalogue vendors = 1,938 with today's 969
+//   cli_services:  2 commands x V catalogue vendors = 2,124 with today's 1,062
 // whatever callers send. Prune by day if that ever matters.
 // `may` asks COUNT_LIMIT (wrangler.jsonc): one run writes up to 51 rows, so one address is counted 10 times a minute and
 // answered without counting past that. Totals are therefore a minimum.
