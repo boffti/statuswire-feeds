@@ -22,6 +22,14 @@
 </p>
 
 <p align="center">
+  <a href="https://www.npmjs.com/package/statuswire"><img src="https://img.shields.io/npm/v/statuswire?label=npm&logo=npm&logoColor=white&style=flat-square&labelColor=171717&color=cb3837" alt="The statuswire command on npm"></a>
+  <a href="docs/mcp.md"><img src="https://img.shields.io/badge/MCP-server-52525b?logo=modelcontextprotocol&logoColor=white&style=flat-square&labelColor=171717" alt="A remote MCP server for AI assistants"></a>
+  <a href="https://claude.ai/plugins/id/7eea8ed1-8491-4851-bdeb-684f65c70388%40anthropic-plugin-directory?via=directory"><img src="https://img.shields.io/badge/Claude-plugin-ae5630?logo=claude&logoColor=white&style=flat-square&labelColor=171717" alt="The statuswire plugin in Claude&#39;s directory"></a>
+  <a href="https://github.com/boffti/statuswire-action"><img src="https://img.shields.io/github/v/release/boffti/statuswire-action?label=GitHub%20Action&logo=githubactions&logoColor=white&style=flat-square&labelColor=171717&color=2088ff" alt="Latest release of the GitHub Action"></a>
+  <a href="docs/run-your-own.md"><img src="https://img.shields.io/badge/Docker-ghcr.io-2496ed?logo=docker&logoColor=white&style=flat-square&labelColor=171717" alt="Docker images on ghcr.io"></a>
+</p>
+
+<p align="center">
   <picture><source media="(min-width: 1012px) and (prefers-color-scheme: dark)" srcset="docs/images/cover-dark.webp"><source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="docs/images/cover-phone-dark.webp"><source media="(max-width: 1011px)" srcset="docs/images/cover-phone-light.webp"><img src="docs/images/cover-light.webp" width="100%" alt="Status pages in, one shape out: RSS, Atom and several JSON formats all become entries of one shape in current.json, each with a state"></picture>
 </p>
 
@@ -89,15 +97,21 @@ npx statuswire check stripe github npm   # what they report right now
 npx statuswire why stripe github npm     # after a failed build: which had an incident since it started
 ```
 
-It warns and exits 0; `check --stop` exits 1 when a listed service has an open incident. If statuswire cannot be reached, it says so and exits 0. `why` only knows what a vendor published on its status page. [The command](cli/README.md) has a CI example, the flags and what it sends.
+It warns and exits 0; `check --stop` exits 1 when a listed service has an open incident. If statuswire cannot be reached, it says so and exits 0. `why` only knows what a vendor published on its status page. [The command](cli/README.md) has a CI example, the flags and what it sends. It is [on npm](https://www.npmjs.com/package/statuswire).
+
+In GitHub Actions, [statuswire-action](https://github.com/boffti/statuswire-action) is the same command as one step, and it checks again by itself if the job fails.
 
 ## Ask from an AI assistant
+
+**In Claude,** [get the plugin](https://claude.ai/plugins/id/7eea8ed1-8491-4851-bdeb-684f65c70388%40anthropic-plugin-directory?via=directory). It adds this server and two skills: one starts from a failure, the other from the services your project uses. [statuswire-plugin](https://github.com/matangilabs/statuswire-plugin) has the details.
+
+**In Claude Code, the server alone:**
 
 ```bash
 claude mcp add --transport http statuswire https://feeds.statuswire.foo/mcp
 ```
 
-Then ask "is it us, or is GitHub down?". For any other MCP app, add a remote server with the same address and no authentication. [The MCP server](docs/mcp.md) describes its four tools: find a vendor, one vendor's status, every current problem, and one vendor's history.
+Then ask "is it us, or is GitHub down?". **In any other MCP app,** add a remote server with the same address and no authentication. [The MCP server](docs/mcp.md) describes its four tools: find a vendor, one vendor's status, every current problem, and one vendor's history.
 
 ## How it works
 
@@ -145,6 +159,14 @@ After about a minute, open http://127.0.0.1:8787/v1/current.json. It fills up ov
 | **Run it** | [Run your own](docs/run-your-own.md) · [How the hosted copy is deployed](docs/deploy.md) |
 | **Add to it** | [Write an adapter](docs/adapters.md) · [Logos, profiles and the dependency map](docs/catalogue-data.md) · [How it works](docs/how-it-works.md) |
 | **Check it** | [Trust](TRUST.md) · [Security](SECURITY.md) |
+
+## The rest of statuswire
+
+| | |
+| --- | --- |
+| [**statuswire**](https://github.com/boffti/statuswire) | The wall: every service's status page on one screen |
+| [**statuswire-action**](https://github.com/boffti/statuswire-action) | The step for GitHub Actions |
+| [**statuswire-plugin**](https://github.com/matangilabs/statuswire-plugin) | The plugin for Claude |
 
 ## Contributing
 
