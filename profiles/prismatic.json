@@ -1,0 +1,43 @@
+{
+ "id": "prismatic",
+ "domain": "prismatic.io",
+ "sources": [
+  {
+   "url": "https://prismatic.io/",
+   "read": "2026-12-29",
+   "sha256": "c47b0dba3a8f7680c09072969be70a3694cd5569e861a6abca3507a30c4b10ab",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Prismatic is the developer platform behind your product's connected experiences: the integrations, workflows, and agent tools your customers use, at scale.",
+  "quote": "Prismatic is the developer platform behind your product's connected experiences: the integrations, workflows, and agent tools your customers use, at scale.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://prismatic.io/",
+   "https://prismatic.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://prismatic.io/",
+   "https://prismatic.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://prismatic.io/",
+   "https://prismatic.io/llms.txt",
+   "https://prismatic.io/legal/privacy/",
+   "https://prismatic.io/about/",
+   "https://prismatic.io/sitemap.xml",
+   "https://prismatic.io/docs/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

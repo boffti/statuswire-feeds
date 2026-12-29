@@ -1,0 +1,51 @@
+{
+ "id": "agilitycms",
+ "domain": "agilitycms.com",
+ "sources": [
+  {
+   "url": "https://agilitycms.com/",
+   "read": "2026-12-29",
+   "sha256": "7c2ff045d0c831e9c54123b55299ffad5ab2bd854a7741ff34f6d3c877f7d90e",
+   "how": "home"
+  },
+  {
+   "url": "https://agilitycms.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "53f0708c3fee750e9e4695865cd03f6e584865a1dd3c828d6461facbfe2cf672",
+   "how": "llms"
+  },
+  {
+   "url": "https://agilitycms.com/security",
+   "read": "2026-12-29",
+   "sha256": "0d8016a5f936ebdedb458a36e08fed27e230b9078f459d19ae377f67780b598e",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Agility is a small, bootstrapped headless CMS that's been at it since 2002. Almost any CMS can do the job — what you're really choosing is who picks up the phone when it matters. See if we're a fit.",
+  "quote": "Agility is a small, bootstrapped headless CMS that's been at it since 2002. Almost any CMS can do the job — what you're really choosing is who picks up the phone when it matters. See if we're a fit.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Agility CMS is a headless CMS with page management built in, used by marketing and development teams since 2002.",
+  "quote": "Agility CMS is a headless CMS with page management built in, used by marketing and development teams since 2002.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://agilitycms.com/",
+   "https://agilitycms.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "from": "prose",
+   "quote": "How Your Content is Secured Our infrastructure runs on Microsoft Azure , a top cloud infrastructure and service provider.",
+   "source": 2
+  }
+ ],
+ "lists": {}
+}

@@ -1,0 +1,310 @@
+{
+ "id": "arcticwolf",
+ "domain": "arcticwolf.com",
+ "sources": [
+  {
+   "url": "https://arcticwolf.com/",
+   "read": "2026-12-29",
+   "sha256": "148b76ff84f06bae86fd81db4513cd67768feecb54e78a6cfb7e0aea0fd5ee33",
+   "how": "home"
+  },
+  {
+   "url": "https://arcticwolf.com/terms/sub-processors/",
+   "read": "2026-12-29",
+   "sha256": "1b675e6b47013490251e9a6a29bc9d170facfa3656bf71412165445e9e0f1bc7",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Instinct meets AI. Arctic Wolf Aurora's built-in agents operate at machine speed while human experts maintain oversight. 10,000+ customers. Machine-speed security, human trust.",
+  "quote": "Instinct meets AI. Arctic Wolf Aurora's built-in agents operate at machine speed while human experts maintain oversight. 10,000+ customers. Machine-speed security, human trust.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://arcticwolf.com/",
+   "https://arcticwolf.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://arcticwolf.com/",
+   "https://arcticwolf.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Microsoft",
+   "purpose": "Email and other office applications with AI enabled features",
+   "from": "list",
+   "quote": "Microsoft Microsoft 365 Suite & Copilot Email and other office applications with AI enabled features USA MDR, AVM, ASAT, Aurora Incident Response Services, Aurora Incident360 Retainer, CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on",
+   "source": 1
+  },
+  {
+   "name": "Azure",
+   "catalog": "azure",
+   "purpose": "USA",
+   "from": "list",
+   "quote": "Azure Data Center and Hosting USA ASAT, Aurora Incident Response, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "Internal Ticketing",
+   "from": "list",
+   "quote": "Atlassian Jira Internal Ticketing USA MDR, AVM, ASAT, Aurora Incident Response Services, CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "Confluence",
+   "catalog": "confluence",
+   "purpose": "USA",
+   "from": "list",
+   "quote": "Confluence Internal work tracking & procedures USA MDR, AVM, ASAT, CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "Egnyte",
+   "catalog": "egnyte",
+   "purpose": "Corporate data repository; Secure File Transfer",
+   "from": "list",
+   "quote": "Egnyte Egnyte Corporate data repository; Secure File Transfer USA MDR, AVM, ASAT, CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "Egnyte",
+   "catalog": "egnyte",
+   "purpose": "USA",
+   "from": "list",
+   "quote": "Egnyte Secure File Transfer USA Incident Response",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Customer and Internal Collaboration and Messaging",
+   "from": "list",
+   "quote": "Salesforce Slack Customer and Internal Collaboration and Messaging USA MDR, AVM, ASAT, Aurora Incident Response Services, Aurora Incident360 Retainer, Platform features, CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora",
+   "source": 1
+  },
+  {
+   "name": "Zoom Video Communications",
+   "catalog": "zoom",
+   "purpose": "Communication Platform",
+   "from": "list",
+   "quote": "Zoom Video Communications Zoom Communication Platform USA MDR, AVM, ASAT, Aurora Incident Response Services, Aurora Incident360 Retainer, Platform features, CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "catalog": "zendesk",
+   "purpose": "Product ticketing system",
+   "from": "list",
+   "quote": "Zendesk Zendesk Product ticketing system USA MDR, AVM, ASAT, Aurora Incident Response Services, CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Attack Surface Management, Aurora",
+   "source": 1
+  },
+  {
+   "name": "Amazon",
+   "purpose": "Data Center & Hosting",
+   "from": "list",
+   "quote": "Amazon AWS Data Center & Hosting USA/Canada/Germany/ Australia MDR, AVM, ASAT, Platform features, Aurora Incident Response Services",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "USA/Australia/Brazil/Germany/ Japan",
+   "from": "list",
+   "quote": "AWS Data Center & Hosting USA/Australia/Brazil/Germany/ Japan CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "purpose": "USA",
+   "from": "list",
+   "quote": "AWS Data Center & Hosting USA Aurora Attack Surface Management",
+   "source": 1
+  },
+  {
+   "name": "Github",
+   "catalog": "github",
+   "purpose": "Code and Configuration Repository",
+   "from": "list",
+   "quote": "Github Github Code and Configuration Repository USA MDR, AVM",
+   "source": 1
+  },
+  {
+   "name": "Okta",
+   "purpose": "User Authentication",
+   "from": "list",
+   "quote": "Okta Customer Identity Cloud (CIC) fka Auth0 User Authentication USA MDR, AVM, ASAT, Aurora Attack Surface Management",
+   "source": 1
+  },
+  {
+   "name": "Pager Duty",
+   "purpose": "Paging tool for ticket escalations",
+   "from": "list",
+   "quote": "Pager Duty PagerDuty Paging tool for ticket escalations USA MDR, AVM, ASAT, Aurora Incident Response Services",
+   "source": 1
+  },
+  {
+   "name": "Twilio",
+   "catalog": "twilio",
+   "purpose": "Email transactions",
+   "from": "list",
+   "quote": "Twilio SendGrid Email transactions USA ASAT, CylanceENDPOINT, CylanceEDGE, CylanceMDR, Aurora Protect, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "Mimecast",
+   "catalog": "mimecast",
+   "purpose": "Email Security",
+   "from": "list",
+   "quote": "Mimecast DMARC Analyzer Email Security USA MDR, AVM, ASAT, Aurora Incident Response Services",
+   "source": 1
+  },
+  {
+   "name": "IDP LLC (dba IPInfo)",
+   "purpose": "Geo IP Address Look Up Service",
+   "from": "list",
+   "quote": "IDP LLC (dba IPInfo) IP Geolocation API Geo IP Address Look Up Service USA MDR",
+   "source": 1
+  },
+  {
+   "name": "Spur",
+   "purpose": "IP intelligence and enrichment services",
+   "from": "list",
+   "quote": "Spur Spur Intelligence IP intelligence and enrichment services USA MDR, AVM, Aurora Incident Response, Aurora IR360 Retainer",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io",
+   "catalog": "pendo",
+   "purpose": "User Experience Metrics",
+   "from": "list",
+   "quote": "Pendo.io Pendo User Experience Metrics USA MDR, AVM, ASAT, Platform features, Aurora Attack Surface Management",
+   "source": 1
+  },
+  {
+   "name": "Databricks",
+   "catalog": "databricks",
+   "purpose": "Data Warehouse Storage, Management, and Analysis with AI enabled functionality",
+   "from": "list",
+   "quote": "Databricks Delta Lake & Mosaic Data Warehouse Storage, Management, and Analysis with AI enabled functionality USA, Canada, Australia, Germany (based on SOC location) MDR, AVM",
+   "source": 1
+  },
+  {
+   "name": "Functional Software",
+   "catalog": "sentry",
+   "purpose": "Error Logging",
+   "from": "list",
+   "quote": "Functional Software Sentry.io Error Logging USA, Germany MDR, AVM, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Attack Surface Management, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "US Signal (formerly OneNeck)",
+   "purpose": "Data Center and Hardware Hosting",
+   "from": "list",
+   "quote": "US Signal (formerly OneNeck) Not Applicable Data Center and Hardware Hosting USA Aurora Incident Response Services",
+   "source": 1
+  },
+  {
+   "name": "BlackBerry, Ltd.",
+   "purpose": "Acquisition transition assistance",
+   "from": "list",
+   "quote": "BlackBerry, Ltd. myAccount Acquisition transition assistance USA CylanceENDPOINT, CylanceGUARD, CylanceEDGE, CylanceOPTICS, CylancePROTECT Desktop, CylanceMDR",
+   "source": 1
+  },
+  {
+   "name": "Abnormal AI, Inc.",
+   "purpose": "Email Security",
+   "from": "list",
+   "quote": "Abnormal AI, Inc. Abnormal Security Email Security USA MDR, AVM, ASAT, Aurora Incident Response Services",
+   "source": 1
+  },
+  {
+   "name": "Google, Inc.",
+   "purpose": "Data Center & Hosting",
+   "from": "list",
+   "quote": "Google, Inc. Google Cloud Platform Data Center & Hosting USA Aurora Attack Surface Management",
+   "source": 1
+  },
+  {
+   "name": "Gemini",
+   "catalog": "gemini",
+   "purpose": "USA",
+   "from": "list",
+   "quote": "Gemini AI-enabled functionality USA Aurora Attack Surface Management",
+   "source": 1
+  },
+  {
+   "name": "Anthropic PBC",
+   "catalog": "anthropic",
+   "purpose": "AI-enabled functionality; Product Research & Development",
+   "from": "list",
+   "quote": "Anthropic PBC Claude AI-enabled functionality; Product Research & Development USA MDR, AVM, ASAT, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Attack Surface Management, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "Raintank Inc. (dba Grafana Labs)",
+   "purpose": "Logging, Data Aggregation, Visualization",
+   "from": "list",
+   "quote": "Raintank Inc. (dba Grafana Labs) Grafana Cloud Logging, Data Aggregation, Visualization USA Aurora Attack Surface Management",
+   "source": 1
+  },
+  {
+   "name": "Gather Presence Inc.",
+   "catalog": "gather",
+   "purpose": "Virtual collaboration, employee communication, virtual meetings, and remote team engagement",
+   "from": "list",
+   "quote": "Gather Presence Inc. Gather Virtual Meeting SaaS Platform Virtual collaboration, employee communication, virtual meetings, and remote team engagement USA Aurora Attack Surface Management, Aurora Vulnerability Management",
+   "source": 1
+  },
+  {
+   "name": "Catamorphic, Co. (dba LaunchDarkly)",
+   "purpose": "Feature Flags",
+   "from": "list",
+   "quote": "Catamorphic, Co. (dba LaunchDarkly) LaunchDarkly Feature Flags USA Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Attack Surface Management, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "Pusher Limited",
+   "catalog": "pusher",
+   "purpose": "WebSocket Support",
+   "from": "list",
+   "quote": "Pusher Limited Pusher WebSocket Support USA Aurora Attack Surface Management",
+   "source": 1
+  },
+  {
+   "name": "Workato, Inc.",
+   "catalog": "workato",
+   "purpose": "Integration and Workflow Automation",
+   "from": "list",
+   "quote": "Workato, Inc. Workato Integration and Workflow Automation USA Aurora Attack Surface Management",
+   "source": 1
+  },
+  {
+   "name": "Wiz, Inc.",
+   "catalog": "wiz",
+   "purpose": "Enhancement of internal cloud native threat detection, vulnerability analysis, and risk prioritization",
+   "from": "list",
+   "quote": "Wiz, Inc. Wiz Cloud Platform Enhancement of internal cloud native threat detection, vulnerability analysis, and risk prioritization USA MDR, AVM, ASAT, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Mobile Threat Defense, Aurora Managed Endpoint Defense on Demand, Aurora Managed Endpoint Defense, Aurora Attack Surface Management, Aurora Adaptive Threat Protection",
+   "source": 1
+  },
+  {
+   "name": "Box.com",
+   "catalog": "box",
+   "purpose": "Cloud file hosting",
+   "from": "list",
+   "quote": "Box.com Box Platform Cloud file hosting USA Aurora Managed Endpoint Defense on Demand, CylanceOPTICS, Aurora Protect, Aurora Focus, Aurora Endpoint Defense, Aurora Managed Endpoint Defense, CylanceENDPOINT, CylanceMDR, CylancePROTECT, CylanceOPTICS, Aurora Adaptive Threat Protection",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://arcticwolf.com/terms/sub-processors/"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "spreedly",
+ "domain": "spreedly.com",
+ "sources": [
+  {
+   "url": "https://www.spreedly.com/",
+   "read": "2026-12-29",
+   "sha256": "992ed92d973cc3f1ea0191c284d8f0299803dc359d2a16313e61a63bea99c729",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Spreedly is the world's leading Payments Orchestration Platform that lets you connect to payment services in over 100 countries with a single API connection.",
+  "quote": "Spreedly is the world's leading Payments Orchestration Platform that lets you connect to payment services in over 100 countries with a single API connection.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://spreedly.com/",
+   "https://www.spreedly.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://spreedly.com/",
+   "https://www.spreedly.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://spreedly.com/",
+   "https://www.spreedly.com/llms.txt",
+   "https://legal.spreedly.com/#privacy-policy",
+   "https://www.spreedly.com/gdpr-subprocessors",
+   "https://www.spreedly.com/trust-center",
+   "https://www.spreedly.com/about-us"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.spreedly.com/trust-center"
+ }
+}

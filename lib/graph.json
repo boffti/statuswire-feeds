@@ -185,6 +185,13 @@
     "says": "Airbyte Cloud Engineering, Data Airbyte Cloud privacy policy: https://airbyte.com/company/privacy-policy (opens in new tab) US"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Airbyte - ETL provider"
+   },
+   {
     "vendor": "spendesk",
     "source": "list",
     "url": "https://www.spendesk.com/legals/subprocessors/",
@@ -310,6 +317,13 @@
     "url": "https://www.kaseya.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Akamai Location(s)"
+   },
+   {
+    "vendor": "liquidweb",
+    "source": "list",
+    "url": "https://www.liquidweb.com/policies/sub-processor-list/",
+    "checked": "2026-12-29",
+    "says": "Edge delivery, content acceleration, and security services used to improve website performance and mitigate distributed denial-of-service (DDoS) attacks and other web threats. May process limited traffic metadata to deliver and secure content."
    },
    {
     "vendor": "qualtrics",
@@ -630,6 +644,13 @@
     "says": "Lead Generation"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Apollo - Sales email provider"
+   },
+   {
     "vendor": "resembleai",
     "source": "list",
     "url": "https://trust.resemble.ai/?format=html",
@@ -898,6 +919,13 @@
     "says": "Troubleshooting ticketing system and bug fixes"
    },
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "JIRA and Status Page"
+   },
+   {
     "vendor": "aircall",
     "source": "list",
     "url": "https://aircall.io/subprocessorlist/",
@@ -910,6 +938,20 @@
     "url": "https://aiven.io/subprocessors",
     "checked": "2026-12-21",
     "says": "Internal ticketing system"
+   },
+   {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Atlassian Pty Ltd. No 5493005ANNO41NYIM267 Level 6, 341 George Street, Sydney, NSW 2000, Australia United States and Europe Project management DPA List"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Internal Ticketing"
    },
    {
     "vendor": "arkoselabs",
@@ -1122,11 +1164,25 @@
     "says": "Atlassian Pty Ltd. (Jira) - Project Management"
    },
    {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Issue Ticketing and Tracking, Internal Wiki"
+   },
+   {
     "vendor": "sigma",
     "source": "list",
     "url": "https://www.sigmacomputing.com/legal/subprocessors",
     "checked": "2026-12-21",
     "says": "JIRA Ticketing"
+   },
+   {
+    "vendor": "slido",
+    "source": "list",
+    "url": "https://www.slido.com/terms#service-providers",
+    "checked": "2026-12-29",
+    "says": "Purpose Internal helpdesk and contract management"
    },
    {
     "vendor": "smartrecruiters",
@@ -1230,6 +1286,13 @@
    }
   ],
   "auth0": [
+   {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Authentication Services"
+   },
    {
     "vendor": "blackboard",
     "source": "list",
@@ -1452,6 +1515,13 @@
     "says": "To host personal data and enable our Service to operate and be distributed we use Amazon Web Services , which is a hosting and backend service provided by Amazon."
    },
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Infrastructure Services"
+   },
+   {
     "vendor": "airbrake",
     "source": "prose",
     "url": "https://www.airbrake.io/privacy",
@@ -1485,6 +1555,13 @@
     "url": "https://aiven.io/subprocessors",
     "checked": "2026-12-21",
     "says": "Management services for DNS, Disaster recovery, backup, long term storage of audits logs."
+   },
+   {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Amazon Web Services LLC Yes 549300B1UIM93TXPOD04 1200 12th Avenue South, Suite 1200, Seattle, WA 98144, USA USA and Europe Hosting DPA List"
    },
    {
     "vendor": "algolia",
@@ -1534,6 +1611,13 @@
     "url": "https://trust.aptible.com/",
     "checked": "2026-12-21",
     "says": "AWS United States"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "USA/Australia/Brazil/Germany/ Japan"
    },
    {
     "vendor": "arkoselabs",
@@ -1599,6 +1683,13 @@
     "says": "Cloud hosting provider Content delivery network provider Provision of Atlassian support"
    },
    {
+    "vendor": "automox",
+    "source": "list",
+    "url": "https://www.automox.com/legal/authorized-subprocessors",
+    "checked": "2026-12-29",
+    "says": "Provider of on-demand cloud computing platforms"
+   },
+   {
     "vendor": "auvik",
     "source": "list",
     "url": "https://www.auvik.com/sub-processors/",
@@ -1611,6 +1702,20 @@
     "url": "https://www.bandwidth.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Amazon Web Services, Inc. (AWS) Hosted software infrastructure for all Processor Services USA, EU"
+   },
+   {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Cloud infrastructure: compute, storage, networking"
+   },
+   {
+    "vendor": "bigpanda",
+    "source": "list",
+    "url": "https://www.bigpanda.io/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider: Used to provide core infrastructure, hosting, storage, and compute services that support the delivery and scalability of the BigPanda SaaS platform."
    },
    {
     "vendor": "bitwarden",
@@ -1674,6 +1779,13 @@
     "url": "https://buildkite.com/about/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Cloud-based web hosting and infrastructure services"
+   },
+   {
+    "vendor": "buttercms",
+    "source": "prose",
+    "url": "https://buttercms.com/security/",
+    "checked": "2026-12-29",
+    "says": "How we protect your content Our infrastructure runs on Heroku and Amazon Web Services (AWS), which delivers infrastructure as a service with prime security capabilities."
    },
    {
     "vendor": "buttondown",
@@ -2012,6 +2124,20 @@
     "says": "Error and crash reporting When errors or crashes occur we may collect diagnostic information to help us find a solution, using the application-monitoring platform Sentry, which we run ourselves on AWS servers in Frankfurt, Germany."
    },
    {
+    "vendor": "emailoctopus",
+    "source": "list",
+    "url": "https://emailoctopus.com/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Amazon Web Services EMEA SARL Cloud hosting and storage of contact lists, Content and account data, and the AI models we use to screen Content for phishing, fraud and abuse European Union (EEA), primarily Ireland. AI content screening may run in other AWS regions, including the United States. For EmailOctopus Connect, delivery events pass through the AWS region of the customer's own Amazon SES"
+   },
+   {
+    "vendor": "embrace",
+    "source": "list",
+    "url": "https://embrace.io/docs/dpa/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Infrastructure services"
+   },
+   {
     "vendor": "fastly",
     "source": "list",
     "url": "https://docs.fastly.com/products/sub-processors",
@@ -2157,6 +2283,13 @@
     "url": "https://www.greenhouse.com/subprocessors-in-use",
     "checked": "2026-12-21",
     "says": "Amazon Web Services, Inc. (AWS)"
+   },
+   {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Cloud hosting provider"
    },
    {
     "vendor": "hackerone",
@@ -2369,6 +2502,13 @@
     "says": "Cloud Hosting Provider"
    },
    {
+    "vendor": "knack",
+    "source": "prose",
+    "url": "https://www.knack.com/tour/security/",
+    "checked": "2026-12-29",
+    "says": "Data Centers and Network Our cloud provider (AWS) maintains ISO 27001, SOC2, along with many other certifications."
+   },
+   {
     "vendor": "knock",
     "source": "list",
     "url": "https://knock.app/legal/subprocessors",
@@ -2402,6 +2542,20 @@
     "url": "https://www.lightspeedhq.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Cloud hosting provider"
+   },
+   {
+    "vendor": "liquidweb",
+    "source": "list",
+    "url": "https://www.liquidweb.com/policies/sub-processor-list/",
+    "checked": "2026-12-29",
+    "says": "Cloud infrastructure provider used to host applications, databases, and related systems. Processes customer data stored within the platform as necessary to provide secure cloud computing, storage, and networking services."
+   },
+   {
+    "vendor": "logicmonitor",
+    "source": "prose",
+    "url": "https://www.logicmonitor.com/security",
+    "checked": "2026-12-29",
+    "says": "Operated out of top-tier data centers and AWS regions, all with best-of-breed physical security Secure practices We maintain and use all customer data in alignment with the EU General Data Protection Regulation (GDPR) requirements."
    },
    {
     "vendor": "lokalise",
@@ -2509,6 +2663,13 @@
     "says": "Amazon Web Services"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "AWS Cloud service provider"
+   },
+   {
     "vendor": "mixmax",
     "source": "list",
     "url": "https://www.mixmax.com/legal/subprocessors",
@@ -2586,6 +2747,13 @@
     "says": "AWS · USA, European Union, Korea, Japan"
    },
    {
+    "vendor": "nutanix",
+    "source": "list",
+    "url": "https://www.nutanix.com/ko/trust/subprocessors",
+    "checked": "2026-12-29",
+    "says": "AWS 2023년 10월 16일"
+   },
+   {
     "vendor": "nutshell",
     "source": "prose",
     "url": "https://www.nutshell.com/security",
@@ -2598,6 +2766,13 @@
     "url": "https://www.nylas.com/security/subprocessors/",
     "checked": "2026-12-21",
     "says": "Cloud Infrastructure"
+   },
+   {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Amazon Web Services (AWS) Global Running uptime checks from global locations, plus storing backups, uploads, and check reports SOC 2, ISO 27001"
    },
    {
     "vendor": "okendo",
@@ -2649,6 +2824,13 @@
     "says": "Amazon Web Services, Inc. Infrastructure-as-a-Service"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Amazon Web Services - Cloud service provider"
+   },
+   {
     "vendor": "parallels",
     "source": "list",
     "url": "https://www.parallels.com/about/legal/sub-processors/",
@@ -2682,6 +2864,13 @@
     "url": "https://plain.com/docs/product/security",
     "checked": "2026-12-21",
     "says": "Workspaces in Plain’s UK region are hosted in AWS eu-west-2 (London), and workspaces in Plain’s US region are hosted in AWS us-west-2 (Oregon)."
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Cloud Hosting"
    },
    {
     "vendor": "planful",
@@ -2775,6 +2964,13 @@
     "says": "Infrastructure / hosting services and storage, including backups. Software delivery and associated services."
    },
    {
+    "vendor": "rainforestqa",
+    "source": "prose",
+    "url": "https://www.rainforestqa.com/privacy",
+    "checked": "2026-12-29",
+    "says": "Store data – We store data on servers hosted by Google Cloud Platform (“GCP”) and Amazon Web Services (“AWS”) in the United States."
+   },
+   {
     "vendor": "rapid7",
     "source": "list",
     "url": "https://www.rapid7.com/legal/subprocessors/",
@@ -2866,6 +3062,13 @@
     "says": "Our Data Processing Addendum lists our subprocessors and lets you choose the AWS region that hosts your data."
    },
    {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Hosting and processing provider for the SaaS Services core infrastructure. Hosting occurs in the region elected by Customer at the start of the SaaS Services; primary cloud (storage, databases, SQS, KMS encryption, Bedrock inference) for Agentic Fabric Products, Entro."
+   },
+   {
     "vendor": "salesloft",
     "source": "list",
     "url": "https://www.salesloft.com/legal/clari-subprocessors",
@@ -2941,6 +3144,13 @@
     "url": "https://www.sketch.com/subprocessors/",
     "checked": "2026-12-21",
     "says": "Provides data hosting services for Sketch platform"
+   },
+   {
+    "vendor": "slido",
+    "source": "list",
+    "url": "https://www.slido.com/terms#service-providers",
+    "checked": "2026-12-29",
+    "says": "Purpose Infrastructure as a service"
    },
    {
     "vendor": "smartrecruiters",
@@ -3081,6 +3291,13 @@
     "url": "https://www.taxjar.com/privacy/subprocessors",
     "checked": "2026-12-21",
     "says": "Cloud service provider"
+   },
+   {
+    "vendor": "tealium",
+    "source": "list",
+    "url": "https://tealium.com/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud hosting and infrastructure provider used to process Customer Data."
    },
    {
     "vendor": "teamviewer",
@@ -3286,6 +3503,13 @@
     "says": "Cloud Services Provider Intelligent Features Service Provider (Optional)"
    },
    {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider"
+   },
+   {
     "vendor": "xai",
     "source": "list",
     "url": "https://spacexsi.com/legal/subprocessor-list",
@@ -3437,11 +3661,25 @@
     "says": "Artificial intelligence-enabled functionality"
    },
    {
+    "vendor": "agilitycms",
+    "source": "prose",
+    "url": "https://agilitycms.com/security",
+    "checked": "2026-12-29",
+    "says": "How Your Content is Secured Our infrastructure runs on Microsoft Azure , a top cloud infrastructure and service provider."
+   },
+   {
     "vendor": "aircall",
     "source": "list",
     "url": "https://aircall.io/subprocessorlist/",
     "checked": "2026-12-22",
     "says": "Generation of conversation insights (Call summarisation, Key topics list, Talk ratio etc.) from voice transcriptions. Provision of inputs for AI Voice Agent"
+   },
+   {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Microsoft Corporation (Azure) Yes INR2EJN1ERAN0W5ZP974 One Microsoft Way, Redmond, WA 98052, USA USA and Europe Hosting DPA (offline version) List"
    },
    {
     "vendor": "amplitude",
@@ -3463,6 +3701,20 @@
     "url": "https://applitools.com/legal/privacy-policy/",
     "checked": "2026-12-21",
     "says": "We share information collected through the Website with third party platforms, such as Microsoft Azure which is our hosting provider or Salesforce, our CRM."
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "USA"
+   },
+   {
+    "vendor": "bigpanda",
+    "source": "list",
+    "url": "https://www.bigpanda.io/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider: Used to support AI-driven capabilities such as language understanding and text analytics, enabling BigPanda to enhance automation and contextual insights within its platform."
    },
    {
     "vendor": "blackboard",
@@ -3703,6 +3955,13 @@
     "says": "Hosting"
    },
    {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Hosting provider for the ARM SaaS Services core infrastructure. Hosting occurs in the region elected by Customer at the start of the ARM SaaS Services."
+   },
+   {
     "vendor": "salesloft",
     "source": "list",
     "url": "https://www.salesloft.com/legal/clari-subprocessors",
@@ -3715,6 +3974,13 @@
     "url": "https://www.twilio.com/en-us/legal/sub-processors",
     "checked": "2026-12-21",
     "says": "Conversation Intelligence"
+   },
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Application Services, Infrastructure, and Storage"
    },
    {
     "vendor": "showpad",
@@ -3829,6 +4095,13 @@
     "says": "To provide AI model inference services."
    },
    {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Infrastructure"
+   },
+   {
     "vendor": "xero",
     "source": "list",
     "url": "https://www.xero.com/au/legal/xero-subprocessors/",
@@ -3936,6 +4209,13 @@
     "says": "Baseten Labs, Inc. · Global"
    },
    {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "AI Services"
+   },
+   {
     "vendor": "retool",
     "source": "list",
     "url": "https://docs.retool.com/legal/subprocessors",
@@ -3962,6 +4242,13 @@
     "url": "https://turbopuffer.com/docs/security/subprocessors",
     "checked": "2026-12-21",
     "says": "Model inference"
+   },
+   {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Infrastructure"
    },
    {
     "vendor": "zapier",
@@ -4027,6 +4314,13 @@
    }
   ],
   "box": [
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Cloud file hosting"
+   },
    {
     "vendor": "carta",
     "source": "list",
@@ -4103,6 +4397,13 @@
     "url": "https://www.rapid7.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Box Cloud-based content management and collaboration Employee and customer PII such as names, email addresses, phone numbers, and PII that may be part of customer security data such as domain names and IP addresses United States Cloud-based tool and service for files and other data types that permits secure collaboration, content management, and workflow"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Document Repository used for FedRAMP Package and continuous monitoring."
    },
    {
     "vendor": "showpad",
@@ -4476,6 +4777,13 @@
   ],
   "chameleon": [
    {
+    "vendor": "automox",
+    "source": "list",
+    "url": "https://www.automox.com/legal/authorized-subprocessors",
+    "checked": "2026-12-29",
+    "says": "Provider of in-product customer engagement experiences"
+   },
+   {
     "vendor": "clickup",
     "source": "list",
     "url": "https://clickup.com/terms/dpa/subprocessors",
@@ -4488,6 +4796,13 @@
     "url": "https://www.shortcut.com/gdpr-subprocessors/",
     "checked": "2026-12-21",
     "says": "Chameleon Shortcut User Education United States of America"
+   },
+   {
+    "vendor": "slido",
+    "source": "list",
+    "url": "https://www.slido.com/terms#service-providers",
+    "checked": "2026-12-29",
+    "says": "Purpose Digital Adoption Platform"
    }
   ],
   "chargebee": [
@@ -4586,6 +4901,13 @@
     "says": "AI model provider"
    },
    {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Anthropic AI (Claude Code) No SPQZL8XDKGK7 548 Market Street, PMB 90375, San Francisco, CA 94104 USA Software development and licensing (AI Coding generation tool). DPA List"
+   },
+   {
     "vendor": "algolia",
     "source": "list",
     "url": "https://www.algolia.com/policies/infrastructure-and-sub-processors",
@@ -4607,6 +4929,13 @@
     "says": "Anthropic AI PBC (Claude) Generative AI services (elective, opt in service) USA"
    },
    {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "AI-enabled functionality; Product Research & Development"
+   },
+   {
     "vendor": "arkoselabs",
     "source": "list",
     "url": "https://www.arkoselabs.com/sub-processors",
@@ -4619,6 +4948,13 @@
     "url": "https://asana.com/terms/subprocessors",
     "checked": "2026-12-21",
     "says": "Anthropic, PBC LLM Provider United States"
+   },
+   {
+    "vendor": "automox",
+    "source": "list",
+    "url": "https://www.automox.com/legal/authorized-subprocessors",
+    "checked": "2026-12-29",
+    "says": "Provider of AI-assisted analysis of support and product usage data"
    },
    {
     "vendor": "bandwidth",
@@ -4873,6 +5209,13 @@
     "says": "Anthropic PBC Service provider for hosting large language models. Uses include AI product features and internal operational support purposes"
    },
    {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "AI services provider"
+   },
+   {
     "vendor": "hackerone",
     "source": "list",
     "url": "https://www.hackerone.com/terms/subprocessors",
@@ -5111,6 +5454,13 @@
     "says": "Provider for backend support of AI-enabled functionality. No Customer Data will be used to train or improve Anthropic’s artificial intelligence models. Anthropic does not store Customer Data sent through the API on their platform."
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Anthropic - AI automation-building and data processing + software engineering and internal tooling"
+   },
+   {
     "vendor": "phrase",
     "source": "list",
     "url": "https://phrase.com/subprocessor-overview/",
@@ -5123,6 +5473,13 @@
     "url": "https://picsart.com/api-platform/trust/subprocessors",
     "checked": "2026-12-22",
     "says": "AI Service"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "AI Services"
    },
    {
     "vendor": "planful",
@@ -5532,6 +5889,13 @@
     "says": "Data analytics and data processing services. ClickHouse provides database and data processing infrastructure used to analyze platform metrics and operational usage data."
    },
    {
+    "vendor": "bigpanda",
+    "source": "list",
+    "url": "https://www.bigpanda.io/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider: Used to support high-speed storage and querying of operational data flowing into BigPanda's AI Detection and Response capabilities, enabling BigPanda to deliver enhanced detection accuracy and faster contextual insights across the platform."
+   },
+   {
     "vendor": "blacksmith",
     "source": "list",
     "url": "https://docs.blacksmith.sh/about/sub-processors",
@@ -5614,6 +5978,13 @@
     "url": "https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors",
     "checked": "2026-12-21",
     "says": "Database Hosting"
+   },
+   {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Data storage and processing"
    },
    {
     "vendor": "hasura",
@@ -5714,6 +6085,13 @@
     "says": "Clickhouse Logs & Metrics USA"
    },
    {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "ClickHouse Cloud EU Storing performance metrics and analytics data SOC 2 Type II, ISO 27001"
+   },
+   {
     "vendor": "orb",
     "source": "list",
     "url": "https://www.withorb.com/terms/subprocessors",
@@ -5754,6 +6132,13 @@
     "url": "https://docs.rootly.com/configuration/subprocessors",
     "checked": "2026-12-21",
     "says": "Columnar analytics database for AI evaluation and product analytics"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Logging platform used to process application log data for troubleshooting, incident investigation, customer support, dashboards, and log analysis."
    },
    {
     "vendor": "sanity",
@@ -5873,6 +6258,13 @@
    }
   ],
   "cloudflare": [
+   {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "WAF and Security Services"
+   },
    {
     "vendor": "airwallex",
     "source": "list",
@@ -6133,6 +6525,13 @@
     "says": "CDN / edge proxy for Jina AI APIs and dashboard"
    },
    {
+    "vendor": "emailoctopus",
+    "source": "list",
+    "url": "https://emailoctopus.com/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Cloudflare, Inc. Content delivery network, DNS and security United States and global edge network UK-US Data Bridge, supported by the UK Addendum"
+   },
+   {
     "vendor": "expo",
     "source": "list",
     "url": "https://expo.dev/privacy/subprocessors",
@@ -6371,6 +6770,13 @@
     "says": "Application security and rate-limiting"
    },
    {
+    "vendor": "liquidweb",
+    "source": "list",
+    "url": "https://www.liquidweb.com/policies/sub-processor-list/",
+    "checked": "2026-12-29",
+    "says": "Content delivery network (CDN), DNS, and web security provider used to improve website performance, availability, and protection from malicious traffic. May process IP addresses and limited request metadata as part of traffic routing and security services."
+   },
+   {
     "vendor": "liveblocks",
     "source": "list",
     "url": "https://liveblocks.io/subprocessors",
@@ -6441,6 +6847,13 @@
     "says": "CDN, Hosting Provider and Web Application Firewall"
    },
    {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Cloudflare Global CDN, DDoS protection, and sending notifications and alerts SOC 2 Type II, ISO 27001"
+   },
+   {
     "vendor": "openai",
     "source": "list",
     "url": "https://openai.com/policies/sub-processor-list/",
@@ -6481,6 +6894,13 @@
     "url": "https://picsart.com/api-platform/trust/subprocessors",
     "checked": "2026-12-22",
     "says": "Content delivery network; platform security as a service"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Content Delivery and Security"
    },
    {
     "vendor": "podia",
@@ -6565,6 +6985,13 @@
     "url": "https://docs.rootly.com/configuration/subprocessors",
     "checked": "2026-12-21",
     "says": "Content delivery network, edge networking, and web application firewall"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Web infrastructure and security provider used to deliver network performance, security, and reliability functionalities."
    },
    {
     "vendor": "sentry",
@@ -6735,6 +7162,13 @@
     "says": "Performance and security services, including content delivery network (CDN), caching and DDoS protection."
    },
    {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Infrastructure"
+   },
+   {
     "vendor": "xai",
     "source": "list",
     "url": "https://spacexsi.com/legal/subprocessor-list",
@@ -6802,6 +7236,13 @@
     "says": "Cohere United States AI Copilots embeddings"
    },
    {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "AI Services"
+   },
+   {
     "vendor": "warp",
     "source": "list",
     "url": "https://www.warp.dev/legal/subprocessors",
@@ -6844,6 +7285,13 @@
    }
   ],
   "confluence": [
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "USA"
+   },
    {
     "vendor": "deepgram",
     "source": "list",
@@ -6901,6 +7349,13 @@
     "url": "https://www.rapid7.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Confluent Cloud-based streaming platform Metadata associated with Rapid7 customer devices such as IP addresses, host names, operating systems United States AWS-based data streaming platform for ingesting customer data from the Insight Platform for further processing"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Provides a Kafka-based messaging infrastructure that enables asynchronous communication between microservices critical for maintaining system responsiveness."
    },
    {
     "vendor": "salesloft",
@@ -7134,6 +7589,13 @@
     "says": "Customer.io · USA"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Customer.io - Customer messaging"
+   },
+   {
     "vendor": "uploadcare",
     "source": "list",
     "url": "https://uploadcare.com/about/sub-processors/",
@@ -7222,6 +7684,13 @@
     "url": "https://www.appsflyer.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Databricks, Inc. Product data analytics and hosting data processing services EU/USA"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Data Warehouse Storage, Management, and Analysis with AI enabled functionality"
    },
    {
     "vendor": "asana",
@@ -7420,6 +7889,13 @@
     "says": "Cloud service provider for Stripe Data Pipeline"
    },
    {
+    "vendor": "tealium",
+    "source": "list",
+    "url": "https://tealium.com/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Processing Customer Data for analytics, data management, and AI capabilities. All Services using Databricks for AI capabilities are managed through feature opt-ins (either via a product purchase or through the use of controls in the Services), where Customer can choose which AI features it wishes to enable."
+   },
+   {
     "vendor": "tenable",
     "source": "list",
     "url": "https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors",
@@ -7462,6 +7938,13 @@
     "url": "https://www.airship.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Platform and system performance for Apptimize Service"
+   },
+   {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "DataDog Inc. No 549300F6JNO0KRPO1K63 620 8th Ave., 45th Fl., New York, NY 10018 USA Monitoring services DPA List"
    },
    {
     "vendor": "algolia",
@@ -7562,6 +8045,13 @@
     "says": "Datadog Application monitoring"
    },
    {
+    "vendor": "emailoctopus",
+    "source": "list",
+    "url": "https://emailoctopus.com/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Datadog, Inc. Infrastructure monitoring and logs. Logs and database query samples can include Protected Data European Union (EU1 site); support access from the United States UK adequacy regulations (EEA); UK-US Data Bridge for support access"
+   },
+   {
     "vendor": "expo",
     "source": "list",
     "url": "https://expo.dev/privacy/subprocessors",
@@ -7609,6 +8099,13 @@
     "url": "https://www.greenhouse.com/subprocessors-in-use",
     "checked": "2026-12-21",
     "says": "Datadog, Inc. Application and server monitoring"
+   },
+   {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Logs and observability"
    },
    {
     "vendor": "hackerone",
@@ -7786,6 +8283,13 @@
     "says": "Cloud infrastructure monitoring and security as a service"
    },
    {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Service Monitoring"
+   },
+   {
     "vendor": "rapid7",
     "source": "list",
     "url": "https://www.rapid7.com/legal/subprocessors/",
@@ -7833,6 +8337,13 @@
     "url": "https://docs.rootly.com/configuration/subprocessors",
     "checked": "2026-12-21",
     "says": "Monitoring: application performance, logging, and infrastructure observability"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Real-time infrastructure and application monitoring, log aggregation, and performance analytics platform. Helps ensure system health, supports proactive incident detection, and facilitates root-cause analysis during troubleshooting."
    },
    {
     "vendor": "scaleai",
@@ -8229,6 +8740,13 @@
   ],
   "descope": [
    {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "End-user authentication and identity (SSO, OIDC, SCIM, MFA, MCP OAuth 2.0)."
+   },
+   {
     "vendor": "zyte",
     "source": "list",
     "url": "https://www.zyte.com/terms-policies/subprocessor/",
@@ -8296,6 +8814,27 @@
     "url": "https://livekit.com/legal/sub-processors",
     "checked": "2026-12-21",
     "says": "Data center provider"
+   },
+   {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "DigitalOcean Global Running uptime checks from various global locations SOC 2"
+   },
+   {
+    "vendor": "ploi",
+    "source": "prose",
+    "url": "https://ploi.io/about",
+    "checked": "2026-12-29",
+    "says": "That being said, we are supported by many big companies like UpCloud, DigitalOcean, Hetzner and many customers can verify Ploi is a great tool to manage your servers & sites with."
+   },
+   {
+    "vendor": "spinupwp",
+    "source": "prose",
+    "url": "https://spinupwp.com/privacy/",
+    "checked": "2026-12-29",
+    "says": "Our application and its databases run on DigitalOcean servers in the United States."
    },
    {
     "vendor": "statuscake",
@@ -8549,6 +9088,24 @@
     "says": "Dwolla is used as a payment platform for business transactions; personal data processed could include names, financial data, transaction data, bank account information, and payment details."
    }
   ],
+  "easypost": [
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Address Validation and Carrier Label Purchasing"
+   }
+  ],
+  "egnyte": [
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Corporate data repository; Secure File Transfer"
+   }
+  ],
   "elastic": [
    {
     "vendor": "brightcove",
@@ -8633,6 +9190,13 @@
     "url": "https://www.twilio.com/en-us/legal/sub-processors",
     "checked": "2026-12-21",
     "says": "Stytch by Twilio"
+   },
+   {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Infrastructure"
    }
   ],
   "elegantthemes": [
@@ -8841,6 +9405,13 @@
     "url": "https://www.greenhouse.com/subprocessors-in-use",
     "checked": "2026-12-21",
     "says": "Fastly, Inc. Delivering assets (images, documents, client-side source code) and firewall services"
+   },
+   {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "CDN"
    },
    {
     "vendor": "hygraph",
@@ -9110,6 +9681,13 @@
     "says": "Fivetran United States"
    },
    {
+    "vendor": "automox",
+    "source": "list",
+    "url": "https://www.automox.com/legal/authorized-subprocessors",
+    "checked": "2026-12-29",
+    "says": "Provider of data extraction, loading, and transformation"
+   },
+   {
     "vendor": "blandai",
     "source": "list",
     "url": "https://www.bland.ai/legal/subprocessors",
@@ -9248,6 +9826,13 @@
     "url": "https://www.metabase.com/hosting/subprocessors",
     "checked": "2026-12-21",
     "says": "Fivetran"
+   },
+   {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Fivetran Data services"
    },
    {
     "vendor": "mixmax",
@@ -9563,6 +10148,13 @@
     "says": "Fullstory, Inc. Atlanta, GA Customer Support Core Service"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Fullstory Data reporting and analytics"
+   },
+   {
     "vendor": "qualtrics",
     "source": "list",
     "url": "https://www.qualtrics.com/subprocessor-list/",
@@ -9577,6 +10169,13 @@
     "says": "Digital experiences analytics platform"
    },
    {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "In-product session analytics within the web application."
+   },
+   {
     "vendor": "scaleai",
     "source": "list",
     "url": "https://scale.com/legal/subprocessors",
@@ -9589,6 +10188,13 @@
     "url": "https://www.totango.com/legal/subprocessors",
     "checked": "2026-12-21",
     "says": "Entity Name: FullStory Subprocessing Activities: Digital User Experience Cloud-based platform"
+   },
+   {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Analytics"
    },
    {
     "vendor": "zapier",
@@ -9663,6 +10269,13 @@
     "says": "Service provider"
    },
    {
+    "vendor": "slido",
+    "source": "list",
+    "url": "https://www.slido.com/terms#service-providers",
+    "checked": "2026-12-29",
+    "says": "Purpose Sales CRM"
+   },
+   {
     "vendor": "sumologic",
     "source": "list",
     "url": "https://www.sumologic.com/solutions/security/subprocessors",
@@ -9677,6 +10290,15 @@
     "says": "Customer relationship management tool"
    }
   ],
+  "gather": [
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Virtual collaboration, employee communication, virtual meetings, and remote team engagement"
+   }
+  ],
   "gemini": [
    {
     "vendor": "appsflyer",
@@ -9684,6 +10306,13 @@
     "url": "https://www.appsflyer.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Gemini (Google) Generative AI services (elective, opt in service) EU/USA"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "USA"
    },
    {
     "vendor": "asana",
@@ -9739,11 +10368,25 @@
   ],
   "github": [
    {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "GitHub Inc. No 6354003LMZZAKOPXLX69 88 Colin P Kelly Jr St, San Francisco, CA 94107 USA Code hosting and software updates DPA List"
+   },
+   {
     "vendor": "apollographql",
     "source": "list",
     "url": "https://www.apollographql.com/trust/subprocessors",
     "checked": "2026-12-21",
     "says": "GitHub United States"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Code and Configuration Repository"
    },
    {
     "vendor": "blandai",
@@ -9830,11 +10473,25 @@
     "says": "Code hosting"
    },
    {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "GitHub US Code hosting and version control SOC 2, ISO 27001"
+   },
+   {
     "vendor": "orb",
     "source": "list",
     "url": "https://www.withorb.com/terms/subprocessors",
     "checked": "2026-12-21",
     "says": "Code version control and CI/CD"
+   },
+   {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "GitHub - Software engineering (no live production traffic)"
    },
    {
     "vendor": "reclaim",
@@ -10087,6 +10744,13 @@
     "says": "Provides Infrastructure-as-a-Service (IaaS) inclusive of tooling and services to manage cloud resources."
    },
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Infrastructure Services"
+   },
+   {
     "vendor": "airwallex",
     "source": "list",
     "url": "https://www.airwallex.com/global/terms/sub-processors-list",
@@ -10099,6 +10763,13 @@
     "url": "https://aiven.io/subprocessors",
     "checked": "2026-12-21",
     "says": "Management services for Aiven console, backup, API, system of record database, centralized logging and monitoring systems."
+   },
+   {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Google LLC, (Google Cloud, Google Work Space, Vertex API, Gemini). Yes (GCP and Vertex) 7ZW8QJWVPR4P1J1KQY45 1600 Amphitheatre Parkway Mountain View CA 94043, USA United States and Europe Hosting Gemini LLM DPA List"
    },
    {
     "vendor": "amp",
@@ -10134,6 +10805,20 @@
     "url": "https://asana.com/terms/subprocessors",
     "checked": "2026-12-21",
     "says": "Cloud service provider"
+   },
+   {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Cloud infrastructure: compute, storage, networking"
+   },
+   {
+    "vendor": "bigpanda",
+    "source": "list",
+    "url": "https://www.bigpanda.io/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider: Used to support AI-driven capabilities such as language understanding, generative responses, and machine learning analytics, enabling BigPanda to deliver enhanced automation and contextual insights across the platform."
    },
    {
     "vendor": "boldsign",
@@ -10381,6 +11066,13 @@
     "says": "Hosting Services We host the website and operate the platform using third parties, including Google Cloud Platform, AWS®, MacStadium and Rackspace®."
    },
    {
+    "vendor": "maxmind",
+    "source": "prose",
+    "url": "https://www.maxmind.com/en/company/commitment-to-security",
+    "checked": "2026-12-29",
+    "says": "We host our services with Google Cloud Platform , meaning your data is protected in these highly secure data centers."
+   },
+   {
     "vendor": "messagebird",
     "source": "list",
     "url": "https://bird.com/legal/subprocessors",
@@ -10472,6 +11164,13 @@
     "says": "AI Inference"
    },
    {
+    "vendor": "rainforestqa",
+    "source": "prose",
+    "url": "https://www.rainforestqa.com/privacy",
+    "checked": "2026-12-29",
+    "says": "Store data – We store data on servers hosted by Google Cloud Platform (“GCP”) and Amazon Web Services (“AWS”) in the United States."
+   },
+   {
     "vendor": "rapid7",
     "source": "list",
     "url": "https://www.rapid7.com/legal/subprocessors/",
@@ -10512,6 +11211,13 @@
     "url": "https://docs.rootly.com/configuration/subprocessors",
     "checked": "2026-12-21",
     "says": "Hosting"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Hosting and processing provider for the browser-extension-enabled variant of SailPoint Accelerated Application Management and Shadow AI Remediation; secondary cloud (KE connector workloads, managed data stores, Vertex AI, privately hosted SLM endpoint) for Agentic Fabric Products and Entro."
    },
    {
     "vendor": "salesloft",
@@ -10696,6 +11402,13 @@
     "says": "The Google Cloud Platform is used for Application / Web servers as well as Backup servers/ Hosting services. Cloud storage. Hosting facilities are located in the GCP US East zone. Google Gemini may be used for CV parsing."
    },
    {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider"
+   },
+   {
     "vendor": "xai",
     "source": "list",
     "url": "https://spacexsi.com/legal/subprocessor-list",
@@ -10810,11 +11523,25 @@
     "says": "Google Workspace Processing Activity: General Business Services"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Google Workspace - Email, file storage, spreadsheets"
+   },
+   {
     "vendor": "picsart",
     "source": "list",
     "url": "https://picsart.com/api-platform/trust/subprocessors",
     "checked": "2026-12-22",
     "says": "Communication and collaboration platform as a service (e.g., email)"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Internal Productivity"
    },
    {
     "vendor": "polar",
@@ -10836,6 +11563,13 @@
     "url": "https://docs.rollbar.com/docs/data-subprocessors",
     "checked": "2026-12-21",
     "says": "Email, Calendar, and Office Collaboration"
+   },
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Business Applications, Email, and Collaboration Tools"
    },
    {
     "vendor": "snyk",
@@ -10960,6 +11694,13 @@
     "says": "Address: Groq LLC, P.O. Box 1778, Mountain View, CA 94042"
    },
    {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "AI Services"
+   },
+   {
     "vendor": "plivo",
     "source": "list",
     "url": "https://www.plivo.com/legal/subprocessors/",
@@ -11073,6 +11814,13 @@
     "says": "Customer support ticketing system"
    },
    {
+    "vendor": "emailoctopus",
+    "source": "list",
+    "url": "https://emailoctopus.com/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Help Scout PBC Customer support ticketing. Processes Protected Data only where it is included in a support request United States UK-US Data Bridge, supported by the UK Addendum"
+   },
+   {
     "vendor": "fly",
     "source": "list",
     "url": "https://fly.io/legal/sub-processors/",
@@ -11109,6 +11857,13 @@
    }
   ],
   "heroku": [
+   {
+    "vendor": "buttercms",
+    "source": "prose",
+    "url": "https://buttercms.com/security/",
+    "checked": "2026-12-29",
+    "says": "How we protect your content Our infrastructure runs on Heroku and Amazon Web Services (AWS), which delivers infrastructure as a service with prime security capabilities."
+   },
    {
     "vendor": "buttondown",
     "source": "list",
@@ -11229,6 +11984,20 @@
     "url": "https://plausible.io/dpa",
     "checked": "2026-12-21",
     "says": "Our main servers are powered by renewable energy in Falkenstein, Germany (Hetzner), and UpCloud in Finland provides database hosting and storage of data exports."
+   },
+   {
+    "vendor": "ploi",
+    "source": "prose",
+    "url": "https://ploi.io/about",
+    "checked": "2026-12-29",
+    "says": "That being said, we are supported by many big companies like UpCloud, DigitalOcean, Hetzner and many customers can verify Ploi is a great tool to manage your servers & sites with."
+   },
+   {
+    "vendor": "rainforestqa",
+    "source": "prose",
+    "url": "https://www.rainforestqa.com/security",
+    "checked": "2026-12-29",
+    "says": "Trusted infrastructure Our virtual machines run on servers provided by Hetzner Online GMbH ( Hetzner security measures ) and LeaseWeb ( LeaseWeb security measures )."
    },
    {
     "vendor": "semaphore",
@@ -11576,6 +12345,20 @@
   ],
   "hubspot": [
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Marketing Automation"
+   },
+   {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "HUBSPOT & CO LTD No INR2EJN1ERAN0W5ZP974 United States of America, Delaware, RA000602 USA Provision of data DPA List"
+   },
+   {
     "vendor": "aptible",
     "source": "list",
     "url": "https://trust.aptible.com/",
@@ -11730,6 +12513,13 @@
     "says": "Address: HubSpot, Inc., Two Canal Park, Cambridge, MA 02141"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "HubSpot Email campaign"
+   },
+   {
     "vendor": "mixmax",
     "source": "list",
     "url": "https://www.mixmax.com/legal/subprocessors",
@@ -11793,6 +12583,13 @@
     "says": "Cloud customer relationship management platform"
    },
    {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "CRM"
+   },
+   {
     "vendor": "pleo",
     "source": "list",
     "url": "https://www.pleo.io/en/sub-processors",
@@ -11840,6 +12637,13 @@
     "url": "https://docs.rootly.com/configuration/subprocessors",
     "checked": "2026-12-21",
     "says": "Emails: CRM and customer communication"
+   },
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Marketing Platform"
    },
    {
     "vendor": "sigma",
@@ -12141,6 +12945,13 @@
     "says": "Communication chat"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Intercom Customer chat and support"
+   },
+   {
     "vendor": "mixmax",
     "source": "list",
     "url": "https://www.mixmax.com/legal/subprocessors",
@@ -12167,6 +12978,13 @@
     "url": "https://www.nightfall.ai/blog/the-rise-of-the-ai-sub-processor",
     "checked": "2026-12-21",
     "says": "Intercom - OpenAI (Fin, AI-Assisted Inbox)"
+   },
+   {
+    "vendor": "nutanix",
+    "source": "list",
+    "url": "https://www.nutanix.com/ko/trust/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Intercom Mailchimp"
    },
    {
     "vendor": "okendo",
@@ -12230,6 +13048,13 @@
     "url": "https://serpapi.com/legal#privacy-policy-section-4",
     "checked": "2026-12-21",
     "says": "Intercom R&D Unlimited Company : customer support and messaging"
+   },
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Chat-based Support System"
    },
    {
     "vendor": "sigma",
@@ -12535,6 +13360,22 @@
     "url": "https://lattice.com/trust/subprocessors",
     "checked": "2026-12-21",
     "says": "LangChain, Inc. (LangSmith)"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Agent trace and observability platform that processes agent activity data to enable debugging, evaluation, and optimization of AI agents."
+   }
+  ],
+  "laravelforge": [
+   {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Laravel Forge US Server provisioning and deployment SOC 2"
    }
   ],
   "latitudesh": [
@@ -12697,6 +13538,13 @@
     "says": "Linear Orbit, Inc."
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Linear - Project management"
+   },
+   {
     "vendor": "polar",
     "source": "list",
     "url": "https://polar.sh/legal/sub-processors",
@@ -12816,6 +13664,13 @@
     "url": "https://www.testmuai.com/legal/sub-processor/",
     "checked": "2026-12-21",
     "says": "Social selling platform. Sales team find people on LinkedIn using this platform and reach out to them"
+   },
+   {
+    "vendor": "liquidweb",
+    "source": "list",
+    "url": "https://www.liquidweb.com/policies/sub-processor-list/",
+    "checked": "2026-12-29",
+    "says": "Marketing analytics and conversion tracking pixel used to measure effectiveness of LinkedIn advertising campaigns."
    },
    {
     "vendor": "lumaai",
@@ -12993,9 +13848,23 @@
     "url": "https://www.klaviyo.com/legal/subprocessors",
     "checked": "2026-12-21",
     "says": "Call Recording Customer Support (Customer Optional)"
+   },
+   {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Loom - Support recordings (customer optional)"
    }
   ],
   "loops": [
+   {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Account, billing, and security notifications; marketing email"
+   },
    {
     "vendor": "blacksmith",
     "source": "list",
@@ -13465,6 +14334,13 @@
     "says": "Transactional email delivery"
    },
    {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Transactional Email"
+   },
+   {
     "vendor": "shortcut",
     "source": "list",
     "url": "https://www.shortcut.com/gdpr-subprocessors/",
@@ -13812,6 +14688,13 @@
     "says": "Metabase Business intelligence USA"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Metabase - Product analytics"
+   },
+   {
     "vendor": "podia",
     "source": "list",
     "url": "https://www.podia.com/subprocessors",
@@ -13856,7 +14739,23 @@
     "says": "Email hosting and mail services"
    }
   ],
+  "mimecast": [
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Email Security"
+   }
+  ],
   "mintlify": [
+   {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Hosting for docs.beam.cloud"
+   },
    {
     "vendor": "segment",
     "source": "list",
@@ -14048,6 +14947,13 @@
     "says": "Modal Labs, Inc. · Global"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Modal - Data processing infrastructure"
+   },
+   {
     "vendor": "posthog",
     "source": "list",
     "url": "https://posthog.com/subprocessors",
@@ -14084,6 +14990,13 @@
    }
   ],
   "mongodb": [
+   {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Database Services"
+   },
    {
     "vendor": "amplitude",
     "source": "list",
@@ -14132,6 +15045,13 @@
     "url": "https://www.atlassian.com/legal/sub-processors",
     "checked": "2026-12-21",
     "says": "Cloud hosting provider for JSM Chat (formerly Halp)"
+   },
+   {
+    "vendor": "bigpanda",
+    "source": "list",
+    "url": "https://www.bigpanda.io/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider: Used to provide managed cloud database services, supporting the secure storage, processing, and scalability of application data within the BigPanda platform."
    },
    {
     "vendor": "brightcove",
@@ -14237,6 +15157,13 @@
     "url": "https://www.greenhouse.com/subprocessors-in-use",
     "checked": "2026-12-21",
     "says": "MongoDB, Inc. Datastore for Greenhouse Sourcing Automation"
+   },
+   {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Data storage and processing"
    },
    {
     "vendor": "imperva",
@@ -14351,6 +15278,13 @@
     "says": "Database program"
    },
    {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Back-end database services, used to support dynamic schemas and data storage."
+   },
+   {
     "vendor": "salesloft",
     "source": "list",
     "url": "https://www.salesloft.com/legal/clari-subprocessors",
@@ -14363,6 +15297,13 @@
     "url": "https://scale.com/legal/subprocessors",
     "checked": "2026-12-21",
     "says": "MongoDB, Inc. (Atlas) - Database"
+   },
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Database"
    },
    {
     "vendor": "sinch",
@@ -14637,6 +15578,13 @@
     "says": "Notion - OpenAI and Anthropic"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Notion - Internal documentation"
+   },
+   {
     "vendor": "pleo",
     "source": "list",
     "url": "https://www.pleo.io/en/sub-processors",
@@ -14820,6 +15768,13 @@
     "says": "AI / LLM Infrastructure"
    },
    {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Microsoft Corporation (OpenAI) Yes INR2EJN1ERAN0W5ZP974 One Microsoft Way, Redmond, WA 98052, USA USA and Europe AI responses, insights, summaries. DPA List"
+   },
+   {
     "vendor": "algolia",
     "source": "list",
     "url": "https://www.algolia.com/policies/infrastructure-and-sub-processors",
@@ -14888,6 +15843,20 @@
     "url": "https://www.atlassian.com/legal/sub-processors",
     "checked": "2026-12-21",
     "says": "Generative AI services provider for Generative AI features Provision of Atlassian support"
+   },
+   {
+    "vendor": "automox",
+    "source": "list",
+    "url": "https://www.automox.com/legal/authorized-subprocessors",
+    "checked": "2026-12-29",
+    "says": "Provider of AI-powered features"
+   },
+   {
+    "vendor": "bigpanda",
+    "source": "list",
+    "url": "https://www.bigpanda.io/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider: Used to support AI-powered features such as natural language processing and generative responses, enabling enhanced automation and insights within the BigPanda platform."
    },
    {
     "vendor": "blacksmith",
@@ -15156,6 +16125,13 @@
     "says": "OpenAI OpCo, LLC Service provider for hosting large language models. Uses include AI product features and internal operational support purposes"
    },
    {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "AI services provider"
+   },
+   {
     "vendor": "hackerone",
     "source": "list",
     "url": "https://www.hackerone.com/terms/subprocessors",
@@ -15387,6 +16363,13 @@
     "says": "OpenAI"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "OpenAI LLM-based inference engine"
+   },
+   {
     "vendor": "mixmax",
     "source": "list",
     "url": "https://www.mixmax.com/legal/subprocessors",
@@ -15478,6 +16461,13 @@
     "says": "Provider for evaluating the effectiveness of our Large Language Models (LLM). The provider is used to provide input on whether product feature(s) may contain harmful information. No Customer Data will be used to train or improve OpenAI’s artificial intelligence models. OpenAI does not store Customer Data sent through the API on their platform."
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "OpenAI - AI automation-building and data processing + software engineering and internal tooling"
+   },
+   {
     "vendor": "phrase",
     "source": "list",
     "url": "https://phrase.com/subprocessor-overview/",
@@ -15490,6 +16480,13 @@
     "url": "https://picsart.com/api-platform/trust/subprocessors",
     "checked": "2026-12-22",
     "says": "AI Service"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "AI Services"
    },
    {
     "vendor": "planful",
@@ -15877,6 +16874,13 @@
     "url": "https://replit.com/subprocessors",
     "checked": "2026-12-21",
     "says": "AI model selection for Integrations"
+   },
+   {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Infrastructure"
    }
   ],
   "opsgenie": [
@@ -15955,6 +16959,13 @@
     "url": "https://launchdarkly.com/policies/subprocessors/",
     "checked": "2026-12-21",
     "says": "Orb Privacy USA"
+   },
+   {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Orb Billing"
    },
    {
     "vendor": "nango",
@@ -16047,6 +17058,13 @@
     "url": "https://www.metabase.com/hosting/subprocessors",
     "checked": "2026-12-21",
     "says": "PandaDoc"
+   },
+   {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "PandaDoc Electronic signatures"
    },
    {
     "vendor": "nylas",
@@ -16192,6 +17210,13 @@
   ],
   "pendo": [
    {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "User Experience Metrics"
+   },
+   {
     "vendor": "auvik",
     "source": "list",
     "url": "https://www.auvik.com/sub-processors/",
@@ -16262,6 +17287,13 @@
     "says": "Pendo Privacy USA"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Pendo Data services"
+   },
+   {
     "vendor": "mural",
     "source": "list",
     "url": "https://www.mural.co/terms/subprocessors",
@@ -16304,11 +17336,25 @@
     "says": "Pendo Product Analytics User names and account information United States Used to communicate downtimes, new features, and releases with customers"
    },
    {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Analytics provider used to analyze and improve the Services."
+   },
+   {
     "vendor": "salesloft",
     "source": "list",
     "url": "https://www.salesloft.com/legal/clari-subprocessors",
     "checked": "2026-12-21",
     "says": "Service provider"
+   },
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Platform User Experience Analytics and Marketing"
    },
    {
     "vendor": "shortcut",
@@ -16744,6 +17790,13 @@
   ],
   "posthog": [
    {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Product and web analytics, session replay, in-product surveys"
+   },
+   {
     "vendor": "blacksmith",
     "source": "list",
     "url": "https://docs.blacksmith.sh/about/sub-processors",
@@ -16870,6 +17923,20 @@
     "says": "Analytics"
    },
    {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "PostHog EU Cloud (Frankfurt) Website and product analytics EU Cloud"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Product Analytics"
+   },
+   {
     "vendor": "plivo",
     "source": "list",
     "url": "https://www.plivo.com/legal/subprocessors/",
@@ -16970,6 +18037,15 @@
     "says": "Productboard Product Management Customer call transcripts that may include names and email addresses United States Product management software that helps product managers understand customer needs and prioritize product roadmaps and feature tracking"
    }
   ],
+  "proposify": [
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Contract Administration"
+   }
+  ],
   "pubnub": [
    {
     "vendor": "launchdarkly",
@@ -17016,6 +18092,13 @@
     "url": "https://aircall.io/subprocessorlist/",
     "checked": "2026-12-22",
     "says": "Pusher Pusher Ltd [email] USA/UK https://pusher.com/"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "WebSocket Support"
    },
    {
     "vendor": "clockworkrecruiting",
@@ -17090,6 +18173,13 @@
     "says": "Customer support services"
    },
    {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Pylon Labs, Inc. No 5360508 188 KING STREETUNIT 502SAN FRANCISCO CA 94107 USA Customer Support ticketing DPA List"
+   },
+   {
     "vendor": "aptible",
     "source": "list",
     "url": "https://trust.aptible.com/",
@@ -17102,6 +18192,13 @@
     "url": "https://www.arkoselabs.com/sub-processors",
     "checked": "2026-12-21",
     "says": "Customer Support, Management and Analytics Tools"
+   },
+   {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Customer support and in-app messaging"
    },
    {
     "vendor": "blacksmith",
@@ -17216,6 +18313,20 @@
     "says": "Pylon Customer Support"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Pylon - Customer communications (Customer optional)"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Customer Support"
+   },
+   {
     "vendor": "retool",
     "source": "list",
     "url": "https://docs.retool.com/legal/subprocessors",
@@ -17242,6 +18353,13 @@
     "url": "https://www.twingate.com/privacy/subprocessors",
     "checked": "2026-12-21",
     "says": "Pylon Labs, Inc. (United States) Customer communications system"
+   },
+   {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Customer Support"
    },
    {
     "vendor": "yotpo",
@@ -17277,6 +18395,13 @@
    }
   ],
   "quickbooks": [
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Accounting"
+   },
    {
     "vendor": "polar",
     "source": "list",
@@ -17520,6 +18645,13 @@
     "says": "Retool, Inc. (USA) : Internal admin tools"
    },
    {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Software Customization and Development"
+   },
+   {
     "vendor": "termly",
     "source": "list",
     "url": "https://termly.io/our-sub-processors/",
@@ -17676,6 +18808,13 @@
   ],
   "sage": [
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Financial Management & Accounting"
+   },
+   {
     "vendor": "kaltura",
     "source": "list",
     "url": "https://corp.kaltura.com/legal/privacy/subprocessors-list/",
@@ -17706,6 +18845,13 @@
     "says": "Salesforce provides cloud-based customer relationship management functionality, along with a customer support ticketing system and a customer support community for our DAM customers. It is also DAMs CPQ and billing solution, which includes quoting, invoicing and revenue recognition functionalities."
    },
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Sales CRM, Marketing Automation"
+   },
+   {
     "vendor": "airtable",
     "source": "list",
     "url": "https://www.airtable.com/company/subprocessors",
@@ -17732,6 +18878,13 @@
     "url": "https://www.apollographql.com/trust/subprocessors",
     "checked": "2026-12-21",
     "says": "Salesforce United States"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Customer and Internal Collaboration and Messaging"
    },
    {
     "vendor": "asana",
@@ -17993,6 +19146,13 @@
     "says": "Customer support case management, messaging services (Slack)"
    },
    {
+    "vendor": "liquidweb",
+    "source": "list",
+    "url": "https://www.liquidweb.com/policies/sub-processor-list/",
+    "checked": "2026-12-29",
+    "says": "Marketing automation platform used to manage lead generation, email marketing campaigns, and prospect engagement. Processes contact information, behavioral interaction data, and marketing attribution data associated with leads and customers."
+   },
+   {
     "vendor": "livekit",
     "source": "list",
     "url": "https://livekit.com/legal/sub-processors",
@@ -18042,6 +19202,13 @@
     "says": "Salesforce"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Salesforce Sales and customer support"
+   },
+   {
     "vendor": "mixmax",
     "source": "list",
     "url": "https://www.mixmax.com/legal/subprocessors",
@@ -18084,6 +19251,13 @@
     "says": "Customer Relationship Management System, Collaboration"
    },
    {
+    "vendor": "nutanix",
+    "source": "list",
+    "url": "https://www.nutanix.com/ko/trust/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Salesforce 2023년 10월 16일"
+   },
+   {
     "vendor": "openai",
     "source": "list",
     "url": "https://openai.com/policies/sub-processor-list/",
@@ -18096,6 +19270,13 @@
     "url": "https://panther.com/subprocessors",
     "checked": "2026-12-21",
     "says": "Salesforce Customer Relationship Management"
+   },
+   {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Salesforce - Customer relationship management"
    },
    {
     "vendor": "parallels",
@@ -18159,6 +19340,13 @@
     "url": "https://www.salesloft.com/legal/clari-subprocessors",
     "checked": "2026-12-21",
     "says": "Service provider"
+   },
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "CRM Software / Customer Support"
    },
    {
     "vendor": "shortcut",
@@ -18381,6 +19569,13 @@
     "says": "Segment (Twilio, Inc.) Customer Data Platform United States"
    },
    {
+    "vendor": "automox",
+    "source": "list",
+    "url": "https://www.automox.com/legal/authorized-subprocessors",
+    "checked": "2026-12-29",
+    "says": "Provider of cloud-based application analytics service"
+   },
+   {
     "vendor": "buildkite",
     "source": "list",
     "url": "https://buildkite.com/about/legal/subprocessors/",
@@ -18465,6 +19660,13 @@
     "says": "Segment Product Analytics"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Segment - Customer data platform"
+   },
+   {
     "vendor": "replit",
     "source": "list",
     "url": "https://replit.com/subprocessors",
@@ -18521,6 +19723,13 @@
     "says": "Customer data aggregation platform"
    },
    {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Analytics"
+   },
+   {
     "vendor": "yousign",
     "source": "list",
     "url": "https://youtrust.com/subprocessors",
@@ -18533,6 +19742,15 @@
     "url": "https://www.zoominfo.com/legal/subprocessors",
     "checked": "2026-12-21",
     "says": "Customer data platform and analytics"
+   }
+  ],
+  "seismic": [
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Sales Enablement Platform"
    }
   ],
   "sentry": [
@@ -18556,6 +19774,20 @@
     "url": "https://trust.aptible.com/",
     "checked": "2026-12-21",
     "says": "Sentry United States"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Error Logging"
+   },
+   {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Error and performance monitoring"
    },
    {
     "vendor": "blacksmith",
@@ -18691,6 +19923,13 @@
     "says": "Sentry Engineering Sentry privacy policy: https://sentry.io/privacy/ (opens in new tab) US"
    },
    {
+    "vendor": "emailoctopus",
+    "source": "list",
+    "url": "https://emailoctopus.com/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Sentry (Functional Software, Inc.) Error monitoring. Error reports can include Protected Data shown in the app when an error happens United States and European Union UK-US Data Bridge, supported by the UK Addendum"
+   },
+   {
     "vendor": "expo",
     "source": "list",
     "url": "https://expo.dev/privacy/subprocessors",
@@ -18752,6 +19991,13 @@
     "url": "https://www.gorgias.com/legal/list-of-data-subprocessors",
     "checked": "2026-12-21",
     "says": "Application error logging"
+   },
+   {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Error monitoring"
    },
    {
     "vendor": "hasura",
@@ -18878,6 +20124,20 @@
     "url": "https://panther.com/subprocessors",
     "checked": "2026-12-21",
     "says": "Sentry Application Error Tracking"
+   },
+   {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Sentry - Error monitoring"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Error Monitoring"
    },
    {
     "vendor": "plivo",
@@ -19113,6 +20373,15 @@
     "says": "Web search for agentic features"
    }
   ],
+  "shippo": [
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Address Validation and Carrier Label Purchasing"
+   }
+  ],
   "shopify": [
    {
     "vendor": "okendo",
@@ -19243,11 +20512,25 @@
   ],
   "slack": [
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Communication Software"
+   },
+   {
     "vendor": "aiven",
     "source": "list",
     "url": "https://aiven.io/subprocessors",
     "checked": "2026-12-21",
     "says": "Internal operational messaging"
+   },
+   {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Slack Technologies Limited No 549300VIZRB02KN4IJ45 Slack Technologies Limited, Salesforce Tower, 60 R801, North Dock, Dublin, Ireland USA Internal communication tool for Support General DPA US DPA List"
    },
    {
     "vendor": "amp",
@@ -19276,6 +20559,13 @@
     "url": "https://www.arkoselabs.com/sub-processors",
     "checked": "2026-12-21",
     "says": "Communications and Collaboration Platform"
+   },
+   {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Shared support channels and community workspace"
    },
    {
     "vendor": "bitwarden",
@@ -19523,6 +20813,13 @@
     "says": "Slack San Francisco, CA Communication and collaboration Core Service"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Slack Sales and customer support"
+   },
+   {
     "vendor": "mixmax",
     "source": "list",
     "url": "https://www.mixmax.com/legal/subprocessors",
@@ -19565,6 +20862,13 @@
     "says": "Communication & Collaboration"
    },
    {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Slack US Internal team communications SOC 2 Type II, ISO 27001"
+   },
+   {
     "vendor": "orb",
     "source": "list",
     "url": "https://www.withorb.com/terms/subprocessors",
@@ -19593,11 +20897,25 @@
     "says": "Slack Chat and Customer Support"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Slack - Communication platform"
+   },
+   {
     "vendor": "picsart",
     "source": "list",
     "url": "https://picsart.com/api-platform/trust/subprocessors",
     "checked": "2026-12-22",
     "says": "Communication platform as a service"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Internal Communications"
    },
    {
     "vendor": "plivo",
@@ -19663,11 +20981,25 @@
     "says": "Stytch by Twilio"
    },
    {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Communication Software"
+   },
+   {
     "vendor": "shortcut",
     "source": "list",
     "url": "https://www.shortcut.com/gdpr-subprocessors/",
     "checked": "2026-12-21",
     "says": "Slack Shortcut, Korey Internal Communication United States of America"
+   },
+   {
+    "vendor": "slido",
+    "source": "list",
+    "url": "https://www.slido.com/terms#service-providers",
+    "checked": "2026-12-29",
+    "says": "Purpose Internal communications"
    },
    {
     "vendor": "snyk",
@@ -19915,6 +21247,13 @@
     "url": "https://www.bigeye.com/subprocessors",
     "checked": "2026-12-22",
     "says": "Data warehousing & analytics"
+   },
+   {
+    "vendor": "bigpanda",
+    "source": "list",
+    "url": "https://www.bigpanda.io/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Cloud Service Provider: Used to deliver secure and scalable data analytics capabilities, enabling BigPanda to process, store, and analyze large volumes of operational and performance data."
    },
    {
     "vendor": "blackboard",
@@ -20218,6 +21557,13 @@
     "says": "Data Analysis"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Snowflake Data storage / reporting"
+   },
+   {
     "vendor": "mixmax",
     "source": "list",
     "url": "https://www.mixmax.com/legal/subprocessors",
@@ -20258,6 +21604,13 @@
     "url": "https://newrelic.com/sub-processors",
     "checked": "2026-12-21",
     "says": "Data warehouse services"
+   },
+   {
+    "vendor": "nutanix",
+    "source": "list",
+    "url": "https://www.nutanix.com/ko/trust/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Snowflake 2023년 10월 16일"
    },
    {
     "vendor": "openai",
@@ -20342,6 +21695,13 @@
     "url": "https://docs.rootly.com/configuration/subprocessors",
     "checked": "2026-12-21",
     "says": "Data warehouse for aggregated product usage and account health analytics"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Cloud data warehousing for structured analytics. Aggregates data from various sources, enabling advanced querying and reporting."
    },
    {
     "vendor": "salesloft",
@@ -20470,6 +21830,13 @@
     "says": "Snowflake Inc. Data warehouse"
    },
    {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Data warehouse"
+   },
+   {
     "vendor": "xero",
     "source": "list",
     "url": "https://www.xero.com/au/legal/xero-subprocessors/",
@@ -20530,6 +21897,13 @@
     "says": "SparkPost Engineering SparkPost privacy policy: https://support.sparkpost.com/docs/user-guide/data-privacy (opens in new tab) US"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "SparkPost Email distribution"
+   },
+   {
     "vendor": "standuply",
     "source": "list",
     "url": "https://standuply.com/security-subprocessors",
@@ -20567,6 +21941,15 @@
     "url": "https://telnyx.com/legal/subprocessors",
     "checked": "2026-12-21",
     "says": "Speech-to-text for enabled Voice AI features, deployed in containers on Telnyx infrastructure and via Speechmatics' API where used. Call audio and transcripts may contain personal data; Speechmatics personnel may have incidental access for support and diagnostics."
+   }
+  ],
+  "splashtop": [
+   {
+    "vendor": "automox",
+    "source": "list",
+    "url": "https://www.automox.com/legal/authorized-subprocessors",
+    "checked": "2026-12-29",
+    "says": "Provider of remote support features"
    }
   ],
   "sproutsocial": [
@@ -20649,6 +22032,13 @@
   ],
   "stripe": [
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Payment Processing Service"
+   },
+   {
     "vendor": "aiven",
     "source": "list",
     "url": "https://aiven.io/subprocessors",
@@ -20661,6 +22051,13 @@
     "url": "https://trust.aptible.com/",
     "checked": "2026-12-21",
     "says": "Stripe United States"
+   },
+   {
+    "vendor": "beam",
+    "source": "list",
+    "url": "https://docs.beam.cloud/v2/security/subprocessor-list",
+    "checked": "2026-12-29",
+    "says": "Payment processing and invoicing"
    },
    {
     "vendor": "bitwarden",
@@ -21013,6 +22410,13 @@
     "says": "Stripe"
    },
    {
+    "vendor": "mezmo",
+    "source": "list",
+    "url": "https://www.mezmo.com/sub-processor",
+    "checked": "2026-12-29",
+    "says": "Stripe Billing"
+   },
+   {
     "vendor": "mongodb",
     "source": "list",
     "url": "https://www.mongodb.com/products/platform/trust/subprocessors",
@@ -21062,6 +22466,13 @@
     "says": "Payment Processor"
    },
    {
+    "vendor": "ohdear",
+    "source": "list",
+    "url": "https://ohdear.app/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Stripe US/EU Processing payments (we never see your card details) PCI DSS, SOC 2"
+   },
+   {
     "vendor": "orb",
     "source": "list",
     "url": "https://www.withorb.com/terms/subprocessors",
@@ -21074,6 +22485,20 @@
     "url": "https://otter.ai/subprocessors",
     "checked": "2026-12-21",
     "says": "Cloud-based Payment Processing"
+   },
+   {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Stripe - Payment processor"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Payment Processing"
    },
    {
     "vendor": "plivo",
@@ -21151,6 +22576,13 @@
     "url": "https://serpapi.com/legal#privacy-policy-section-4",
     "checked": "2026-12-21",
     "says": "Stripe, Inc. : subscription payments"
+   },
+   {
+    "vendor": "shipbob",
+    "source": "list",
+    "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+    "checked": "2026-12-29",
+    "says": "Payment Processing"
    },
    {
     "vendor": "shortcut",
@@ -21291,6 +22723,13 @@
     "url": "https://www.workable.com/subprocessors",
     "checked": "2026-12-21",
     "says": "Payment processing services for self-service customers."
+   },
+   {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Billing"
    },
    {
     "vendor": "xai",
@@ -21570,6 +23009,13 @@
     "url": "https://grafana.com/legal/list-of-subprocessors/",
     "checked": "2026-12-21",
     "says": "Optional: AI feature"
+   },
+   {
+    "vendor": "writer",
+    "source": "list",
+    "url": "https://writer.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Web Search"
    }
   ],
   "taxjar": [
@@ -21829,6 +23275,13 @@
     "url": "https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors",
     "checked": "2026-12-21",
     "says": "Security management"
+   },
+   {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Alerting automation for a specific customer solution."
    }
   ],
   "tink": [
@@ -22019,11 +23472,25 @@
     "says": "Customer Communications (SMS and Email)"
    },
    {
+    "vendor": "akeyless",
+    "source": "list",
+    "url": "https://www.akeyless.io/list-of-sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Twilio Inc. No 5493004W8TRGD63APX93 375 Beale Street, Suite 300, San Francisco, CA, 94105, U.S.A. USA Cloud communication platform DPA List"
+   },
+   {
     "vendor": "aptible",
     "source": "list",
     "url": "https://trust.aptible.com/",
     "checked": "2026-12-21",
     "says": "Twilio United States"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Email transactions"
    },
    {
     "vendor": "atlassian",
@@ -22250,6 +23717,13 @@
     "says": "Customer Communication"
    },
    {
+    "vendor": "emailoctopus",
+    "source": "list",
+    "url": "https://emailoctopus.com/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Twilio Ireland Limited Email delivery (used for a small share of sending) Sending and contracting infrastructure in the European Union UK adequacy regulations (EEA); IDTA / UK Addendum"
+   },
+   {
     "vendor": "expo",
     "source": "list",
     "url": "https://expo.dev/privacy/subprocessors",
@@ -22318,6 +23792,13 @@
     "url": "https://grafana.com/legal/list-of-subprocessors/",
     "checked": "2026-12-21",
     "says": "Email, Alerting for SaaS"
+   },
+   {
+    "vendor": "growthbook",
+    "source": "list",
+    "url": "https://www.growthbook.io/legal/subprocessors",
+    "checked": "2026-12-29",
+    "says": "Communications technology provider"
    },
    {
     "vendor": "hackerone",
@@ -22607,6 +24088,13 @@
     "says": "In-app calling and SMS for on-call paging and live call routing"
    },
    {
+    "vendor": "sailpoint",
+    "source": "list",
+    "url": "https://www.sailpoint.com/legal/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Two-factor authentication communication via mobile device provider for the SaaS Services if Customer elects to enable this feature. Supports product-related communications, including onboarding account setup, password reset, account security notifications, or other notices related to the product functions."
+   },
+   {
     "vendor": "salesloft",
     "source": "list",
     "url": "https://www.salesloft.com/legal/clari-subprocessors",
@@ -22626,6 +24114,13 @@
     "url": "https://sentry.io/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Email delivery services"
+   },
+   {
+    "vendor": "slido",
+    "source": "list",
+    "url": "https://www.slido.com/terms#service-providers",
+    "checked": "2026-12-29",
+    "says": "Purpose Call Service"
    },
    {
     "vendor": "smartrecruiters",
@@ -23016,6 +24511,13 @@
     "url": "https://plausible.io/dpa",
     "checked": "2026-12-21",
     "says": "Our main servers are powered by renewable energy in Falkenstein, Germany (Hetzner), and UpCloud in Finland provides database hosting and storage of data exports."
+   },
+   {
+    "vendor": "ploi",
+    "source": "prose",
+    "url": "https://ploi.io/about",
+    "checked": "2026-12-29",
+    "says": "That being said, we are supported by many big companies like UpCloud, DigitalOcean, Hetzner and many customers can verify Ploi is a great tool to manage your servers & sites with."
    }
   ],
   "uploadcare": [
@@ -23255,6 +24757,13 @@
     "url": "https://www.nylas.com/security/subprocessors/",
     "checked": "2026-12-21",
     "says": "Hosting Provider"
+   },
+   {
+    "vendor": "plane",
+    "source": "list",
+    "url": "https://plane.so/legals/sub-processors",
+    "checked": "2026-12-29",
+    "says": "Application Hosting"
    },
    {
     "vendor": "polar",
@@ -23571,6 +25080,13 @@
     "says": "Security vulnerability management and detection"
    },
    {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Enhancement of internal cloud native threat detection, vulnerability analysis, and risk prioritization"
+   },
+   {
     "vendor": "arkoselabs",
     "source": "list",
     "url": "https://www.arkoselabs.com/sub-processors",
@@ -23673,6 +25189,13 @@
     "says": "Premium Support services"
    },
    {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Integration and Workflow Automation"
+   },
+   {
     "vendor": "auvik",
     "source": "list",
     "url": "https://www.auvik.com/sub-processors/",
@@ -23769,6 +25292,13 @@
     "url": "https://www.smartrecruiters.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "If requested during implementation, the Cloud connector used to host and maintain any custom integrations between Customer’s system and SmartRecruiters platform."
+   },
+   {
+    "vendor": "tealium",
+    "source": "list",
+    "url": "https://tealium.com/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Data Connect: SaaS to SaaS integration between Tealium’s CDP and Customer’s use of Workato for the Data Connect Services."
    },
    {
     "vendor": "yotpo",
@@ -23995,6 +25525,13 @@
     "url": "https://otter.ai/subprocessors",
     "checked": "2026-12-21",
     "says": "Directory sync for enterprise login workflow."
+   },
+   {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "WorkOS - SSO provider (customer optional)"
    },
    {
     "vendor": "prefect",
@@ -24294,6 +25831,13 @@
   ],
   "zendesk": [
    {
+    "vendor": "addigy",
+    "source": "list",
+    "url": "https://addigy.com/legal/subprocessors/",
+    "checked": "2026-12-29",
+    "says": "Support Ticket System"
+   },
+   {
     "vendor": "aircall",
     "source": "list",
     "url": "https://aircall.io/subprocessorlist/",
@@ -24327,6 +25871,13 @@
     "url": "https://www.appsflyer.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Zendesk Support service (ticketing system) EU/USA"
+   },
+   {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Product ticketing system"
    },
    {
     "vendor": "arkoselabs",
@@ -24786,6 +26337,13 @@
     "says": "Zoom United States"
    },
    {
+    "vendor": "arcticwolf",
+    "source": "list",
+    "url": "https://arcticwolf.com/terms/sub-processors/",
+    "checked": "2026-12-29",
+    "says": "Communication Platform"
+   },
+   {
     "vendor": "auvik",
     "source": "list",
     "url": "https://www.auvik.com/sub-processors/",
@@ -24891,6 +26449,13 @@
     "says": "Webinars"
    },
    {
+    "vendor": "parabola",
+    "source": "list",
+    "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+    "checked": "2026-12-29",
+    "says": "Zoom - Support recordings (customer optional)"
+   },
+   {
     "vendor": "prezi",
     "source": "list",
     "url": "https://prezi.com/legal/subprocessors/",
@@ -24903,6 +26468,13 @@
     "url": "https://www.rapid7.com/legal/subprocessors/",
     "checked": "2026-12-21",
     "says": "Zoom Video conferencing Names, titles, email addresses, phone numbers, IP addresses, and device information of employees, customers, prospects, and any individual who interacts with Rapid7 agents or employees via Zoom United States Cloud-based video conferencing platform that enables Rapid7 to hold meetings, webinars, and other online interactions. It offers features like video and audio"
+   },
+   {
+    "vendor": "slido",
+    "source": "list",
+    "url": "https://www.slido.com/terms#service-providers",
+    "checked": "2026-12-29",
+    "says": "Purpose Virtual meetings"
    },
    {
     "vendor": "sonarqubecloud",

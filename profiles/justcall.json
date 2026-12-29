@@ -1,0 +1,47 @@
+{
+ "id": "justcall",
+ "domain": "justcall.io",
+ "sources": [
+  {
+   "url": "https://justcall.io/",
+   "read": "2026-12-29",
+   "sha256": "d7c381be2c353e2cf496b4078ea35a3778334657de5258a7634e666c8e004f32",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "JustCall is the AI-powered phone and SMS platform built for sales and support teams. Automate calls, texts, and follow-ups with 100+ CRM & data integrations. Trusted by 6,000+ businesses. Try free.",
+  "quote": "JustCall is the AI-powered phone and SMS platform built for sales and support teams. Automate calls, texts, and follow-ups with 100+ CRM & data integrations. Trusted by 6,000+ businesses. Try free.",
+  "source": 0
+ },
+ "audience": {
+  "value": "JustCall is the AI-powered phone and SMS platform built for sales and support teams.",
+  "quote": "JustCall is the AI-powered phone and SMS platform built for sales and support teams.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://justcall.io/",
+   "https://justcall.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://justcall.io/",
+   "https://justcall.io/llms.txt",
+   "https://justcall.io/legal/",
+   "https://justcall.io/privacy-policy/",
+   "https://justcall.io/sitemap.xml",
+   "https://justcall.io/product-sitemap.xml",
+   "https://justcall.io/hub-sitemap.xml",
+   "https://justcall.io/blog-sitemap.xml",
+   "https://justcall.io/troubleshoot-sitemap.xml",
+   "https://justcall.io/tools-sitemap.xml",
+   "https://justcall.io/glossary-sitemap.xml",
+   "https://justcall.io/fr-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

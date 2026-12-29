@@ -1,0 +1,180 @@
+{
+ "id": "addigy",
+ "domain": "addigy.com",
+ "sources": [
+  {
+   "url": "https://addigy.com/",
+   "read": "2026-12-29",
+   "sha256": "8d898954e1fe6ceb716bf8215222c92a24a92948f8ad9700c4a918596b0ef782",
+   "how": "home"
+  },
+  {
+   "url": "https://addigy.com/legal/subprocessors/",
+   "read": "2026-12-29",
+   "sha256": "dba1f4fe6ae30e94d53bb5df0271cdb6fad49ae133eb99d9bd45dee38d08bc66",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Addigy is real-time Apple MDM for IT teams and MSPs. See every Mac, iPhone, and iPad live, fix issues as they happen, and stay compliant.",
+  "quote": "Addigy is real-time Apple MDM for IT teams and MSPs. See every Mac, iPhone, and iPad live, fix issues as they happen, and stay compliant.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Addigy is real-time Apple MDM for IT teams and MSPs.",
+  "quote": "Addigy is real-time Apple MDM for IT teams and MSPs.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://addigy.com/",
+   "https://addigy.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Atlassian",
+   "catalog": "atlassian",
+   "purpose": "JIRA and Status Page",
+   "location": "Sydney, Australia",
+   "from": "list",
+   "quote": "Atlassian Sydney, Australia JIRA and Status Page Jira is a proprietary issue tracking product developed by Atlassian that allows bug tracking and agile project management. JIRA does not store or contain personal data, but may have information from a bug report or support ticket.",
+   "source": 1
+  },
+  {
+   "name": "Zendesk",
+   "catalog": "zendesk",
+   "purpose": "Support Ticket System",
+   "location": "Sanfrancisco, California",
+   "from": "list",
+   "quote": "Zendesk Sanfrancisco, California Support Ticket System Account Holder Names, Phone Number, Email",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Infrastructure Services",
+   "location": "Menlo Park, California",
+   "from": "list",
+   "quote": "Google Cloud Platform Menlo Park, California Infrastructure Services IP, Device Name, Device Data",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "Sales CRM, Marketing Automation",
+   "location": "San Francisco, California",
+   "from": "list",
+   "quote": "Salesforce San Francisco, California Sales CRM, Marketing Automation Account Holder Names, Phone Number, Email. Salesforce provides sales automation mechanisms to help track and manage accounts. This is not directly related to personal data, but it is used to manage and track accounts and billing for auditing, tracking and sales purposes.",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Communication Software",
+   "location": "San Francisco, California",
+   "from": "list",
+   "quote": "Slack San Francisco, California Communication Software Account Holder Names, Phone Number, Email.",
+   "source": 1
+  },
+  {
+   "name": "SSL.com",
+   "purpose": "SSL Certificate Service",
+   "location": "Palo Alto, California",
+   "from": "list",
+   "quote": "SSL.com Palo Alto, California SSL Certificate Service SSL.com provides SSL Certificates for Addigy web domains.",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processing Service",
+   "location": "San Francisco, California",
+   "from": "list",
+   "quote": "Stripe San Francisco, California Payment Processing Service Account Holder Names, Phone Number, Email",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "WAF and Security Services",
+   "location": "San Francisco, California",
+   "from": "list",
+   "quote": "Cloudflare San Francisco, California WAF and Security Services This is provides Web Application Firewall, DNS Service, and Rate limiting feature.",
+   "source": 1
+  },
+  {
+   "name": "MongoDB Atlas",
+   "catalog": "mongodb",
+   "purpose": "Database Services",
+   "location": "New York, New York",
+   "from": "list",
+   "quote": "MongoDB Atlas New York, New York Database Services IP, Device Name, Device Data",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Infrastructure Services",
+   "location": "Seattle, Washington",
+   "from": "list",
+   "quote": "Amazon Web Services Seattle, Washington Infrastructure Services IP, Device Name, Device Data",
+   "source": 1
+  },
+  {
+   "name": "Auth0",
+   "catalog": "auth0",
+   "purpose": "Authentication Services",
+   "location": "Bellevue, Washington",
+   "from": "list",
+   "quote": "Auth0 Bellevue, Washington Authentication Services Email Address, Username, IP Address",
+   "source": 1
+  },
+  {
+   "name": "OwnBackup",
+   "purpose": "Backup Services",
+   "location": "Englewood Cliffs, New Jersey",
+   "from": "list",
+   "quote": "OwnBackup Englewood Cliffs, New Jersey Backup Services Account Holder Names, Phone Number, Email",
+   "source": 1
+  },
+  {
+   "name": "Hubspot, Inc.",
+   "catalog": "hubspot",
+   "purpose": "Marketing Automation",
+   "location": "Cambridge, Massachusetts",
+   "from": "list",
+   "quote": "Hubspot, Inc. Cambridge, Massachusetts Marketing Automation Account Holder Names, Phone Number, Email. Hubspot provides marketing automation mechanisms. This is not directly related to personal data, but it is used to manage and track contacts for marketing purposes.",
+   "source": 1
+  },
+  {
+   "name": "ChurnZero",
+   "purpose": "Customer Success Platform",
+   "location": "Washington, D.C.",
+   "from": "list",
+   "quote": "ChurnZero Washington, D.C. Customer Success Platform Account Holder Names, Phone Number, Email, and Usage Data.",
+   "source": 1
+  },
+  {
+   "name": "Upflow",
+   "purpose": "Accounts Receivable & Billing Automation",
+   "location": "New York, New York",
+   "from": "list",
+   "quote": "Upflow New York, New York Accounts Receivable & Billing Automation Account Holder Names, Phone Number, Email",
+   "source": 1
+  },
+  {
+   "name": "Sage Intacct",
+   "catalog": "sage",
+   "purpose": "Financial Management & Accounting",
+   "location": "San Jose, California",
+   "from": "list",
+   "quote": "Sage Intacct San Jose, California Financial Management & Accounting Account Holder Names, Phone Number, Email",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://addigy.com/legal/subprocessors/"
+ }
+}

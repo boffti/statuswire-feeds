@@ -1,0 +1,46 @@
+{
+ "id": "crusoe",
+ "domain": "crusoecloud.com",
+ "moved": "crusoe.ai",
+ "sources": [
+  {
+   "url": "https://www.crusoe.ai/",
+   "read": "2026-12-29",
+   "sha256": "bf103899656eb70b12e2c777ce1cd1af0d40336a73d8c109fae140f8ef6d4e80",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Crusoe provides next-gen AI infrastructure and cloud compute using an energy-first approach. Deploy AI workloads at scale with reliable performance and 24/7 support.",
+  "quote": "Crusoe provides next-gen AI infrastructure and cloud compute using an energy-first approach. Deploy AI workloads at scale with reliable performance and 24/7 support.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://crusoecloud.com/",
+   "https://www.crusoe.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://crusoecloud.com/",
+   "https://www.crusoe.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "js-only",
+  "tried": [
+   "https://crusoecloud.com/",
+   "https://www.crusoe.ai/llms.txt",
+   "https://legal.crusoe.ai/#website-privacy-notice",
+   "https://trust.crusoe.ai/subprocessors",
+   "https://trust.crusoe.ai/",
+   "https://www.crusoe.ai/about/company"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.crusoe.ai/"
+ }
+}

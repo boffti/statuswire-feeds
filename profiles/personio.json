@@ -1,0 +1,34 @@
+{
+ "id": "personio",
+ "domain": "personio.de",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://personio.de/",
+   "https://www.personio.de/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://personio.de/",
+   "https://www.personio.de/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://personio.de/",
+   "https://www.personio.de/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://personio.de/",
+   "https://www.personio.de/"
+  ]
+ },
+ "lists": {}
+}

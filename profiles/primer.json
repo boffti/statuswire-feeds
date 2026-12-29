@@ -1,0 +1,42 @@
+{
+ "id": "primer",
+ "domain": "primer.io",
+ "sources": [
+  {
+   "url": "https://primer.io/",
+   "read": "2026-12-29",
+   "sha256": "067e7cd713dde7517aa48ef46988fe07767766e3c151574fffd864128bc3a968",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Primer is the AI-powered unified payment infrastructure that keeps every transaction, provider and market moving together, with full visibility and control.",
+  "quote": "Primer is the AI-powered unified payment infrastructure that keeps every transaction, provider and market moving together, with full visibility and control.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://primer.io/",
+   "https://primer.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://primer.io/",
+   "https://primer.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://primer.io/",
+   "https://primer.io/llms.txt",
+   "https://primer.io/privacy",
+   "https://primer.io/about-us",
+   "https://primer.io/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

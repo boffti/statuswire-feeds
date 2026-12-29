@@ -1,0 +1,231 @@
+{
+ "id": "slido",
+ "domain": "slido.com",
+ "sources": [
+  {
+   "url": "https://www.slido.com/",
+   "read": "2026-12-29",
+   "sha256": "e8e632e3e552e9dc5ef9f4465feeb1bae684b5ea7d516ecae55b8076be7053e1",
+   "how": "home"
+  },
+  {
+   "url": "https://www.slido.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "885918acb9c9fe76f2ff938ac79c3990d7b97d85523d987e7dd93ae19719f704",
+   "how": "llms"
+  },
+  {
+   "url": "https://www.slido.com/terms#service-providers",
+   "read": "2026-12-29",
+   "sha256": "3bb3f28b633e794386a246b090d11f3604920b62c69e60bdb11ea090448e73d8",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Slido is an easy to use Q&A and polling platform. Increase engagement at your meetings, events, and conferences.",
+  "quote": "Slido is an easy to use Q&A and polling platform. Increase engagement at your meetings, events, and conferences.",
+  "source": 0
+ },
+ "audience": {
+  "value": "It helps hosts run live polls, audience Q&A, quizzes, word clouds, surveys, ideas, and engagement analytics, and it works standalone or inside tools such as PowerPoint, Google Slides, Webex, Microsoft Teams, and Zoom.",
+  "quote": "It helps hosts run live polls, audience Q&A, quizzes, word clouds, surveys, ideas, and engagement analytics, and it works standalone or inside tools such as PowerPoint, Google Slides, Webex, Microsoft Teams, and Zoom.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://slido.com/",
+   "https://www.slido.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Purpose Infrastructure as a service",
+   "location": "Location where personal data is hosted Ireland, Germany",
+   "from": "list",
+   "quote": "Vendor Amazon Web Services, Inc. Purpose Infrastructure as a service Personal data Contact data, Content data Location where personal data is hosted Ireland, Germany Data transfer safeguard Standard Contractual Clauses (\"SCC\") and EU-U.S. Data Privacy Framework (“DPF”)",
+   "source": 2
+  },
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Purpose Infrastructure as a service",
+   "location": "Location where personal data is hosted Ireland, Germany",
+   "from": "list",
+   "quote": "Vendor Amazon Web Services, Inc. Purpose Infrastructure as a service Personal data Contact data, Content data, Technical data, Purchase data Location where personal data is hosted Ireland, Germany Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Atlassian Pty Ltd",
+   "catalog": "atlassian",
+   "purpose": "Purpose Internal helpdesk and contract management",
+   "location": "Location where personal data is hosted AWS Data Centers (Australia, Germany, Ireland, USA)",
+   "from": "list",
+   "quote": "Vendor Atlassian Pty Ltd Purpose Internal helpdesk and contract management Personal data Contact data, Purchase data, Technical data Location where personal data is hosted AWS Data Centers (Australia, Germany, Ireland, USA) Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Bloomreach B.V. (historically EXPONEA, s.r.o.)",
+   "purpose": "Purpose User behaviour analytics",
+   "location": "Location where personal data is hosted Ireland, Germany",
+   "from": "list",
+   "quote": "Vendor Bloomreach B.V. (historically EXPONEA, s.r.o.) Purpose User behaviour analytics Personal data Contact data, Technical data, Purchase data Location where personal data is hosted Ireland, Germany Data transfer safeguard EU only",
+   "source": 2
+  },
+  {
+   "name": "CLA SLOVAKIA s. r. o.",
+   "purpose": "Purpose Accounting",
+   "location": "Location where personal data is hosted Slovakia",
+   "from": "list",
+   "quote": "Vendor CLA SLOVAKIA s. r. o. Purpose Accounting Personal data Contact data, Purchase data Location where personal data is hosted Slovakia Data transfer safeguard EU only",
+   "source": 2
+  },
+  {
+   "name": "Gainsight, Inc.",
+   "catalog": "gainsight",
+   "purpose": "Purpose Sales CRM",
+   "location": "Location where personal data is hosted AWS Data Centers (USA, Germany)",
+   "from": "list",
+   "quote": "Vendor Gainsight, Inc. Purpose Sales CRM Personal data Contact data, Purchase data Location where personal data is hosted AWS Data Centers (USA, Germany) Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Google Inc.",
+   "purpose": "Purpose Emails and Workspace",
+   "location": "Location where personal data is hosted Ireland, Netherlands, Finland, Belgium, Denmark, Germany",
+   "from": "list",
+   "quote": "Vendor Google Inc. Purpose Emails and Workspace Personal data Contact data, Purchase data Location where personal data is hosted Ireland, Netherlands, Finland, Belgium, Denmark, Germany Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Chameleon Intelligent Tech Inc.",
+   "catalog": "chameleon",
+   "purpose": "Purpose Digital Adoption Platform",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor Chameleon Intelligent Tech Inc. Purpose Digital Adoption Platform Personal data Purchase data, Technical data Location where personal data is hosted USA Data transfer safeguard SCC",
+   "source": 2
+  },
+  {
+   "name": "Microsoft Corporation",
+   "purpose": "Purpose Office use applications",
+   "location": "Location where personal data is hosted Austria, Finland, France, Ireland, Italy, Netherlands, Poland, Spain, Sweden",
+   "from": "list",
+   "quote": "Vendor Microsoft Corporation Purpose Office use applications Personal data Contact data, Purchase data Location where personal data is hosted Austria, Finland, France, Ireland, Italy, Netherlands, Poland, Spain, Sweden Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Oracle Corporation",
+   "purpose": "Purpose Accounting",
+   "location": "Location where personal data is hosted Germany",
+   "from": "list",
+   "quote": "Vendor Oracle Corporation Purpose Accounting Personal data Contact data, Purchase data Location where personal data is hosted Germany Data transfer safeguard EU only",
+   "source": 2
+  },
+  {
+   "name": "QualityUnit, LLC",
+   "purpose": "Purpose Ticketing System",
+   "location": "Location where personal data is hosted Slovakia",
+   "from": "list",
+   "quote": "Vendor QualityUnit, LLC Purpose Ticketing System Personal data Contact data, Purchase data Location where personal data is hosted Slovakia Data transfer safeguard EU only",
+   "source": 2
+  },
+  {
+   "name": "Slack Technologies, Inc.",
+   "catalog": "slack",
+   "purpose": "Purpose Internal communications",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor Slack Technologies, Inc. Purpose Internal communications Personal data Contact data, Purchase data Location where personal data is hosted USA Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "The Rocket Science Group, LLC",
+   "purpose": "Purpose Email Delivery Service",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor The Rocket Science Group, LLC Purpose Email Delivery Service Personal data Contact data Location where personal data is hosted USA Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "purpose": "Purpose Call Service",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor Twilio Inc. Purpose Call Service Personal data Contact data, Voice Location where personal data is hosted USA Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Twilio, Inc. (SendGrid)",
+   "catalog": "twilio",
+   "purpose": "Purpose Email Delivery Service",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor Twilio, Inc. (SendGrid) Purpose Email Delivery Service Personal data Contact data Location where personal data is hosted USA Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Zoom Video Communication, Inc.",
+   "catalog": "zoom",
+   "purpose": "Purpose Virtual meetings",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor Zoom Video Communication, Inc. Purpose Virtual meetings Personal data Contact data Location where personal data is hosted USA Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Condens Insights GmbH",
+   "purpose": "Purpose User research repository",
+   "location": "Location where personal data is hosted Germany",
+   "from": "list",
+   "quote": "Vendor Condens Insights GmbH Purpose User research repository Personal data Contact data, Video, Voice, Purchase data Location where personal data is hosted Germany Data transfer safeguard EU only",
+   "source": 2
+  },
+  {
+   "name": "DocuSign, Inc.",
+   "purpose": "Purpose Electronic Signatures",
+   "location": "Location where personal data is hosted USA and Third Countries",
+   "from": "list",
+   "quote": "Vendor DocuSign, Inc. Purpose Electronic Signatures Personal data Contact data, Purchase data Location where personal data is hosted USA and Third Countries Data transfer safeguard SCC",
+   "source": 2
+  },
+  {
+   "name": "G2.com, Inc",
+   "purpose": "Purpose Gathering reviews",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor G2.com, Inc Purpose Gathering reviews Personal data Contact data, Technical data Location where personal data is hosted USA Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Google LLC (YouTube)",
+   "purpose": "Purpose Social network",
+   "location": "Location where personal data is hosted USA, Chile, Ireland, Netherlands, Denmark, Finland, Belgium, Taiwan, Singapore",
+   "from": "list",
+   "quote": "Vendor Google LLC (YouTube) Purpose Social network Personal data Video, Voice Location where personal data is hosted USA, Chile, Ireland, Netherlands, Denmark, Finland, Belgium, Taiwan, Singapore Data transfer safeguard SCC and DPF",
+   "source": 2
+  },
+  {
+   "name": "Tremendous, LLC",
+   "purpose": "Purpose User research",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor Tremendous, LLC Purpose User research Personal data Contact data Location where personal data is hosted USA Data transfer safeguard SCC",
+   "source": 2
+  },
+  {
+   "name": "User Testing, Inc.",
+   "purpose": "Purpose User research platform",
+   "location": "Location where personal data is hosted USA",
+   "from": "list",
+   "quote": "Vendor User Testing, Inc. Purpose User research platform Personal data Contact data, Video, Voice, Purchase data, Demographic data Location where personal data is hosted USA Data transfer safeguard SCC and DPF",
+   "source": 2
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.slido.com/terms#service-providers"
+ }
+}

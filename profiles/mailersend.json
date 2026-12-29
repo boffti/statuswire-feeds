@@ -1,0 +1,46 @@
+{
+ "id": "mailersend",
+ "domain": "mailersend.com",
+ "sources": [
+  {
+   "url": "https://www.mailersend.com/",
+   "read": "2026-12-29",
+   "sha256": "4987433dd84530b0efc96397580b4ab0aaaef86b373273949b4027dd099514d0",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mailersend.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "000232e07a00ecff07b6afbc362f0c1b18e84b4067aa4a6478a91a023428d75a",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Send transactional emails, SMS and WhatsApp messages from your app with our email API or SMTP relay. Free plan with 500 emails/month. Set up in minutes.",
+  "quote": "Send transactional emails, SMS and WhatsApp messages from your app with our email API or SMTP relay. Free plan with 500 emails/month. Set up in minutes.",
+  "source": 0
+ },
+ "audience": {
+  "value": "MailerSend is a transactional messaging API for developers working with SaaS products, non-software businesses running operational emails, vertical SaaS platforms sending on behalf of their users, and agencies and MSPs running email for their clients.",
+  "quote": "MailerSend is a transactional messaging API for developers working with SaaS products, non-software businesses running operational emails, vertical SaaS platforms sending on behalf of their users, and agencies and MSPs running email for their clients.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mailersend.com/",
+   "https://www.mailersend.com/llms.txt",
+   "https://www.mailersend.com/legal",
+   "https://www.mailersend.com/legal/privacy-policy",
+   "https://www.mailersend.com/templates/drag-and-drop-editor/dd-tags/security",
+   "https://www.mailersend.com/about-us",
+   "https://www.mailersend.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

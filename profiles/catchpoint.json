@@ -1,0 +1,44 @@
+{
+ "id": "catchpoint",
+ "domain": "catchpoint.com",
+ "sources": [
+  {
+   "url": "https://www.catchpoint.com/",
+   "read": "2026-12-29",
+   "sha256": "4cda1cd372a012482db77692201758027c50731fd591763a552fc6f0eb0c4452",
+   "how": "home"
+  },
+  {
+   "url": "https://www.catchpoint.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "d0ac8e32fce725d5e0e007e6db089945510e57f25ae6828819e99c9e7f9832d8",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Catchpoint is now part of LogicMonitor. Discover how our combined capabilities help businesses monitor internet performance, availability, and digital experiences.",
+  "quote": "Catchpoint is now part of LogicMonitor. Discover how our combined capabilities help businesses monitor internet performance, availability, and digital experiences.",
+  "source": 0
+ },
+ "audience": {
+  "value": "By monitoring every layer of the Internet from the end-user perspective, Catchpoint helps organizations achieve Internet Resilience and deliver fast, reliable digital experiences.",
+  "quote": "By monitoring every layer of the Internet from the end-user perspective, Catchpoint helps organizations achieve Internet Resilience and deliver fast, reliable digital experiences.",
+  "source": 1
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://catchpoint.com/",
+   "https://www.catchpoint.com/llms.txt",
+   "https://www.catchpoint.com/legal/trust#privacy-policy",
+   "https://www.catchpoint.com/legal/trust",
+   "https://www.catchpoint.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

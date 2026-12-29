@@ -1,0 +1,34 @@
+{
+ "id": "sentinelone",
+ "domain": "sentinelone.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://sentinelone.com/",
+   "https://www.sentinelone.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://sentinelone.com/",
+   "https://www.sentinelone.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://sentinelone.com/",
+   "https://www.sentinelone.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://sentinelone.com/",
+   "https://www.sentinelone.com/"
+  ]
+ },
+ "lists": {}
+}

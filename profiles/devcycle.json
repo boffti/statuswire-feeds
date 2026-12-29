@@ -1,0 +1,50 @@
+{
+ "id": "devcycle",
+ "domain": "devcycle.com",
+ "sources": [
+  {
+   "url": "https://devcycle.com/",
+   "read": "2026-12-29",
+   "sha256": "786d025735479a3811aca3da1106b242c5537a2df63656642e4628a4a6af6428",
+   "how": "home"
+  },
+  {
+   "url": "https://devcycle.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "5c649000d3b32fc5ae2b17022d48e5c563cdec59fcb04c0876c0ea9bc005079b",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "DevCycle is the first and only OpenFeature-native feature flag management platform. Built by OpenFeature governance board members. Deploy faster, reduce risk, and avoid vendor lock-in with the best OpenFeature provider.",
+  "quote": "DevCycle is the first and only OpenFeature-native feature flag management platform. Built by OpenFeature governance board members. Deploy faster, reduce risk, and avoid vendor lock-in with the best OpenFeature provider.",
+  "source": 0
+ },
+ "audience": {
+  "value": "The leading choice for teams adopting the CNCF OpenFeature standard.",
+  "quote": "The leading choice for teams adopting the CNCF OpenFeature standard.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperTool",
+  "quote": "DeveloperTool",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://devcycle.com/",
+   "https://devcycle.com/llms.txt",
+   "https://devcycle.com/security",
+   "https://devcycle.com/company/about-us",
+   "https://www.devcycle.com/sitemap.xml",
+   "https://blog.devcycle.com/sitemap.xml",
+   "https://www.devcycle.com/sitemap-0.xml",
+   "https://blog.devcycle.com/sitemap-pages.xml",
+   "https://blog.devcycle.com/sitemap-posts.xml",
+   "https://blog.devcycle.com/sitemap-authors.xml",
+   "https://blog.devcycle.com/sitemap-tags.xml"
+  ]
+ },
+ "lists": {}
+}

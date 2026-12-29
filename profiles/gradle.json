@@ -1,0 +1,43 @@
+{
+ "id": "gradle",
+ "domain": "gradle.com",
+ "moved": "develocity.ai",
+ "sources": [
+  {
+   "url": "https://develocity.ai/",
+   "read": "2026-12-29",
+   "sha256": "47989cade7a2ab03cc95b27bdc322f5a645816ced6d5b09a7168f9a5680a4156",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Develocity encodes a decade of build and test expertise into a context engineering layer, with agents and engines that govern and accelerate software delivery.",
+  "quote": "Develocity encodes a decade of build and test expertise into a context engineering layer, with agents and engines that govern and accelerate software delivery.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gradle.com/",
+   "https://develocity.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gradle.com/",
+   "https://develocity.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://gradle.com/",
+   "https://develocity.ai/llms.txt",
+   "https://develocity.ai/legal/privacy/",
+   "https://develocity.ai/about-us/",
+   "https://develocity.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

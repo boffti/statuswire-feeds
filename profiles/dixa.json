@@ -1,0 +1,34 @@
+{
+ "id": "dixa",
+ "domain": "dixa.io",
+ "sources": [],
+ "does": {
+  "unknown": "error",
+  "tried": [
+   "https://dixa.io/",
+   "https://www.dixa.io/"
+  ]
+ },
+ "audience": {
+  "unknown": "error",
+  "tried": [
+   "https://dixa.io/",
+   "https://www.dixa.io/"
+  ]
+ },
+ "kind": {
+  "unknown": "error",
+  "tried": [
+   "https://dixa.io/",
+   "https://www.dixa.io/"
+  ]
+ },
+ "providers": {
+  "unknown": "error",
+  "tried": [
+   "https://dixa.io/",
+   "https://www.dixa.io/"
+  ]
+ },
+ "lists": {}
+}

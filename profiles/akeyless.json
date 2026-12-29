@@ -1,0 +1,163 @@
+{
+ "id": "akeyless",
+ "domain": "akeyless.io",
+ "sources": [
+  {
+   "url": "https://www.akeyless.io/",
+   "read": "2026-12-29",
+   "sha256": "1c04de1665f2bac4d2d39794b2a1d15e77484456439e1624d00a38a289b5667b",
+   "how": "home"
+  },
+  {
+   "url": "https://www.akeyless.io/list-of-sub-processors/",
+   "read": "2026-12-29",
+   "sha256": "9f903db5c3c2bf5217dbb63223ec16aa2a6c61b75bbd245f5953f014cb614656",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Akeyless secures machines, AI agents, and humans through one cloud-native platform built on zero-knowledge cryptography.",
+  "quote": "Akeyless secures machines, AI agents, and humans through one cloud-native platform built on zero-knowledge cryptography.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://akeyless.io/",
+   "https://www.akeyless.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://akeyless.io/",
+   "https://www.akeyless.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Google LLC, (Google Cloud, Google Work Space, Vertex API, Gemini).",
+   "catalog": "gcp",
+   "from": "list",
+   "quote": "Google LLC, (Google Cloud, Google Work Space, Vertex API, Gemini). Yes (GCP and Vertex) 7ZW8QJWVPR4P1J1KQY45 1600 Amphitheatre Parkway Mountain View CA 94043, USA United States and Europe Hosting Gemini LLM DPA List",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Azure)",
+   "catalog": "azure",
+   "from": "list",
+   "quote": "Microsoft Corporation (Azure) Yes INR2EJN1ERAN0W5ZP974 One Microsoft Way, Redmond, WA 98052, USA USA and Europe Hosting DPA (offline version) List",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (Visual Code)",
+   "from": "list",
+   "quote": "Microsoft Corporation (Visual Code) No INR2EJN1ERAN0W5ZP974 One Microsoft Way, Redmond, WA 98052, USA USA and Europe Debug, build code, development",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Corporation (OpenAI)",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "Microsoft Corporation (OpenAI) Yes INR2EJN1ERAN0W5ZP974 One Microsoft Way, Redmond, WA 98052, USA USA and Europe AI responses, insights, summaries. DPA List",
+   "source": 1
+  },
+  {
+   "name": "Atlassian Pty Ltd.",
+   "catalog": "atlassian",
+   "from": "list",
+   "quote": "Atlassian Pty Ltd. No 5493005ANNO41NYIM267 Level 6, 341 George Street, Sydney, NSW 2000, Australia United States and Europe Project management DPA List",
+   "source": 1
+  },
+  {
+   "name": "Anysphere, Inc. (dba “Cursor”)",
+   "from": "list",
+   "quote": "Anysphere, Inc. (dba “Cursor”) No NA 2261 Market Street STE 86466, San Francisco, CA 94114 United States Software development and licensing (AI Coding generation tool). DPA List",
+   "source": 1
+  },
+  {
+   "name": "Anthropic AI (Claude Code)",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic AI (Claude Code) No SPQZL8XDKGK7 548 Market Street, PMB 90375, San Francisco, CA 94104 USA Software development and licensing (AI Coding generation tool). DPA List",
+   "source": 1
+  },
+  {
+   "name": "Slack Technologies Limited",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Technologies Limited No 549300VIZRB02KN4IJ45 Slack Technologies Limited, Salesforce Tower, 60 R801, North Dock, Dublin, Ireland USA Internal communication tool for Support General DPA US DPA List",
+   "source": 1
+  },
+  {
+   "name": "OKTA Inc.",
+   "from": "list",
+   "quote": "OKTA Inc. No 549300N8J06I8MRHU620 3500 S DUPONT HWY, DOVER, 19901, United States of America USA Identity and access management (IAM) DPA List",
+   "source": 1
+  },
+  {
+   "name": "JFROG LTD",
+   "from": "list",
+   "quote": "JFROG LTD No 514130491 8187, 3 Hamachshev Street, Netanya, 4250465 Israel Israel and USA Security Management Services DPA List",
+   "source": 1
+  },
+  {
+   "name": "HUBSPOT & CO LTD",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "HUBSPOT & CO LTD No INR2EJN1ERAN0W5ZP974 United States of America, Delaware, RA000602 USA Provision of data DPA List",
+   "source": 1
+  },
+  {
+   "name": "Splunk LLC",
+   "from": "list",
+   "quote": "Splunk LLC Yes 549300XGDSGBP6UEI867 3098 Olsen Drive, San Jose, California 95128 USA Logging and Monitoring DPA List",
+   "source": 1
+  },
+  {
+   "name": "DataDog Inc.",
+   "catalog": "datadog",
+   "from": "list",
+   "quote": "DataDog Inc. No 549300F6JNO0KRPO1K63 620 8th Ave., 45th Fl., New York, NY 10018 USA Monitoring services DPA List",
+   "source": 1
+  },
+  {
+   "name": "GitHub Inc.",
+   "catalog": "github",
+   "from": "list",
+   "quote": "GitHub Inc. No 6354003LMZZAKOPXLX69 88 Colin P Kelly Jr St, San Francisco, CA 94107 USA Code hosting and software updates DPA List",
+   "source": 1
+  },
+  {
+   "name": "Pylon Labs, Inc.",
+   "catalog": "pylon",
+   "from": "list",
+   "quote": "Pylon Labs, Inc. No 5360508 188 KING STREETUNIT 502SAN FRANCISCO CA 94107 USA Customer Support ticketing DPA List",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services LLC",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services LLC Yes 549300B1UIM93TXPOD04 1200 12th Avenue South, Suite 1200, Seattle, WA 98144, USA USA and Europe Hosting DPA List",
+   "source": 1
+  },
+  {
+   "name": "Twilio Inc.",
+   "catalog": "twilio",
+   "from": "list",
+   "quote": "Twilio Inc. No 5493004W8TRGD63APX93 375 Beale Street, Suite 300, San Francisco, CA, 94105, U.S.A. USA Cloud communication platform DPA List",
+   "source": 1
+  },
+  {
+   "name": "Priority Software Ltd.",
+   "from": "list",
+   "quote": "Priority Software Ltd. No 511124109 2 Amal Street, Rosh Haayin 4809202, Israel Israel Enterprise Resource Planning Offline DPA",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://www.akeyless.io/trust-center/",
+  "subprocessors": "https://www.akeyless.io/list-of-sub-processors/"
+ }
+}

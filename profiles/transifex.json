@@ -1,0 +1,44 @@
+{
+ "id": "transifex",
+ "domain": "transifex.com",
+ "moved": "xtm.ai",
+ "sources": [
+  {
+   "url": "https://xtm.ai/transifex",
+   "read": "2026-12-29",
+   "sha256": "d88bab3d354a30bcb1f2a4242f85cb5f0c0f1cb20aaaf057be2165f1fda33d03",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "XTM Transifex is XTM’s AI-powered TMS for continuous software and website localization: repository sync, AI translation scored with TQI, live previews and over-the-air delivery.",
+  "quote": "XTM Transifex is XTM’s AI-powered TMS for continuous software and website localization: repository sync, AI translation scored with TQI, live previews and over-the-air delivery.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://transifex.com/",
+   "https://xtm.ai/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://transifex.com/",
+   "https://xtm.ai/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://transifex.com/",
+   "https://xtm.ai/llms.txt",
+   "https://xtm.ai/legal",
+   "https://xtm.ai/legal/privacy-policy",
+   "https://xtm.ai/about",
+   "https://xtm.ai/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

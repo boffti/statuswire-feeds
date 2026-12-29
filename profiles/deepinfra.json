@@ -1,0 +1,45 @@
+{
+ "id": "deepinfra",
+ "domain": "deepinfra.com",
+ "sources": [
+  {
+   "url": "https://deepinfra.com/",
+   "read": "2026-12-29",
+   "sha256": "bbae7714d8bf96b4203438f7d1c7515ad74294994c6ad24d6337e0e86039d38f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "DeepInfra offers cost-effective, scalable, easy-to-deploy, and production-ready machine-learning models and infrastructures for deep-learning models.",
+  "quote": "DeepInfra offers cost-effective, scalable, easy-to-deploy, and production-ready machine-learning models and infrastructures for deep-learning models.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepinfra.com/",
+   "https://deepinfra.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepinfra.com/",
+   "https://deepinfra.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://deepinfra.com/",
+   "https://deepinfra.com/llms.txt",
+   "https://deepinfra.com/privacy",
+   "https://trust.deepinfra.com/",
+   "https://deepinfra.com/about",
+   "https://deepinfra.com/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.deepinfra.com/"
+ }
+}

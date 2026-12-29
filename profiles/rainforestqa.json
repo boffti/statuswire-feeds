@@ -1,0 +1,65 @@
+{
+ "id": "rainforestqa",
+ "domain": "rainforestqa.com",
+ "sources": [
+  {
+   "url": "https://www.rainforestqa.com/",
+   "read": "2026-12-29",
+   "sha256": "501c295ef22f878cf2cda3e5ce434c0889ce55ceaa3bb91955d538ac52a7157d",
+   "how": "home"
+  },
+  {
+   "url": "https://www.rainforestqa.com/privacy",
+   "read": "2026-12-29",
+   "sha256": "b124caa7c9e629bc981fafbd3042f3e6c0cedb71a5d86bf2b8a171a545ece792",
+   "how": "link"
+  },
+  {
+   "url": "https://www.rainforestqa.com/security",
+   "read": "2026-12-29",
+   "sha256": "c9251a6e16634c5a08c193a9403a1f631bd825e5dfb85d8b02aa2aa7c60c8973",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Automate e2e tests without the time-consuming drudgery of test maintenance. Now with self-healing AI. Learn more about our QA platform today.",
+  "quote": "Automate e2e tests without the time-consuming drudgery of test maintenance. Now with self-healing AI. Learn more about our QA platform today.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://rainforestqa.com/",
+   "https://www.rainforestqa.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "from": "prose",
+   "quote": "Store data – We store data on servers hosted by Google Cloud Platform (“GCP”) and Amazon Web Services (“AWS”) in the United States.",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "prose",
+   "quote": "Store data – We store data on servers hosted by Google Cloud Platform (“GCP”) and Amazon Web Services (“AWS”) in the United States.",
+   "source": 1
+  },
+  {
+   "name": "Hetzner",
+   "catalog": "hetzner",
+   "from": "prose",
+   "quote": "Trusted infrastructure Our virtual machines run on servers provided by Hetzner Online GMbH ( Hetzner security measures ) and LeaseWeb ( LeaseWeb security measures ).",
+   "source": 2
+  }
+ ],
+ "lists": {}
+}

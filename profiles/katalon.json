@@ -1,0 +1,43 @@
+{
+ "id": "katalon",
+ "domain": "katalon.com",
+ "sources": [
+  {
+   "url": "https://katalon.com/",
+   "read": "2026-12-29",
+   "sha256": "3f350031203461773fd0fdda029083f7b4e3c98cc7aa18eed749d3b1457d8bcd",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Katalon True is the AI testing platform for QA teams. Manage and run manual, automated, and AI-generated tests for web, mobile, API, and desktop.",
+  "quote": "Katalon True is the AI testing platform for QA teams. Manage and run manual, automated, and AI-generated tests for web, mobile, API, and desktop.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://katalon.com/",
+   "https://katalon.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "unparsed",
+  "tried": [
+   "https://katalon.com/",
+   "https://katalon.com/llms.txt",
+   "https://trust.katalon.com/",
+   "https://trust.katalon.com/?cb=152640&itemName=infrastructure&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+   "https://katalon.com/security",
+   "https://katalon.com/about-us"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.katalon.com/"
+ }
+}

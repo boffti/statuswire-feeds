@@ -1,0 +1,53 @@
+{
+ "id": "tyk",
+ "domain": "tyk.io",
+ "sources": [
+  {
+   "url": "https://tyk.io/",
+   "read": "2026-12-29",
+   "sha256": "11f0b37e7b8ff4ab7ef6ef8bfc7cd8bb43541f697974196c4783c0b99c8957a7",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Our API Management platform is fast, scalable, modern. Including an open source API Gateway, Analytics, Dev Portal and Dashboard",
+  "quote": "Our API Management platform is fast, scalable, modern. Including an open source API Gateway, Analytics, Dev Portal and Dashboard",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tyk.io/",
+   "https://tyk.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tyk.io/",
+   "https://tyk.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://tyk.io/",
+   "https://tyk.io/llms.txt",
+   "https://tyk.io/privacy-policy/",
+   "https://tyk.io/about-us/",
+   "https://tyk.io/sitemap_index.xml",
+   "https://community.tyk.io/sitemap.xml",
+   "https://tyk.io/docs/sitemap.xml",
+   "https://tyk.io/page-sitemap.xml",
+   "https://tyk.io/post-sitemap.xml",
+   "https://tyk.io/case_studies-sitemap.xml",
+   "https://tyk.io/events-sitemap.xml",
+   "https://tyk.io/jobs-sitemap.xml",
+   "https://tyk.io/learning-center-sitemap.xml",
+   "https://tyk.io/category-sitemap.xml",
+   "https://tyk.io/region-sitemap.xml",
+   "https://tyk.io/industry-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

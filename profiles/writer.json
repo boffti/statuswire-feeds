@@ -1,0 +1,216 @@
+{
+ "id": "writer",
+ "domain": "writer.com",
+ "sources": [
+  {
+   "url": "https://writer.com/",
+   "read": "2026-12-29",
+   "sha256": "9fbb6546e5483c30e57e6a4a045c5df127cb417136623ea003d3cba4e8a9c253",
+   "how": "home"
+  },
+  {
+   "url": "https://writer.com/legal/subprocessors/",
+   "read": "2026-12-29",
+   "sha256": "7fd351eaa1f38ce05bb8a61a264d41dc34a8a44aedd4569249497ac0f7dccc48",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "WRITER is the AI platform that turns market signals and enterprise intelligence into new ways to grow revenue.",
+  "quote": "WRITER is the AI platform that turns market signals and enterprise intelligence into new ways to grow revenue.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://writer.com/",
+   "https://writer.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://writer.com/",
+   "https://writer.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider",
+   "location": "United States European Union",
+   "from": "list",
+   "quote": "Amazon Web Services Cloud Service Provider United States European Union",
+   "source": 1
+  },
+  {
+   "name": "Baseten",
+   "catalog": "baseten",
+   "purpose": "Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Baseten Infrastructure United States",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare",
+   "catalog": "cloudflare",
+   "purpose": "Infrastructure",
+   "location": "Worldwide",
+   "from": "list",
+   "quote": "Cloudflare Infrastructure Worldwide",
+   "source": 1
+  },
+  {
+   "name": "Daytona",
+   "purpose": "Infrastructure",
+   "location": "United States European Union",
+   "from": "list",
+   "quote": "Daytona Infrastructure United States European Union",
+   "source": 1
+  },
+  {
+   "name": "Elastic Cloud",
+   "catalog": "elastic",
+   "purpose": "Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Elastic Cloud Infrastructure United States",
+   "source": 1
+  },
+  {
+   "name": "Exa.ai",
+   "purpose": "Web Search",
+   "location": "United States",
+   "from": "list",
+   "quote": "Exa.ai Web Search United States",
+   "source": 1
+  },
+  {
+   "name": "Fullstory",
+   "catalog": "fullstory",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Fullstory Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud Platform",
+   "catalog": "gcp",
+   "purpose": "Cloud Service Provider",
+   "location": "United States European Union",
+   "from": "list",
+   "quote": "Google Cloud Platform Cloud Service Provider United States European Union",
+   "source": 1
+  },
+  {
+   "name": "Microsoft (Azure)",
+   "catalog": "azure",
+   "purpose": "Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft (Azure) Infrastructure United States",
+   "source": 1
+  },
+  {
+   "name": "Omni",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Omni Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "OpenRouter",
+   "catalog": "openrouter",
+   "purpose": "Infrastructure",
+   "location": "United States",
+   "from": "list",
+   "quote": "OpenRouter Infrastructure United States",
+   "source": 1
+  },
+  {
+   "name": "Parasail",
+   "purpose": "Infrastructure",
+   "location": "United States European Union",
+   "from": "list",
+   "quote": "Parasail Infrastructure United States European Union",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "purpose": "Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pylon Customer Support United States",
+   "source": 1
+  },
+  {
+   "name": "Recall.ai",
+   "purpose": "Services and Support",
+   "location": "United States European Union",
+   "from": "list",
+   "quote": "Recall.ai Services and Support United States European Union",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "purpose": "Analytics",
+   "location": "United States",
+   "from": "list",
+   "quote": "Segment Analytics United States",
+   "source": 1
+  },
+  {
+   "name": "Sendgrid",
+   "purpose": "Email Communications",
+   "location": "United States",
+   "from": "list",
+   "quote": "Sendgrid Email Communications United States",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "purpose": "Data warehouse",
+   "location": "United States",
+   "from": "list",
+   "quote": "Snowflake Data warehouse United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Billing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Billing United States",
+   "source": 1
+  },
+  {
+   "name": "Tavily",
+   "catalog": "tavily",
+   "purpose": "Web Search",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tavily Web Search United States",
+   "source": 1
+  },
+  {
+   "name": "Turbopuffer",
+   "purpose": "Infrastructure",
+   "location": "United States European Union",
+   "from": "list",
+   "quote": "Turbopuffer Infrastructure United States European Union",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "trust": "https://trustcenter.writer.com/",
+  "subprocessors": "https://writer.com/legal/subprocessors/"
+ }
+}

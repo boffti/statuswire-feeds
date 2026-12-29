@@ -1,0 +1,52 @@
+{
+ "id": "outsystems",
+ "domain": "outsystems.com",
+ "sources": [
+  {
+   "url": "https://www.outsystems.com/",
+   "read": "2026-12-29",
+   "sha256": "c06e257e06d1907cb06fd5b97b079d736bb8fdad972c47517ef60346bbda2b0b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "OutSystems helps enterprises modernize legacy systems and run custom apps and AI agents to meet the demands of customers and regulators.",
+  "quote": "OutSystems helps enterprises modernize legacy systems and run custom apps and AI agents to meet the demands of customers and regulators.",
+  "source": 0
+ },
+ "audience": {
+  "value": "OutSystems helps enterprises modernize legacy systems and run custom apps and AI agents to meet the demands of customers and regulators.",
+  "quote": "OutSystems helps enterprises modernize legacy systems and run custom apps and AI agents to meet the demands of customers and regulators.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://outsystems.com/",
+   "https://www.outsystems.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://outsystems.com/",
+   "https://www.outsystems.com/llms.txt",
+   "https://www.outsystems.com/legal",
+   "https://www.outsystems.com/legal/terms-of-use/privacy-statement",
+   "https://www.outsystems.com/platform/security",
+   "https://www.outsystems.com/company",
+   "https://www.outsystems.com/sitemap/index.xml",
+   "https://www.outsystems.com/sitemap.xml",
+   "https://www.outsystems.com/blog/sitemap.xml",
+   "https://www.outsystems.com/forums/sitemap.xml",
+   "https://www.outsystems.com/forge/sitemap.xml",
+   "https://www.outsystems.com/ideas/sitemap.aspx",
+   "https://learn.outsystems.com/sitemap.xml",
+   "https://www.outsystems.com/downloads/sitemap.xml",
+   "https://success.outsystems.com/sitemap.xml",
+   "https://extranetprdintegrations.outsystems.net/Training_API/rest/sitemap/sitemap",
+   "https://extranetprdintegrations.outsystems.net/Documentation_API/rest/Sitemap/GetSitemap"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,45 @@
+{
+ "id": "scoutapm",
+ "domain": "scoutapm.com",
+ "sources": [
+  {
+   "url": "https://www.scoutapm.com/",
+   "read": "2026-12-29",
+   "sha256": "c6af2e6c9d0e7d96ecff6ade999c703ae575db8f04b13ff4aa573513ef344330",
+   "how": "home"
+  },
+  {
+   "url": "https://www.scoutapm.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "d7f78088ed42d0eb8669ee904c64dca3aa0e1491289431e1a13dadd57d9c5443",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "Errors, logs, and traces for Rails, Django, Node.js, Laravel, and Phoenix apps. Give Claude Code and Cursor your production data via MCP. Free trial, no per-seat pricing.",
+  "quote": "Errors, logs, and traces for Rails, Django, Node.js, Laravel, and Phoenix apps. Give Claude Code and Cursor your production data via MCP. Free trial, no per-seat pricing.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Scout helps development teams find and fix performance issues before they impact users.",
+  "quote": "Scout helps development teams find and fix performance issues before they impact users.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://scoutapm.com/",
+   "https://www.scoutapm.com/llms.txt",
+   "https://www.scoutapm.com/privacy",
+   "https://www.scoutapm.com/security",
+   "https://www.scoutapm.com/about",
+   "https://www.scoutapm.com/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

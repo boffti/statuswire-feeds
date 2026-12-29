@@ -1,0 +1,186 @@
+{
+ "id": "parabola",
+ "domain": "parabola.io",
+ "moved": "prowork.ai",
+ "sources": [
+  {
+   "url": "https://prowork.ai/",
+   "read": "2026-12-29",
+   "sha256": "edd74a9da4ebd761a7c2539ba5e10561609d61d9c3dccbb0f9655e39bbe3a024",
+   "how": "home"
+  },
+  {
+   "url": "https://prowork.ai/docs/product/security/subprocessors-list",
+   "read": "2026-12-29",
+   "sha256": "9d0ab7a52eb43a0b979776da45919cb601fa8c9d8f1441b572886a67c07e1278",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Prowork (formerly Parabola) helps finance and operations teams automate and document complex reconciliations, audits, and reports.",
+  "quote": "Prowork (formerly Parabola) helps finance and operations teams automate and document complex reconciliations, audits, and reports.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Prowork (formerly Parabola) helps finance and operations teams automate and document complex reconciliations, audits, and reports.",
+  "quote": "Prowork (formerly Parabola) helps finance and operations teams automate and document complex reconciliations, audits, and reports.",
+  "source": 0
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services - Cloud service provider",
+   "source": 1
+  },
+  {
+   "name": "Anthropic",
+   "catalog": "anthropic",
+   "from": "list",
+   "quote": "Anthropic - AI automation-building and data processing + software engineering and internal tooling",
+   "source": 1
+  },
+  {
+   "name": "Modal",
+   "catalog": "modal",
+   "from": "list",
+   "quote": "Modal - Data processing infrastructure",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI - AI automation-building and data processing + software engineering and internal tooling",
+   "source": 1
+  },
+  {
+   "name": "Airbyte",
+   "catalog": "airbyte",
+   "from": "list",
+   "quote": "Airbyte - ETL provider",
+   "source": 1
+  },
+  {
+   "name": "Apollo",
+   "catalog": "apollo",
+   "from": "list",
+   "quote": "Apollo - Sales email provider",
+   "source": 1
+  },
+  {
+   "name": "Customer.io",
+   "catalog": "customerio",
+   "from": "list",
+   "quote": "Customer.io - Customer messaging",
+   "source": 1
+  },
+  {
+   "name": "GitHub",
+   "catalog": "github",
+   "from": "list",
+   "quote": "GitHub - Software engineering (no live production traffic)",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "from": "list",
+   "quote": "Google Workspace - Email, file storage, spreadsheets",
+   "source": 1
+  },
+  {
+   "name": "Linear",
+   "catalog": "linear",
+   "from": "list",
+   "quote": "Linear - Project management",
+   "source": 1
+  },
+  {
+   "name": "Loom",
+   "catalog": "loom",
+   "from": "list",
+   "quote": "Loom - Support recordings (customer optional)",
+   "source": 1
+  },
+  {
+   "name": "Metabase",
+   "catalog": "metabase",
+   "from": "list",
+   "quote": "Metabase - Product analytics",
+   "source": 1
+  },
+  {
+   "name": "Notion",
+   "catalog": "notion",
+   "from": "list",
+   "quote": "Notion - Internal documentation",
+   "source": 1
+  },
+  {
+   "name": "Pylon",
+   "catalog": "pylon",
+   "from": "list",
+   "quote": "Pylon - Customer communications (Customer optional)",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce - Customer relationship management",
+   "source": 1
+  },
+  {
+   "name": "Segment",
+   "catalog": "segment",
+   "from": "list",
+   "quote": "Segment - Customer data platform",
+   "source": 1
+  },
+  {
+   "name": "Sentry",
+   "catalog": "sentry",
+   "from": "list",
+   "quote": "Sentry - Error monitoring",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack - Communication platform",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe - Payment processor",
+   "source": 1
+  },
+  {
+   "name": "WorkOS",
+   "catalog": "workos",
+   "from": "list",
+   "quote": "WorkOS - SSO provider (customer optional)",
+   "source": 1
+  },
+  {
+   "name": "Zoom",
+   "catalog": "zoom",
+   "from": "list",
+   "quote": "Zoom - Support recordings (customer optional)",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://prowork.ai/docs/product/security/subprocessors-list"
+ }
+}

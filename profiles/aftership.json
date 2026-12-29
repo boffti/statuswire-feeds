@@ -1,0 +1,34 @@
+{
+ "id": "aftership",
+ "domain": "aftership.com",
+ "sources": [],
+ "does": {
+  "unknown": "challenge",
+  "tried": [
+   "https://aftership.com/",
+   "https://www.aftership.com/"
+  ]
+ },
+ "audience": {
+  "unknown": "challenge",
+  "tried": [
+   "https://aftership.com/",
+   "https://www.aftership.com/"
+  ]
+ },
+ "kind": {
+  "unknown": "challenge",
+  "tried": [
+   "https://aftership.com/",
+   "https://www.aftership.com/"
+  ]
+ },
+ "providers": {
+  "unknown": "challenge",
+  "tried": [
+   "https://aftership.com/",
+   "https://www.aftership.com/"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,41 @@
+{
+ "id": "porter",
+ "domain": "porter.run",
+ "sources": [
+  {
+   "url": "https://www.porter.run/",
+   "read": "2026-12-29",
+   "sha256": "c0fe6803530568ac0155cd7ff091825c648ca201ecefd46e26edf828d6c74a33",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Run agents and applications in your own AWS, GCP, or Azure account. Credentials and data never leave your VPC.",
+  "quote": "Run agents and applications in your own AWS, GCP, or Azure account. Credentials and data never leave your VPC.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://porter.run/",
+   "https://www.porter.run/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://porter.run/",
+   "https://www.porter.run/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://porter.run/",
+   "https://www.porter.run/llms.txt",
+   "https://docs.porter.run/terms-and-privacy/terms-of-service",
+   "https://www.porter.run/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

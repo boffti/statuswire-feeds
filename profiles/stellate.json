@@ -1,0 +1,46 @@
+{
+ "id": "stellate",
+ "domain": "stellate.co",
+ "sources": [
+  {
+   "url": "https://stellate.co/",
+   "read": "2026-12-29",
+   "sha256": "5fd015db1523fda269ceac5791274ee51b77c89155293a2dad79421c8b5bdb2f",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Stellate brings the power of edge computing to GraphQL APIs, delivering enterprise-grade security, global scalability, and low latency. Safeguard your APIs with advanced protections while building resilient, high-performance systems at the edge.",
+  "quote": "Stellate brings the power of edge computing to GraphQL APIs, delivering enterprise-grade security, global scalability, and low latency. Safeguard your APIs with advanced protections while building resilient, high-performance systems at the edge.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stellate.co/",
+   "https://stellate.co/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stellate.co/",
+   "https://stellate.co/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://stellate.co/",
+   "https://stellate.co/llms.txt",
+   "https://stellate.co/privacy",
+   "https://security.stellate.co/",
+   "https://stellate.co/security",
+   "https://stellate.co/about",
+   "https://stellate.co/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://security.stellate.co/"
+ }
+}

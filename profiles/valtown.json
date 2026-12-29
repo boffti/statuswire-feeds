@@ -1,0 +1,43 @@
+{
+ "id": "valtown",
+ "domain": "val.town",
+ "sources": [
+  {
+   "url": "https://www.val.town/",
+   "read": "2026-12-29",
+   "sha256": "2f764feb0c56335b9033800ffe94094c647543fd8ddb8cbfc52688e0d2ae8a69",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Instant deployments for you & your agents",
+  "quote": "Instant deployments for you & your agents",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://val.town/",
+   "https://www.val.town/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://val.town/",
+   "https://www.val.town/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://val.town/",
+   "https://www.val.town/llms.txt",
+   "https://www.val.town/privacypolicy",
+   "https://docs.val.town/contact-us/security",
+   "https://www.val.town/about",
+   "https://www.val.town/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

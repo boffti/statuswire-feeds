@@ -1,0 +1,48 @@
+{
+ "id": "column",
+ "domain": "column.com",
+ "sources": [
+  {
+   "url": "https://column.com/",
+   "read": "2026-12-29",
+   "sha256": "7118cc58cfb99c02cc510c415d7deab882d99cd43b4669bee9fcbf3b304555cc",
+   "how": "home"
+  },
+  {
+   "url": "https://column.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "ea4d7bab40fe121b28bb329ca62093d2bffeffcaa7aed89c6bfbd46402c0bbc4",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "The only nationally chartered bank built to enable developers and builders to create new financial services.",
+  "quote": "The only nationally chartered bank built to enable developers and builders to create new financial services.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Column N.A. is a nationally chartered bank built for developers.",
+  "quote": "Column N.A. is a nationally chartered bank built for developers.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://column.com/",
+   "https://column.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://column.com/",
+   "https://column.com/llms.txt",
+   "https://column.com/legal/privacy-notice/",
+   "https://column.com/security/",
+   "https://column.com/company/",
+   "https://column.com/sitemap-index.xml",
+   "https://column.com/sitemap-0.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,52 @@
+{
+ "id": "topdesk",
+ "domain": "topdesk.com",
+ "sources": [
+  {
+   "url": "https://www.topdesk.com/en/",
+   "read": "2026-12-29",
+   "sha256": "4a4fbf59b9d2d45e74606d742edbd9c0e05887432e3c24f9c166665e190d97c2",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Discover TOPdesk's powerful IT service management platform. Streamline operations with our comprehensive ITSM and ESM solutions. Try a free trial today!",
+  "quote": "Discover TOPdesk's powerful IT service management platform. Streamline operations with our comprehensive ITSM and ESM solutions. Try a free trial today!",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://topdesk.com/",
+   "https://www.topdesk.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://topdesk.com/",
+   "https://www.topdesk.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://topdesk.com/",
+   "https://www.topdesk.com/llms.txt",
+   "https://www.topdesk.com/en/privacy-policy/",
+   "https://www.topdesk.com/sitemap.xml",
+   "https://www.topdesk.com/da/sitemap_index.xml",
+   "https://www.topdesk.com/de/sitemap_index.xml",
+   "https://www.topdesk.com/en/sitemap_index.xml",
+   "https://www.topdesk.com/fr/sitemap_index.xml",
+   "https://www.topdesk.com/hu/sitemap_index.xml",
+   "https://www.topdesk.com/nl/sitemap_index.xml",
+   "https://www.topdesk.com/pt/sitemap_index.xml",
+   "https://www.topdesk.com/page-sitemap.xml",
+   "https://www.topdesk.com/da/page-sitemap.xml",
+   "https://www.topdesk.com/da/customer_story-sitemap.xml",
+   "https://www.topdesk.com/da/solution-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

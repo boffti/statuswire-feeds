@@ -1,0 +1,43 @@
+{
+ "id": "elasticemail",
+ "domain": "elasticemail.com",
+ "sources": [
+  {
+   "url": "https://elasticemail.com/",
+   "read": "2026-12-29",
+   "sha256": "043263d41a9a5db586550916c2587019221154616545994f14ffc1551a17a82e",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Elastic Email is an email communication platform offering email marketing service, email API, and tools for team and customer communication, all in one place.",
+  "quote": "Elastic Email is an email communication platform offering email marketing service, email API, and tools for team and customer communication, all in one place.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Elastic Email is an email communication platform offering email marketing service, email API, and tools for team and customer communication, all in one place.",
+  "quote": "Elastic Email is an email communication platform offering email marketing service, email API, and tools for team and customer communication, all in one place.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://elasticemail.com/",
+   "https://elasticemail.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://elasticemail.com/",
+   "https://elasticemail.com/llms.txt",
+   "https://elasticemail.com/resources/usage-policies",
+   "https://elasticemail.com/about",
+   "https://elasticemail.com/sitemap_index.xml",
+   "https://elasticemail.com/page-sitemap.xml",
+   "https://elasticemail.com/post-sitemap.xml",
+   "https://elasticemail.com/author-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

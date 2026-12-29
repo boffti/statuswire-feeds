@@ -1,0 +1,45 @@
+{
+ "id": "relevanceai",
+ "domain": "relevanceai.com",
+ "sources": [
+  {
+   "url": "https://relevanceai.com/",
+   "read": "2026-12-29",
+   "sha256": "0bdb338fc83841b91322fb21c49e1846b8110401e2565a519f49df74787b83ad",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "AI factories for GTM grow revenue without adding headcount. Each GTM factory points specialist agents, your team and your systems at your revenue KPIs.",
+  "quote": "AI factories for GTM grow revenue without adding headcount. Each GTM factory points specialist agents, your team and your systems at your revenue KPIs.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://relevanceai.com/",
+   "https://relevanceai.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://relevanceai.com/",
+   "https://relevanceai.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://relevanceai.com/",
+   "https://relevanceai.com/llms.txt",
+   "https://relevanceai.com/privacy-policy",
+   "https://trust.relevanceai.com/",
+   "https://relevanceai.com/sitemap.xml",
+   "https://relevanceai.com/docs/sitemap.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.relevanceai.com/"
+ }
+}

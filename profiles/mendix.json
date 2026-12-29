@@ -1,0 +1,55 @@
+{
+ "id": "mendix",
+ "domain": "mendix.com",
+ "sources": [
+  {
+   "url": "https://www.mendix.com/",
+   "read": "2026-12-29",
+   "sha256": "577788cc32dc18cc66c0b363e5a3fa9716c5203ab75c3ca0857c3bba06aa269b",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Mendix is one platform to build the workflows, agents, and applications your hybrid workforce runs on. Modernize what you already run, build what's next, and put AI to work inside governed processes. Try the platform for free.",
+  "quote": "Mendix is one platform to build the workflows, agents, and applications your hybrid workforce runs on. Modernize what you already run, build what's next, and put AI to work inside governed processes. Try the platform for free.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mendix.com/",
+   "https://www.mendix.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mendix.com/",
+   "https://www.mendix.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mendix.com/",
+   "https://www.mendix.com/llms.txt",
+   "https://www.mendix.com/legal/",
+   "https://www.mendix.com/legal/privacy/privacy-notice/",
+   "https://www.mendix.com/trust/",
+   "https://www.mendix.com/company/",
+   "https://www.mendix.com/sitemap.xml",
+   "https://www.mendix.com/page-sitemap.xml",
+   "https://www.mendix.com/landing_page-sitemap.xml",
+   "https://www.mendix.com/post-sitemap1.xml",
+   "https://www.mendix.com/post-sitemap2.xml",
+   "https://www.mendix.com/post-sitemap3.xml",
+   "https://www.mendix.com/post-sitemap4.xml",
+   "https://www.mendix.com/customer_stories-sitemap1.xml",
+   "https://www.mendix.com/customer_stories-sitemap2.xml",
+   "https://www.mendix.com/evaluation_guide-sitemap.xml",
+   "https://www.mendix.com/glossary-sitemap.xml",
+   "https://www.mendix.com/partner_story-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

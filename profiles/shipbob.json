@@ -1,0 +1,328 @@
+{
+ "id": "shipbob",
+ "domain": "shipbob.com",
+ "sources": [
+  {
+   "url": "https://www.shipbob.com/",
+   "read": "2026-12-29",
+   "sha256": "ba3a4e35533259a318946ca924486e46dfdab9a71ced30746cce4467ec7c976f",
+   "how": "home"
+  },
+  {
+   "url": "https://www.shipbob.com/shipbob-data-subprocessor-list/",
+   "read": "2026-12-29",
+   "sha256": "1f0585c97434f8927fe640db12fd5548ce3bcee501f3a6da0691d2a8670dcd0b",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Ecommerce fulfillment across all channels. ShipBob empowers businesses to scale, offer 2-day shipping, and manage inventory and shipments.",
+  "quote": "Ecommerce fulfillment across all channels. ShipBob empowers businesses to scale, offer 2-day shipping, and manage inventory and shipments.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://shipbob.com/",
+   "https://www.shipbob.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://shipbob.com/",
+   "https://www.shipbob.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Atlassian Inc.",
+   "catalog": "atlassian",
+   "purpose": "Issue Ticketing and Tracking, Internal Wiki",
+   "location": "United States",
+   "from": "list",
+   "quote": "Atlassian Inc. Issue Ticketing and Tracking, Internal Wiki United States",
+   "source": 1
+  },
+  {
+   "name": "Avanan",
+   "purpose": "Email Security, Data Loss Prevention",
+   "location": "United States",
+   "from": "list",
+   "quote": "Avanan Email Security, Data Loss Prevention United States",
+   "source": 1
+  },
+  {
+   "name": "Chorus",
+   "purpose": "Webcasting and Conference Calling",
+   "location": "United States",
+   "from": "list",
+   "quote": "Chorus Webcasting and Conference Calling United States",
+   "source": 1
+  },
+  {
+   "name": "CloudFlare",
+   "purpose": "Web Application Firewall and Load Balancing",
+   "location": "United States",
+   "from": "list",
+   "quote": "CloudFlare Web Application Firewall and Load Balancing United States",
+   "source": 1
+  },
+  {
+   "name": "EasyPost",
+   "catalog": "easypost",
+   "purpose": "Address Validation and Carrier Label Purchasing",
+   "location": "United States",
+   "from": "list",
+   "quote": "EasyPost Address Validation and Carrier Label Purchasing United States",
+   "source": 1
+  },
+  {
+   "name": "Flavorcloud",
+   "purpose": "Address Validation and Carrier Label Purchasing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Flavorcloud Address Validation and Carrier Label Purchasing United States",
+   "source": 1
+  },
+  {
+   "name": "Google Workspace",
+   "catalog": "googleworkspace",
+   "purpose": "Business Applications, Email, and Collaboration Tools",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google Workspace Business Applications, Email, and Collaboration Tools United States",
+   "source": 1
+  },
+  {
+   "name": "Hellosign",
+   "purpose": "Contract Administration and Signature Tool",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hellosign Contract Administration and Signature Tool United States",
+   "source": 1
+  },
+  {
+   "name": "Hubspot",
+   "catalog": "hubspot",
+   "purpose": "Marketing Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Hubspot Marketing Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "purpose": "Chat-based Support System",
+   "location": "United States",
+   "from": "list",
+   "quote": "Intercom Chat-based Support System United States",
+   "source": 1
+  },
+  {
+   "name": "Lexion",
+   "purpose": "Contract Management Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Lexion Contract Management Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Mailgun",
+   "catalog": "mailgun",
+   "purpose": "Transactional Email",
+   "location": "United States",
+   "from": "list",
+   "quote": "Mailgun Transactional Email United States",
+   "source": 1
+  },
+  {
+   "name": "Microsoft M365",
+   "from": "list",
+   "quote": "Microsoft M365",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure",
+   "catalog": "azure",
+   "purpose": "Application Services, Infrastructure, and Storage",
+   "location": "United States",
+   "from": "list",
+   "quote": "Microsoft Azure Application Services, Infrastructure, and Storage United States",
+   "source": 1
+  },
+  {
+   "name": "MongoDB",
+   "catalog": "mongodb",
+   "purpose": "Database",
+   "location": "United States",
+   "from": "list",
+   "quote": "MongoDB Database United States",
+   "source": 1
+  },
+  {
+   "name": "Outreach",
+   "purpose": "Sales Engagement",
+   "location": "United States",
+   "from": "list",
+   "quote": "Outreach Sales Engagement United States",
+   "source": 1
+  },
+  {
+   "name": "Pendo.io",
+   "catalog": "pendo",
+   "purpose": "Platform User Experience Analytics and Marketing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Pendo.io Platform User Experience Analytics and Marketing United States",
+   "source": 1
+  },
+  {
+   "name": "Proposify",
+   "catalog": "proposify",
+   "purpose": "Contract Administration",
+   "location": "Canada",
+   "from": "list",
+   "quote": "Proposify Contract Administration Canada",
+   "source": 1
+  },
+  {
+   "name": "Retool",
+   "catalog": "retool",
+   "purpose": "Software Customization and Development",
+   "location": "United States",
+   "from": "list",
+   "quote": "Retool Software Customization and Development United States",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "purpose": "CRM Software / Customer Support",
+   "location": "United States",
+   "from": "list",
+   "quote": "Salesforce CRM Software / Customer Support United States",
+   "source": 1
+  },
+  {
+   "name": "SendCloud",
+   "purpose": "Address Validation and Carrier Label Purchasing",
+   "location": "Germany",
+   "from": "list",
+   "quote": "SendCloud Address Validation and Carrier Label Purchasing Germany",
+   "source": 1
+  },
+  {
+   "name": "SendGrid",
+   "purpose": "Transactional Email",
+   "location": "United States",
+   "from": "list",
+   "quote": "SendGrid Transactional Email United States",
+   "source": 1
+  },
+  {
+   "name": "Seismic",
+   "catalog": "seismic",
+   "purpose": "Sales Enablement Platform",
+   "location": "United States",
+   "from": "list",
+   "quote": "Seismic Sales Enablement Platform United States",
+   "source": 1
+  },
+  {
+   "name": "Shippo",
+   "catalog": "shippo",
+   "purpose": "Address Validation and Carrier Label Purchasing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Shippo Address Validation and Carrier Label Purchasing United States",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "purpose": "Communication Software",
+   "location": "United States",
+   "from": "list",
+   "quote": "Slack Communication Software United States",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "purpose": "Payment Processing",
+   "location": "United States",
+   "from": "list",
+   "quote": "Stripe Payment Processing United States",
+   "source": 1
+  },
+  {
+   "name": "Tableau",
+   "purpose": "Data Analytics and Reporting",
+   "location": "United States",
+   "from": "list",
+   "quote": "Tableau Data Analytics and Reporting United States",
+   "source": 1
+  },
+  {
+   "name": "Orderful",
+   "purpose": "Supply Chain Management",
+   "location": "United States",
+   "from": "list",
+   "quote": "Orderful Supply Chain Management United States",
+   "source": 1
+  },
+  {
+   "name": "Vonage",
+   "purpose": "VOIP Provider",
+   "location": "United States",
+   "from": "list",
+   "quote": "Vonage VOIP Provider United States",
+   "source": 1
+  },
+  {
+   "name": "Validity",
+   "purpose": "Customer Data Quality Control",
+   "location": "United States",
+   "from": "list",
+   "quote": "Validity Customer Data Quality Control United States",
+   "source": 1
+  },
+  {
+   "name": "Amazon",
+   "purpose": "Delivery Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "Amazon Delivery Service United States",
+   "source": 1
+  },
+  {
+   "name": "OSM",
+   "purpose": "Delivery Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "OSM Delivery Service United States",
+   "source": 1
+  },
+  {
+   "name": "ACI",
+   "purpose": "Delivery Service",
+   "location": "United States",
+   "from": "list",
+   "quote": "ACI Delivery Service United States",
+   "source": 1
+  },
+  {
+   "name": "Globale",
+   "purpose": "Cross border shipments",
+   "location": "UK-EU",
+   "from": "list",
+   "quote": "Globale Cross border shipments UK-EU",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.shipbob.com/shipbob-data-subprocessor-list/"
+ }
+}

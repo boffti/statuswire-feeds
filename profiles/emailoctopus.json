@@ -1,0 +1,102 @@
+{
+ "id": "emailoctopus",
+ "domain": "emailoctopus.com",
+ "sources": [
+  {
+   "url": "https://emailoctopus.com/",
+   "read": "2026-12-29",
+   "sha256": "837be0319c4e0ef07917dce94b88aca3371dd9304494637a9a4f02aaf573ed7a",
+   "how": "home"
+  },
+  {
+   "url": "https://emailoctopus.com/legal/subprocessors",
+   "read": "2026-12-29",
+   "sha256": "7eb1fde703b414e9a3d0703954f1892f660a8f1a96ce5ff696ae6d33147f7e6d",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Manage and email your subscribers for a fraction of the cost with EmailOctopus. Create emails that feel like you, not a template. Get started in minutes – no credit card required.",
+  "quote": "Manage and email your subscribers for a fraction of the cost with EmailOctopus. Create emails that feel like you, not a template. Get started in minutes – no credit card required.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://emailoctopus.com/",
+   "https://emailoctopus.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services EMEA SARL",
+   "catalog": "aws",
+   "location": "European Union (EEA), primarily Ireland. AI content screening may run in other AWS regions, including the United States. For EmailOctopus Connect, delivery events pass through the AWS region of the customer's own Amazon SES account. Support access from outside the UK",
+   "from": "list",
+   "quote": "Amazon Web Services EMEA SARL Cloud hosting and storage of contact lists, Content and account data, and the AI models we use to screen Content for phishing, fraud and abuse European Union (EEA), primarily Ireland. AI content screening may run in other AWS regions, including the United States. For EmailOctopus Connect, delivery events pass through the AWS region of the customer's own Amazon SES",
+   "source": 1
+  },
+  {
+   "name": "Bird B.V. (formerly SparkPost / MessageBird)",
+   "location": "Sending and contracting infrastructure in the European Union",
+   "from": "list",
+   "quote": "Bird B.V. (formerly SparkPost / MessageBird) Email delivery (our main sending provider) Sending and contracting infrastructure in the European Union UK adequacy regulations (EEA); IDTA / UK Addendum",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare, Inc.",
+   "catalog": "cloudflare",
+   "location": "United States and global edge network",
+   "from": "list",
+   "quote": "Cloudflare, Inc. Content delivery network, DNS and security United States and global edge network UK-US Data Bridge, supported by the UK Addendum",
+   "source": 1
+  },
+  {
+   "name": "Datadog, Inc.",
+   "catalog": "datadog",
+   "location": "European Union (EU1 site); support access from the United States",
+   "from": "list",
+   "quote": "Datadog, Inc. Infrastructure monitoring and logs. Logs and database query samples can include Protected Data European Union (EU1 site); support access from the United States UK adequacy regulations (EEA); UK-US Data Bridge for support access",
+   "source": 1
+  },
+  {
+   "name": "Google LLC",
+   "location": "United States",
+   "from": "list",
+   "quote": "Google LLC Google Workspace (email, documents and spreadsheets used by our team, processing Protected Data only where it is sent to us); reCAPTCHA spam protection on sign-up forms; Google Fonts on forms, landing pages and emails United States UK-US Data Bridge, supported by the UK Addendum",
+   "source": 1
+  },
+  {
+   "name": "Help Scout PBC",
+   "catalog": "helpscout",
+   "location": "United States",
+   "from": "list",
+   "quote": "Help Scout PBC Customer support ticketing. Processes Protected Data only where it is included in a support request United States UK-US Data Bridge, supported by the UK Addendum",
+   "source": 1
+  },
+  {
+   "name": "Sentry (Functional Software, Inc.)",
+   "catalog": "sentry",
+   "location": "United States and European Union",
+   "from": "list",
+   "quote": "Sentry (Functional Software, Inc.) Error monitoring. Error reports can include Protected Data shown in the app when an error happens United States and European Union UK-US Data Bridge, supported by the UK Addendum",
+   "source": 1
+  },
+  {
+   "name": "Twilio Ireland Limited",
+   "catalog": "twilio",
+   "location": "Sending and contracting infrastructure in the European Union",
+   "from": "list",
+   "quote": "Twilio Ireland Limited Email delivery (used for a small share of sending) Sending and contracting infrastructure in the European Union UK adequacy regulations (EEA); IDTA / UK Addendum",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://emailoctopus.com/legal/subprocessors"
+ }
+}

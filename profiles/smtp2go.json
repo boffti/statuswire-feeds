@@ -1,0 +1,49 @@
+{
+ "id": "smtp2go",
+ "domain": "smtp2go.com",
+ "sources": [
+  {
+   "url": "https://www.smtp2go.com/",
+   "read": "2026-12-29",
+   "sha256": "d25036925d35161e0c516f7d7d533e21ac7153d0c4959a22f23f1a6b45eb8f19",
+   "how": "home"
+  },
+  {
+   "url": "https://www.smtp2go.com/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "897c9945debdeb72c7221fa2bdd65c2677e5f7097f7d4bc21e1a24026ecc928b",
+   "how": "llms"
+  }
+ ],
+ "does": {
+  "value": "SMTP2GO is the scalable, reliable email deliverability solution. Worldwide servers, a robust API, and powerful reporting set us apart. Try our free plan!",
+  "quote": "SMTP2GO is the scalable, reliable email deliverability solution. Worldwide servers, a robust API, and powerful reporting set us apart. Try our free plan!",
+  "source": 0
+ },
+ "audience": {
+  "value": "It's built for developers and businesses who want reliable inbox delivery without running their own mail infrastructure.",
+  "quote": "It's built for developers and businesses who want reliable inbox delivery without running their own mail infrastructure.",
+  "source": 1
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://smtp2go.com/",
+   "https://www.smtp2go.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://smtp2go.com/",
+   "https://www.smtp2go.com/llms.txt",
+   "https://www.smtp2go.com/privacy/",
+   "https://www.smtp2go.com/about/",
+   "https://www.smtp2go.com/sitemap_index.xml",
+   "https://www.smtp2go.com/page-sitemap.xml",
+   "https://www.smtp2go.com/post-sitemap.xml",
+   "https://www.smtp2go.com/setupguide-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

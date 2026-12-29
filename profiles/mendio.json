@@ -1,0 +1,54 @@
+{
+ "id": "mendio",
+ "domain": "mend.io",
+ "sources": [
+  {
+   "url": "https://www.mend.io/",
+   "read": "2026-12-29",
+   "sha256": "dddf5705f162cdaa332fc8c5f08460605589e161043efe104da4ee79a8f7db97",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Traditional application security misses AI risk. Standalone AI security tools miss your code. Mend.io closes the gap with unified security for AppSec and AI.",
+  "quote": "Traditional application security misses AI risk. Standalone AI security tools miss your code. Mend.io closes the gap with unified security for AppSec and AI.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mend.io/",
+   "https://www.mend.io/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mend.io/",
+   "https://www.mend.io/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mend.io/",
+   "https://www.mend.io/llms.txt",
+   "https://www.mend.io/privacy-policy/",
+   "https://www.mend.io/trust/",
+   "https://www.mend.io/about-us/",
+   "https://www.mend.io/sitemap_index.xml",
+   "https://www.mend.io/video-sitemap.xml",
+   "https://www.mend.io/page-sitemap.xml",
+   "https://www.mend.io/post-sitemap.xml",
+   "https://www.mend.io/customer-stories-sitemap.xml",
+   "https://www.mend.io/news-sitemap.xml",
+   "https://www.mend.io/podcasts-sitemap.xml",
+   "https://www.mend.io/product-demos-sitemap.xml",
+   "https://www.mend.io/research-reports-sitemap.xml",
+   "https://www.mend.io/videos-sitemap.xml",
+   "https://www.mend.io/webinars-sitemap.xml",
+   "https://www.mend.io/white-papers-sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

@@ -1,0 +1,63 @@
+{
+ "id": "ploi",
+ "domain": "ploi.io",
+ "sources": [
+  {
+   "url": "https://ploi.io/",
+   "read": "2026-12-29",
+   "sha256": "201e1e4f35cd71286a5bfef5f4ec4ef29939296e5a81ddff2ffdd77f7fe63042",
+   "how": "home"
+  },
+  {
+   "url": "https://ploi.io/llms.txt",
+   "read": "2026-12-29",
+   "sha256": "c94026713a38750b362fb1dce70a730ea254c8cd2442a56ead10a800a5a4e0ae",
+   "how": "llms"
+  },
+  {
+   "url": "https://ploi.io/about",
+   "read": "2026-12-29",
+   "sha256": "cfddece9975fe6a024e55422426eae8d12e856b97ea4bee3fc7922633fd8524c",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Use Ploi.io for easy site deployments. We take all the difficult work out of your hands, so you can focus on doing what you love: developing your application.",
+  "quote": "Use Ploi.io for easy site deployments. We take all the difficult work out of your hands, so you can focus on doing what you love: developing your application.",
+  "source": 0
+ },
+ "audience": {
+  "value": "Ploi is a server management platform that simplifies DevOps for developers.",
+  "quote": "Ploi is a server management platform that simplifies DevOps for developers.",
+  "source": 1
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "DigitalOcean",
+   "catalog": "digitalocean",
+   "from": "prose",
+   "quote": "That being said, we are supported by many big companies like UpCloud, DigitalOcean, Hetzner and many customers can verify Ploi is a great tool to manage your servers & sites with.",
+   "source": 2
+  },
+  {
+   "name": "Hetzner",
+   "catalog": "hetzner",
+   "from": "prose",
+   "quote": "That being said, we are supported by many big companies like UpCloud, DigitalOcean, Hetzner and many customers can verify Ploi is a great tool to manage your servers & sites with.",
+   "source": 2
+  },
+  {
+   "name": "UpCloud",
+   "catalog": "upcloud",
+   "from": "prose",
+   "quote": "That being said, we are supported by many big companies like UpCloud, DigitalOcean, Hetzner and many customers can verify Ploi is a great tool to manage your servers & sites with.",
+   "source": 2
+  }
+ ],
+ "lists": {}
+}

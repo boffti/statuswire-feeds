@@ -1,0 +1,56 @@
+{
+ "id": "hevodata",
+ "domain": "hevodata.com",
+ "sources": [
+  {
+   "url": "https://hevodata.com/",
+   "read": "2026-12-29",
+   "sha256": "d953eec247fa49390f47a25877914d64696cdfafa219bb153cd9dbe644fb76b0",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Hevo provides Automated Unified Data Platform, ETL Platform that allows you to load data from 400+ sources into your warehouse, transform,and integrate the data into any target database.",
+  "quote": "Hevo provides Automated Unified Data Platform, ETL Platform that allows you to load data from 400+ sources into your warehouse, transform,and integrate the data into any target database.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hevodata.com/",
+   "https://hevodata.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hevodata.com/",
+   "https://hevodata.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://hevodata.com/",
+   "https://hevodata.com/llms.txt",
+   "https://trust.hevodata.com/",
+   "https://hevodata.com/security/",
+   "https://hevodata.com/about-us/",
+   "https://hevodata.com/sitemap.xml",
+   "https://hevodata.com/learn/sitemap_index.xml",
+   "https://hevodata.com/blog/sitemap_index.xml",
+   "https://hevodata.com/data-transformation/sitemap_index.xml",
+   "https://docs.hevodata.com/sitemap.xml",
+   "https://hevodata.com/learn/page-sitemap.xml",
+   "https://hevodata.com/learn/post-sitemap1.xml",
+   "https://hevodata.com/learn/post-sitemap2.xml",
+   "https://hevodata.com/learn/post-sitemap3.xml",
+   "https://hevodata.com/learn/post-sitemap4.xml",
+   "https://hevodata.com/learn/post-sitemap5.xml",
+   "https://hevodata.com/learn/post-sitemap6.xml"
+  ]
+ },
+ "lists": {
+  "trust": "https://trust.hevodata.com/"
+ }
+}

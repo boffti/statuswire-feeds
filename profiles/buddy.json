@@ -1,0 +1,52 @@
+{
+ "id": "buddy",
+ "domain": "buddy.works",
+ "sources": [
+  {
+   "url": "https://buddy.works/",
+   "read": "2026-12-29",
+   "sha256": "da469daece0b3ccbaa842889eee16fb32a7f09b3cd20e06916122ec49a34dd3a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "DevOps & Platform Engineering Copilot",
+  "quote": "DevOps & Platform Engineering Copilot",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buddy.works/",
+   "https://buddy.works/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "DeveloperApplication",
+  "quote": "DeveloperApplication",
+  "source": 0
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://buddy.works/",
+   "https://buddy.works/llms.txt",
+   "https://buddy.works/privacy-policy",
+   "https://buddy.works/security",
+   "https://buddy.works/about",
+   "https://buddy.works/sitemap.xml",
+   "https://buddy.works/pages.xml",
+   "https://buddy.works/actions/static-site-generators.xml",
+   "https://buddy.works/blog.xml",
+   "https://buddy.works/docs.xml",
+   "https://buddy.works/agents.xml",
+   "https://buddy.works/guides.xml",
+   "https://buddy.works/webinars.xml",
+   "https://buddy.works/tutorials_posts.xml",
+   "https://buddy.works/tutorials_categories.xml",
+   "https://buddy.works/tutorials_authors.xml",
+   "https://buddy.works/actions/amazon-web-services.xml"
+  ]
+ },
+ "lists": {}
+}

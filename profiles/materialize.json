@@ -1,0 +1,43 @@
+{
+ "id": "materialize",
+ "domain": "materialize.com",
+ "sources": [
+  {
+   "url": "https://materialize.com/",
+   "read": "2026-12-29",
+   "sha256": "9a164b6bf72b40718aeed1449d284a3c7e0e55b96b7d537857f091487760846a",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Materialize is the live context layer for agents and apps. It lets engineering teams use SQL to transform siloed operational data into real-time data products they can trust. Organizations from Notion to Crane Worldwide Logistics use Materialize to deliver fresh context for AI agents, build interactive search pipelines, and offload complex queries from OLTP databases.",
+  "quote": "Materialize is the live context layer for agents and apps. It lets engineering teams use SQL to transform siloed operational data into real-time data products they can trust. Organizations from Notion to Crane Worldwide Logistics use Materialize to deliver fresh context for AI agents, build interactive search pipelines, and offload complex queries from OLTP databases.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://materialize.com/",
+   "https://materialize.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://materialize.com/",
+   "https://materialize.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "not-published",
+  "tried": [
+   "https://materialize.com/",
+   "https://materialize.com/llms.txt",
+   "https://materialize.com/privacy-policy/",
+   "https://materialize.com/product/security/",
+   "https://materialize.com/sitemap.xml",
+   "https://materialize.com/docs/sitemap.xml"
+  ]
+ },
+ "lists": {}
+}

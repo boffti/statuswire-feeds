@@ -1,0 +1,140 @@
+{
+ "id": "mezmo",
+ "domain": "mezmo.com",
+ "sources": [
+  {
+   "url": "https://www.mezmo.com/",
+   "read": "2026-12-29",
+   "sha256": "080152e5dfa3b0be1d8058602b181ceb59dcd9980cb7b9de70bee054e14379da",
+   "how": "home"
+  },
+  {
+   "url": "https://www.mezmo.com/sub-processor",
+   "read": "2026-12-29",
+   "sha256": "088ce8cb5d5ad3ef75a7b0892e5f4a533b98706a722b2e05dc62b322d0ccbc29",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Humans set the boundaries. Agents do the work. Mezmo adds the context, memory, governance, and evidence your team needs to trust agents in production.",
+  "quote": "Humans set the boundaries. Agents do the work. Mezmo adds the context, memory, governance, and evidence your team needs to trust agents in production.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mezmo.com/",
+   "https://www.mezmo.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://mezmo.com/",
+   "https://www.mezmo.com/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "AWS",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "AWS Cloud service provider",
+   "source": 1
+  },
+  {
+   "name": "SparkPost",
+   "catalog": "sparkpost",
+   "from": "list",
+   "quote": "SparkPost Email distribution",
+   "source": 1
+  },
+  {
+   "name": "HubSpot",
+   "catalog": "hubspot",
+   "from": "list",
+   "quote": "HubSpot Email campaign",
+   "source": 1
+  },
+  {
+   "name": "Intercom",
+   "catalog": "intercom",
+   "from": "list",
+   "quote": "Intercom Customer chat and support",
+   "source": 1
+  },
+  {
+   "name": "Snowflake",
+   "catalog": "snowflake",
+   "from": "list",
+   "quote": "Snowflake Data storage / reporting",
+   "source": 1
+  },
+  {
+   "name": "Salesforce",
+   "catalog": "salesforce",
+   "from": "list",
+   "quote": "Salesforce Sales and customer support",
+   "source": 1
+  },
+  {
+   "name": "Slack",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack Sales and customer support",
+   "source": 1
+  },
+  {
+   "name": "PandaDoc",
+   "catalog": "pandadoc",
+   "from": "list",
+   "quote": "PandaDoc Electronic signatures",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "from": "list",
+   "quote": "OpenAI LLM-based inference engine",
+   "source": 1
+  },
+  {
+   "name": "FullStory",
+   "catalog": "fullstory",
+   "from": "list",
+   "quote": "Fullstory Data reporting and analytics",
+   "source": 1
+  },
+  {
+   "name": "Stripe",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe Billing",
+   "source": 1
+  },
+  {
+   "name": "Fivetran",
+   "catalog": "fivetran",
+   "from": "list",
+   "quote": "Fivetran Data services",
+   "source": 1
+  },
+  {
+   "name": "Orb",
+   "catalog": "orb",
+   "from": "list",
+   "quote": "Orb Billing",
+   "source": 1
+  },
+  {
+   "name": "Pendo",
+   "catalog": "pendo",
+   "from": "list",
+   "quote": "Pendo Data services",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.mezmo.com/sub-processor"
+ }
+}

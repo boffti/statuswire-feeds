@@ -1,0 +1,45 @@
+{
+ "id": "keboola",
+ "domain": "keboola.com",
+ "sources": [
+  {
+   "url": "https://www.keboola.com/",
+   "read": "2026-12-29",
+   "sha256": "ee5d58bd0231a6f4d2019a70b91947f3916ec998213fe53079f565c76d616e75",
+   "how": "home"
+  }
+ ],
+ "does": {
+  "value": "Keboola is the governed data foundation CFOs deploy before AI: one trusted set of finance numbers across ERPs, ready for reporting and AI.",
+  "quote": "Keboola is the governed data foundation CFOs deploy before AI: one trusted set of finance numbers across ERPs, ready for reporting and AI.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://keboola.com/",
+   "https://www.keboola.com/llms.txt"
+  ]
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://keboola.com/",
+   "https://www.keboola.com/llms.txt"
+  ]
+ },
+ "providers": {
+  "unknown": "refused",
+  "tried": [
+   "https://keboola.com/",
+   "https://www.keboola.com/llms.txt",
+   "https://www.keboola.com/legal",
+   "https://www.keboola.com/privacy-policy",
+   "https://www.keboola.com/product/security",
+   "https://security.keboola.com/"
+  ]
+ },
+ "lists": {
+  "trust": "https://www.keboola.com/product/security"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "id": "ohdear",
+ "domain": "ohdear.app",
+ "sources": [
+  {
+   "url": "https://ohdear.app/",
+   "read": "2026-12-29",
+   "sha256": "fefc2cb5c79d6a0db5ce40bbaa1552f7f951d3695ad35335e5ff862d9a156f05",
+   "how": "home"
+  },
+  {
+   "url": "https://ohdear.app/subprocessors",
+   "read": "2026-12-29",
+   "sha256": "a973e5cf69174dd3065ee95bed1e8bae77260c731d7142ee447578ea7bc7f62f",
+   "how": "link"
+  }
+ ],
+ "does": {
+  "value": "Website health monitoring in one tool: uptime checked every minute, SSL certificates, DNS, cron jobs, broken links and performance, plus status pages.",
+  "quote": "Website health monitoring in one tool: uptime checked every minute, SSL certificates, DNS, cron jobs, broken links and performance, plus status pages.",
+  "source": 0
+ },
+ "audience": {
+  "unknown": "not-published",
+  "tried": [
+   "https://ohdear.app/",
+   "https://ohdear.app/llms.txt"
+  ]
+ },
+ "kind": {
+  "value": "BusinessApplication",
+  "quote": "BusinessApplication",
+  "source": 0
+ },
+ "providers": [
+  {
+   "name": "Combell Belgium (EU)",
+   "from": "list",
+   "quote": "Combell Belgium (EU) Hosting our main server where your data is stored ISO 9001, ISO 27001, ISO 27701",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse Cloud EU",
+   "catalog": "clickhouse",
+   "from": "list",
+   "quote": "ClickHouse Cloud EU Storing performance metrics and analytics data SOC 2 Type II, ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "Amazon Web Services (AWS) Global",
+   "catalog": "aws",
+   "from": "list",
+   "quote": "Amazon Web Services (AWS) Global Running uptime checks from global locations, plus storing backups, uploads, and check reports SOC 2, ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "DigitalOcean Global",
+   "catalog": "digitalocean",
+   "from": "list",
+   "quote": "DigitalOcean Global Running uptime checks from various global locations SOC 2",
+   "source": 1
+  },
+  {
+   "name": "Vultr Global",
+   "from": "list",
+   "quote": "Vultr Global Running uptime checks from various global locations SOC 2",
+   "source": 1
+  },
+  {
+   "name": "Cloudflare Global",
+   "catalog": "cloudflare",
+   "from": "list",
+   "quote": "Cloudflare Global CDN, DDoS protection, and sending notifications and alerts SOC 2 Type II, ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "Stripe US/EU",
+   "catalog": "stripe",
+   "from": "list",
+   "quote": "Stripe US/EU Processing payments (we never see your card details) PCI DSS, SOC 2",
+   "source": 1
+  },
+  {
+   "name": "GitHub US",
+   "catalog": "github",
+   "from": "list",
+   "quote": "GitHub US Code hosting and version control SOC 2, ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "Laravel Forge US",
+   "catalog": "laravelforge",
+   "from": "list",
+   "quote": "Laravel Forge US Server provisioning and deployment SOC 2",
+   "source": 1
+  },
+  {
+   "name": "Slack US",
+   "catalog": "slack",
+   "from": "list",
+   "quote": "Slack US Internal team communications SOC 2 Type II, ISO 27001",
+   "source": 1
+  },
+  {
+   "name": "PostHog EU Cloud (Frankfurt)",
+   "catalog": "posthog",
+   "from": "list",
+   "quote": "PostHog EU Cloud (Frankfurt) Website and product analytics EU Cloud",
+   "source": 1
+  },
+  {
+   "name": "Flare EU",
+   "from": "list",
+   "quote": "Flare EU Error tracking and monitoring GDPR compliant",
+   "source": 1
+  },
+  {
+   "name": "There There EU (Finland)",
+   "from": "list",
+   "quote": "There There EU (Finland) Customer support and documentation GDPR compliant",
+   "source": 1
+  },
+  {
+   "name": "Mailcoach EU",
+   "from": "list",
+   "quote": "Mailcoach EU Email campaigns and newsletters GDPR compliant",
+   "source": 1
+  },
+  {
+   "name": "Yuki EU",
+   "from": "list",
+   "quote": "Yuki EU Billing, invoicing, and accounting ISAE 3402, GDPR compliant",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://ohdear.app/subprocessors"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": "bigpanda",
+ "domain": "bigpanda.io",
+ "sources": [
+  {
+   "url": "https://www.bigpanda.io/",
+   "read": "2026-12-29",
+   "sha256": "652e12071db9ccc8bde8e9948538e687898f1b18d5cf739cf63a449db7ea5072",
+   "how": "home"
+  },
+  {
+   "url": "https://www.bigpanda.io/subprocessors/",
+   "read": "2026-12-29",
+   "sha256": "9e35eef8377ed9e260be6863944282acde1533eca15d91295cc27cad5b2ca7f1",
+   "how": "sitemap"
+  }
+ ],
+ "does": {
+  "value": "Discover how agentic AI in IT operations helps teams reduce response times & improve incident management. Start your transformation now!",
+  "quote": "Discover how agentic AI in IT operations helps teams reduce response times & improve incident management. Start your transformation now!",
+  "source": 0
+ },
+ "audience": {
+  "value": "Discover how agentic AI in IT operations helps teams reduce response times & improve incident management.",
+  "quote": "Discover how agentic AI in IT operations helps teams reduce response times & improve incident management.",
+  "source": 0
+ },
+ "kind": {
+  "unknown": "not-published",
+  "tried": [
+   "https://bigpanda.io/",
+   "https://www.bigpanda.io/llms.txt"
+  ]
+ },
+ "providers": [
+  {
+   "name": "Amazon Web Services, Inc.",
+   "catalog": "aws",
+   "purpose": "Cloud Service Provider: Used to provide core infrastructure, hosting, storage, and compute services that support the delivery and scalability of the BigPanda SaaS platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Amazon Web Services, Inc. Cloud Service Provider: Used to provide core infrastructure, hosting, storage, and compute services that support the delivery and scalability of the BigPanda SaaS platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "Sisense Inc.",
+   "purpose": "Cloud Service Provider: Used to power embedded analytics and data visualization, enabling BigPanda to deliver interactive dashboards and reporting capabilities within its platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Sisense Inc. Cloud Service Provider: Used to power embedded analytics and data visualization, enabling BigPanda to deliver interactive dashboards and reporting capabilities within its platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "Snowflake, Inc.",
+   "catalog": "snowflake",
+   "purpose": "Cloud Service Provider: Used to deliver secure and scalable data analytics capabilities, enabling BigPanda to process, store, and analyze large volumes of operational and performance data.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Snowflake, Inc. Cloud Service Provider: Used to deliver secure and scalable data analytics capabilities, enabling BigPanda to process, store, and analyze large volumes of operational and performance data. US, EU",
+   "source": 1
+  },
+  {
+   "name": "ThoughtSpot",
+   "purpose": "Cloud Service Provider: Used to provide embedded analytics and interactive dashboards, enabling self-service reporting and data insights within the BigPanda platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "ThoughtSpot Cloud Service Provider: Used to provide embedded analytics and interactive dashboards, enabling self-service reporting and data insights within the BigPanda platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "OpenAI",
+   "catalog": "openai",
+   "purpose": "Cloud Service Provider: Used to support AI-powered features such as natural language processing and generative responses, enabling enhanced automation and insights within the BigPanda platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "OpenAI Cloud Service Provider: Used to support AI-powered features such as natural language processing and generative responses, enabling enhanced automation and insights within the BigPanda platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "Microsoft Azure OpenAI",
+   "catalog": "azure",
+   "purpose": "Cloud Service Provider: Used to support AI-driven capabilities such as language understanding and text analytics, enabling BigPanda to enhance automation and contextual insights within its platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Microsoft Azure OpenAI Cloud Service Provider: Used to support AI-driven capabilities such as language understanding and text analytics, enabling BigPanda to enhance automation and contextual insights within its platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "MongoDB, Atlas Service",
+   "catalog": "mongodb",
+   "purpose": "Cloud Service Provider: Used to provide managed cloud database services, supporting the secure storage, processing, and scalability of application data within the BigPanda platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "MongoDB, Atlas Service Cloud Service Provider: Used to provide managed cloud database services, supporting the secure storage, processing, and scalability of application data within the BigPanda platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "Neo4j, AuraDB Service",
+   "purpose": "Cloud Service Provider: Used to provide managed graph database services, enabling the storage and analysis of relationship-based data to support advanced analytics and application functionality within the BigPanda platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Neo4j, AuraDB Service Cloud Service Provider: Used to provide managed graph database services, enabling the storage and analysis of relationship-based data to support advanced analytics and application functionality within the BigPanda platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "Google Cloud, Vertex AI Service",
+   "catalog": "gcp",
+   "purpose": "Cloud Service Provider: Used to support AI-driven capabilities such as language understanding, generative responses, and machine learning analytics, enabling BigPanda to deliver enhanced automation and contextual insights across the platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Google Cloud, Vertex AI Service Cloud Service Provider: Used to support AI-driven capabilities such as language understanding, generative responses, and machine learning analytics, enabling BigPanda to deliver enhanced automation and contextual insights across the platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "ClickHouse Cloud",
+   "catalog": "clickhouse",
+   "purpose": "Cloud Service Provider: Used to support high-speed storage and querying of operational data flowing into BigPanda's AI Detection and Response capabilities, enabling BigPanda to deliver enhanced detection accuracy and faster contextual insights across the platform.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "ClickHouse Cloud Cloud Service Provider: Used to support high-speed storage and querying of operational data flowing into BigPanda's AI Detection and Response capabilities, enabling BigPanda to deliver enhanced detection accuracy and faster contextual insights across the platform. US, EU",
+   "source": 1
+  },
+  {
+   "name": "Recall.ai",
+   "purpose": "Cloud Service Provider: Used to capture and analyze meeting content from supported video conferencing platforms, enabling transcription and automated documentation.",
+   "location": "US, EU",
+   "from": "list",
+   "quote": "Recall.ai Cloud Service Provider: Used to capture and analyze meeting content from supported video conferencing platforms, enabling transcription and automated documentation. US, EU",
+   "source": 1
+  }
+ ],
+ "lists": {
+  "subprocessors": "https://www.bigpanda.io/subprocessors/"
+ }
+}
