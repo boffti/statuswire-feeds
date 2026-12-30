@@ -21,10 +21,10 @@
     "deploy": "pnpm migrate && WRANGLER_SEND_METRICS=false wrangler deploy"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261217.1",
+    "@cloudflare/workers-types": "^5.20261223.1",
     "@types/node": "^24",
     "typescript": "^7.1.2",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "2.6.0",
